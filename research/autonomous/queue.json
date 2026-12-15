@@ -261,6 +261,102 @@
    "value": 2,
    "feasibility": 1,
    "urgency": 1
+  },
+  {
+   "id": "Q-011",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "matchups",
+   "question": "Do season-to-date unit edges (rushing offense success rate against the opponent's run-defense success rate allowed; passing offense against pass defense) explain final margin beyond a pregame strength baseline, in eligible retained team-games (research/v8/team-games, reserved samples excluded)?",
+   "relevance": "Settles whether positional unit matchups can be stated as causes of outcomes in an any-two-schools analysis, or only as description.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 3
+  },
+  {
+   "id": "Q-012",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "matchups",
+   "question": "Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two teams, and does the answer differ for favorites and underdogs (eligible retained team-games)?",
+   "relevance": "Tells a matchup explanation whether to lead with efficiency or explosiveness when describing how a game is won.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-013",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "schemes",
+   "question": "Do pass-heavy offenses (early-down dropback share) lose more of their usual efficiency against high-sack-rate defenses than run-heavy offenses do, after opponent strength (eligible retained team-games)?",
+   "relevance": "Tests a style interaction a matchup analysis would otherwise assert from intuition.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-014",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "teams",
+   "question": "Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from one half-season to the next) or mostly noise that regresses?",
+   "relevance": "Decides whether third-down performance belongs in a team profile as identity or as luck.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-015",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "teams",
+   "question": "Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or does it regress to the mean faster than overall efficiency?",
+   "relevance": "Red-zone finishing is often cited as decisive; its reliability decides how much weight a matchup explanation may give it.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-016",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "coaching",
+   "question": "Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across seasons under the same head coach, or noise?",
+   "relevance": "Separates evidence of in-game adjustment by a staff from ordinary variation before such claims are made in matchup previews.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 2
+  },
+  {
+   "id": "Q-017",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "personnel",
+   "question": "Do programs whose recruited-talent rank exceeds their on-field efficiency rank close the gap the following season, and do programs that outperform their talent keep doing so (retained recruiting research joined to team-season results)?",
+   "relevance": "Separates talent from development and coaching when describing what a program's roster should produce.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2
+  },
+  {
+   "id": "Q-018",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
+   "pillar": "accountability",
+   "question": "For completed 2026 regular-season games with authentic archived pregame forecasts, which unit-level gaps (rushing success, passing success, turnovers, red-zone touchdown rate, field position) best account for the largest forecast misses?",
+   "relevance": "Learns from every completed game against preserved expectations and shows which factors a matchup analysis must flag as uncertain.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
   }
  ]
 }
