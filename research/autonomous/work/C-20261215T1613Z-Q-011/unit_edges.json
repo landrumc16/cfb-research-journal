@@ -1,0 +1,140 @@
+{
+ "question": "Q-011",
+ "dev_seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021
+ ],
+ "val_seasons": [
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "n_dev": 2858,
+ "n_val": 2140,
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 entire season (R-2025-W6-14)"
+ ],
+ "predictor_sd_dev": {
+  "d": 8.703,
+  "rush": 0.1183,
+  "pass": 0.128,
+  "sr": 0.1047
+ },
+ "corr_dev": {
+  "d~rush": 0.676,
+  "d~pass": 0.751,
+  "d~sr": 0.847,
+  "rush~pass": 0.472,
+  "sr~pass": 0.841,
+  "sr~rush": 0.858
+ },
+ "coefficients_dev": {
+  "M0": {
+   "intercept": 0.128,
+   "d": 1.372,
+   "home": 3.009
+  },
+  "M1": {
+   "intercept": -0.03,
+   "d": 1.116,
+   "home": 3.126,
+   "rush": 20.378,
+   "pass": 6.255
+  },
+  "M2": {
+   "intercept": 0.149,
+   "d": 1.068,
+   "home": 2.978,
+   "sr": 29.788
+  },
+  "M3": {
+   "intercept": -0.048,
+   "d": 1.1,
+   "home": 3.146,
+   "sr": 15.845,
+   "rush": 12.543,
+   "pass": -0.425
+  }
+ },
+ "tests": {
+  "T1_M1_vs_M0": {
+   "simpler": "M0",
+   "richer": "M1",
+   "rmse_simpler": 16.468,
+   "rmse_richer": 16.348,
+   "improvement": 0.12,
+   "ci95": [
+    0.043,
+    0.198
+   ]
+  },
+  "T2_M3_vs_M2": {
+   "simpler": "M2",
+   "richer": "M3",
+   "rmse_simpler": 16.36,
+   "rmse_richer": 16.345,
+   "improvement": 0.015,
+   "ci95": [
+    -0.019,
+    0.048
+   ]
+  },
+  "desc_M1_vs_M2": {
+   "simpler": "M2",
+   "richer": "M1",
+   "rmse_simpler": 16.36,
+   "rmse_richer": 16.348,
+   "improvement": 0.012,
+   "ci95": [
+    -0.027,
+    0.05
+   ]
+  },
+  "desc_M2_vs_M0": {
+   "simpler": "M0",
+   "richer": "M2",
+   "rmse_simpler": 16.468,
+   "rmse_richer": 16.36,
+   "improvement": 0.108,
+   "ci95": [
+    0.04,
+    0.174
+   ]
+  }
+ },
+ "per_validation_season": {
+  "2022": {
+   "n": 521,
+   "T1": 0.083,
+   "T2": 0.022,
+   "rmse_M0": 16.46
+  },
+  "2023": {
+   "n": 537,
+   "T1": 0.105,
+   "T2": 0.015,
+   "rmse_M0": 17.08
+  },
+  "2024": {
+   "n": 532,
+   "T1": 0.224,
+   "T2": 0.03,
+   "rmse_M0": 16.25
+  },
+  "2026": {
+   "n": 550,
+   "T1": 0.071,
+   "T2": -0.007,
+   "rmse_M0": 16.07
+  }
+ },
+ "T1_pass": false,
+ "T2_pass": false,
+ "preregistered_verdict": "inconclusive"
+}

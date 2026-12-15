@@ -264,7 +264,7 @@
   },
   {
    "id": "Q-011",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
    "pillar": "matchups",
@@ -273,8 +273,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 3,
-   "claimed_at": "2026-12-15T16:13Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261215T1613Z-Q-011"
   },
   {
    "id": "Q-012",
@@ -358,6 +358,30 @@
    "relevance": "Learns from every completed game against preserved expectations and shows which factors a matchup analysis must flag as uncertain.",
    "value": 3,
    "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "C-20261215T1613Z-Q-011-S1",
+   "status": "backlog",
+   "origin": "C-20261215T1613Z-Q-011",
+   "depth": 1,
+   "pillar": "matchups",
+   "question": "Do season-to-date rushing and dropback success edges add beyond a unit-blind overall success-rate edge in games the points baseline rates close (|d| < 3), where matchup detail could decide a toss-up? Preregister before looking; validation games of C-20261215T1613Z-Q-011 have been seen in aggregate only.",
+   "relevance": "Q-011 found no unit-specific gain on average; toss-up games are where a matchup explanation most needs a unit argument.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-019",
+   "status": "open",
+   "depth": 0,
+   "origin": "Review of C-20261215T0412Z-Q-007 (2026-12-15, research desk A)",
+   "pillar": "teams",
+   "question": "Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 2016-2023 mean of -0.5)? First step: verify Iowa's 2024 offensive coordinator and starting quarterback(s) in official game notes on a listed host, then compare with 2026 (Tim Lester, verified as of 2026-10-24).",
+   "relevance": "Decides whether Iowa's 2026 balance is a new approach or a return to its norm, which changes how Iowa is described in any matchup.",
+   "value": 2,
+   "feasibility": 2,
    "urgency": 2
   }
  ]

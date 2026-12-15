@@ -1,0 +1,219 @@
+{
+ "cycle_id": "C-20261215T1613Z-Q-011",
+ "item_id": "Q-011",
+ "question": "Do season-to-date unit edges (rushing offense success rate against the opponent's run-defense success rate allowed; passing offense against pass defense) explain final margin beyond a pregame strength baseline, in eligible retained team-games (research/v8/team-games, reserved samples excluded)?",
+ "pillar": "matchups",
+ "relevance": "Settles whether positional unit matchups can be stated as causes of outcomes in an any-two-schools analysis, or only as description.",
+ "existing_knowledge": [
+  "research/v10/context/matchup-dynamics-preregistration.md and matchup-dynamics-results.json: season-to-date points baseline (d = ((A ppg + B papg) - (B ppg + A papg))/2, slope 1.372, home 1.77, residual SD 17.4 on 2016-2020); style-clash tests S1-S3 on unit residuals; no test of unit edges against final margin.",
+  "Same preregistration records that the #214 reconstruction found naming a matchup's decisive unit from the size of an aggregate gap to be close to a coin flip (internal document; context only, not evidence).",
+  "No prior autonomous cycle addresses Q-011 (cycles/ searched 2026-12-15)."
+ ],
+ "expected_value": "Tells any two-school matchup explanation whether rushing and passing unit gaps may be presented as adding to overall strength, or only as a description of it.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 regular season; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); all postseason excluded (R-POST); no 2027 data"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit acd9ebeb, pushed 16:14:05 UTC before analysis) applied to T1 (M1 vs M0) and T2 (M3 vs M2) on validation seasons 2022-2024 and 2026.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261215T1613Z-Q-011/preregistration.md",
+ "hypothesis": "H: season-to-date rushing and dropback success edges improve out-of-sample prediction of final margin beyond a points-per-game strength baseline by at least 0.15 RMSE points (T1), and the unit split adds beyond a unit-blind overall success-rate edge (T2).",
+ "method": "One row per FBS-vs-FBS regular-season game (home team's view; neutral: alphabetical). Season-to-date profiles from games dated before kickoff, both teams with >= 3 prior games. OLS models of margin fitted on 2016-2021 (2,858 games): M0 points baseline + home; M1 + rush and pass edges; M2 + overall success-rate edge; M3 M2 + rush and pass edges. Out-of-sample RMSE on 2022-2024 and 2026 (2,140 games); improvement CIs from 2,000 game resamples (seed 20261215), coefficients fixed.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Under the preregistered rule the result is inconclusive. Adding season-to-date rushing and dropback success edges to a points-per-game baseline lowered out-of-sample error by 0.12 points (RMSE 16.47 to 16.35, CI 0.04 to 0.20): a real but small gain, under the preregistered 0.15-point bar. A single unit-blind success-rate edge gave almost the same gain (0.11), and splitting it into rushing and passing units added 0.015 (CI -0.019 to 0.048). Unit edges help mainly as a better strength measure; this test finds no evidence that the run/pass composition of a matchup adds predictive information beyond overall efficiency. Nothing here is causal.",
+ "claims": [
+  {
+   "text": "In 2,140 FBS regular-season games of 2022-2024 and 2026, adding season-to-date rushing and dropback success edges to a points-per-game baseline (fitted on 2016-2021) reduced out-of-sample margin RMSE from 16.47 to 16.35 points, an improvement of 0.12 (95% CI 0.04 to 0.20), below the preregistered 0.15-point practical threshold.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.json",
+     "label": "D",
+     "stance": "for",
+     "note": "tests.T1_M1_vs_M0"
+    }
+   ]
+  },
+  {
+   "text": "A single unit-blind overall success-rate edge gave nearly the same improvement (0.11, CI 0.04 to 0.17); adding the rushing and dropback split on top of it improved RMSE by 0.015 (CI -0.019 to 0.048), indistinguishable from zero.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.json",
+     "label": "D",
+     "stance": "for",
+     "note": "tests.T2_M3_vs_M2, desc_M2_vs_M0"
+    }
+   ]
+  },
+  {
+   "text": "The T1 improvement was positive in each validation season (2022 0.08, 2023 0.11, 2024 0.22, 2026 0.07); the T2 improvement was within +/-0.03 in each.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.json",
+     "label": "D",
+     "stance": "for",
+     "note": "per_validation_season"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: season-to-date unit success gaps may be used as evidence of overall strength, but stating a specific rushing or passing unit edge as the reason one team should outscore another is not supported by this test beyond what overall efficiency already says.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.json",
+     "label": "D",
+     "stance": "for",
+     "note": "T1 and T2 together"
+    },
+    {
+     "ref": "research/v10/context/matchup-dynamics-preregistration.md",
+     "label": "I",
+     "stance": "for",
+     "note": "#214 coin-flip reading of decisive units; internal, context only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "T2 improvement 0.015 with CI spanning zero: the run/pass split adds nothing detectable beyond a unit-blind success-rate edge.",
+  "T1 CI excludes zero (0.04 to 0.20) and was positive in all four validation seasons: unit success data carry some information beyond points per game.",
+  "Development fit: in M3 the pass edge coefficient is near zero (-0.4) once overall success is included, while the rush edge keeps weight (12.5); description only, not tested."
+ ],
+ "evidence_against": [
+  "T1 CI upper bound (0.20) exceeds the 0.15 bar, so a practically meaningful gain is not ruled out; that is why the verdict is inconclusive rather than contradicted [D].",
+  "Predictors are strongly collinear in development (overall SR edge with rush edge r = 0.86, with pass edge r = 0.84), so OLS may not apportion credit between units reliably [D].",
+  "Season-to-date rates are unadjusted for opponent strength and include early-season samples of 3+ games; opponent-adjusted or prior-season-blended profiles could change the answer [I].",
+  "The team-game boxes' treatment of garbage time is not checked in this cycle; if blowout plays are included, success rates partly encode margin [U].",
+  "Final margin only; unit edges could matter for how a game is won (time of possession, scoring path) without changing margin [I].",
+  "Linear additive edges only; threshold or interaction effects (e.g. a large rushing mismatch) are not tested [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.json",
+   "sha256": "441790a7eba7b8a9e7a3a612630a6686823124df45f53e6a685197206cff5432",
+   "role": "output of unit_edges.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.py"
+ ],
+ "usage": {
+  "minutes": 12,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether an opponent-adjusted unit edge, or a large-mismatch threshold, adds beyond overall efficiency is untested.",
+  "Whether the validation-season variation in T1 (0.07 to 0.22) reflects a real change or noise is not assessed."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "matchups",
+   "question": "Do season-to-date rushing and dropback success edges add beyond a unit-blind overall success-rate edge in games the points baseline rates close (|d| < 3), where matchup detail could decide a toss-up? Preregister before looking; validation games of C-20261215T1613Z-Q-011 have been seen in aggregate only.",
+   "relevance": "Q-011 found no unit-specific gain on average; toss-up games are where a matchup explanation most needs a unit argument.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Run-vs-pass unit matchups added little to predicting margins beyond overall team efficiency, 2022-2026",
+  "summary": "Across 2,140 FBS regular-season games from 2022 to 2026 (2025 excluded), season-to-date rushing and passing success gaps improved margin predictions only slightly over points per game, and no more than one overall success-rate gap did. Whether a specific unit mismatch matters on its own remains an open question; this test found no sign of it.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-15T16:13:00+00:00",
+ "finished_at": "2026-12-15T16:15:13+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

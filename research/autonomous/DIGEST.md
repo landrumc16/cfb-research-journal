@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-15 16:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-15 16:15 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261215T1613Z-Q-011 | matchups | Do season-to-date unit edges (rushing offense success rate against the opponent's run-defense success rate all | inconclusive | researcher_finding |
 | C-20261215T1212Z-Q-001-S1 | teams | Does a shrinkage estimate of run-share identity (close-game share pulled toward full-season share by close-gam | inconclusive | researcher_finding |
 | C-20261215T0810Z-Q-009-N1 | coaching | Who is Iowa's 2026 offensive coordinator, verified in an official document on a listed host (Iowa or opponent  | supported | independently_reviewed |
 | C-20261215T0412Z-Q-007 | teams | Was Iowa's 2026 fall in close-game run share a choice, or forced by game state and opponents? | supported | reviewed_with_qualifications |
@@ -20,6 +21,7 @@ Generated 2026-12-15 16:13 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261215T1613Z-Q-011** (inconclusive, researcher_finding): Under the preregistered rule the result is inconclusive. Adding season-to-date rushing and dropback success edges to a points-per-game baseline lowered out-of-sample error by 0.12 points (RMSE 16.47 to 16.35, CI 0.04 to 0.20): a real but small gain, under the preregistered 0.15-point bar. A single unit-blind success-rate edge gave almost the same gain (0.11), and splitting it into rushing and passing units added 0.015 (CI -0.019 to 0.048). Unit edges help mainly as a better strength measure; this test finds no evidence that the run/pass composition of a matchup adds predictive information beyond overall efficiency. Nothing here is causal.
 - **C-20261215T1212Z-Q-001-S1** (inconclusive, researcher_finding): Close-game run share adds almost nothing to full-season run share as an identity measure. Under the preregistered estimate, the team-specific gap between close-game and full-season share was no larger than noise, so the shrinkage estimate put under 1% weight on close games and predicted exactly as well as the full-season share (r 0.701 vs 0.701; close-game share alone 0.663). The preregistered noise term was too large because close games are part of the full season. Corrected post hoc, a small real gap remains (SD about 1.7 pp) and the shrinkage weight on close games is 9-18% at 3-7 close games, but prediction still improves by only +0.001 in r (CI -0.002 to +0.005). The preregistered rule gives inconclusive; the practical reading is to use full-season run share, lightly adjusted at most.
 - **C-20261215T0810Z-Q-009-N1** (supported, independently_reviewed): Tim Lester is Iowa's offensive coordinator in the 2026 season. The University of Minnesota's official game notes for the Oct. 24, 2026 Minnesota-Iowa game (Minnesota won 13-10, catalog-confirmed) refer to "Iowa offensive coordinator Tim Lester" and say he was Western Michigan's head coach in 2020-21, having taken over there in 2017. "Delaney" appears nowhere in the 650 KB of extracted text. This positively confirms that the Q-009 premise (Marcus Delaney as Iowa's coordinator) was false. How many seasons Lester has held the role was not stated in the document and remains unverified.
 - **C-20261215T0412Z-Q-007** (supported, reviewed_with_qualifications): Iowa's 2026 drop in run share was not forced by game state or opponents. In 2026 Iowa's margins and opponents would have predicted slightly more running than in 2024 (+2.4 pp), yet Iowa ran 10.0 pp less over its 11 regular-season FBS games (62.0% to 52.0%). Beyond the league-wide expectation, Iowa went from +10.8 pp (8th most run-heavy of 134) to -1.6 pp (78th of 138), a change of -12.4 pp (CI -19.3 to -5.8). The same drop appears in close games (-16.0, 3 games each, descriptive) and in games Iowa led by more than 8 (-12.8). 'Choice' here means not explained by final margin or opponent defence; whether it came from a new offensive coordinator, the quarterback or another cause is not identified.
@@ -34,7 +36,7 @@ Generated 2026-12-15 16:13 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Research allocation
 
-coaching: 3, economics: 1, history: 1, personnel: 1, schemes: 2, teams: 3
+coaching: 3, economics: 1, history: 1, matchups: 1, personnel: 1, schemes: 2, teams: 3
 
 ## Corrections and quarantine
 
@@ -42,8 +44,6 @@ coaching: 3, economics: 1, history: 1, personnel: 1, schemes: 2, teams: 3
 
 ## Unresolved questions
 
-- If the submitter meant a different game (another opponent, season or a non-retained exhibition), it would need a new, grounded question.
-- Defensive selection: whether adding regular-season defensive quality to the survival model changes the gain is [U] (season_table yields offense only).
 - Voluntary departures of successful coaches cannot be separated from firings without coach identities [U].
 - Iowa's 2026 offensive coordinator is [U] at V level; a working official document (Iowa or opponent game notes on s3 sidearm, or a bigten.org page) would settle it.
 - Whether official school athletics sites (e.g. hawkeyesports.com) may be cited as V is an owner question (escalated).
@@ -57,17 +57,19 @@ coaching: 3, economics: 1, history: 1, personnel: 1, schemes: 2, teams: 3
 - Iowa is not in the institution directory: bigten.org returned an advertising interstitial on every route tried (3 requests), so no official conference page linking hawkeyesports.com to Iowa was read.
 - Lester's start year as Iowa coordinator (reported 2024 at P level) is not verified.
 - Whether game-state-adjusted all-game run share (as in Q-007) predicts next-season close-game share better than raw full-season share is [U].
+- Whether an opponent-adjusted unit edge, or a large-mismatch threshold, adds beyond overall efficiency is untested.
+- Whether the validation-season variation in T1 (0.07 to 0.22) reflects a real change or noise is not assessed.
 
 ## Queue (top 8)
 
-- Q-011 [matchups, open]: Do season-to-date unit edges (rushing offense success rate against the opponent's run-defense success rate allowed; pass
-- Q-012 [matchups, open]: Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two teams, and d
 - Q-018 [accountability, open]: For completed 2026 regular-season games with authentic archived pregame forecasts, which unit-level gaps (rushing succes
+- Q-012 [matchups, open]: Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two teams, and d
 - Q-013 [schemes, open]: Do pass-heavy offenses (early-down dropback share) lose more of their usual efficiency against high-sack-rate defenses t
 - Q-017 [personnel, open]: Do programs whose recruited-talent rank exceeds their on-field efficiency rank close the gap the following season, and d
 - Q-014 [teams, open]: Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from o
 - Q-015 [teams, open]: Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or
 - Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
+- C-20261215T1613Z-Q-011-S1 [matchups, backlog]: Do season-to-date rushing and dropback success edges add beyond a unit-blind overall success-rate edge in games the poin
 
 ## Escalations for the owner
 
