@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__claude-code-remote",
+      "mcp__claude-code-remote__*",
+      "Bash(gh:*)",
+      "Bash(gh *)",
+      "Edit(.claude/**)",
+      "Write(.claude/**)"
+    ]
+  }
+}

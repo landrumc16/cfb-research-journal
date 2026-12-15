@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+# Production inputs laid over the workspace by scripts/overlay-production.sh: public, read-only, never committed here.
+/data/
+/research/*
+!/research/autonomous/
+!/research/v10/
+/research/v10/*
+!/research/v10/identity/
+/research/v10/identity/*
+!/research/v10/identity/adjusted-identity.json
+!/research/v10/identity/cfp-identity-timelines.json
+!/research/v10/identity/cfp_identity_timelines.py
+!/research/v10/identity/coaching-transitions.json
+!/research/v10/identity/coaching_transitions.py
+!/research/v10/identity/game-situations.json
+!/research/v10/identity/game_situations.py
+!/research/v10/identity/portability-study.json
+!/research/v10/identity/portability_study.py
+!/research/v10/identity/staff-and-venue-records.json
+!/research/v10/SAMPLE-LEDGER.md
+.production-commit
