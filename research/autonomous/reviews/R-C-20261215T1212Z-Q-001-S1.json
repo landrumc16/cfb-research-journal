@@ -1,0 +1,34 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran shrinkage.py and posthoc_tau.py (python3 -I, repo root): shrinkage.json (sha256 41dd74f4...8da8e4) and posthoc_tau.json (3028eec9...794767) are byte-identical to the filed outputs. Input hashes for team-games 2016 and 2026, foundation.json.gz and Q-001 stability.py match the record. Preregistered verdict 'inconclusive' reproduces (r shrink 0.701 = all 0.701; close 0.663).",
+  "Preregistration: the record and script cite commit f4cd8d2, which does not exist in this repository (git cat-file fails). The preregistration is in commit 93d86a77 (2026-12-15 12:12:03 UTC), before the result commit 90d66734 (12:13:20). Ordering is consistent with preregistration; reference corrected below.",
+  "Reserved samples: pairs span season s 2016-2023 (s+1 up to 2024); SEASONS excludes 2025; regular season only. 2026 regular-season rows are loaded and enter the pooled game-level variance (as in Q-001 and as the preregistration specified), not the pairs; 2026 is not reserved.",
+  "Grounding: league-wide finding with no named team, game or person subjects; nothing to re-ground beyond the seasons, which are in the retained 2014-2026 catalog.",
+  "Sources: no web sources; all claim evidence is D (finding's own script outputs). The record's usage lists 1 web request with no web source cited; immaterial.",
+  "Contrary check 1 (review script work/review-C-20261215T1212Z-Q-001-S1/robustness.py, output robustness.json sha256 2e2c3153...): the post-hoc overlap correction assumes non-close games have the same game-level run-share variance as close games. They do not: within-team-season SD is 10.3 pp for non-close games vs 9.35 pp for close games (10.4 vs 9.3 in paired season-s team-seasons). With separate variances the expected noise is 12.85 pp^2, the excess is 1.78 pp^2 with 95% CI -0.57 to 4.24 (team-clustered bootstrap, 2000 reps, seed 20261216), implied tau SD 1.33 pp. The post-hoc claim that a small real team-specific close-game component remains (CI 0.4 to 5.2) is not robust to this assumption.",
+  "Contrary check 2 (same script): rank correlations with next-season close-game share are close 0.471, all 0.509, shrink 0.509. Ordering of predictors is unchanged, but rank agreement is much weaker than the Pearson r of about 0.70, so Pearson is partly driven by teams at the extremes of run share.",
+  "Prediction gain with separate variances: r(shrink) - r(all) = +0.001 (CI -0.001 to +0.004), consistent with the finding's +0.001."
+ ],
+ "notes": "Qualified. The preregistered result reproduces exactly and is correctly labelled inconclusive: the shrinkage estimate predicts next-season close-game run share no better than full-season run share, and both beat close-game share alone. Two qualifications. (1) Claim 3 (post-hoc) states that a small genuine team-specific close-game component remains (excess 2.7 pp^2, CI 0.4 to 5.2). That depends on assuming non-close games are no more variable game-to-game than close games; they are more variable, and with separate variances the excess CI includes zero (-0.57 to 4.24). Whether any real close-game component exists is therefore unresolved, not established; the practical conclusion (use full-season share; any close-game adjustment is small) is unaffected and if anything strengthened. (2) Correlations are Pearson; rank correlations are about 0.5, so year-to-year identity is less stable in ordering than r = 0.70 suggests. Publication: the headline is supported. The summary's 'as well as any blend' overstates the test, which examined one preregistered shrinkage blend and one post-hoc variant; revised.",
+ "corrections": [
+  "Preregistration reference: commit f4cd8d2 is not in this repository; the preregistration is commit 93d86a77 (2026-12-15 12:12:03 UTC), before result commit 90d66734.",
+  "Claim 3 (post-hoc) is sensitive to the equal-variance assumption: with the non-close game-level variance estimated separately (SD 10.3 vs 9.35 pp), the excess is 1.78 pp^2 (CI -0.57 to 4.24) and the tau SD 1.33 pp. Whether a real team-specific close-game component exists is unresolved [D, review script robustness.py].",
+  "Context added: Spearman rank correlations with next-season close-game share are 0.471 (close), 0.509 (all), 0.509 (shrink) [D, review script robustness.py].",
+  "Publication summary: 'as well as any blend with close-game figures' revised to describe the blends actually tested."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "For a team's run-pass identity, its full-season run share tells you nearly everything close games do",
+  "summary": "Across 2016-2024 regular seasons under unchanged head coaches, a team's full-season run share predicted the next season's close-game run share as well as the statistical blends with close-game figures that were tested, and better than close games alone. Any extra signal in close games looked small, and whether it exists at all is unclear.",
+  "categories": [
+   "identity",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "cycle_id": "C-20261215T1212Z-Q-001-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-15T20:09:45.194483+00:00"
+}

@@ -358,7 +358,9 @@
    "relevance": "Learns from every completed game against preserved expectations and shows which factors a matchup analysis must flag as uncertain.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-15T20:16:00Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "C-20261215T1613Z-Q-011-S1",

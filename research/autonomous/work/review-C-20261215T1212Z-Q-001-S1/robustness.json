@@ -1,0 +1,43 @@
+{
+ "pairs": 534,
+ "season_s_range": [
+  2016,
+  2023
+ ],
+ "seasons_loaded": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "within_sd_close_pp_all_seasons": 9.35,
+ "within_sd_nonclose_pp_all_seasons": 10.28,
+ "within_sd_close_pp_paired_s": 9.28,
+ "within_sd_nonclose_pp_paired_s": 10.4,
+ "separate_variance_check": {
+  "observed_pp2": 14.63,
+  "expected_noise_pp2": 12.85,
+  "excess_pp2": 1.78,
+  "ci95_excess_pp2": [
+   -0.57,
+   4.24
+  ],
+  "tau_sd_pp": 1.33,
+  "r_shrink_minus_r_all": 0.001,
+  "ci95_r_diff": [
+   -0.001,
+   0.004
+  ]
+ },
+ "spearman_next_close": {
+  "close": 0.471,
+  "all": 0.509,
+  "shrink": 0.509
+ }
+}
