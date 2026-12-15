@@ -24,5 +24,6 @@ reads production data at run time from the public production repository (`script
 ## Commit hashes
 
 Commit messages are unchanged, so they still cite the original hashes (for example, a preregistration "pushed in
-bba24fb before analysis"). `commit-map.tsv` maps each original commit to its commit here. The originals remain
+bba24fb before analysis"). `commit-map.tsv` maps each original commit to its commit here, including the 7 journal commits migrated at cutover
+(2026-12-15, journal head `d3bba6f9`, same deterministic filter; the earlier head here was an ancestor). The originals remain
 verifiable in the frozen `research/journal` branch of the production repository.
