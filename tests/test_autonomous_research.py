@@ -33,3 +33,92 @@ def test_every_acceptance_case_is_refused_when_mishandled_and_accepted_when_hand
     assert len(results) == 19
     failed = [r["case"] for r in results if not (r["mishandled_refused"] and r["handled_accepted"])]
     assert not failed, failed
+
+
+# ---- filing safety (owner-authorized governance correction, 2026-12-15) --------------------------------------------
+import json  # noqa: E402
+
+import pytest  # noqa: E402
+
+
+@pytest.fixture
+def isolated(tmp_path, monkeypatch):
+    """The checker and filer with their own cycles, reviews, quarantine and queue (nothing in the journal is touched)."""
+    acceptance = _load("acceptance")
+    T = acceptance.T
+    monkeypatch.setattr(T, "CYCLES", tmp_path / "cycles")
+    monkeypatch.setattr(T, "REVIEWS", tmp_path / "reviews")
+    monkeypatch.setattr(T, "QUARANTINE", tmp_path / "quarantine")
+    monkeypatch.setattr(T, "QUEUE", tmp_path / "queue.json")
+    monkeypatch.setattr(T, "digest", lambda: None)
+    T._dump(T.QUEUE, {"schema": "test", "items": [{"id": "X", "status": "open", "claimed_at": "2026-12-15T00:00:00+00:00"}]})
+    return T, acceptance.base
+
+
+GOOD = {"pillar": "matchups", "question": "Does a follow-up hold out of sample?", "relevance": "Tests the finding.",
+        "value": 2, "feasibility": 3, "urgency": 1}
+
+
+@pytest.mark.parametrize("bad, expected", [
+    ("Does run share persist under the same staff?", "must be an object"),
+    ({**GOOD, "value": 4}, "'value' must be 1, 2 or 3"),
+    ({**GOOD, "urgency": True}, "'urgency' must be 1, 2 or 3"),
+    ({**GOOD, "pillar": "economics"}, "'pillar' must be one of"),
+    ({k: v for k, v in GOOD.items() if k != "relevance"}, "'relevance' must be non-empty text"),
+    ({**GOOD, "question": "   "}, "'question' must be non-empty text"),
+    ({**GOOD, "status": "open"}, "'status' may not be set by the researcher"),
+    ({**GOOD, "id": "Q-999"}, "'id' may not be set by the researcher"),
+])
+def test_check_refuses_malformed_secondary_questions(isolated, bad, expected):
+    T, base = isolated
+    errors = T.check(base(secondary_questions=[GOOD, bad]))
+    assert any(e.startswith("secondary question 2:") and expected in e for e in errors), errors
+    assert not any(e.startswith("secondary question 1:") for e in errors)
+    assert any("must be a list" in e for e in T.check(base(secondary_questions="Does it persist?")))
+
+
+def test_malformed_secondary_question_never_leaves_a_partial_filing(isolated):
+    T, base = isolated
+    errors = T.file_record(base(secondary_questions=["Does run share persist?"]))
+    assert errors
+    assert not (T.CYCLES / "C-ACCEPT.json").exists()          # the failure case desk A hit: no cycle file is written
+    assert (T.QUARANTINE / "C-ACCEPT.json").exists()           # the existing integrity contract is unchanged
+    assert [i["id"] for i in json.loads(T.QUEUE.read_text())["items"]] == ["X"]
+
+
+def test_interrupted_filing_recovers_without_duplicates(isolated, monkeypatch):
+    T, base = isolated
+    rec = base(secondary_questions=[GOOD])
+    real_dump, calls = T._dump, []
+
+    def crash_on_queue(path, data):
+        calls.append(path)
+        if path == T.QUEUE:
+            raise OSError("interrupted")
+        real_dump(path, data)
+    monkeypatch.setattr(T, "_dump", crash_on_queue)
+    with pytest.raises(OSError):
+        T.file_record(json.loads(json.dumps(rec)))
+    monkeypatch.setattr(T, "_dump", real_dump)
+    assert (T.CYCLES / "C-ACCEPT.json").exists()
+    assert json.loads(T.QUEUE.read_text())["items"][0]["status"] == "open"   # the queue still shows the old state
+    for _ in range(3):                                                        # repeated recovery attempts
+        assert T.file_record(json.loads(json.dumps(rec))) == []
+    items = json.loads(T.QUEUE.read_text())["items"]
+    assert [i["id"] for i in items] == ["X", "C-ACCEPT-S1"]
+    assert items[0]["status"] == "closed" and items[0]["closed_by"] == "C-ACCEPT" and "claimed_at" not in items[0]
+    assert items[1] == {**GOOD, "id": "C-ACCEPT-S1", "status": "backlog", "origin": "C-ACCEPT", "depth": 1}
+    assert sorted(p.name for p in T.CYCLES.iterdir()) == ["C-ACCEPT.json"]  # no temporary or duplicate files
+    assert not T.QUARANTINE.exists()
+
+
+def test_reviewed_finding_is_never_refiled(isolated):
+    T, base = isolated
+    assert T.file_record(base()) == []
+    filed = json.loads((T.CYCLES / "C-ACCEPT.json").read_text())
+    filed["status"] = "independently_reviewed"
+    T._dump(T.CYCLES / "C-ACCEPT.json", filed)
+    errors = T.file_record(base(verdict="rejected"))
+    assert errors and "never re-filed" in errors[0]
+    assert json.loads((T.CYCLES / "C-ACCEPT.json").read_text())["status"] == "independently_reviewed"
+    assert not T.QUARANTINE.exists()

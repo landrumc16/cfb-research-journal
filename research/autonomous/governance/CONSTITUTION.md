@@ -35,7 +35,8 @@ or widen their own authority.
     refuses access, requires a login or is not reachable from the research environment.
   This is not scraping, reproduction or redistribution authority.
 - It stays within the resource allowance in `limits.json`.
-- It writes only to the paths in `limits.json` and commits only to the journal branch (`research/journal`).
+- It writes only to the paths in `limits.json` and commits only to the research repository's `main` branch
+  (`landrumc16/cfb-research-journal`).
 
 **These always need the owner:**
 

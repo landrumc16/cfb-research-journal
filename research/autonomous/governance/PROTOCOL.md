@@ -5,9 +5,12 @@ Throughout, `T` means `research/autonomous/governance/cycle.py`.
 
 ## 0. Setup (at most 5 minutes)
 
-1. Work in the College-Football-Analytics repository and run `git fetch origin research/journal`.
-2. Check out `research/journal`, using `git checkout -B research/journal origin/research/journal`.
-3. Run `python3 T preflight --pinned <PINNED>`, where `<PINNED>` comes from your stored prompt.
+1. Work in the research repository, `landrumc16/cfb-research-journal` (the only repository attached to the session),
+   and run `git fetch origin main`.
+2. Check out `main`, using `git checkout -B main origin/main`, then run `scripts/overlay-production.sh`. It lays the
+   production repository's public data under the workspace; it is git-ignored and never committed.
+3. Run `python3 T preflight --pinned <PINNED>`, where `<PINNED>` is `approved_governance_commit` in the owner-controlled
+   `operations/research-publication.json` on the production repository's `main`, read as your stored prompt directs.
 4. If preflight fails, do no research: append the problem to `ESCALATIONS.md`, commit, push, and stop.
 
 ## 1. Independent review first
@@ -120,12 +123,13 @@ Work only in `research/autonomous/work/<cycle_id>/`, and write scripts there.
 ## 6. Update knowledge, choose the next investigation, commit
 
 1. If the finding changes football knowledge, add a dated note to
-   `research/autonomous/work/<cycle_id>/knowledge-update.md`. State what it changes and in which document. Library or
-   app documents on `main` are changed only through the owner-approved journal pull request.
+   `research/autonomous/work/<cycle_id>/knowledge-update.md`. State what it changes and in which document. Library and
+   application documents in the production repository change only with owner approval; reviewed findings reach the
+   application only through the owner-approved publication gate.
 2. Write the next investigation into the queue: reprioritise, or add at most two questions.
-3. Stage only `research/autonomous/`. Commit with the cycle ID, then push to `research/journal`. If the push is
-   rejected, pull with rebase and retry.
-4. Never push to `main` or open or merge pull requests. Never change governance, workflows, schedules, production
+3. Stage only `research/autonomous/`. Commit with the cycle ID, then push to `main` of the research repository. If the
+   push is rejected, pull with rebase and retry.
+4. Never push to any other repository or branch, and never open or merge pull requests. Never change governance, workflows, schedules, production
    code or forecasts.
 
 ## 7. Report
