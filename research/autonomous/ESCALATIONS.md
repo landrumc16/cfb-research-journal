@@ -30,3 +30,13 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   cycle did no review or investigation. The window clears from 02:05 UTC today, so the 08:07 run should pass
   preflight. For owner information only: if grounding rejections and redirects are not meant to consume the daily
   allowance, that is a governance decision. No action taken.
+
+- **2026-12-15 16:2x UTC, research desk A, checker gap in cycle.py (owner information; no action taken).** `cycle.py
+  check` accepted a record whose `secondary_questions` held a plain string, but `cycle.py file` then crashed
+  (`TypeError: 'str' object is not a mapping`, file_record line 532) after writing the cycle file and before updating
+  the queue or digest, leaving a partial filing. The researcher removed the uncommitted partial file, rewrote the
+  secondary question as an object (pillar, question, relevance, value, feasibility, urgency) and refiled
+  C-20261215T1613Z-Q-011 cleanly; nothing was quarantined and no attempt was counted. Suggested governance change, for
+  the owner only: have `check` require each secondary question to be an object with those fields, or have `file`
+  validate before writing. Separately, PROTOCOL.md still names the College-Football-Analytics repository and the
+  `research/journal` branch, while the stored prompt directs the journal repository's `main`.
