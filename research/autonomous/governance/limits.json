@@ -38,7 +38,8 @@
     "research/autonomous/ESCALATIONS.md",
     "research/autonomous/sources/institutions.json"
   ],
-  "journal_branch": "research/journal",
+  "journal_repository": "landrumc16/cfb-research-journal",
+  "journal_branch": "main",
   "evidence_labels": {
     "V": "Read in an official or approved document during this cycle; URL cited",
     "D": "Computed from retained repository data; script and data hashes recorded",

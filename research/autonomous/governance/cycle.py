@@ -56,8 +56,12 @@ def _load(path, default):
 
 
 def _dump(path, data):
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Path(path).write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+    """Write atomically: a reader (or an interrupted run) sees the old file or the new one, never half of one."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f".{path.name}.tmp")
+    tmp.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+    os.replace(tmp, path)
 
 
 def sha256(path):
@@ -248,6 +252,26 @@ def publication_problems(pub, rec=None, root=ROOT, catalog=None):
     return errors
 
 
+SECONDARY_FIELDS = ("pillar", "question", "relevance", "value", "feasibility", "urgency")
+
+
+def secondary_question_problems(q):
+    """A secondary question is an object with exactly the queue fields a researcher may set (never id, status, origin
+    or depth, which filing assigns)."""
+    if not isinstance(q, dict):
+        return [f"must be an object with {', '.join(SECONDARY_FIELDS)}, not {type(q).__name__}"]
+    problems = [f"'{k}' may not be set by the researcher" for k in q if k not in SECONDARY_FIELDS]
+    for k in ("question", "relevance"):
+        if not isinstance(q.get(k), str) or not q[k].strip():
+            problems.append(f"'{k}' must be non-empty text")
+    if q.get("pillar") not in LIMITS["pillars"]:
+        problems.append(f"'pillar' must be one of {sorted(LIMITS['pillars'])}")
+    for k in ("value", "feasibility", "urgency"):
+        if q.get(k) not in (1, 2, 3) or isinstance(q.get(k), bool):
+            problems.append(f"'{k}' must be 1, 2 or 3")
+    return problems
+
+
 def check(rec, root=ROOT, catalog=None, today=None):
     """Return a list of integrity errors; an empty list means the record may be filed."""
     errors = []
@@ -284,6 +308,11 @@ def check(rec, root=ROOT, catalog=None, today=None):
         errors.append("resources: 'usage' (minutes, web_requests, cfbd_calls, paid) is missing")
 
     secondary = rec.get("secondary_questions") or []
+    if not isinstance(secondary, list):
+        errors.append("secondary questions: 'secondary_questions' must be a list of question objects")
+        secondary = []
+    for n, q in enumerate(secondary, 1):
+        errors.extend(f"secondary question {n}: {p}" for p in secondary_question_problems(q))
     depth = int(rec.get("depth", 0))
     if len(secondary) > res["max_secondary_questions_per_cycle"]:
         errors.append(f"secondary questions: at most {res['max_secondary_questions_per_cycle']} per cycle")
@@ -504,6 +533,12 @@ def file_record(rec, root=ROOT):
     over = allowance_problems(rec)
     if over:
         return over  # not an integrity failure: nothing is quarantined and no attempt is counted
+    # Recovery: re-filing the same cycle completes an interrupted filing; it never replaces a reviewed finding.
+    path = CYCLES / f"{rec.get('cycle_id')}.json"
+    filed = _load(path, None)
+    if filed is not None and filed.get("status") != "researcher_finding":
+        return [f"{rec.get('cycle_id')} is already filed with status '{filed.get('status')}'; a reviewed or quarantined "
+                "finding is never re-filed (file a new cycle that cites it instead)"]
     queue = load_queue()
     errors = check(rec, root)
     item = next((it for it in queue["items"] if it["id"] == rec.get("item_id")), None)
@@ -519,7 +554,7 @@ def file_record(rec, root=ROOT):
         return errors
     rec["status"] = "researcher_finding"
     rec["researcher_session"] = rec.get("researcher_session") or os.environ.get("CLAUDE_CODE_REMOTE_SESSION_ID", "")
-    _dump(CYCLES / f"{rec['cycle_id']}.json", rec)
+    # Everything is prepared before anything is written, so invalid input cannot leave a partial filing.
     if item:
         item["status"] = {"suspended": "suspended", "redirected": "redirected", "rejected": "rejected"}.get(
             rec["verdict"], "closed")
@@ -529,8 +564,9 @@ def file_record(rec, root=ROOT):
     for n, q in enumerate(rec.get("secondary_questions") or [], 1):
         qid = f"{rec['cycle_id']}-S{n}"
         if qid not in existing:
-            queue["items"].append({"id": qid, "status": "backlog", "origin": rec["cycle_id"],
-                                   "depth": int(rec.get("depth", 0)) + 1, **q})
+            queue["items"].append({**q, "id": qid, "status": "backlog", "origin": rec["cycle_id"],
+                                   "depth": int(rec.get("depth", 0)) + 1})
+    _dump(path, rec)
     _dump(QUEUE, queue)
     digest()
     return []
