@@ -1,4 +1,4 @@
-# C-20261215T2025Z-Q-018 preregistration (committed before any result was computed; commit time is authoritative)
+# C-20261215T2010Z-Q-018 preregistration (first committed as work/C-20261215T2025Z-Q-018 in 5008ca9e, before any result was computed; renamed to match the cycle start time, text unchanged)
 
 Question (Q-018): for completed 2026 regular-season games with authentic archived pregame forecasts, which unit-level
 gaps (rushing success, passing success, turnovers, red-zone touchdown rate, field position) best account for the
