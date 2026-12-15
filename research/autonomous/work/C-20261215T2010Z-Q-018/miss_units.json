@@ -1,0 +1,665 @@
+{
+ "question": "Q-018",
+ "games": 259,
+ "dropped": {
+  "not_authentic": 20,
+  "no_rows": 682,
+  "ineligible": 15
+ },
+ "weeks": [
+  10,
+  14
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "field_position": "not in retained team-game rows [U]",
+ "mean_abs_miss": 12.0,
+ "mean_miss": -1.19,
+ "wrong_winner_share": 0.32,
+ "r2_full": 0.593,
+ "ci95_r2_full": [
+  0.512,
+  0.672
+ ],
+ "unique_r2": {
+  "rush": 0.066,
+  "pass": 0.148,
+  "to": 0.163,
+  "rz": 0.031
+ },
+ "ci95_unique_r2": {
+  "rush": [
+   0.031,
+   0.109
+  ],
+  "pass": [
+   0.094,
+   0.211
+  ],
+  "to": [
+   0.105,
+   0.225
+  ],
+  "rz": [
+   0.007,
+   0.069
+  ]
+ },
+ "r2_alone": {
+  "rush": 0.134,
+  "pass": 0.305,
+  "to": 0.275,
+  "rz": 0.102
+ },
+ "coef_points_per_sd_surprise": {
+  "rush": 4.01,
+  "pass": 6.08,
+  "to": 6.29,
+  "rz": 2.74
+ },
+ "raw_gap_sd": {
+  "rush": 0.156,
+  "pass": 0.16,
+  "to": 1.637,
+  "rz": 0.398
+ },
+ "p_ranks_first": {
+  "rush": 0.0005,
+  "pass": 0.389,
+  "to": 0.6105,
+  "rz": 0.0
+ },
+ "preregistered_verdict": "mixed",
+ "largest_misses_cut_abs_miss": 25.3,
+ "largest_misses_n": 26,
+ "top_unit_counts_largest": {
+  "rush": 4,
+  "pass": 9,
+  "to": 12,
+  "rz": 1,
+  "none": 0
+ },
+ "top_unit_counts_all": {
+  "rush": 41,
+  "pass": 86,
+  "to": 99,
+  "rz": 28,
+  "none": 5
+ },
+ "largest_misses": [
+  {
+   "game_id": "401856854",
+   "week": 10,
+   "home": "Kansas State",
+   "away": "Oklahoma State",
+   "forecast_home_margin": 3.3,
+   "actual_home_margin": -38,
+   "miss": -41.3,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": -0.222,
+    "pass": -0.492,
+    "to": -1.0,
+    "rz": 0.143
+   },
+   "surprise_z": {
+    "rush": -1.53,
+    "pass": -3.39,
+    "to": -0.68,
+    "rz": 0.24
+   }
+  },
+  {
+   "game_id": "401869947",
+   "week": 13,
+   "home": "James Madison",
+   "away": "Coastal Carolina",
+   "forecast_home_margin": 15.9,
+   "actual_home_margin": 56,
+   "miss": 40.1,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": 0.306,
+    "pass": 0.414,
+    "to": 2.0,
+    "rz": 0.5
+   },
+   "surprise_z": {
+    "rush": 1.54,
+    "pass": 2.15,
+    "to": 1.01,
+    "rz": 0.94
+   }
+  },
+  {
+   "game_id": "401869954",
+   "week": 13,
+   "home": "Georgia Southern",
+   "away": "Louisiana Tech",
+   "forecast_home_margin": -2.1,
+   "actual_home_margin": 38,
+   "miss": 40.1,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": -0.029,
+    "pass": 0.249,
+    "to": 3.0,
+    "rz": 0.667
+   },
+   "surprise_z": {
+    "rush": 0.1,
+    "pass": 1.9,
+    "to": 1.84,
+    "rz": 1.65
+   }
+  },
+  {
+   "game_id": "401856882",
+   "week": 11,
+   "home": "Arkansas",
+   "away": "South Carolina",
+   "forecast_home_margin": -10.4,
+   "actual_home_margin": 28,
+   "miss": 38.4,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.082,
+    "pass": 0.178,
+    "to": 4.0,
+    "rz": 0.133
+   },
+   "surprise_z": {
+    "rush": 0.15,
+    "pass": 1.82,
+    "to": 2.55,
+    "rz": 0.44
+   }
+  },
+  {
+   "game_id": "401869953",
+   "week": 12,
+   "home": "Troy",
+   "away": "Georgia Southern",
+   "forecast_home_margin": -0.3,
+   "actual_home_margin": -38,
+   "miss": -37.7,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.273,
+    "pass": -0.162,
+    "to": -3.0,
+    "rz": -0.155
+   },
+   "surprise_z": {
+    "rush": -1.71,
+    "pass": -0.97,
+    "to": -1.87,
+    "rz": -0.46
+   }
+  },
+  {
+   "game_id": "401862817",
+   "week": 10,
+   "home": "Florida Atlantic",
+   "away": "UTSA",
+   "forecast_home_margin": -5.8,
+   "actual_home_margin": 31,
+   "miss": 36.8,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": 0.073,
+    "pass": 0.15,
+    "to": 2.0,
+    "rz": -0.333
+   },
+   "surprise_z": {
+    "rush": 1.0,
+    "pass": 1.41,
+    "to": 1.27,
+    "rz": -0.82
+   }
+  },
+  {
+   "game_id": "401856886",
+   "week": 11,
+   "home": "Mississippi State",
+   "away": "Auburn",
+   "forecast_home_margin": 3.9,
+   "actual_home_margin": -32,
+   "miss": -35.9,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.337,
+    "pass": -0.077,
+    "to": -3.0,
+    "rz": -0.25
+   },
+   "surprise_z": {
+    "rush": -2.37,
+    "pass": -0.6,
+    "to": -1.92,
+    "rz": -0.77
+   }
+  },
+  {
+   "game_id": "401858286",
+   "week": 10,
+   "home": "NC State",
+   "away": "Duke",
+   "forecast_home_margin": -2.2,
+   "actual_home_margin": -38,
+   "miss": -35.8,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": -0.071,
+    "pass": -0.171,
+    "to": 0.0,
+    "rz": -0.072
+   },
+   "surprise_z": {
+    "rush": -0.19,
+    "pass": -0.94,
+    "to": -0.0,
+    "rz": -0.22
+   }
+  },
+  {
+   "game_id": "401869938",
+   "week": 12,
+   "home": "Louisiana Tech",
+   "away": "Arkansas State",
+   "forecast_home_margin": 9.7,
+   "actual_home_margin": 45,
+   "miss": 35.3,
+   "top_unit": "to",
+   "gaps": {
+    "rush": 0.089,
+    "pass": 0.136,
+    "to": 2.0,
+    "rz": 0.75
+   },
+   "surprise_z": {
+    "rush": 0.33,
+    "pass": 0.57,
+    "to": 1.08,
+    "rz": 1.67
+   }
+  },
+  {
+   "game_id": "401858543",
+   "week": 13,
+   "home": "UCLA",
+   "away": "USC",
+   "forecast_home_margin": 0.2,
+   "actual_home_margin": -35,
+   "miss": -35.2,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.52,
+    "pass": -0.045,
+    "to": -4.0,
+    "rz": -0.524
+   },
+   "surprise_z": {
+    "rush": -3.47,
+    "pass": -0.2,
+    "to": -2.49,
+    "rz": -1.4
+   }
+  },
+  {
+   "game_id": "401858315",
+   "week": 13,
+   "home": "California",
+   "away": "Pittsburgh",
+   "forecast_home_margin": -10.2,
+   "actual_home_margin": 24,
+   "miss": 34.2,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.148,
+    "pass": 0.066,
+    "to": 2.0,
+    "rz": 0.1
+   },
+   "surprise_z": {
+    "rush": -0.32,
+    "pass": 1.05,
+    "to": 1.32,
+    "rz": 0.35
+   }
+  },
+  {
+   "game_id": "401858299",
+   "week": 11,
+   "home": "Virginia Tech",
+   "away": "Stanford",
+   "forecast_home_margin": 15.4,
+   "actual_home_margin": -18,
+   "miss": -33.4,
+   "top_unit": "to",
+   "gaps": {
+    "rush": 0.067,
+    "pass": -0.194,
+    "to": -3.0,
+    "rz": 0.333
+   },
+   "surprise_z": {
+    "rush": -0.12,
+    "pass": -1.96,
+    "to": -2.06,
+    "rz": 0.52
+   }
+  },
+  {
+   "game_id": "401856741",
+   "week": 10,
+   "home": "Ole Miss",
+   "away": "Georgia",
+   "forecast_home_margin": -2.5,
+   "actual_home_margin": -35,
+   "miss": -32.5,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.203,
+    "pass": -0.012,
+    "to": -2.0,
+    "rz": -0.3
+   },
+   "surprise_z": {
+    "rush": -1.1,
+    "pass": 0.15,
+    "to": -1.23,
+    "rz": -0.79
+   }
+  },
+  {
+   "game_id": "401862837",
+   "week": 13,
+   "home": "East Carolina",
+   "away": "Florida Atlantic",
+   "forecast_home_margin": 5.8,
+   "actual_home_margin": -26,
+   "miss": -31.8,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": -0.333,
+    "pass": -0.248,
+    "to": 1.0,
+    "rz": -1.0
+   },
+   "surprise_z": {
+    "rush": -2.44,
+    "pass": -1.85,
+    "to": 0.51,
+    "rz": -2.7
+   }
+  },
+  {
+   "game_id": "401860927",
+   "week": 13,
+   "home": "Fresno State",
+   "away": "Oregon State",
+   "forecast_home_margin": 2.4,
+   "actual_home_margin": -28,
+   "miss": -30.4,
+   "top_unit": "rz",
+   "gaps": {
+    "rush": -0.188,
+    "pass": -0.111,
+    "to": -1.0,
+    "rz": -1.0
+   },
+   "surprise_z": {
+    "rush": -1.25,
+    "pass": -0.76,
+    "to": -0.67,
+    "rz": -2.65
+   }
+  },
+  {
+   "game_id": "401862829",
+   "week": 11,
+   "home": "Temple",
+   "away": "UAB",
+   "forecast_home_margin": 4.1,
+   "actual_home_margin": -26,
+   "miss": -30.1,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": -0.166,
+    "pass": -0.188,
+    "to": 0.0,
+    "rz": -0.167
+   },
+   "surprise_z": {
+    "rush": -1.18,
+    "pass": -1.36,
+    "to": -0.08,
+    "rz": -0.56
+   }
+  },
+  {
+   "game_id": "401858533",
+   "week": 12,
+   "home": "Purdue",
+   "away": "Wisconsin",
+   "forecast_home_margin": -2.7,
+   "actual_home_margin": -32,
+   "miss": -29.3,
+   "top_unit": "rush",
+   "gaps": {
+    "rush": -0.231,
+    "pass": -0.124,
+    "to": -1.0,
+    "rz": -0.167
+   },
+   "surprise_z": {
+    "rush": -1.29,
+    "pass": -0.6,
+    "to": -0.61,
+    "rz": -0.45
+   }
+  },
+  {
+   "game_id": "401858317",
+   "week": 13,
+   "home": "Virginia Tech",
+   "away": "Virginia",
+   "forecast_home_margin": 4.0,
+   "actual_home_margin": -24,
+   "miss": -28.0,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.212,
+    "pass": -0.092,
+    "to": -2.0,
+    "rz": 0.6
+   },
+   "surprise_z": {
+    "rush": -1.5,
+    "pass": -0.71,
+    "to": -1.31,
+    "rz": 1.39
+   }
+  },
+  {
+   "game_id": "401869951",
+   "week": 10,
+   "home": "Georgia Southern",
+   "away": "Marshall",
+   "forecast_home_margin": 8.8,
+   "actual_home_margin": 36,
+   "miss": 27.2,
+   "top_unit": "to",
+   "gaps": {
+    "rush": 0.011,
+    "pass": 0.209,
+    "to": 2.0,
+    "rz": 1.0
+   },
+   "surprise_z": {
+    "rush": -0.17,
+    "pass": 1.11,
+    "to": 1.09,
+    "rz": 2.32
+   }
+  },
+  {
+   "game_id": "401858540",
+   "week": 13,
+   "home": "Ohio State",
+   "away": "Michigan",
+   "forecast_home_margin": 17.8,
+   "actual_home_margin": 45,
+   "miss": 27.2,
+   "top_unit": "rush",
+   "gaps": {
+    "rush": 0.432,
+    "pass": 0.187,
+    "to": 1.0,
+    "rz": 0.8
+   },
+   "surprise_z": {
+    "rush": 2.33,
+    "pass": 0.52,
+    "to": 0.37,
+    "rz": 1.67
+   }
+  },
+  {
+   "game_id": "401856869",
+   "week": 12,
+   "home": "UCF",
+   "away": "Iowa State",
+   "forecast_home_margin": 3.9,
+   "actual_home_margin": 31,
+   "miss": 27.1,
+   "top_unit": "to",
+   "gaps": {
+    "rush": 0.103,
+    "pass": 0.262,
+    "to": 4.0,
+    "rz": -0.071
+   },
+   "surprise_z": {
+    "rush": 0.72,
+    "pass": 1.7,
+    "to": 2.38,
+    "rz": -0.32
+   }
+  },
+  {
+   "game_id": "401856859",
+   "week": 11,
+   "home": "Iowa State",
+   "away": "Cincinnati",
+   "forecast_home_margin": 1.9,
+   "actual_home_margin": 28,
+   "miss": 26.1,
+   "top_unit": "to",
+   "gaps": {
+    "rush": -0.123,
+    "pass": -0.021,
+    "to": 1.0,
+    "rz": -0.6
+   },
+   "surprise_z": {
+    "rush": -0.76,
+    "pass": -0.12,
+    "to": 0.56,
+    "rz": -1.63
+   }
+  },
+  {
+   "game_id": "401861967",
+   "week": 11,
+   "home": "UConn",
+   "away": "James Madison",
+   "forecast_home_margin": -2.1,
+   "actual_home_margin": 24,
+   "miss": 26.1,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": -0.136,
+    "pass": 0.084,
+    "to": 1.0,
+    "rz": -0.25
+   },
+   "surprise_z": {
+    "rush": -0.65,
+    "pass": 0.79,
+    "to": 0.61,
+    "rz": -0.67
+   }
+  },
+  {
+   "game_id": "401858297",
+   "week": 11,
+   "home": "Clemson",
+   "away": "Georgia Tech",
+   "forecast_home_margin": 11.9,
+   "actual_home_margin": -14,
+   "miss": -25.9,
+   "top_unit": "rush",
+   "gaps": {
+    "rush": -0.143,
+    "pass": -0.023,
+    "to": 1.0,
+    "rz": -0.25
+   },
+   "surprise_z": {
+    "rush": -1.41,
+    "pass": -0.62,
+    "to": 0.44,
+    "rz": -0.9
+   }
+  },
+  {
+   "game_id": "401862833",
+   "week": 12,
+   "home": "Florida Atlantic",
+   "away": "South Florida",
+   "forecast_home_margin": -4.9,
+   "actual_home_margin": 21,
+   "miss": 25.9,
+   "top_unit": "pass",
+   "gaps": {
+    "rush": 0.105,
+    "pass": 0.257,
+    "to": 1.0,
+    "rz": 0.417
+   },
+   "surprise_z": {
+    "rush": 1.19,
+    "pass": 2.1,
+    "to": 0.64,
+    "rz": 1.07
+   }
+  },
+  {
+   "game_id": "401856757",
+   "week": 13,
+   "home": "Alabama",
+   "away": "Auburn",
+   "forecast_home_margin": 18.9,
+   "actual_home_margin": -7,
+   "miss": -25.9,
+   "top_unit": "rush",
+   "gaps": {
+    "rush": -0.095,
+    "pass": 0.015,
+    "to": -1.0,
+    "rz": -0.6
+   },
+   "surprise_z": {
+    "rush": -1.43,
+    "pass": -0.7,
+    "to": -0.87,
+    "rz": -1.9
+   }
+  }
+ ]
+}

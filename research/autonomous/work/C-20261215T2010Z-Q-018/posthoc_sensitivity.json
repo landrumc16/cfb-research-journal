@@ -1,0 +1,23 @@
+{
+ "note": "post-hoc",
+ "games": 259,
+ "raw_gaps_r2_and_unique": [
+  0.485,
+  {
+   "rush": 0.024,
+   "pass": 0.089,
+   "to": 0.16,
+   "rz": 0.029
+  }
+ ],
+ "surprise_correlations": {
+  "rush~pass": 0.138,
+  "rush~to": 0.027,
+  "rush~rz": 0.195,
+  "pass~to": 0.22,
+  "pass~rz": 0.134,
+  "to~rz": 0.08
+ },
+ "r2_pass_plus_to_only": 0.476,
+ "r2_rush_plus_rz_only": 0.198
+}

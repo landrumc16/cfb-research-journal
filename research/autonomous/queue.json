@@ -350,7 +350,7 @@
   },
   {
    "id": "Q-018",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
    "pillar": "accountability",
@@ -359,8 +359,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-15T20:16:00Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261215T2010Z-Q-018"
   },
   {
    "id": "C-20261215T1613Z-Q-011-S1",
@@ -433,6 +433,30 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 2
+  },
+  {
+   "pillar": "accountability",
+   "question": "Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date turnover and havoc rates, or does it behave as noise? Preregister; the 259 games of that cycle have been seen.",
+   "relevance": "Decides whether a matchup analysis can anticipate the largest single source of forecast misses or should only flag it as uncertainty.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2,
+   "id": "C-20261215T2010Z-Q-018-S1",
+   "status": "backlog",
+   "origin": "C-20261215T2010Z-Q-018",
+   "depth": 1
+  },
+  {
+   "pillar": "competition",
+   "question": "Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without CFBD calls, so field position can enter miss and matchup analyses?",
+   "relevance": "Field position was the one requested unit C-20261215T2010Z-Q-018 could not measure.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261215T2010Z-Q-018-S2",
+   "status": "backlog",
+   "origin": "C-20261215T2010Z-Q-018",
+   "depth": 1
   }
  ]
 }
