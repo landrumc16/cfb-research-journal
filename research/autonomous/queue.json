@@ -383,6 +383,54 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 2
+  },
+  {
+   "id": "Q-020",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
+   "pillar": "matchups",
+   "question": "Is there an interaction beyond additive efficiency when a havoc-generating defense (high sack and run-stuff rates) meets an offense that struggles on early downs, i.e. does the offense fall further behind schedule than both teams' averages predict (eligible retained team-games)?",
+   "relevance": "Tests whether schematic or personnel compatibility shows up at team level as an interaction, which Q-011's additive test could not detect.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-021",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
+   "pillar": "schemes",
+   "question": "When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace mismatch change scoring or margin beyond team strength (eligible retained team-games)?",
+   "relevance": "Expected game progression in a matchup explanation depends on which team controls pace.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-022",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
+   "pillar": "personnel",
+   "question": "Does quarterback continuity (returning passing production, retained research data) change how a team's passing offense performs against strong pass defenses early in a season, compared with later in the season?",
+   "relevance": "Separates personnel continuity from aggregate efficiency when explaining passing matchups; records the limit where player-level data is unavailable.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  },
+  {
+   "id": "Q-023",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
+   "pillar": "competition",
+   "question": "Which special-teams and field-position measures exist in retained repository data, and how much of game margin do they explain beyond offensive and defensive efficiency? If the data does not exist, record the gap precisely.",
+   "relevance": "Special teams is part of every complete matchup explanation; the institution must know whether it can be measured before describing it.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 2
   }
  ]
 }
