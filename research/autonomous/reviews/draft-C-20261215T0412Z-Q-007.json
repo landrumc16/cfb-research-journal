@@ -1,0 +1,23 @@
+{"outcome": "qualified",
+ "checks": [
+  "Re-ran research/autonomous/work/C-20261215T0412Z-Q-007/iowa_runshare.py (python3 -I, repo root): output iowa_runshare.json is byte-identical (sha256 40a14e8b...6d12). Input hashes match the record (2024 38ae7702..., 2026 76f364d2...). D_raw -10.0 [-18.5, -1.4], D_exp +2.4 [-1.0, 5.8], D_resid -12.4 [-19.3, -5.8]; preregistered rule gives 'supported'.",
+  "Re-grounded: cycle.py ground team --team Iowa --season 2024 and --season 2026 both 'confirmed' (FBS).",
+  "Sources: no web sources; all claim evidence is D (finding's own script output) plus one I-labelled internal document correctly marked as not evidence. No reserved samples: script loads only 2024 and 2026 regular-season rows.",
+  "Preregistration: the record cites commit 141eb3b, which does not exist in this repository (git cat-file fails). The preregistration is commit 4dd07a47 (2026-12-15 04:12:45 UTC, preregistration.md only), which precedes the result commit e66cb178 (04:13:53). Ordering is consistent with preregistration; the reference is corrected below.",
+  "Robustness (review script research/autonomous/work/review-C-20261215T0412Z-Q-007/robustness.py, output robustness.json): leave-one-game-out opponent defence D_resid -12.5; sacks removed from the denominator D_resid -12.8; dropping any single Iowa game gives D_resid between -13.7 and -10.8. The 2024-to-2026 change is robust to these choices.",
+  "Contrary evidence (same script, same league model fitted per season, regular season, FBS opponents; 2025 never loaded): Iowa's residual run share was +3.7 (2016), -0.7, -3.0, -4.3, -2.1 (2020, 8 games), +0.4, -2.8, +4.9 (2023), mean -0.5 pp over 2016-2023, against +10.8 in 2024 (8th of 134), the highest of the ten seasons checked, and -1.6 in 2026. By this measure 2024 was Iowa's outlier and 2026 is within its 2016-2023 range."
+ ],
+ "notes": "Qualified. The statistical result reproduces exactly and survives every robustness check I ran: Iowa's 2026 run share fell versus 2024 and final margins and opponent defences do not explain the fall. But the finding's framing treats 2024 as Iowa's run-first baseline and 2026 as a departure. Under the finding's own league model, Iowa's 2016-2023 seasons averaged -0.5 pp beyond expectation (range -4.3 to +4.9); 2024 (+10.8) was the unusual season and 2026 (-1.6) sits inside Iowa's earlier range. So 'choice' is best read as 'not explained by margin or opponents', and the change is better described as a return from an unusually run-heavy 2024 than as a new pass-leaning identity. Claim 4's projection (roughly league-average balance) is consistent with this. The cause of the 2024 spike and of the 2026 return is not identified; Iowa's 2024 offensive coordinator is not recorded in the repository at V level, so whether the staff changed between 2024 and 2026 is unknown. Relevance line 'historically described as run-first' is not supported by this measure for 2016-2023.",
+ "corrections": [
+  "Preregistration reference: commit 141eb3b is not in this repository; the preregistration is commit 4dd07a47 (2026-12-15 04:12:45 UTC), before result commit e66cb178.",
+  "Context added: by the finding's league model, Iowa's 2024 residual (+10.8 pp) was its highest of 2016-2024 and 2026; its 2016-2023 mean was -0.5 pp (range -4.3 to +4.9). The 2026 fall is a return toward Iowa's earlier norm, not evidence of a pass-leaning identity [D, review script robustness.py].",
+  "Publication headline 'by its own choice' overstates what the design identifies ('not explained by margin or opponent defence'); revised."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Iowa ran less in 2026 than in 2024, and scores or opponents don't explain it; 2024 was the run-heavy outlier",
+  "summary": "Iowa ran on 52% of plays in 2026 regular-season games against FBS teams, down from 62% in 2024, though its scores and opponents pointed to slightly more running. Measured the same way, 2024 was Iowa's most run-heavy season since 2016, and 2026 was close to its 2016-2023 level. The cause is not identified, and 11 games per season leave real uncertainty.",
+  "categories": ["identity", "evolution", "offense"],
+  "teams": ["Iowa"],
+  "season": 2026
+ }}

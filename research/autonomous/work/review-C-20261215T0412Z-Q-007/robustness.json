@@ -1,0 +1,106 @@
+{
+ "by_season_base": {
+  "2016": {
+   "n_iowa": 11,
+   "rs_pp": 57.8,
+   "exp_pp": 54.0,
+   "resid_pp": 3.7,
+   "rank": 34,
+   "of": 128
+  },
+  "2017": {
+   "n_iowa": 12,
+   "rs_pp": 52.0,
+   "exp_pp": 52.7,
+   "resid_pp": -0.7,
+   "rank": 62,
+   "of": 130
+  },
+  "2018": {
+   "n_iowa": 11,
+   "rs_pp": 51.2,
+   "exp_pp": 54.1,
+   "resid_pp": -3.0,
+   "rank": 84,
+   "of": 130
+  },
+  "2019": {
+   "n_iowa": 12,
+   "rs_pp": 48.6,
+   "exp_pp": 52.9,
+   "resid_pp": -4.3,
+   "rank": 89,
+   "of": 130
+  },
+  "2020": {
+   "n_iowa": 8,
+   "rs_pp": 51.4,
+   "exp_pp": 53.5,
+   "resid_pp": -2.1,
+   "rank": 72,
+   "of": 110
+  },
+  "2021": {
+   "n_iowa": 13,
+   "rs_pp": 51.8,
+   "exp_pp": 51.4,
+   "resid_pp": 0.4,
+   "rank": 63,
+   "of": 130
+  },
+  "2022": {
+   "n_iowa": 11,
+   "rs_pp": 47.8,
+   "exp_pp": 50.6,
+   "resid_pp": -2.8,
+   "rank": 79,
+   "of": 131
+  },
+  "2023": {
+   "n_iowa": 12,
+   "rs_pp": 55.9,
+   "exp_pp": 51.0,
+   "resid_pp": 4.9,
+   "rank": 31,
+   "of": 133
+  },
+  "2024": {
+   "n_iowa": 11,
+   "rs_pp": 62.0,
+   "exp_pp": 51.2,
+   "resid_pp": 10.8,
+   "rank": 8,
+   "of": 134
+  },
+  "2026": {
+   "n_iowa": 11,
+   "rs_pp": 52.0,
+   "exp_pp": 53.6,
+   "resid_pp": -1.6,
+   "rank": 78,
+   "of": 138
+  }
+ },
+ "variants": {
+  "loo_opponent_defence": {
+   "D_raw": -10.0,
+   "D_exp": 2.4,
+   "D_resid": -12.5
+  },
+  "sacks_excluded": {
+   "D_raw": -10.4,
+   "D_exp": 2.4,
+   "D_resid": -12.8
+  }
+ },
+ "leave_one_iowa_game_out_D_resid": {
+  "min": -13.7,
+  "max": -10.8
+ },
+ "iowa_resid_2016_2023": {
+  "mean": -0.5,
+  "min": -4.3,
+  "max": 4.9,
+  "n_seasons": 8
+ }
+}

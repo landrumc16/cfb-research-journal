@@ -272,7 +272,9 @@
    "relevance": "Settles whether positional unit matchups can be stated as causes of outcomes in an any-two-schools analysis, or only as description.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 3
+   "urgency": 3,
+   "claimed_at": "2026-12-15T16:13Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-012",
