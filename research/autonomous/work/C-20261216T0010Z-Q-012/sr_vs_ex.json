@@ -1,0 +1,128 @@
+{
+ "question": "Q-012",
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 entire season (R-2025-W6-14)",
+  "ties"
+ ],
+ "games": 6887,
+ "gap_sd": {
+  "sr": 0.1343,
+  "ex": 0.0739
+ },
+ "corr_sr_ex": 0.546,
+ "P1": {
+  "logloss_full": 0.4339,
+  "unique_sr": 0.1179,
+  "unique_ex": 0.0314,
+  "coef_per_sd": {
+   "sr": 1.732,
+   "ex": 0.839
+  },
+  "p_sr_unique_gt_ex": 1.0,
+  "result": "SR more"
+ },
+ "P2": {
+  "games_with_favorite": 4624,
+  "underdog_wins": 1373,
+  "favorite_wins": 3251,
+  "shares_underdog_wins_vs_favorite_wins": {
+   "ex_only": [
+    0.1886,
+    0.112
+   ],
+   "sr_only": [
+    0.2068,
+    0.1919
+   ],
+   "both": [
+    0.4268,
+    0.6223
+   ],
+   "neither": [
+    0.1777,
+    0.0738
+   ]
+  },
+  "delta_ex_only": 0.0767,
+  "ci95_delta_ex_only": [
+   0.0534,
+   0.0998
+  ],
+  "delta_sr_only": 0.0149,
+  "ci95_delta_sr_only": [
+   -0.0112,
+   0.0404
+  ],
+  "result": "differs"
+ },
+ "descriptive": {
+  "higher_sr_wins": 0.761,
+  "higher_ex_wins": 0.705,
+  "per_season_P1": {
+   "2016": {
+    "n": 684,
+    "unique_sr": 0.1193,
+    "unique_ex": 0.0448
+   },
+   "2017": {
+    "n": 707,
+    "unique_sr": 0.1023,
+    "unique_ex": 0.0353
+   },
+   "2018": {
+    "n": 706,
+    "unique_sr": 0.1109,
+    "unique_ex": 0.0334
+   },
+   "2019": {
+    "n": 703,
+    "unique_sr": 0.1069,
+    "unique_ex": 0.0477
+   },
+   "2020": {
+    "n": 493,
+    "unique_sr": 0.1482,
+    "unique_ex": 0.0121
+   },
+   "2021": {
+    "n": 698,
+    "unique_sr": 0.1076,
+    "unique_ex": 0.0266
+   },
+   "2022": {
+    "n": 704,
+    "unique_sr": 0.155,
+    "unique_ex": 0.028
+   },
+   "2023": {
+    "n": 724,
+    "unique_sr": 0.0989,
+    "unique_ex": 0.0408
+   },
+   "2024": {
+    "n": 725,
+    "unique_sr": 0.1067,
+    "unique_ex": 0.0234
+   },
+   "2026": {
+    "n": 743,
+    "unique_sr": 0.1364,
+    "unique_ex": 0.0274
+   }
+  }
+ },
+ "preregistered_verdict": "supported"
+}

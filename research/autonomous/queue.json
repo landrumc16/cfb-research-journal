@@ -278,7 +278,7 @@
   },
   {
    "id": "Q-012",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
    "pillar": "matchups",
@@ -287,8 +287,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-16T00:10Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261216T0010Z-Q-012"
   },
   {
    "id": "Q-013",
@@ -458,6 +458,18 @@
    "id": "C-20261215T2010Z-Q-018-S2",
    "status": "backlog",
    "origin": "C-20261215T2010Z-Q-018",
+   "depth": 1
+  },
+  {
+   "pillar": "matchups",
+   "question": "Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mainly in dropback or in rushing explosives, compared with favorite wins? Preregister; the overall shares of that cycle have been seen.",
+   "relevance": "Lets a matchup explanation say which kind of big play an underdog typically needs.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261216T0010Z-Q-012-S1",
+   "status": "backlog",
+   "origin": "C-20261216T0010Z-Q-012",
    "depth": 1
   }
  ]

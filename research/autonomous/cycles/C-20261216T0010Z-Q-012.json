@@ -1,0 +1,242 @@
+{
+ "cycle_id": "C-20261216T0010Z-Q-012",
+ "item_id": "Q-012",
+ "question": "Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two teams, and does the answer differ for favorites and underdogs (eligible retained team-games)?",
+ "pillar": "matchups",
+ "relevance": "Tells a matchup explanation whether to lead with efficiency or explosiveness when describing how a game is won.",
+ "existing_knowledge": [
+  "research/v10/studies/R2.json: a pregame explosive measure added out-of-sample margin value (RMSE gain 0.11 points) and replicated in 2026; pregame profiles, not in-game gaps.",
+  "research/v10/studies/R3.json: pregame 'underdog more explosive' marked upsets (excess upset rate +0.08, 2022-2025 holdout); again season profiles, not in-game gaps.",
+  "C-20261215T1613Z-Q-011 (researcher finding): unit success edges add little beyond overall efficiency pregame. C-20261215T2010Z-Q-018 (reviewed, qualified): passing success and turnovers track 2026 forecast misses most closely.",
+  "No prior cycle compares in-game success-rate and explosive-rate gaps against the winner (cycles/ and docs/knowledge searched for 'explosive', 2026-12-16). Internal documents are context, not evidence."
+ ],
+ "expected_value": "Sets the order in which a matchup explanation describes how a game is won, and whether to describe underdog paths differently.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 regular season; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); all postseason excluded (R-POST); no 2027 data"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit fe84b39c, pushed 2026-12-16 00:11:06 UTC before analysis) applied to P1 (unique log-loss of SR and EX gaps) and P2 (EX-only share of underdog vs favorite wins).",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261216T0010Z-Q-012/preregistration.md",
+ "hypothesis": "H: the in-game success-rate gap matters more than the explosive-play-rate gap for who wins (SR unique > EX unique in >= 95% of resamples), and underdog wins lean more on explosiveness than favorite wins (EX-only share higher by >= 5 pp, CI excluding 0).",
+ "method": "6,887 FBS-vs-FBS regular-season games without ties (2016-2024, 2026). In-game gaps: success rate (succ/plays) and explosive rate (expl/plays), home minus away. P1: logistic regression of the win on both standardised gaps; unique contribution = log-loss increase when one is removed; 2,000 game resamples (seed 20261216). P2: favorite from season-to-date points (d plus 2.5 home points; both teams >= 3 prior games; 4,624 games); share of wins where the winner had only the explosive edge (EX-only), underdog wins vs favorite wins, bootstrap CI. Post-hoc (no verdict weight): the P2 comparison within final-margin bands.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "The in-game success-rate gap mattered more than the explosive-play gap for who won: its unique contribution was about four times larger (log-loss 0.118 vs 0.031), larger in every resample and every season; the team with the higher success rate won 76% of games, the more explosive team 71%. Underdog wins leaned more on explosiveness: 18.9% of underdog wins came with the explosive edge but not the success edge, against 11.2% of favorite wins (difference 7.7 pp, CI 5.3 to 10.0). Part of that reflects underdog wins being narrower: within final-margin bands the difference falls to 5.0 pp, still positive in each band. These are in-game associations, not causes.",
+ "claims": [
+  {
+   "text": "In 6,887 FBS regular-season games (2016-2024, 2026), the in-game success-rate gap had a larger unique association with the winner than the explosive-play-rate gap (log-loss contribution 0.118 vs 0.031; success larger in 2,000 of 2,000 resamples and in each of the ten seasons). The higher-success-rate team won 76.1% of games, the higher-explosive-rate team 70.5%.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1, descriptive.higher_sr_wins, per_season_P1"
+    }
+   ]
+  },
+  {
+   "text": "In 4,624 games with a season-to-date favorite, the winner had the explosive edge without the success edge in 18.9% of underdog wins (1,373) and 11.2% of favorite wins (3,251), a difference of 7.7 percentage points (95% CI 5.3 to 10.0); the success-only share differed by 1.5 points (CI -1.1 to 4.0).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P2"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc: within final-margin bands (1-7, 8-14, 15+ points) the explosive-only excess for underdog wins is 5.6, 4.4 and 4.3 points, 5.0 points weighted by the underdog-win mix; part of the 7.7-point difference reflects underdog wins being narrower.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0010Z-Q-012/posthoc_margin_bands.json",
+     "label": "D",
+     "stance": "against",
+     "note": "post-hoc, no verdict weight"
+    }
+   ]
+  },
+  {
+   "text": "Underdog wins more often came with neither edge (17.8% vs 7.4% of favorite wins), so other factors such as turnovers, not measured here, also mark underdog wins.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P2 shares 'neither'"
+    }
+   ]
+  },
+  {
+   "text": "Inference: a matchup explanation should lead with the efficiency matchup when describing how the favorite is expected to win, and name explosive plays as the more common route for an underdog, without treating either as a cause.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1 and P2"
+    },
+    {
+     "ref": "research/v10/studies/R3.json",
+     "label": "I",
+     "stance": "for",
+     "note": "pregame 'underdog more explosive' marks upsets; internal, context only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "P1: success-rate unique contribution exceeds explosive in 100% of resamples and every season 2016-2024, 2026 [D].",
+  "P2: explosive-only share higher in underdog wins (CI 5.3-10.0 pp) while success-only share is not clearly higher [D].",
+  "Post-hoc: the explosive-only excess persists in all three margin bands [D]."
+ ],
+ "evidence_against": [
+  "The two gaps correlate (r = 0.55) and the explosive count is a subset of plays that are also usually successful, so the 'unique' split under-credits explosiveness that is shared with efficiency [D, I].",
+  "Post-hoc margin bands shrink the underdog explosive-only excess from 7.7 to 5.0 pp, right at the preregistered 0.05 bar; the preregistered test passes but the margin-adjusted effect is modest [D].",
+  "Favorite status uses season-to-date points per game plus a fixed 2.5-point home term, a coarse baseline; a stronger pregame rating could reclassify some games [I].",
+  "In-game gaps are partly consequences of game state (a team protecting a lead plays conservatively), so neither association is causal [I].",
+  "The data's explosive-play definition (count field 'expl') is taken as given; its yardage thresholds are not documented in this cycle [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.json",
+   "sha256": "2861e175b465613ef9a3840fa4e128d4973ba39130323ed5108fe465fe09fbab",
+   "role": "output of sr_vs_ex.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T0010Z-Q-012/posthoc_margin_bands.json",
+   "sha256": "8b09cbb2b20d7bd999aa81ad71a38d64570ff536d42ccc90dbf69e830d319fa4",
+   "role": "output of posthoc_margin_bands.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.py",
+  "research/autonomous/work/C-20261216T0010Z-Q-012/posthoc_margin_bands.py"
+ ],
+ "usage": {
+  "minutes": 9,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the underdog explosive route is mainly passing or rushing explosives is untested.",
+  "How much of underdog wins with neither edge is turnovers or special teams is unmeasured here."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "matchups",
+   "question": "Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mainly in dropback or in rushing explosives, compared with favorite wins? Preregister; the overall shares of that cycle have been seen.",
+   "relevance": "Lets a matchup explanation say which kind of big play an underdog typically needs.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Efficiency gaps tracked winners more closely than big plays, but underdogs won on big plays more often",
+  "summary": "In 6,887 FBS regular-season games from 2016 to 2026 (2025 excluded), the team with the better success rate won 76% of the time and the more explosive team 71%. Underdogs who won were more likely than winning favorites to have the big-play edge without the efficiency edge (19% vs 11%), partly because their wins were closer. These are in-game patterns, not causes.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-16T00:10:00+00:00",
+ "finished_at": "2026-12-16T00:12:40+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

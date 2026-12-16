@@ -1,0 +1,43 @@
+{
+ "note": "post-hoc",
+ "bands": {
+  "1-7": {
+   "n_underdog_wins": 691,
+   "n_favorite_wins": 980,
+   "ex_only_underdog_vs_favorite": [
+    0.236,
+    0.18
+   ],
+   "sr_only_underdog_vs_favorite": [
+    0.214,
+    0.269
+   ]
+  },
+  "8-14": {
+   "n_underdog_wins": 294,
+   "n_favorite_wins": 622,
+   "ex_only_underdog_vs_favorite": [
+    0.194,
+    0.15
+   ],
+   "sr_only_underdog_vs_favorite": [
+    0.255,
+    0.22
+   ]
+  },
+  "15+": {
+   "n_underdog_wins": 388,
+   "n_favorite_wins": 1649,
+   "ex_only_underdog_vs_favorite": [
+    0.101,
+    0.058
+   ],
+   "sr_only_underdog_vs_favorite": [
+    0.157,
+    0.135
+   ]
+  }
+ },
+ "band_weighted_delta_ex_only": 0.05,
+ "band_weighted_delta_sr_only": -0.0141
+}

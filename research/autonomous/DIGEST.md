@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-16 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-16 00:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261216T0010Z-Q-012 | matchups | Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two te | supported | researcher_finding |
 | C-20261215T2010Z-Q-018 | accountability | For completed 2026 regular-season games with authentic archived pregame forecasts, which unit-level gaps (rush | mixed | reviewed_with_qualifications |
 | C-20261215T1613Z-Q-011 | matchups | Do season-to-date unit edges (rushing offense success rate against the opponent's run-defense success rate all | inconclusive | researcher_finding |
 | C-20261215T1212Z-Q-001-S1 | teams | Does a shrinkage estimate of run-share identity (close-game share pulled toward full-season share by close-gam | inconclusive | reviewed_with_qualifications |
@@ -22,6 +23,7 @@ Generated 2026-12-16 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261216T0010Z-Q-012** (supported, researcher_finding): The in-game success-rate gap mattered more than the explosive-play gap for who won: its unique contribution was about four times larger (log-loss 0.118 vs 0.031), larger in every resample and every season; the team with the higher success rate won 76% of games, the more explosive team 71%. Underdog wins leaned more on explosiveness: 18.9% of underdog wins came with the explosive edge but not the success edge, against 11.2% of favorite wins (difference 7.7 pp, CI 5.3 to 10.0). Part of that reflects underdog wins being narrower: within final-margin bands the difference falls to 5.0 pp, still positive in each band. These are in-game associations, not causes.
 - **C-20261215T2010Z-Q-018** (mixed, reviewed_with_qualifications): In 259 FBS regular-season games from weeks 10-14 of 2026 with forecasts archived before kickoff, the forecast missed the final margin by 12.0 points on average and picked the wrong winner 32% of the time. Unanticipated turnover margin and dropback (passing) success gaps together account for most of the explained miss: unique R^2 0.16 and 0.15, against 0.07 for rushing success and 0.03 for red-zone TD rate; all four together explain 59%. Neither turnovers nor passing clearly leads (turnovers rank first in 61% of resamples, passing in 39%), so the preregistered rule gives mixed. In the 26 largest misses, turnovers were the top unit in 12 and passing in 9, about the same mix as in all games, so big misses look like larger versions of ordinary ones. Field position could not be measured. These are post-game accounting relationships, not causes.
 - **C-20261215T1613Z-Q-011** (inconclusive, researcher_finding): Under the preregistered rule the result is inconclusive. Adding season-to-date rushing and dropback success edges to a points-per-game baseline lowered out-of-sample error by 0.12 points (RMSE 16.47 to 16.35, CI 0.04 to 0.20): a real but small gain, under the preregistered 0.15-point bar. A single unit-blind success-rate edge gave almost the same gain (0.11), and splitting it into rushing and passing units added 0.015 (CI -0.019 to 0.048). Unit edges help mainly as a better strength measure; this test finds no evidence that the run/pass composition of a matchup adds predictive information beyond overall efficiency. Nothing here is causal.
 - **C-20261215T1212Z-Q-001-S1** (inconclusive, reviewed_with_qualifications): Close-game run share adds almost nothing to full-season run share as an identity measure. Under the preregistered estimate, the team-specific gap between close-game and full-season share was no larger than noise, so the shrinkage estimate put under 1% weight on close games and predicted exactly as well as the full-season share (r 0.701 vs 0.701; close-game share alone 0.663). The preregistered noise term was too large because close games are part of the full season. Corrected post hoc, a small real gap remains (SD about 1.7 pp) and the shrinkage weight on close games is 9-18% at 3-7 close games, but prediction still improves by only +0.001 in r (CI -0.002 to +0.005). The preregistered rule gives inconclusive; the practical reading is to use full-season run share, lightly adjusted at most.
@@ -33,11 +35,10 @@ Generated 2026-12-16 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261214T1211Z-Q-009** (rejected, independently_reviewed): Rejected at grounding: 'Marcus Delaney' is not in the master catalog as Iowa's 2026 offensive coordinator or in any role, and no document read this cycle confirms him. Search summaries (unopened, P) consistently name Tim Lester as Iowa's offensive coordinator for 2026, in his third season since 2024, and none mention Delaney. Two official bigten.org articles that would have verified the role returned 404, so Iowa's actual 2026 coordinator remains unverified here. Third-down tendencies were not investigated.
 - **C-20261214T0815Z-Q-004** (supported, independently_reviewed): The lasting-cohort offensive gains are partly real and partly selection. Lasting tenures (54 of 96 starts, 2017-2021) reach +14.5 percentile points of points-per-drive excess in year 4; ordinary program trajectories weighted by the same survival selection reach only +4.3, leaving a gain of +10.2 (team-clustered CI 2.9 to 17.3), so selection explains about 30% (preregistered verdict: supported). Passing (+10.9) and rushing (+8.4) gains also exceed selection by year 4. In years 2-3, though, about 60% of the cohort's excess is what selection alone produces and the gains are not separable from it. A post-hoc check finds the cohort definition also selects on year 4 itself (coaches changed during year 4 are excluded): counting them lowers the ppd gain to +7.9 (CI 0.6 to 14.8) and rushing becomes indistinguishable from zero. Of the year-4 ppd excess under the published cohort definition (+14.5 here), about 30% (primary) to 45% (post-hoc, +7.9 remaining) is not a staff effect.
 - **C-20261214T0812Z-Q-008** (rejected, independently_reviewed): Rejected at grounding: the master catalog holds no 2019 Texas Tech-Alabama game, and none in any season 2016-2026. Texas Tech's retained 2019 schedule is 12 regular-season games (4-8; opponents Montana State through Texas) and Alabama's 13 games do not include Texas Tech. The question's premise is false; nothing about its consequences was investigated.
-- **C-20261214T0414Z-Q-002** (contradicted, independently_reviewed): New head coaches do inherit less returning production (52.8% vs 59.7% of prior offensive PPA, gap -6.9 pp, CI -10.2 to -3.6), and returning production matters (+0.20 ppd percentile per point). But it accounts for only about a fifth of the year-1 offensive decline: the change coefficient moves from -7.0 to -5.6 percentile points (CI -9.7 to -1.4), 80% of the decline remaining (CI 45-92%). The preregistered rule gives contradicted: returning production does not explain the decline. The conclusion is fragile: dropping 2020-21 target seasons (post-hoc) leaves -4.2 (CI -8.9 to +0.3), still ~70% of the decline but no longer distinguishable from zero, and returning production can itself be lowered by a coaching change, so part of what it absorbs may be a coaching effect.
 
 ## Research allocation
 
-accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 1, personnel: 1, schemes: 2, teams: 3
+accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 2, personnel: 1, schemes: 2, teams: 3
 
 ## Corrections and quarantine
 
@@ -45,8 +46,6 @@ accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 1, personnel
 
 ## Unresolved questions
 
-- Whether official school athletics sites (e.g. hawkeyesports.com) may be cited as V is an owner question (escalated).
-- Whether to queue the admissible football-spending question is left open; it is not added here to keep secondary questions for investigated items.
 - Returning defensive production and defensive-coordinator continuity are not held; whether either explains run-defense persistence better than blue-chip share is [U].
 - Whether the -8 year-1 run-defense level cost recovers in year 2 under the same staff was not tested here.
 - Whether year-3 tempo holds the year-2 level for new staffs is [U] (needs year 3 <= 2024; untested).
@@ -60,17 +59,19 @@ accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 1, personnel
 - Whether the validation-season variation in T1 (0.07 to 0.22) reflects a real change or noise is not assessed.
 - Share of forecast misses due to field position and special teams [U].
 - Whether the turnover component of misses is forecastable pregame or behaves as noise [U].
+- Whether the underdog explosive route is mainly passing or rushing explosives is untested.
+- How much of underdog wins with neither edge is turnovers or special teams is unmeasured here.
 
 ## Queue (top 8)
 
-- Q-012 [matchups, open]: Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two teams, and d
-- Q-020 [matchups, open]: Is there an interaction beyond additive efficiency when a havoc-generating defense (high sack and run-stuff rates) meets
 - Q-013 [schemes, open]: Do pass-heavy offenses (early-down dropback share) lose more of their usual efficiency against high-sack-rate defenses t
+- Q-020 [matchups, open]: Is there an interaction beyond additive efficiency when a havoc-generating defense (high sack and run-stuff rates) meets
 - Q-017 [personnel, open]: Do programs whose recruited-talent rank exceeds their on-field efficiency rank close the gap the following season, and d
 - Q-021 [schemes, open]: When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace misma
 - Q-023 [competition, open]: Which special-teams and field-position measures exist in retained repository data, and how much of game margin do they e
 - C-20261215T2010Z-Q-018-S1 [accountability, backlog]: Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date
 - Q-014 [teams, open]: Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from o
+- Q-015 [teams, open]: Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or
 
 ## Escalations for the owner
 
