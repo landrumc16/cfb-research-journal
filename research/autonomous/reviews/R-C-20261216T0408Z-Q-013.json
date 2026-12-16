@@ -1,0 +1,32 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran sack_clash.py (python3 -I, repo root): sack_clash.json byte-identical (sha256 6c891bc6...bc06). Input hashes for 2016-2024 and 2026 team-game files match the record. 9,414 offense-games; DiD +0.0042 (CI -0.0050 to +0.0130); preregistered verdict contradicted.",
+  "Preregistration: commit 6d215249 (2026-12-16 04:10:02 UTC) precedes the result commit fde08dfd (04:12:34). The early-down deviation was stated in advance.",
+  "Code read: season-to-date profiles use only earlier dates; sack rate = opponents' sacks taken / opponents' dropbacks against the defense; game resampling keeps both offense rows of a game together; 2025 is asserted out and postseason filtered. No errors found.",
+  "Grounding and sources: league-wide claims with no named subjects; no web sources; D labels map to the hashed output; the early-down claim is correctly U. No reserved samples.",
+  "Contrary check 1 (review script research/autonomous/work/review-C-20261216T0408Z-Q-013/review_checks.py): later-season games only (after each season's median eligible date; 4,548 offense-games, steadier profiles) give DiD -0.0057 (CI -0.0195 to +0.0072). The sign turns toward the hypothesis and the CI no longer excludes a 1.5-point extra loss; the preregistered rule on that subset would read inconclusive.",
+  "Contrary check 2: leave-one-season-out DiD ranges +0.0015 to +0.0065, so no single season drives the pooled result.",
+  "Contrary check 3: quintile extremes (top vs bottom fifth of dropback share, top fifth of sack rate) give +0.0122 (CI -0.0012 to +0.0260), the opposite direction to the hypothesis."
+ ],
+ "notes": "Qualified. The analysis reproduces exactly and the preregistered verdict (contradicted) is correctly applied to the preregistered sample. One qualification: the claim that an extra loss of 1.5 points or more is ruled out depends partly on early-season games, where 3-game profiles misclassify teams into terciles and attenuate any interaction toward zero. In later-season games, with steadier profiles, the point estimate moves toward the hypothesis (-0.6 pp) and the interval reaches -1.95 pp, so a modest extra loss cannot be excluded there. The quintile-extreme check points the other way, and leave-one-season-out is stable. Taken together: no evidence that pass-heavy offenses suffer more against high-sack defenses, but 'ruled out' overstates the precision. The matchup-writing inference (claim 5) stands as an unresolved hypothesis.",
+ "corrections": [
+  "Claim 1 and summary: 'an extra loss of 1.5 points or more is ruled out' holds for the full preregistered sample only; in later-season games (steadier profiles) the DiD is -0.0057 (CI -0.0195 to +0.0072) and does not exclude it [D, review_checks.py].",
+  "Publication: 'A large extra loss is ruled out' revised to say none was found, with the later-season caveat."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Pass-heavy offenses did not struggle more than run-heavy ones against high-sack defenses, 2016-2026",
+  "summary": "Across 9,414 FBS offense-games (2016-2024 and 2026), pass-heavy offenses lost no more of their usual efficiency than run-heavy offenses against defenses with high sack rates, after accounting for both teams' strength. No large extra loss showed up, though a modest one cannot be excluded in later-season games, and early-down passing tendency could not be measured.",
+  "categories": [
+   "matchup",
+   "offense",
+   "defense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261216T0408Z-Q-013",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-16T08:12:01.157175+00:00"
+}

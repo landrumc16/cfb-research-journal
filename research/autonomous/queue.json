@@ -400,7 +400,9 @@
    "relevance": "Tests whether schematic or personnel compatibility shows up at team level as an interaction, which Q-011's additive test could not detect.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-16T08:12Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-021",
