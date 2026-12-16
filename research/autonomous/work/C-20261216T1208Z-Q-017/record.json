@@ -1,0 +1,227 @@
+{
+ "cycle_id": "C-20261216T1208Z-Q-017",
+ "item_id": "Q-017",
+ "question": "Do programs whose recruited-talent rank exceeds their on-field efficiency rank close the gap the following season, and do programs that outperform their talent keep doing so (retained recruiting research joined to team-season results)?",
+ "pillar": "personnel",
+ "relevance": "Separates talent from development and coaching when describing what a program's roster should produce.",
+ "existing_knowledge": [
+  "C-20261214T1610Z-Q-003 (reviewed): four-class blue-chip share explains about three times as much next-season run-defense variance as a head-coach change; tested for run defense only, not overall efficiency or the talent-efficiency gap.",
+  "C-20261214T1609Z-Q-010 mentions talent; no cycle tests whether efficiency converges toward talent (cycles/ searched 'talent', 'four_class', 'blue_chip' on 2026-12-16).",
+  "research/v6/foundation.json.gz limitations: recruiting values are publisher snapshots, not corroborated player facts; 2020 excluded from V5 trajectory work."
+ ],
+ "expected_value": "Tells a matchup or season preview how far to expect a program's efficiency to move toward what its recruited roster suggests, and whether out-performing talent is a lasting trait.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games, research/v6/foundation.json.gz); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 8f25fd99) on the talent coefficient c and the over-achiever persistence slope rho_over.",
+ "period": {
+  "start": "2019",
+  "end": "2024",
+  "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261216T1208Z-Q-017/preregistration.md",
+ "hypothesis": "H: next-season efficiency moves toward four-class talent beyond ordinary regression (c > 0), and part of a program's efficiency above its talent persists into the next season (rho_over > 0).",
+ "method": "601 FBS team-season pairs (128 teams), 2019->20 to 2023->24. Talent = player-weighted mean publisher grade of classes s-3..s; efficiency = opponent-adjusted net success rate (offense minus defense effect from a per-season additive model of game success rate; >= 6 games); both as within-season percentiles. P1: OLS eff_{s+1} ~ eff_s + talent_s. P2: residual from a within-season talent line, piecewise slope of r_{s+1} on r_s for over- and under-achievers. Team-clustered bootstrap 2,000 reps, seed 20261216. Post-hoc (labelled): adds eff_{s-1} to P1.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Programs whose recruited talent outranked their on-field efficiency tended to close part of the gap the next season, and programs that out-performed their talent kept part of that edge. Holding this season's efficiency fixed, each percentile point of four-class talent added 0.39 percentile points to next season's efficiency (CI 0.31 to 0.47); about 41% of a program's efficiency above what its talent predicts carried into the next season (CI 0.22 to 0.58), the same rate as for under-performance (0.42). Programs with talent at least 20 points above efficiency gained 17 percentile points on average and about half halved their gap. A post-hoc check adding the previous season's efficiency left the talent effect unchanged (0.43), so it is not only talent standing in for a noisy one-season measure. Recruiting grades are publisher snapshots; nothing here separates coaching from development causally.",
+ "claims": [
+  {
+   "text": "In 601 FBS team-season pairs (2019->20 to 2023->24), next-season efficiency percentile rose 0.39 points per percentile point of four-class talent, holding this season's efficiency (coefficient 0.386, team-clustered CI 0.312 to 0.468; this-season efficiency 0.438, CI 0.347 to 0.520).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.c_talent, ci95.c_talent"
+    }
+   ]
+  },
+  {
+   "text": "Efficiency above what talent predicts partly persisted: the slope of next-season residual on this-season residual was 0.41 for over-achievers (CI 0.22 to 0.58) and 0.42 for under-achievers (CI 0.28 to 0.55); difference -0.01 (CI -0.28 to +0.25).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.rho_over, rho_under, rho_diff"
+    }
+   ]
+  },
+  {
+   "text": "Of 108 team-seasons with talent percentile at least 20 points above efficiency percentile, efficiency rose 17.2 percentile points on average the next season and 47% at least halved the gap; of 114 with efficiency at least 20 points above talent, efficiency fell 16.1 points on average and 40% halved the gap.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "closing_descriptive (includes ordinary regression to the mean)"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc: with the previous season's efficiency added (473 pairs), the talent coefficient was 0.426 (CI 0.332 to 0.530) and the previous-season efficiency coefficient 0.056 (CI -0.034 to 0.140).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1208Z-Q-017/posthoc_two_season.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc"
+    }
+   ]
+  },
+  {
+   "text": "Inference for previews: expect a program's efficiency to move a substantial part of the way toward its recruited talent level within a season, and treat out-performance of talent as only partly lasting (about two-fifths), with no evidence that over-achievement is stickier than under-achievement.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1 and P2"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261216T1208Z-Q-017/posthoc_two_season.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "c is positive with the CI well above zero; it holds without pairs touching 2020 (0.436, n 384), under unchanged head coaches (0.376, n 459) and after a change (0.459, n 98) [D, descriptive].",
+  "rho_over CI excludes zero; the same in the without-2020 (0.405) and same-coach (0.432) subsets [D, descriptive].",
+  "Post-hoc two-season control leaves the talent coefficient unchanged (0.426) [D]."
+ ],
+ "evidence_against": [
+  "Talent in s+1 (new recruits, transfers) is not controlled; some of the 'closing' may be roster turnover rather than development of the same players [I].",
+  "Transfers are not in four-class recruiting talent, so in the transfer-portal era the talent measure misses incoming veterans [I].",
+  "Recruiting grades are 247-derived publisher snapshots, not corroborated facts (foundation limitation) [D: foundation limitations, internal].",
+  "Percentile efficiency from a simple additive success-rate model ignores explosiveness, turnovers and special teams [I].",
+  "rho_over and rho_under are nearly equal, so 'over-achievers keep it' and 'under-achievers stay behind' are the same partial persistence; no evidence of a special development trait among over-achievers [D].",
+  "Only five season pairs (2019-2023 starts); 2024->2025 and later cannot be used because 2025 is reserved [D]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.json",
+   "sha256": "8b9f936b65f1e49b98565a3f4b1b9b4c05c9dd4c0cdc746cfb221268ad71b4fa",
+   "role": "output of talent_gap.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T1208Z-Q-017/posthoc_two_season.json",
+   "sha256": "9df6bf10152f4145e3df09b5195e09088b89133c6a68f7c042d1579d5a50dce5",
+   "role": "output of posthoc_two_season.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.py",
+  "research/autonomous/work/C-20261216T1208Z-Q-017/posthoc_two_season.py"
+ ],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "How much of the movement toward talent is new talent arriving (recruits, transfers) versus development of returning players [U].",
+  "Whether the pattern holds in the 2025-2026 transfer-portal era, which this design cannot reach [U]."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "personnel",
+   "question": "Does next-season efficiency move toward talent because of the arriving class (talent_{s+1} - talent_s) or toward the returning roster's talent? Extend C-20261216T1208Z-Q-017 with the change in four-class talent and roster retention (foundation roster fields); preregister; that cycle's pairs have been seen.",
+   "relevance": "Separates recruiting replenishment from development when a preview says a program should improve.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Teams playing below their recruited talent tended to close part of the gap the next season, 2019-2024",
+  "summary": "Across 601 FBS team-seasons from 2019 to 2024, programs whose four-year recruiting talent ranked above their on-field efficiency tended to improve toward it the next season, and programs that out-performed their talent kept about two-fifths of that edge. Recruiting grades are publisher ratings, and the data cannot separate coaching, development and new arrivals.",
+  "categories": [
+   "personnel",
+   "trajectory"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-16T12:08:20+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-16T12:11:47+00:00"
+}

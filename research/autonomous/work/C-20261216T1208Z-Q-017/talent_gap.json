@@ -1,0 +1,83 @@
+{
+ "question": "Q-017",
+ "pairs": 601,
+ "teams": 128,
+ "pair_seasons": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "primary": {
+  "b_eff": 0.4376,
+  "c_talent": 0.3862,
+  "rho_over": 0.4058,
+  "rho_under": 0.4199,
+  "rho_diff": -0.0141
+ },
+ "ci95": {
+  "b_eff": [
+   0.3466,
+   0.52
+  ],
+  "c_talent": [
+   0.3119,
+   0.468
+  ],
+  "rho_over": [
+   0.2236,
+   0.5816
+  ],
+  "rho_under": [
+   0.2786,
+   0.5519
+  ],
+  "rho_diff": [
+   -0.2835,
+   0.2524
+  ]
+ },
+ "preregistered_verdict": "supported",
+ "closing_descriptive": {
+  "talent_above_eff_by_20": {
+   "n": 108,
+   "share_gap_halved": 0.472,
+   "mean_eff_change": 17.19
+  },
+  "eff_above_talent_by_20": {
+   "n": 114,
+   "share_gap_halved": 0.404,
+   "mean_eff_change": -16.13
+  }
+ },
+ "without_2020_pairs": {
+  "n": 384,
+  "b_eff": 0.4426,
+  "c_talent": 0.4358,
+  "rho_over": 0.4045,
+  "rho_under": 0.4366,
+  "rho_diff": -0.0321
+ },
+ "same_coach": {
+  "n": 459,
+  "b_eff": 0.4471,
+  "c_talent": 0.3762,
+  "rho_over": 0.4316,
+  "rho_under": 0.3994,
+  "rho_diff": 0.0322
+ },
+ "changed_coach": {
+  "n": 98,
+  "b_eff": 0.3149,
+  "c_talent": 0.4593,
+  "rho_over": 0.2697,
+  "rho_under": 0.3612,
+  "rho_diff": -0.0915
+ },
+ "corr_talent_eff_same_season": 0.64
+}

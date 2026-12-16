@@ -342,7 +342,7 @@
   },
   {
    "id": "Q-017",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
    "pillar": "personnel",
@@ -351,8 +351,8 @@
    "value": 3,
    "feasibility": 2,
    "urgency": 2,
-   "claimed_at": "2026-12-16T12:09:46Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261216T1208Z-Q-017"
   },
   {
    "id": "Q-018",
@@ -500,6 +500,18 @@
    "id": "C-20261216T0812Z-Q-020-S1",
    "status": "backlog",
    "origin": "C-20261216T0812Z-Q-020",
+   "depth": 1
+  },
+  {
+   "pillar": "personnel",
+   "question": "Does next-season efficiency move toward talent because of the arriving class (talent_{s+1} - talent_s) or toward the returning roster's talent? Extend C-20261216T1208Z-Q-017 with the change in four-class talent and roster retention (foundation roster fields); preregister; that cycle's pairs have been seen.",
+   "relevance": "Separates recruiting replenishment from development when a preview says a program should improve.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261216T1208Z-Q-017-S1",
+   "status": "backlog",
+   "origin": "C-20261216T1208Z-Q-017",
    "depth": 1
   }
  ]

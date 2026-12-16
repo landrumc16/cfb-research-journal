@@ -1,0 +1,21 @@
+{
+ "note": "post-hoc",
+ "pairs": 473,
+ "coef_one_season_model_same_rows": {
+  "eff": 0.4178,
+  "tal": 0.4437
+ },
+ "coef_two_season_model": {
+  "eff": 0.3925,
+  "eff_prev": 0.0557,
+  "tal": 0.426
+ },
+ "ci95_tal_two_season": [
+  0.332,
+  0.53
+ ],
+ "ci95_eff_prev": [
+  -0.0344,
+  0.1396
+ ]
+}
