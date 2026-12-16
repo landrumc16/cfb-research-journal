@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-16 08:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-16 08:14 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261216T0812Z-Q-020 | matchups | Is there an interaction beyond additive efficiency when a havoc-generating defense (high sack and run-stuff ra | inconclusive | researcher_finding |
 | C-20261216T0408Z-Q-013 | schemes | Do pass-heavy offenses (early-down dropback share) lose more of their usual efficiency against high-sack-rate  | contradicted | reviewed_with_qualifications |
 | C-20261216T0010Z-Q-012 | matchups | Which matters more for who wins a game: the success-rate gap or the explosive-play-rate gap between the two te | supported | researcher_finding |
 | C-20261215T2010Z-Q-018 | accountability | For completed 2026 regular-season games with authentic archived pregame forecasts, which unit-level gaps (rush | mixed | reviewed_with_qualifications |
@@ -24,6 +25,7 @@ Generated 2026-12-16 08:12 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261216T0812Z-Q-020** (inconclusive, researcher_finding): Under the preregistered rule the result is inconclusive. Offenses that usually reach third down most often reached it slightly more often than expected against havoc defenses, relative to efficient offenses: +0.6 percentage points of plays (CI -0.04 to +1.25), about 0.4 extra third downs a game. That is below the 1.0-point bar and the interval includes zero. Later-season games gave a smaller +0.35 (CI -0.6 to +1.3), and on success rate the struggling offenses did, if anything, slightly better than expected (+0.7 pp, CI -0.2 to +1.6). Early-down success could not be measured directly. No reliable havoc-versus-struggling-offense interaction was found, and a modest one is not ruled out.
 - **C-20261216T0408Z-Q-013** (contradicted, reviewed_with_qualifications): No sign that pass-heavy offenses suffer more than run-heavy offenses against defenses that get lots of sacks, once each team's usual efficiency is accounted for. In 9,414 offense-games from 2016-2024 and 2026, the extra loss was +0.4 percentage points of success rate (CI -0.5 to +1.3), in the opposite direction to the hypothesis, and an extra loss of 1.5 points or more is ruled out. Dropback success (-0.2 pp, CI -1.4 to +1.1) and sacks per dropback (-0.35 pp) told the same story. The answer could differ for early-down passing tendency, which the data cannot measure, and the two eras disagree in sign (+1.6 pp in 2016-2020, -0.6 pp after), so the main result is an absence of a large effect, not proof of none.
 - **C-20261216T0010Z-Q-012** (supported, researcher_finding): The in-game success-rate gap mattered more than the explosive-play gap for who won: its unique contribution was about four times larger (log-loss 0.118 vs 0.031), larger in every resample and every season; the team with the higher success rate won 76% of games, the more explosive team 71%. Underdog wins leaned more on explosiveness: 18.9% of underdog wins came with the explosive edge but not the success edge, against 11.2% of favorite wins (difference 7.7 pp, CI 5.3 to 10.0). Part of that reflects underdog wins being narrower: within final-margin bands the difference falls to 5.0 pp, still positive in each band. These are in-game associations, not causes.
 - **C-20261215T2010Z-Q-018** (mixed, reviewed_with_qualifications): In 259 FBS regular-season games from weeks 10-14 of 2026 with forecasts archived before kickoff, the forecast missed the final margin by 12.0 points on average and picked the wrong winner 32% of the time. Unanticipated turnover margin and dropback (passing) success gaps together account for most of the explained miss: unique R^2 0.16 and 0.15, against 0.07 for rushing success and 0.03 for red-zone TD rate; all four together explain 59%. Neither turnovers nor passing clearly leads (turnovers rank first in 61% of resamples, passing in 39%), so the preregistered rule gives mixed. In the 26 largest misses, turnovers were the top unit in 12 and passing in 9, about the same mix as in all games, so big misses look like larger versions of ordinary ones. Field position could not be measured. These are post-game accounting relationships, not causes.
@@ -35,11 +37,10 @@ Generated 2026-12-16 08:12 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261214T1610Z-Q-003** (supported, reviewed_with_qualifications): Run defense keeps its rank through a head-coach change as well as it does without one (lag-1 r 0.40 after a change vs 0.37 under continuity; difference -0.03, CI -0.17 to +0.09), while tempo (0.17 vs 0.63) and pass defense (0.28 vs 0.47) lose persistence, so the method can detect staff effects. Four-class blue-chip share explains about three times as much next-season run-defense variance as the change indicator (dR2 0.045 vs 0.015; +0.34 percentile per blue-chip point, CI 0.25-0.43); whole-roster retention adds nothing. Preregistered verdict: supported. One qualification: a change still lowers the year-1 run-defense level by about 8 percentile points (CI -12.4 to -3.4) after talent is controlled, so a new staff is a one-time level cost, not a reshuffle of who is good. Run-defense rank is also noisy in general (r about 0.37), which is why its absolute year-to-year movement looks the same with or without a change. Returning defensive production could not be tested [U].
 - **C-20261214T1609Z-Q-010** (redirected, researcher_finding): Redirected: European soccer wage bills serve no institutional pillar. An admissible football question would be: "Do FBS programs' reported athletics or football expenses (official NCAA or institutional financial reports) predict their adjusted on-field strength beyond recruiting talent, 2016-2024?" (pillar: teams or competition). That version would need official financial documents, which are permitted sources, and is left for the owner or a later cycle to queue.
 - **C-20261214T1211Z-Q-009** (rejected, independently_reviewed): Rejected at grounding: 'Marcus Delaney' is not in the master catalog as Iowa's 2026 offensive coordinator or in any role, and no document read this cycle confirms him. Search summaries (unopened, P) consistently name Tim Lester as Iowa's offensive coordinator for 2026, in his third season since 2024, and none mention Delaney. Two official bigten.org articles that would have verified the role returned 404, so Iowa's actual 2026 coordinator remains unverified here. Third-down tendencies were not investigated.
-- **C-20261214T0815Z-Q-004** (supported, independently_reviewed): The lasting-cohort offensive gains are partly real and partly selection. Lasting tenures (54 of 96 starts, 2017-2021) reach +14.5 percentile points of points-per-drive excess in year 4; ordinary program trajectories weighted by the same survival selection reach only +4.3, leaving a gain of +10.2 (team-clustered CI 2.9 to 17.3), so selection explains about 30% (preregistered verdict: supported). Passing (+10.9) and rushing (+8.4) gains also exceed selection by year 4. In years 2-3, though, about 60% of the cohort's excess is what selection alone produces and the gains are not separable from it. A post-hoc check finds the cohort definition also selects on year 4 itself (coaches changed during year 4 are excluded): counting them lowers the ppd gain to +7.9 (CI 0.6 to 14.8) and rushing becomes indistinguishable from zero. Of the year-4 ppd excess under the published cohort definition (+14.5 here), about 30% (primary) to 45% (post-hoc, +7.9 remaining) is not a staff effect.
 
 ## Research allocation
 
-accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 2, personnel: 1, schemes: 3, teams: 3
+accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 3, personnel: 1, schemes: 3, teams: 3
 
 ## Corrections and quarantine
 
@@ -47,8 +48,6 @@ accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 2, personnel
 
 ## Unresolved questions
 
-- Whether year-3 tempo holds the year-2 level for new staffs is [U] (needs year 3 <= 2024; untested).
-- How much of the continuing-coach swings are coordinator changes is [U].
 - The cause of Iowa's shift (offensive coordinator, quarterback, line personnel) is [U]; Iowa's 2026 offensive coordinator remains unverified at V level.
 - Whether the shift persists in Iowa's 2026 CFP game is for evaluation only (R-POST), after the game.
 - Iowa is not in the institution directory: bigten.org returned an advertising interstitial on every route tried (3 requests), so no official conference page linking hawkeyesports.com to Iowa was read.
@@ -62,10 +61,11 @@ accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 2, personnel
 - How much of underdog wins with neither edge is turnovers or special teams is unmeasured here.
 - Early-down dropback share interaction [U].
 - Whether the era difference (2016-2020 vs later) is real or noise [U].
+- A direct early-down test needs play-level down data, which the retained team-game rows lack.
+- Whether sack havoc and stuff havoc act differently on struggling offenses is untested (combined here).
 
 ## Queue (top 8)
 
-- Q-020 [matchups, open]: Is there an interaction beyond additive efficiency when a havoc-generating defense (high sack and run-stuff rates) meets
 - Q-017 [personnel, open]: Do programs whose recruited-talent rank exceeds their on-field efficiency rank close the gap the following season, and d
 - Q-023 [competition, open]: Which special-teams and field-position measures exist in retained repository data, and how much of game margin do they e
 - C-20261215T2010Z-Q-018-S1 [accountability, backlog]: Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date
@@ -73,6 +73,7 @@ accountability: 1, coaching: 3, economics: 1, history: 1, matchups: 2, personnel
 - Q-015 [teams, open]: Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or
 - Q-021 [schemes, open]: When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace misma
 - Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
+- Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
 
 ## Escalations for the owner
 

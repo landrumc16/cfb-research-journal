@@ -1,0 +1,231 @@
+{
+ "cycle_id": "C-20261216T0812Z-Q-020",
+ "item_id": "Q-020",
+ "question": "Is there an interaction beyond additive efficiency when a havoc-generating defense (high sack and run-stuff rates) meets an offense that struggles on early downs, i.e. does the offense fall further behind schedule than both teams' averages predict (eligible retained team-games)?",
+ "pillar": "matchups",
+ "relevance": "Tests whether schematic or personnel compatibility shows up at team level as an interaction, which Q-011's additive test could not detect.",
+ "existing_knowledge": [
+  "C-20261215T1613Z-Q-011 (reviewed): additive unit success edges add little beyond overall efficiency; tested additive terms only, not interactions.",
+  "C-20261216T0408Z-Q-013 (reviewed, qualified in this cycle): pass-heavy offenses did not lose more success rate against high-sack defenses (DiD +0.0042, CI -0.0050 to +0.0130); a modest effect not excluded in later-season games.",
+  "research/v10/context/matchup-dynamics-preregistration.md: style-clash tests S1-S3 (pace, run-heavy into run defense, boom-or-bust into explosive-limiting defense); none on third-down share or havoc (internal, context only).",
+  "No prior cycle uses third-down share or a combined sack-and-stuff havoc measure (cycles/ searched 2026-12-16)."
+ ],
+ "expected_value": "Tells a matchup explanation whether 'this pass rush and run front will keep a struggling offense behind schedule' adds anything beyond each side's own averages.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 regular season; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); all postseason excluded (R-POST); no 2027 data"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 3d252a53, pushed 2026-12-16 08:12:33 UTC before analysis) on the third-down-share difference-in-differences.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261216T0812Z-Q-020/preregistration.md",
+ "hypothesis": "H: offenses that reach third down most often (top tercile of season-to-date third-down share, the stated stand-in for early-down struggle) reach third down even more often than additive averages predict against havoc defenses (top tercile of combined sack and stuff rate forced), relative to efficient offenses, by at least 0.010 of plays.",
+ "method": "9,414 offense-games (4,707 FBS-vs-FBS regular-season games, 2016-2024 and 2026). Season-to-date profiles from earlier dates, both teams >= 3 prior games. Third-share residual = game third-down plays / plays - (offense share + defense share forced - league share to date). Havoc = top tercile of z(sack rate forced) + z(stuff rate forced). DiD (struggling minus efficient offenses, havoc minus other defenses); 2,000 game resamples (seed 20261216). Descriptive: success-rate and third-down-conversion DiDs, later-season games, eras. A mislabelled output field ('league_third_share_mean', which held the mean residual) was renamed after the first run; no number changed.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "Under the preregistered rule the result is inconclusive. Offenses that usually reach third down most often reached it slightly more often than expected against havoc defenses, relative to efficient offenses: +0.6 percentage points of plays (CI -0.04 to +1.25), about 0.4 extra third downs a game. That is below the 1.0-point bar and the interval includes zero. Later-season games gave a smaller +0.35 (CI -0.6 to +1.3), and on success rate the struggling offenses did, if anything, slightly better than expected (+0.7 pp, CI -0.2 to +1.6). Early-down success could not be measured directly. No reliable havoc-versus-struggling-offense interaction was found, and a modest one is not ruled out.",
+ "claims": [
+  {
+   "text": "In 9,414 FBS regular-season offense-games (2016-2024, 2026), the difference-in-differences in third-down share residual for struggling versus efficient offenses facing havoc versus other defenses was +0.0062 (95% CI -0.0004 to +0.0125), below the preregistered 0.010 threshold with an interval that includes zero; the preregistered rule gives inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.json",
+     "label": "D",
+     "stance": "for",
+     "note": "did_third_share, ci95_did_third_share"
+    }
+   ]
+  },
+  {
+   "text": "The same comparison on success rate was +0.0072 (CI -0.0018 to +0.0161) and on third-down conversion -0.0007 (CI -0.0174 to +0.0149): no sign that struggling offenses lost more efficiency than expected against havoc defenses.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.json",
+     "label": "D",
+     "stance": "against",
+     "note": "descriptive.did_success_rate, did_third_conversion"
+    }
+   ]
+  },
+  {
+   "text": "In later-season games (steadier profiles) the third-share DiD was +0.0035 (CI -0.0062 to +0.0129); by era +0.0085 (2016-2020) and +0.0041 (2021-2024, 2026), the same sign in both.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.json",
+     "label": "D",
+     "stance": "for",
+     "note": "descriptive.did_third_share_later_season, by_era"
+    }
+   ]
+  },
+  {
+   "text": "Early-down success rates by down cannot be computed from the retained team-game rows, so the question's early-down framing is tested only through third-down share.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.json",
+     "label": "U",
+     "stance": "for",
+     "note": "early_down_success"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: 'this defense's havoc will keep a struggling offense behind schedule' is not supported beyond each side's own averages by this test; describe both sides' third-down rates additively and treat any extra effect as unproven.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Point estimate is in the hypothesised direction in the full sample, the later-season subset and both eras [D].",
+  "Upper CI bound (+0.0125) exceeds the 0.010 threshold, so a practically meaningful interaction is not excluded [D]."
+ ],
+ "evidence_against": [
+  "The interval includes zero and the point estimate is below the threshold [D].",
+  "Success rate moves the other way (struggling offenses +0.7 pp relative), which does not fit 'falling behind' as lost efficiency [D].",
+  "Third-down share is an indirect measure: it rises with early-down failure but also with play-calling (e.g. running on second-and-long) and with fewer explosive first-down gains [I].",
+  "Season-to-date terciles regress to the mean (struggling offenses' residuals average -0.012, efficient +0.017); the DiD differences this out within groups, but tercile misclassification still attenuates any interaction toward zero [D, I].",
+  "Garbage-time treatment in the team-game boxes is not verified in this cycle [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.json",
+   "sha256": "d2cb0b03c223186a0abcc48f4083d9757925307011c88faf5bb4cfcd25de6f25",
+   "role": "output of havoc_schedule.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261216T0812Z-Q-020/havoc_schedule.py"
+ ],
+ "usage": {
+  "minutes": 9,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "A direct early-down test needs play-level down data, which the retained team-game rows lack.",
+  "Whether sack havoc and stuff havoc act differently on struggling offenses is untested (combined here)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "matchups",
+   "question": "Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct early-down test of havoc interactions (C-20261216T0812Z-Q-020), without CFBD calls? If not, record the gap precisely.",
+   "relevance": "Q-020 could test early-down struggle only through third-down share; a direct measure would make the interaction test decisive.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "No clear sign that havoc defenses push struggling offenses further behind schedule, 2016-2026",
+  "summary": "Across 9,414 FBS offense-games (2016-2024 and 2026), offenses that often reached third down reached it only slightly more than expected against high-sack, run-stuffing defenses (about 0.4 extra third downs a game), an amount within the range of chance. A modest effect cannot be ruled out, and early-down success could not be measured directly.",
+  "categories": [
+   "matchup",
+   "offense",
+   "defense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-16T08:12:00+00:00",
+ "finished_at": "2026-12-16T08:14:39+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

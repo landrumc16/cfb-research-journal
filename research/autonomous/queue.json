@@ -392,7 +392,7 @@
   },
   {
    "id": "Q-020",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
    "pillar": "matchups",
@@ -401,8 +401,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-16T08:12Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261216T0812Z-Q-020"
   },
   {
    "id": "Q-021",
@@ -486,6 +486,18 @@
    "id": "C-20261216T0408Z-Q-013-S1",
    "status": "backlog",
    "origin": "C-20261216T0408Z-Q-013",
+   "depth": 1
+  },
+  {
+   "pillar": "matchups",
+   "question": "Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct early-down test of havoc interactions (C-20261216T0812Z-Q-020), without CFBD calls? If not, record the gap precisely.",
+   "relevance": "Q-020 could test early-down struggle only through third-down share; a direct measure would make the interaction test decisive.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261216T0812Z-Q-020-S1",
+   "status": "backlog",
+   "origin": "C-20261216T0812Z-Q-020",
    "depth": 1
   }
  ]

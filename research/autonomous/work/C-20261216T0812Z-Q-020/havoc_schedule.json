@@ -1,0 +1,84 @@
+{
+ "question": "Q-020",
+ "offense_games": 9414,
+ "games": 4707,
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "early_down_success": "not in retained rows [U]; third-down share used as behind-schedule measure",
+ "mean_third_share_residual": 0.0017,
+ "cells": {
+  "struggling_havoc": {
+   "n": 1004,
+   "mean_r_third": -0.0119
+  },
+  "struggling_other": {
+   "n": 2139,
+   "mean_r_third": -0.0127
+  },
+  "mid_havoc": {
+   "n": 1046,
+   "mean_r_third": 0.0002
+  },
+  "mid_other": {
+   "n": 2084,
+   "mean_r_third": 0.004
+  },
+  "efficient_havoc": {
+   "n": 1088,
+   "mean_r_third": 0.0114
+  },
+  "efficient_other": {
+   "n": 2053,
+   "mean_r_third": 0.0168
+  }
+ },
+ "did_third_share": 0.0062,
+ "ci95_did_third_share": [
+  -0.0004,
+  0.0125
+ ],
+ "descriptive": {
+  "did_success_rate": {
+   "did": 0.0072,
+   "ci95": [
+    -0.0018,
+    0.0161
+   ]
+  },
+  "did_third_conversion": {
+   "did": -0.0007,
+   "ci95": [
+    -0.0174,
+    0.0149
+   ]
+  },
+  "did_third_share_later_season": {
+   "n_offense_games": 4464,
+   "did": 0.0035,
+   "ci95": [
+    -0.0062,
+    0.0129
+   ]
+  },
+  "did_third_share_by_era": {
+   "2016-2020": 0.0085,
+   "2021-2024+2026": 0.0041
+  }
+ },
+ "threshold": 0.01,
+ "preregistered_verdict": "inconclusive"
+}
