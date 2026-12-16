@@ -432,7 +432,7 @@
   },
   {
    "id": "Q-023",
-   "status": "open",
+   "status": "suspended",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
    "pillar": "competition",
@@ -441,8 +441,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 2,
-   "claimed_at": "2026-12-16T16:10Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261216T1610Z-Q-023"
   },
   {
    "pillar": "accountability",
@@ -514,6 +514,18 @@
    "id": "C-20261216T1208Z-Q-017-S1",
    "status": "backlog",
    "origin": "C-20261216T1208Z-Q-017",
+   "depth": 1
+  },
+  {
+   "pillar": "competition",
+   "question": "Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of game or season margin do field position, field-goal efficiency by distance and return touchdowns explain beyond offensive and defensive efficiency? Do not start before that data exists.",
+   "relevance": "Completes Q-023's suspended margin question without touching reserved postseason games.",
+   "value": 2,
+   "feasibility": 1,
+   "urgency": 1,
+   "id": "C-20261216T1610Z-Q-023-S1",
+   "status": "backlog",
+   "origin": "C-20261216T1610Z-Q-023",
    "depth": 1
   }
  ]

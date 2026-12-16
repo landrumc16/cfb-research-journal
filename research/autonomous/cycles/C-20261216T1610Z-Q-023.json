@@ -1,0 +1,203 @@
+{
+ "cycle_id": "C-20261216T1610Z-Q-023",
+ "item_id": "Q-023",
+ "question": "Which special-teams and field-position measures exist in retained repository data, and how much of game margin do they explain beyond offensive and defensive efficiency? If the data does not exist, record the gap precisely.",
+ "pillar": "competition",
+ "relevance": "Special teams is part of every complete matchup explanation; the institution must know whether it can be measured before describing it.",
+ "existing_knowledge": [
+  "C-20261215T2010Z-Q-018 (reviewed, qualified): field position could not be measured from team-game rows; secondary question S2 asks whether drive start position can be derived.",
+  "data/knowledge/expertise/special_teams.json: concept entries written for the project (internal, AI-authored; context only, not evidence).",
+  "data/knowledge/acquired/special_teams_plays-receipt.json: owner decision DR-3 (2026-12-09) approved extracting team-season special-teams play counts from the private play snapshot.",
+  "No prior cycle has inventoried special-teams data (cycles/ searched 'special', 'field position' on 2026-12-16)."
+ ],
+ "expected_value": "Tells every matchup explanation whether special teams and field position can be measured, and what data the owner would need to add before they can be tested against margin.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games; data/knowledge/acquired special-teams files and receipts from the production overlay, read-only); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 special-teams files listed but never opened (R-2025-W6-14); postseason-containing aggregates not fitted (R-POST)"
+ },
+ "completion_criteria": "Inventory every special-teams and field-position measure with level, seasons and provenance; run the margin analysis only if a measure is game-level or regular-season-only. Otherwise suspend the margin part and record the gap.",
+ "period": {
+  "start": "2014",
+  "end": "2026",
+  "as_of": "2026-12-16",
+  "note": "state of retained repository data (journal main plus production overlay at 23b0f935) on 2026-12-16; 2025 files listed, never opened"
+ },
+ "hypothesis": "Inventory question; no outcome hypothesis was tested. The margin part was to be preregistered only if a clean (regular-season, game-level or regular-season-only season-level) measure existed.",
+ "method": "Inventory script (inventory.py) reads field names of research/v8/team-games rows, the structure, season coverage and team counts of data/knowledge/acquired/special_teams-*.json and special_teams_plays-*.json (2025 never opened), and their acquisition receipts (API endpoints and queries; play-snapshot input file names by season type). No association with margin was computed.",
+ "verdict": "suspended",
+ "confidence": "high",
+ "summary": "Retained data has no game-level special-teams or field-position measure: the team-game rows hold drives, drive points and drive time but no starting field position, kicks or returns. Two season-level sources exist for 2014-2025 and 2016-2025 (no 2026): average starting field position and return totals, and counts of field goals by distance, punts, kickoffs, touchbacks, blocks and return touchdowns. The play counts were built from 153 regular-season and 10 postseason play files, so each team-season total includes bowl and CFP games (R-POST); the field-position file came from season-stats calls with no season-type parameter, so its postseason content is unknown. Fitting margin on either would risk using reserved postseason games, so the margin question is suspended until the owner provides regular-season-only (ideally game-level) special-teams data.",
+ "claims": [
+  {
+   "text": "The retained team-game rows (research/v8/team-games) have no special-teams or field-position field: their offensive fields are drives, drive plays, drive points and drive seconds plus scrimmage measures, with no drive start position, kick, punt or return data.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-16",
+    "note": "state of retained repository data (journal main plus production overlay at 23b0f935) on 2026-12-16; 2025 files listed, never opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "team_games_off_fields; team_games_special_or_field_position_fields = []"
+    }
+   ]
+  },
+  {
+   "text": "Season-level special-teams data exists in data/knowledge/acquired: special_teams-YYYY.json for 2014-2025 (average offensive and defensive starting field position; kick and punt return counts, yards, averages and touchdowns) and special_teams_plays-YYYY.json for 2016-2025 (field goals attempted and made by distance band, punts and gross yards, kickoffs and touchbacks, blocks, return touchdowns for and against). Neither has a 2026 file.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-16",
+    "note": "state of retained repository data (journal main plus production overlay at 23b0f935) on 2026-12-16; 2025 files listed, never opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "files.*.seasons_present, fields"
+    }
+   ]
+  },
+  {
+   "text": "special_teams_plays files were built from 173 play-snapshot input files, 10 of them postseason (seasonTypepostseason), so their team-season counts include bowl and CFP games; using them to fit margin would draw on the R-POST reserved sample.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-16",
+    "note": "state of retained repository data (journal main plus production overlay at 23b0f935) on 2026-12-16; 2025 files listed, never opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "special_teams_plays_inputs"
+    }
+   ]
+  },
+  {
+   "text": "special_teams-YYYY.json comes from /stats/season and /stats/season/advanced calls with only a year parameter; whether those season totals include postseason games is not documented in the repository and is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-16",
+    "note": "state of retained repository data (journal main plus production overlay at 23b0f935) on 2026-12-16; 2025 files listed, never opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "special_teams_season_file_source_calls_2024"
+    },
+    {
+     "ref": "postseason content of /stats/season totals",
+     "label": "U",
+     "stance": "for",
+     "note": "not documented in retained receipts"
+    }
+   ]
+  },
+  {
+   "text": "How much of game margin special teams and field position explain beyond offensive and defensive efficiency is unknown: no clean measure exists in retained data to test it.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-16",
+    "note": "state of retained repository data (journal main plus production overlay at 23b0f935) on 2026-12-16; 2025 files listed, never opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.json",
+     "label": "U",
+     "stance": "for",
+     "note": "gap recorded; margin analysis not run"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Inventory script output with hashed inputs; receipts show the play-snapshot inputs by season type and the API queries [D]."
+ ],
+ "evidence_against": [
+  "Postseason games are a small share of each season total (at most one or two of 13-15 games per team), so a season-level analysis might be only slightly affected; it was not run because R-POST forbids fitting on postseason games at all [I].",
+  "Season-level special-teams measures could be tested against season-level margin, which is a different (and weaker) question than game margin [I].",
+  "The private play snapshot named in the receipt (snapshot f676636d) may hold game-level special-teams plays; it is not in retained repository data and is not accessible to research sessions [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-receipt.json",
+   "sha256": "065122ddd44def70efa84115023f202561c3de5075caee10189593a928206ca1",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/receipt.json",
+   "sha256": "2d1e352560335fe88415683d7dedabc75bda3aae4e5987455f6309da861b29ae",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams-2024.json",
+   "sha256": "0d84e94de17cff71497e0891d4e91455dfcd9faea41256e9fb914bedf6959457",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2024.json",
+   "sha256": "172f7203432f72d73544e2c70f6b607a4ecbc713587cfe2634b6738f59ce007b",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.json",
+   "sha256": "3fefb70b9876777a7328a33d279fa059e8d1cdec6a619ccf02a5fb9353a66d18",
+   "role": "output of inventory.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261216T1610Z-Q-023/inventory.py"
+ ],
+ "usage": {
+  "minutes": 14,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Margin share of special teams and field position: needs regular-season-only, ideally game-level, special-teams data (owner decision; escalated 2026-12-16).",
+  "Whether /stats/season totals in special_teams-YYYY.json include postseason games."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "competition",
+   "question": "Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of game or season margin do field position, field-goal efficiency by distance and return touchdowns explain beyond offensive and defensive efficiency? Do not start before that data exists.",
+   "relevance": "Completes Q-023's suspended margin question without touching reserved postseason games.",
+   "value": 2,
+   "feasibility": 1,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "started_at": "2026-12-16T16:10:00+00:00",
+ "finished_at": "2026-12-16T16:11:37+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

@@ -40,3 +40,14 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   the owner only: have `check` require each secondary question to be an object with those fields, or have `file`
   validate before writing. Separately, PROTOCOL.md still names the College-Football-Analytics repository and the
   `research/journal` branch, while the stored prompt directs the journal repository's `main`.
+
+- **2026-12-16 16:2x UTC, research desk A, data request for special teams (owner decision; no action taken).**
+  C-20261216T1610Z-Q-023 found no clean special-teams or field-position measure in retained data. (1)
+  `data/knowledge/acquired/special_teams_plays-YYYY.json` (2016-2025) were built from 163 play files, 10 of them
+  postseason (receipt `special_teams_plays-receipt.json`), so every team-season count includes bowl and CFP games;
+  fitting margin on them would use the R-POST sample. (2) `special_teams-YYYY.json` (field position and returns,
+  2014-2025) came from `/stats/season` and `/stats/season/advanced` with only `year=`; its postseason content is
+  undocumented. (3) Neither has a 2026 file, and team-game rows hold no drive start position. The margin question is
+  suspended. For the owner, if wanted: regenerate the special-teams play counts from the existing private snapshot
+  using regular-season inputs only (ideally per game, plus drive start position), and add 2026, under DR-3 or a new
+  decision. No CFBD call is requested.

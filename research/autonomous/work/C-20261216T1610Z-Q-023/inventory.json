@@ -1,0 +1,200 @@
+{
+ "inventory_only": true,
+ "files": {
+  "special_teams": {
+   "seasons_present": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "seasons_opened": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "season_2026_present": false,
+   "level": "team-level derived",
+   "fields": [
+    "defense_average_start",
+    "kickReturnTDs",
+    "kickReturnYards",
+    "kickReturn_average",
+    "kickReturns",
+    "offense_average_start",
+    "puntReturnTDs",
+    "puntReturnYards",
+    "puntReturn_average",
+    "puntReturns"
+   ],
+   "teams_per_season": {
+    "2014": 128,
+    "2015": 128,
+    "2016": 128,
+    "2017": 130,
+    "2018": 130,
+    "2019": 130,
+    "2020": 128,
+    "2021": 130,
+    "2022": 131,
+    "2023": 133,
+    "2024": 134
+   },
+   "sha256": {
+    "2014": "3b6a381975035682dff2c016b5c001a272912ce449f88eae41b73713c6a31265",
+    "2015": "9bf2eec4b679e8658b95e3da642191e0208166829acb51de200a5bc7be2059bb",
+    "2016": "9984b163afc823baefed3bd4b22b073574fb43d63acc98e6bb60cab7803b9b48",
+    "2017": "7dda295734db29cab5d0ea227300aa68e9eb91710ed8683892b581f0f453f022",
+    "2018": "966721923834cda0724c8d4eb83f6faa056d2c1d34fdac0ee8d6d3eb92c1b868",
+    "2019": "1f6c7fc32d16ed7d8e469fab9dcde33a0075c1bba64ce4e29424e2a525779783",
+    "2020": "fac371f26bdb08b3a40c9d9dc4406686e9de5649af483c575ecb43222901d63c",
+    "2021": "b70f381f302c03370d609d871748b112ae9b7e207d793994a2a5fba39ff10041",
+    "2022": "e7d43719444b38361d84bedd89c5533ca75426c7ce8a26c1893ac1bf6eb29e29",
+    "2023": "d973742079caa799d2ab5a27cca5e42f9ff59d5c53a03c3e85062bd0be2afc5f",
+    "2024": "0d84e94de17cff71497e0891d4e91455dfcd9faea41256e9fb914bedf6959457"
+   }
+  },
+  "special_teams_plays": {
+   "seasons_present": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "seasons_opened": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "season_2026_present": false,
+   "level": "team-season counts (FBS)",
+   "fields": [
+    "blocks_made",
+    "fg_att",
+    "fg_att_30_39",
+    "fg_att_40_49",
+    "fg_att_50_plus",
+    "fg_att_under_30",
+    "fg_block_td_allowed",
+    "fg_blocked",
+    "fg_distance_unknown",
+    "fg_made",
+    "fg_made_30_39",
+    "fg_made_40_49",
+    "fg_made_50_plus",
+    "fg_made_under_30",
+    "kickoff_return_td",
+    "kickoff_return_td_allowed",
+    "kickoffs",
+    "punt_gross_yards",
+    "punt_return_td",
+    "punt_return_td_allowed",
+    "punts",
+    "punts_blocked",
+    "punts_with_yards",
+    "touchbacks"
+   ],
+   "teams_per_season": {
+    "2016": 128,
+    "2017": 130,
+    "2018": 130,
+    "2019": 130,
+    "2020": 128,
+    "2021": 130,
+    "2022": 131,
+    "2023": 133,
+    "2024": 134
+   },
+   "sha256": {
+    "2016": "704fedac6ed954ff9e3a0279bd3a4e6a4afea68d34bd7c4b82b12deeb461a286",
+    "2017": "e735b030a2b335b93470d6d28cd0d1c257e376a28101e7e80facf6788e5661c7",
+    "2018": "0afe0799d52287671d1dbde79dc34dd66724e8e39d98837ffdf10f0a933366d0",
+    "2019": "23d05097b7871e1c690f9ae63ab9a9998317d71d4f95dd32d4867545219d9ca5",
+    "2020": "93b7e6dc5a54ec3c448d92de71c868635f69fe7ea95e3514d3af3fefdb4c2ec9",
+    "2021": "a9bc91eadf20999ba413328681e3d097b0dd96e5098d064ec7147931c8866ab7",
+    "2022": "9861fc8a1a528f1c6175086f4f831be32f8edc01463bbd541fa615f4a78f8c4d",
+    "2023": "699f6de59b3920b3a8e817bbeb375857de550b9c533f5d3aea13e08d5f5ed7f0",
+    "2024": "172f7203432f72d73544e2c70f6b607a4ecbc713587cfe2634b6738f59ce007b"
+   }
+  }
+ },
+ "team_games_off_fields": [
+  "db",
+  "db_expl",
+  "db_succ",
+  "db_yds",
+  "drive_plays",
+  "drive_pts",
+  "drive_secs",
+  "drives",
+  "expl",
+  "late_plays",
+  "late_succ",
+  "plays",
+  "ppa",
+  "ppa_n",
+  "rush",
+  "rush_expl",
+  "rush_stuff",
+  "rush_succ",
+  "rush_yds",
+  "rz_pts",
+  "rz_td",
+  "rz_trips",
+  "sacks",
+  "succ",
+  "third",
+  "third_conv",
+  "turnovers",
+  "yards"
+ ],
+ "team_games_special_or_field_position_fields": [],
+ "special_teams_plays_inputs": {
+  "n_input_files": 173,
+  "postseason_input_files": 10,
+  "regular_input_files": 153,
+  "source": "CollegeFootballData play snapshot held privately by the V8 pipeline (existing terms); no API call made",
+  "snapshot_commit": "f676636dd80772389947791e051ede99825f020e",
+  "receipt_sha256": "065122ddd44def70efa84115023f202561c3de5075caee10189593a928206ca1"
+ },
+ "special_teams_season_file_source_calls_2024": [
+  {
+   "endpoint": "/stats/season",
+   "query": "year=2024"
+  },
+  {
+   "endpoint": "/stats/season/advanced",
+   "query": "year=2024"
+  }
+ ],
+ "special_teams_season_file_season_type_parameter": false,
+ "receipt_sha256": "2d1e352560335fe88415683d7dedabc75bda3aae4e5987455f6309da861b29ae"
+}
