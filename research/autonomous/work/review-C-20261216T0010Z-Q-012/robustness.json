@@ -1,0 +1,41 @@
+{
+ "note": "review checks (exploratory; no verdict weight)",
+ "games_rebuilt": 6887,
+ "a_clear_favorite_abs_exp_ge_7": {
+  "games": 2009,
+  "underdog_wins": 379,
+  "favorite_wins": 1630,
+  "ex_only_underdog": 0.248,
+  "ex_only_favorite": 0.0926,
+  "delta_ex_only": 0.1554,
+  "ci95": [
+   0.1118,
+   0.2009
+  ]
+ },
+ "b_sr_based_favorite": {
+  "games": 4463,
+  "underdog_wins": 1336,
+  "favorite_wins": 3127,
+  "ex_only_underdog": 0.2148,
+  "ex_only_favorite": 0.1017,
+  "delta_ex_only": 0.1131,
+  "ci95": [
+   0.0897,
+   0.1368
+  ]
+ },
+ "b_favorite_agreement_points_vs_sr": 0.859,
+ "c_one_score_games": {
+  "games": 1811,
+  "underdog_wins": 740,
+  "favorite_wins": 1071,
+  "ex_only_underdog": 0.2338,
+  "ex_only_favorite": 0.1727,
+  "delta_ex_only": 0.061,
+  "ci95": [
+   0.0226,
+   0.0984
+  ]
+ }
+}

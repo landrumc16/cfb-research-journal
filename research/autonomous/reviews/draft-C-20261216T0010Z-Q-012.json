@@ -1,0 +1,23 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran sr_vs_ex.py and posthoc_margin_bands.py (python3 -I, repo root, production overlay fcdcf733): sr_vs_ex.json (2861e175...) and posthoc_margin_bands.json (8b09cbb2...) are byte-identical to the filed outputs; input hashes for 2016-2024 and 2026 team-games match. P1 'SR more' (2,000 of 2,000 resamples), P2 'differs' (delta 0.077, CI 0.053 to 0.100); preregistered verdict 'supported' reproduces.",
+  "Preregistration: commit fe84b39c (2026-12-16 00:11:06 UTC) precedes result commit a492c4cf (00:12:49); the script's reference is correct and the code implements the preregistered P1, P2 and verdict table as written.",
+  "Leakage and reserved samples: favorite expectations use only games on earlier dates (same-date games processed before updates); season() asserts s != 2025; regular season only; ties excluded.",
+  "Grounding: league-wide finding with no named team, game or person; seasons are in the retained catalog.",
+  "Sources: no web sources; claim evidence is D (finding's outputs) plus one I-labelled internal document marked context only.",
+  "Contrary search on the favorite definition (review script work/review-C-20261216T0010Z-Q-012/robustness.py, output robustness.json; same rows; bootstrap 2000, seed 20261217): (a) clear favorites only (|expected| >= 7, 2,009 games): explosive-only share 24.8% of underdog wins vs 9.3% of favorite wins, delta 15.5 pp (CI 11.2 to 20.1); (b) favorite from season-to-date success rates instead of points (4,463 games; agrees with the points favorite in 85.9%): delta 11.3 pp (CI 9.0 to 13.7); (c) one-score games only (margin <= 8, 1,811 games): delta 6.1 pp (CI 2.3 to 9.8). The P2 result survives each; it grows when the favorite is clearer.",
+  "Check (b) also addresses a possible artefact: if 'underdog' were defined by success rate, underdog wins with the explosive edge only would be partly mechanical. Defined that way the delta stays positive (11.3 pp), and defined by points it is 7.7 pp, so the pattern is not specific to one strength measure."
+ ],
+ "notes": "Upheld. Both scripts reproduce exactly, follow the preregistration, and the underdog result is robust to three alternative favorite definitions and to restricting to one-score games. The finding's own caveats stand: the two gaps correlate (r = 0.55) so 'unique' contributions under-credit shared explosiveness; in-game gaps are partly consequences of the game; the explosive-play definition is undocumented in the cycle. Publication: the summary is accurate and names that these are not causes, but the headline's 'underdogs won on big plays' reads as a cause; revised to describe the association.",
+ "corrections": [
+  "Context added: the underdog explosive-only excess is 15.5 pp (CI 11.2 to 20.1) when the favorite is clear (expected margin >= 7), 11.3 pp (CI 9.0 to 13.7) with a success-rate-based favorite, and 6.1 pp (CI 2.3 to 9.8) in one-score games [D, review script robustness.py; exploratory].",
+  "Publication headline: 'underdogs won on big plays more often' implies cause; revised to 'underdog wins more often had only the big-play edge'."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Efficiency tracked winners more than big plays; underdog wins more often had only the big-play edge",
+  "summary": "In 6,887 FBS regular-season games from 2016 to 2026 (2025 excluded), the team with the better success rate won 76% of the time and the more explosive team 71%. Underdogs who won were more likely than winning favorites to have the big-play edge without the efficiency edge (19% vs 11%), partly because their wins were closer. These are in-game patterns, not causes.",
+  "categories": ["matchup"],
+  "teams": [],
+  "season": 2026
+ }}

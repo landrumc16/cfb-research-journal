@@ -350,7 +350,9 @@
    "relevance": "Separates talent from development and coaching when describing what a program's roster should produce.",
    "value": 3,
    "feasibility": 2,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-16T12:13:00Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-018",
