@@ -1,0 +1,33 @@
+{
+ "note": "review checks (exploratory; no verdict weight)",
+ "offense_games": 9414,
+ "a_sack_only_havoc": {
+  "did": 0.0045,
+  "ci95": [
+   -0.0017,
+   0.0111
+  ],
+  "clusters": 4707
+ },
+ "a_stuff_only_havoc": {
+  "did": -0.0007,
+  "ci95": [
+   -0.0067,
+   0.0054
+  ],
+  "clusters": 4707
+ },
+ "b_continuous_interaction_per_sd2": 0.00105,
+ "b_ci95": [
+  0.00035,
+  0.00179
+ ],
+ "c_primary_teamseason_clustered": {
+  "did": 0.0062,
+  "ci95": [
+   0.0002,
+   0.0129
+  ],
+  "clusters": 1304
+ }
+}

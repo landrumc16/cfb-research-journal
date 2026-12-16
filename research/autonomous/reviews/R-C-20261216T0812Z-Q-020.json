@@ -1,0 +1,32 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran havoc_schedule.py (python3 -I, repo root, production overlay 907a9893): havoc_schedule.json is byte-identical (sha256 d2cb0b03...). Input hashes for 2016-2024 and 2026 team-games match. DiD +0.0062 (CI -0.0004 to +0.0125); preregistered verdict 'inconclusive' reproduces.",
+  "Preregistration: commit 3d252a53 (2026-12-16 08:12:33 UTC) precedes result commit c776d72a (08:14:47). The code implements the preregistered profiles, terciles, havoc index, DiD, bootstrap and decision rule; the disclosed output-field rename changes no number.",
+  "Leakage and reserved samples: profiles use only earlier-dated games (same-date games processed before updates); season_rows() asserts s != 2025; regular season only.",
+  "Grounding: league-wide; no named team, game or person. Sources: no web sources; all evidence D or U.",
+  "Robustness (review script work/review-C-20261216T0812Z-Q-020/robustness.py, output robustness.json; same rows; seed 20261217): (a) sack-only havoc DiD +0.0045 (CI -0.0017 to +0.0111); stuff-only havoc -0.0007 (CI -0.0067 to +0.0054): whatever signal exists comes from the sack component, not run stuffs. (b) Continuous OLS of the third-share residual on z(offense third share) x z(havoc): interaction +0.00105 per SD x SD (game-bootstrap CI +0.00035 to +0.00179), i.e. a small positive interaction distinguishable from zero. (c) Primary DiD with offense team-season clusters (1,304) instead of games: CI +0.0002 to +0.0129, lower bound just above zero.",
+  "Size check: at +0.00105 per SD x SD, an offense 1.5 SD above average in third-down share facing a defense 1.5 SD above average in havoc would reach third down about 0.24 pp more often than additive averages predict, roughly 0.17 extra third downs in a 70-play game, far below the 0.010 practical threshold."
+ ],
+ "notes": "Qualified. The preregistered result reproduces exactly and is correctly called inconclusive under its own rule. Two qualifications from the review checks. (1) The finding and its publication describe the effect as within the range of chance; a continuous version of the same comparison (and a team-season-clustered bootstrap of the primary DiD) finds a small positive interaction distinguishable from zero. The better reading is 'probably a real but practically small interaction', not 'no interaction found'; claim 5's advice to describe third-down rates additively remains sound because the size is far below the 0.010 threshold. (2) The combined havoc index hides that the sack component carries the signal and run-stuff rate none; the question's 'havoc' framing should not be read as run stuffs pushing offenses behind schedule. Both checks are exploratory and were not preregistered.",
+ "corrections": [
+  "Context added: a continuous interaction model gives +0.00105 third-down share per SD x SD (CI +0.00035 to +0.00179), and the primary DiD with team-season clustering has CI +0.0002 to +0.0129; a small positive interaction is likely, practically far below the 0.010 threshold [D, review script robustness.py; exploratory].",
+  "Context added: by havoc component, sack-only DiD +0.0045 (CI -0.0017 to +0.0111), stuff-only -0.0007 (CI -0.0067 to +0.0054) [D, review script robustness.py; exploratory].",
+  "Publication summary: 'an amount within the range of chance' revised; the effect is small and possibly real, below the practical threshold."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Havoc defenses pushed struggling offenses only slightly further behind schedule, 2016-2026",
+  "summary": "Across 9,414 FBS offense-games (2016-2024 and 2026), offenses that often reached third down reached it only slightly more than expected against high-sack, run-stuffing defenses: well under one extra third down a game. Any extra effect looked tied to sacks rather than run stuffs, was small, and could not be pinned down; early-down success could not be measured directly.",
+  "categories": [
+   "matchup",
+   "offense",
+   "defense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261216T0812Z-Q-020",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-16T20:11:07.630735+00:00"
+}
