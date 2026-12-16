@@ -527,6 +527,54 @@
    "status": "backlog",
    "origin": "C-20261216T1610Z-Q-023",
    "depth": 1
+  },
+  {
+   "id": "Q-024",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
+   "pillar": "accountability",
+   "question": "How closely did the frozen 2026 preseason priors track the 2026 end-of-regular-season ratings for FBS teams, and which prior inputs (previous rating, recruited talent, returning production, new head coach) carried the largest errors?",
+   "relevance": "The 2027 launch needs a 2027 preseason prior feed built with the existing formula; this measures where the current priors erred before that feed is built. Team-level aggregates only; no change to the frozen engine.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 3
+  },
+  {
+   "id": "Q-025",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
+   "pillar": "accountability",
+   "question": "Using retrospective calculations clearly labelled as such (2016-2024 and 2026; 2025 never loaded), are the model's win probabilities in weeks 1-4 less accurate and less calibrated than in later weeks, and by how much?",
+   "relevance": "Public launch traffic arrives in early season, when ratings rest most on priors; this quantifies the early-season uncertainty the app must disclose. Not an authentic archived-forecast evaluation.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 3
+  },
+  {
+   "id": "Q-026",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
+   "pillar": "teams",
+   "question": "For adjacent pairs in the published 2026 rankings, which ranking-score components most often decide the order of the two teams, and how often is the order within the components' own uncertainty?",
+   "relevance": "Supports meaningful explanations of team rankings, a launch objective: what separates neighbouring teams and when the order is effectively a tie.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-027",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
+   "pillar": "competition",
+   "question": "Which programs change FBS status or conference membership for the 2027 season, as stated by official conference or NCAA sources on approved hosts?",
+   "relevance": "Comprehensive 2027 FBS coverage requires the correct program and conference universe before the 2027 season build. Official facts only; unknown stays unknown.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
   }
  ]
 }
