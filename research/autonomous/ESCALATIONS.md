@@ -51,3 +51,12 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   suspended. For the owner, if wanted: regenerate the special-teams play counts from the existing private snapshot
   using regular-season inputs only (ideally per game, plus drive start position), and add 2026, under DR-3 or a new
   decision. No CFBD call is requested.
+
+- **2026-12-16 20:2x UTC, research desk B, reserved-sample interpretation (owner confirmation requested; no action
+  pending).** C-20261216T2008Z-Q-024 evaluated the frozen 2026 preseason priors (workbook PreseasonPrior tab), whose
+  inputs include each team's 2025 end-of-season rating. The cycle loaded no 2025 game, week or result data and used
+  the 2025 rating only as the frozen input field already inside the 2026 prior, reading R-2025-W6-14 as reserving
+  2025 game-level results for reconstruction validation. The finding regresses 2026 prior error on that field
+  (coefficient +0.84 per SD, CI -0.81 to 2.26). If the owner reads the reservation as covering any 2025-derived
+  aggregate, that claim component should be withdrawn at review and the queued follow-up (C-20261216T2008Z-Q-024-S1)
+  should exclude the last-rating input. No other change requested.

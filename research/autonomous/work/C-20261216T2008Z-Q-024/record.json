@@ -1,0 +1,216 @@
+{
+ "cycle_id": "C-20261216T2008Z-Q-024",
+ "item_id": "Q-024",
+ "question": "How closely did the frozen 2026 preseason priors track the 2026 end-of-regular-season ratings for FBS teams, and which prior inputs (previous rating, recruited talent, returning production, new head coach) carried the largest errors?",
+ "pillar": "accountability",
+ "relevance": "The 2027 launch needs a 2027 preseason prior feed built with the existing formula; this measures where the current priors erred before that feed is built. Team-level aggregates only; no change to the frozen engine.",
+ "existing_knowledge": [
+  "research/archive/legacy-spreadsheet/README.md (production, internal): the PreseasonPrior tab holds the 2026 prior inputs; the formula (intercept 0.9847, last rating 0.4569, talent z 4.0926, returning z 1.5987, new head coach -2.9411) was fitted on 2016-2025 per the workbook and is 'NOT independently validated' (src/cfb_analytics/v34_workbook_prior.py docstring). Context only, not evidence.",
+  "C-20261216T1208Z-Q-017 (upheld): next-season efficiency moves toward four-class talent; a different measure and period (2019-2024 team-season pairs), not an evaluation of the 2026 prior.",
+  "No autonomous cycle has evaluated the 2026 preseason prior (cycles/ searched 'prior', 'preseason' on 2026-12-16)."
+ ],
+ "expected_value": "Shows which prior input the 2027 prior feed should watch, and how much a preseason rating should be trusted, before the August 1, 2027 launch.",
+ "permitted_sources": [
+  "retained repository data only (production overlay: workbook snapshot 2026-11-29 and data/season-2026-report.json); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 game data loaded (R-2025-W6-14): the 2025 end-of-season rating is used only as the frozen input field of the 2026 prior; postseason not used (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 7c25dc64) on the calibrated-error coefficients of the four prior inputs.",
+ "period": {
+  "start": "2026-08-01",
+  "end": "2026-11-29",
+  "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+ },
+ "preregistration": "research/autonomous/work/C-20261216T2008Z-Q-024/preregistration.md",
+ "hypothesis": "H: at least one prior input was clearly mis-weighted in 2026 relative to the others (error coefficient CI excluding zero), and one input carried the largest error (largest |coefficient| in >= 90% of team resamples).",
+ "method": "136 FBS teams with a frozen 2026 prior (PreseasonPrior tab) and a results-only rating (Results SOS tab, built from 2026 games only, no prior). Correlation and linear calibration of target on prior; calibrated error regressed on standardised last rating, talent z, returning-production z and the new-head-coach flag; team bootstrap 2,000 reps (seed 20261216). Secondary targets (descriptive): the workbook's adaptive final rating (Nov 29) and the production report rating (2026-12-14), both of which shrink toward the prior. Inspecting tab headers before analysis exposed the first two results-only rows (Boston College, California); no other outcome was seen.",
+ "verdict": "mixed",
+ "confidence": "low",
+ "summary": "The frozen 2026 preseason priors tracked the season reasonably but far from perfectly: against ratings built only from 2026 results they correlated 0.76 (rank 0.74), with a typical error of about 7 points per team (RMSE 7.4; 6.9 after linear calibration) on a scale where teams spread about 10.6 points. One input looks over-weighted for 2026: teams with more returning production did worse than the prior expected, by 1.5 points per standard deviation (CI -2.6 to -0.2), against a prior weight of +1.6. New head coaches did 1.4 points better than the prior's -2.9 penalty implied, but that interval includes zero (-1.5 to +4.3), and no input clearly carried the largest error, so the preregistered rule gives mixed. One season of 136 teams is a thin basis for re-weighting; the largest single misses (Wake Forest +20.5, Oklahoma State +20.3) were not explained by any input.",
+ "claims": [
+  {
+   "text": "For 136 FBS teams, the frozen 2026 preseason prior correlated 0.759 (Spearman 0.739) with the results-only rating after the 2026 regular season; RMSE 7.39 points raw and 6.91 after linear calibration (target = 2.45 + 0.884 x prior), against a target SD of 10.62.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-01",
+    "end": "2026-11-29",
+    "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_results_only"
+    }
+   ]
+  },
+  {
+   "text": "Calibrated 2026 error fell by 1.47 points per SD of returning-production z (team bootstrap CI -2.64 to -0.21): teams with more returning production did worse than the prior expected, so its +1.60 weight over-credited returning production in 2026.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-01",
+    "end": "2026-11-29",
+    "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+     "label": "D",
+     "stance": "for",
+     "note": "error_coef_points.returning_z, ci95_error_coef"
+    }
+   ]
+  },
+  {
+   "text": "Error coefficients for the other inputs had intervals including zero: last rating +0.84 per SD (CI -0.81 to 2.26), talent z -0.36 (CI -1.85 to 1.59), new head coach +1.38 points (CI -1.46 to 4.31; 32 teams); no input had the largest |coefficient| in 90% of resamples (new head coach 45%, returning production 40%), so the preregistered rule gives mixed.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-01",
+    "end": "2026-11-29",
+    "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+     "label": "D",
+     "stance": "for",
+     "note": "ci95_error_coef, p_largest_abs_coef, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The largest calibrated misses were Wake Forest (prior 0.9, results-only 23.7) and Oklahoma State (prior -10.5, results-only 13.4), both FBS in 2026.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2026-08-01",
+    "end": "2026-11-29",
+    "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+   },
+   "evidence": [
+    {
+     "ref": "cycle.py ground team (Wake Forest 2026; Oklahoma State 2026)",
+     "label": "C",
+     "stance": "for",
+     "note": "FBS membership confirmed"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+     "label": "D",
+     "stance": "for",
+     "note": "largest_errors"
+    }
+   ]
+  },
+  {
+   "text": "Against ratings that shrink toward the prior (workbook adaptive final, Nov 29; production report, Dec 14) the correlation is about 0.87 and the returning-production coefficient about -1.4, the same direction; these targets overstate prior accuracy because they contain the prior.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-01",
+    "end": "2026-11-29",
+    "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_adaptive_final_nov29, secondary_production_report_dec14 (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Inference for the 2027 prior feed: returning production is the input to watch; one season does not justify re-weighting, which would need the chronological paired validation the production module requires.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-08-01",
+    "end": "2026-11-29",
+    "note": "frozen 2026 preseason priors vs results-only ratings after the 2026 regular season (workbook snapshot Nov 29, 2026); production report ratings as of 2026-12-14 descriptive; no 2025 game data loaded; postseason not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    },
+    {
+     "ref": "src/cfb_analytics/v34_workbook_prior.py (production)",
+     "label": "I",
+     "stance": "for",
+     "note": "module requires chronological paired validation before use; internal, context only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Returning-production error coefficient CI excludes zero in the primary target and the same sign and size (-1.39, -1.42) holds against both secondary targets [D].",
+  "New-head-coach coefficient positive in all three targets (+1.38, +1.61, +1.58), suggesting the -2.94 penalty was too large in 2026 [D, not significant]."
+ ],
+ "evidence_against": [
+  "One season, 136 teams: a single year's mis-weighting can be noise; the formula was fitted on 2016-2025 and may be right on average [I].",
+  "Returning production z and last rating are correlated with each other and with talent; coefficients on correlated inputs are unstable [I].",
+  "The results-only rating uses a tiny stabiliser and FCS opponents at a fixed rating; its own noise inflates RMSE and attenuates correlations [I].",
+  "The returning-production and talent inputs' source dates are not verified in this cycle; whether they were frozen before the season is taken from the workbook as given [U].",
+  "The largest misses (Wake Forest, Oklahoma State, Georgia Southern) are not explained by any input; most error is team-specific [D]."
+ ],
+ "data": [
+  {
+   "path": "research/archive/legacy-spreadsheet/workbook-snapshot-2026-11-29.json.gz",
+   "sha256": "194985f526166547087fb7fad0b41d119de734ce665a21d7b0c1f22741003820",
+   "role": "input (production overlay at 907a9893, read-only, not committed)"
+  },
+  {
+   "path": "data/season-2026-report.json",
+   "sha256": "1d6507ec10d05d07152ccd37b7c271eff5ba3a3ca748539d877adc43d8b156c2",
+   "role": "input (production overlay, secondary target)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.json",
+   "sha256": "9aafd98ec9624ba4162a3a08aa61ec603f67c52bbd10efc437998cf2914223d0",
+   "role": "output of prior_accuracy.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261216T2008Z-Q-024/prior_accuracy.py"
+ ],
+ "usage": {
+  "minutes": 6,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the 2026 returning-production over-weighting recurs across seasons (needs priors for other seasons) [U].",
+  "Owner interpretation of whether the 2025 end-rating field of the frozen 2026 prior falls outside R-2025-W6-14 (escalated) [U]."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook prior formula is applied to earlier seasons with retained inputs (2017-2024, 2025 excluded), evaluated against results-only ratings? Preregister; requires retained returning-production and talent z by season.",
+   "relevance": "Distinguishes a one-season miss from a systematic weight error before the 2027 prior feed is built.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "The 2026 preseason ratings tracked the season fairly well but over-credited returning production",
+  "summary": "For 136 FBS teams, 2026 preseason ratings correlated 0.76 with ratings built only from 2026 results, missing by about 7 points per team on average. Teams with more returning production did somewhat worse than expected. With one season of data that pattern is only suggestive and is not enough to change the formula.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-16T20:08:25+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-16T20:14:06+00:00"
+}

@@ -530,7 +530,7 @@
   },
   {
    "id": "Q-024",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
    "pillar": "accountability",
@@ -539,8 +539,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 3,
-   "claimed_at": "2026-12-16T20:12:47Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261216T2008Z-Q-024"
   },
   {
    "id": "Q-025",
@@ -577,6 +577,18 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2
+  },
+  {
+   "pillar": "accountability",
+   "question": "Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook prior formula is applied to earlier seasons with retained inputs (2017-2024, 2025 excluded), evaluated against results-only ratings? Preregister; requires retained returning-production and talent z by season.",
+   "relevance": "Distinguishes a one-season miss from a systematic weight error before the 2027 prior feed is built.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2,
+   "id": "C-20261216T2008Z-Q-024-S1",
+   "status": "backlog",
+   "origin": "C-20261216T2008Z-Q-024",
+   "depth": 1
   }
  ]
 }

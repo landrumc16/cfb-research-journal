@@ -1,0 +1,218 @@
+{
+ "question": "Q-024",
+ "source": "workbook-snapshot-2026-11-29 (PreseasonPrior, Results SOS, Teams) and data/season-2026-report.json",
+ "reserved": "no 2025 game data loaded; 2025 end rating used only as the frozen prior input; postseason not used",
+ "primary_results_only": {
+  "teams": 136,
+  "pearson_r": 0.759,
+  "spearman_r": 0.739,
+  "calibration": {
+   "a": 2.45,
+   "b": 0.884
+  },
+  "rmse_raw": 7.39,
+  "rmse_after_calibration": 6.91,
+  "sd_target": 10.62,
+  "sd_prior": 9.11,
+  "error_coef_points": {
+   "last_rating": 0.84,
+   "talent_z": -0.36,
+   "returning_z": -1.47,
+   "new_hc": 1.38
+  },
+  "input_sd": {
+   "last_rating": 12.23,
+   "talent_z": 0.996,
+   "returning_z": 0.996,
+   "new_hc": 0.424
+  },
+  "ci95_error_coef": {
+   "last_rating": [
+    -0.81,
+    2.26
+   ],
+   "talent_z": [
+    -1.85,
+    1.59
+   ],
+   "returning_z": [
+    -2.64,
+    -0.21
+   ],
+   "new_hc": [
+    -1.46,
+    4.31
+   ]
+  },
+  "p_largest_abs_coef": {
+   "last_rating": 0.1275,
+   "talent_z": 0.022,
+   "returning_z": 0.396,
+   "new_hc": 0.4545
+  },
+  "largest_errors": [
+   {
+    "team": "Wake Forest",
+    "prior": 0.9,
+    "target": 23.7,
+    "calibrated_error": 20.5,
+    "last_rating": 2.73,
+    "talent_z": 0.065,
+    "returning_z": -0.989,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Oklahoma State",
+    "prior": -10.5,
+    "target": 13.4,
+    "calibrated_error": 20.3,
+    "last_rating": -13.44,
+    "talent_z": 0.005,
+    "returning_z": -1.498,
+    "new_hc": 1.0
+   },
+   {
+    "team": "Georgia Southern",
+    "prior": -8.0,
+    "target": 9.5,
+    "calibrated_error": 14.1,
+    "last_rating": -12.73,
+    "talent_z": -0.278,
+    "returning_z": -1.29,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Akron",
+    "prior": -7.0,
+    "target": -16.7,
+    "calibrated_error": -13.0,
+    "last_rating": -15.51,
+    "talent_z": -0.921,
+    "returning_z": 1.789,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Oregon State",
+    "prior": -8.2,
+    "target": 8.1,
+    "calibrated_error": 12.9,
+    "last_rating": -13.21,
+    "talent_z": -0.267,
+    "returning_z": 0.576,
+    "new_hc": 1.0
+   },
+   {
+    "team": "UTEP",
+    "prior": -11.8,
+    "target": -20.7,
+    "calibrated_error": -12.7,
+    "last_rating": -16.83,
+    "talent_z": -0.635,
+    "returning_z": -1.537,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Air Force",
+    "prior": -13.1,
+    "target": 3.2,
+    "calibrated_error": 12.3,
+    "last_rating": -6.33,
+    "talent_z": -2.941,
+    "returning_z": 0.558,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Liberty",
+    "prior": -4.6,
+    "target": 10.7,
+    "calibrated_error": 12.3,
+    "last_rating": -9.2,
+    "talent_z": -0.284,
+    "returning_z": -0.126,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Vanderbilt",
+    "prior": 10.6,
+    "target": 0.0,
+    "calibrated_error": -11.8,
+    "last_rating": 18.24,
+    "talent_z": 0.408,
+    "returning_z": -0.23,
+    "new_hc": 0.0
+   },
+   {
+    "team": "Old Dominion",
+    "prior": -2.4,
+    "target": -11.3,
+    "calibrated_error": -11.6,
+    "last_rating": 5.07,
+    "talent_z": -0.94,
+    "returning_z": -1.168,
+    "new_hc": 0.0
+   }
+  ],
+  "mean_error_by_new_hc": {
+   "0.0": -0.44,
+   "1.0": 1.42
+  },
+  "n_new_hc": 32,
+  "excluded_no_numeric_last_rating": []
+ },
+ "preregistered_verdict": "mixed",
+ "inputs_ci_excluding_zero": [
+  "returning_z"
+ ],
+ "secondary_adaptive_final_nov29": {
+  "teams": 136,
+  "pearson_r": 0.869,
+  "spearman_r": 0.86,
+  "calibration": {
+   "a": 1.98,
+   "b": 1.096
+  },
+  "rmse_raw": 6.1,
+  "rmse_after_calibration": 5.69,
+  "sd_target": 11.49,
+  "sd_prior": 9.11,
+  "error_coef_points": {
+   "last_rating": 0.34,
+   "talent_z": 0.17,
+   "returning_z": -1.39,
+   "new_hc": 1.61
+  },
+  "input_sd": {
+   "last_rating": 12.23,
+   "talent_z": 0.996,
+   "returning_z": 0.996,
+   "new_hc": 0.424
+  }
+ },
+ "secondary_production_report_dec14": {
+  "teams": 136,
+  "pearson_r": 0.868,
+  "spearman_r": 0.86,
+  "calibration": {
+   "a": 1.93,
+   "b": 1.094
+  },
+  "rmse_raw": 6.08,
+  "rmse_after_calibration": 5.69,
+  "sd_target": 11.48,
+  "sd_prior": 9.11,
+  "error_coef_points": {
+   "last_rating": 0.32,
+   "talent_z": 0.19,
+   "returning_z": -1.42,
+   "new_hc": 1.58
+  },
+  "input_sd": {
+   "last_rating": 12.23,
+   "talent_z": 0.996,
+   "returning_z": 0.996,
+   "new_hc": 0.424
+  }
+ },
+ "prior_teams": 136,
+ "results_only_teams": 138
+}
