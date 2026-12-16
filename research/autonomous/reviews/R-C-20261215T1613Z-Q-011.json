@@ -1,0 +1,30 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.py (python3 -I, repo root, production overlay d9a12254): unit_edges.json is byte-identical (sha256 441790a7...5432). Input hashes for team-games 2022, 2023, 2024 and 2026 match the record. n_dev 2,858, n_val 2,140; T1 0.120 (CI 0.043 to 0.198), T2 0.015 (CI -0.019 to 0.048); preregistered verdict 'inconclusive' reproduces. Per-season T1 (0.083, 0.105, 0.224, 0.071) and T2 (within +/-0.03) match claim 3.",
+  "Preregistration: commit acd9ebeb (2026-12-15 16:14:05 UTC) contains preregistration.md only and precedes result commit 3d1bb003 (16:15:43); the script's reference is correct. The code implements the preregistered models, split, bootstrap and decision rule as written.",
+  "Leakage and reserved samples: profiles use only games on earlier dates (same-date games are processed before any profile update); season() asserts s != 2025; regular season only; development coefficients are never refitted on validation games.",
+  "Grounding: league-wide finding with no named team, game or person; seasons 2016-2024 and 2026 are in the retained catalog.",
+  "Sources: no web sources; claim evidence is D (finding's own output) plus one I-labelled internal document explicitly marked as context, not evidence.",
+  "Robustness (review script work/review-C-20261215T1613Z-Q-011/robustness.py, output robustness.json; same rows and development fit, bootstrap seed 20261216): mean absolute error instead of RMSE gives T1 0.105 (CI 0.030 to 0.182) and T2 0.020 (CI -0.010 to 0.053); games where both teams have at least 5 prior games (1,541) give T1 0.099 (CI 0.016 to 0.181) and T2 -0.008 (CI -0.040 to 0.023). Conclusions unchanged.",
+  "Contrary search (same script, exploratory): in the 20% of validation games where the standardised rushing and dropback edges disagree most (428 games), the unit split's gain over the overall success-rate edge is larger in point estimate, 0.114 (CI -0.024 to 0.247), but not distinguishable from zero. This is where a unit-specific matchup would be expected to matter, and the test cannot rule a modest effect in or out there."
+ ],
+ "notes": "Upheld. The finding reproduces exactly, follows its preregistration, and holds under MAE and a 5-game minimum. Season-to-date rushing and dropback success gaps improve margin prediction slightly beyond points per game, about as much as one overall success-rate gap, and the run/pass split adds nothing detectable on average. One addition from the contrary search: in games where the rushing and passing edges point in different directions most strongly, the split's point estimate is about eight times the average (0.114 vs 0.015) with a wide interval that includes zero. 'No sign' is accurate for the average test, but unit-specific effects in strongly mismatched games remain an open question (consistent with the queued C-20261215T1613Z-Q-011-S1 and the interaction items Q-013 and Q-020). Publication summary revised to say 'no clear sign on average'.",
+ "corrections": [
+  "Context added: in the 428 validation games with the largest disagreement between rushing and dropback edges, M3 vs M2 improvement is 0.114 (CI -0.024 to 0.247); unit-specific effects in strongly mismatched games are unresolved [D, review script robustness.py; exploratory].",
+  "Publication summary: 'this test found no sign of it' revised to 'this test found no clear sign of it on average'."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Run-vs-pass unit matchups added little to predicting margins beyond overall team efficiency, 2022-2026",
+  "summary": "Across 2,140 FBS regular-season games from 2022 to 2026 (2025 excluded), season-to-date rushing and passing success gaps improved margin predictions only slightly over points per game, and no more than one overall success-rate gap did. Whether a specific unit mismatch matters on its own remains an open question; this test found no clear sign of it on average.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261215T1613Z-Q-011",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-16T04:09:17.597753+00:00"
+}

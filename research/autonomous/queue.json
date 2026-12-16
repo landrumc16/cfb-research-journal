@@ -300,7 +300,9 @@
    "relevance": "Tests a style interaction a matchup analysis would otherwise assert from intuition.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-16T04:14:00Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-014",

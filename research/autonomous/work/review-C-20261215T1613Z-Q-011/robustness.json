@@ -1,0 +1,55 @@
+{
+ "note": "review checks; rows built by the finding's own code, development coefficients unchanged",
+ "reproduced_n": [
+  2858,
+  2140
+ ],
+ "mae_T1_M1_vs_M0": {
+  "n": 2140,
+  "improvement": 0.105,
+  "ci95": [
+   0.03,
+   0.182
+  ]
+ },
+ "mae_T2_M3_vs_M2": {
+  "n": 2140,
+  "improvement": 0.02,
+  "ci95": [
+   -0.01,
+   0.053
+  ]
+ },
+ "prior5_T1": {
+  "n": 1541,
+  "improvement": 0.099,
+  "ci95": [
+   0.016,
+   0.181
+  ]
+ },
+ "prior5_T2": {
+  "n": 1541,
+  "improvement": -0.008,
+  "ci95": [
+   -0.04,
+   0.023
+  ]
+ },
+ "unit_disagreement_top20_T2": {
+  "n": 428,
+  "improvement": 0.114,
+  "ci95": [
+   -0.024,
+   0.247
+  ]
+ },
+ "unit_disagreement_top20_M1_vs_M2": {
+  "n": 428,
+  "improvement": 0.118,
+  "ci95": [
+   -0.033,
+   0.265
+  ]
+ }
+}
