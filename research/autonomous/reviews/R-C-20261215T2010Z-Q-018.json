@@ -1,0 +1,32 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran miss_units.py and posthoc_sensitivity.py (python3 -I, repo root, production overlay at 9dac7690): both outputs byte-identical (miss_units.json 00e0630b...74e3, posthoc_sensitivity.json c02c1c88...a1d8). Input hashes match the record (data/pregame-2026-history.json bc9f0201..., research/v8/team-games/2026.json.gz 76f364d2...). 259 games, unique R^2 to 0.163, pass 0.148, rush 0.066, rz 0.031; full R^2 0.593; to first in 61.1% of resamples, pass 38.9%; preregistered verdict mixed.",
+  "Preregistration: commit 5008ca9e (2026-12-15 20:10:45 UTC) precedes the result commit eff0c768 (20:13:02); the folder rename 8d28020e changed no text. The post-run alias fix (243 to 259 games) is disclosed and the verdict did not change.",
+  "Re-grounded the three example games with cycle.py ground game: Kansas State 28, Oklahoma State 66 (2026 wk 10, 401856854); James Madison 66, Coastal Carolina 10 (wk 13, 401869947); Arkansas 34, South Carolina 6 (wk 11, 401856882); all confirmed. League-wide claims need no subject grounding.",
+  "Sources: no web sources; D labels map to hashed script outputs; the field-position claim is correctly U. No reserved samples: only 2026 regular-season rows are used; postseason forecasts fall out at the regular-season filter.",
+  "Join completeness (review script research/autonomous/work/review-C-20261215T2010Z-Q-018/review_checks.py): no authentic forecast has team rows under unmatched names after the alias map; of 702 forecasts with no team rows, only one involves two FBS teams (Army-Navy, week 15, after the team-game file ends on 2026-12-06). No selection gap from the join.",
+  "Contrary check 1, leave-one-week-out: turnovers and passing remain the top two units in all five omissions (turnovers first in 3, passing first in 2), consistent with 'no clear leader'.",
+  "Contrary check 2, game script: in the 164 games decided by 16 points or fewer the four units explain only 22.3% of miss variance (pass 0.093, to 0.089, rush 0.006, rz 0.010), against 65.8% in the 95 games decided by 17 or more. Most of the 59% explained overall comes from lopsided games, where post-game unit gaps partly follow from the scoreboard."
+ ],
+ "notes": "Qualified. The analysis reproduces exactly, the join is complete and the mixed verdict (turnovers and passing success lead, neither clearly first) is robust to dropping any week. Two qualifications. (1) The finding's 'all four explain 59%' is driven by lopsided games: in games decided by 16 or fewer, the same units explain about 22%, so for the close games a matchup analysis cares most about, these post-game gaps leave most of the miss unaccounted for. The ordering (passing and turnovers ahead of rushing and red zone) holds there too. (2) Claim 7 calls it 'turnover luck', but whether the turnover surprise is noise is listed by the finding itself as unresolved and is queued as its secondary question; 'luck' should read 'turnover margin'. The publication headline 'did most of the damage' reads as causal for what the finding calls accounting relationships; revised.",
+ "corrections": [
+  "Claim 7: 'turnover luck' should read 'unexpected turnover margin'; whether it behaves as noise is unresolved (secondary question C-20261215T2010Z-Q-018-S1).",
+  "Context added: the four units explain 22.3% of miss variance in the 164 games decided by 16 or fewer and 65.8% in the 95 decided by 17 or more [D, review_checks.py]; the overall 59.3% is weighted toward lopsided games.",
+  "Publication headline 'did most of the damage' implies cause; revised to describe association."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "When 2026 forecasts missed, turnover and passing-efficiency gaps tracked the misses most closely",
+  "summary": "In 259 FBS games from November and early December 2026, forecasts missed the final margin by 12 points on average. Unexpected turnover margins and passing-efficiency gaps lined up with the misses more than rushing or red-zone finishing did, with no clear leader. These gaps partly follow from the score, explain much less in games decided by 16 points or fewer, and field position was not measured.",
+  "categories": [
+   "accountability",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261215T2010Z-Q-018",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-16T00:10:25.330935+00:00"
+}

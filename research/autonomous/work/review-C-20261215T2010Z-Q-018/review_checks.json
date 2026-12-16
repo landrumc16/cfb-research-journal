@@ -1,0 +1,98 @@
+{
+ "games": 259,
+ "dropped": {
+  "not_authentic": 20,
+  "no_rows": 682,
+  "ineligible": 15
+ },
+ "authentic_with_rows_but_name_mismatch": [],
+ "forecasts_with_no_team_rows_at_all": 702,
+ "no_row_forecast_weeks": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  9
+ ],
+ "leave_one_week_out": {
+  "10": {
+   "n": 203,
+   "r2_full": 0.601,
+   "unique": {
+    "rush": 0.091,
+    "pass": 0.126,
+    "to": 0.176,
+    "rz": 0.034
+   },
+   "first": "to"
+  },
+  "11": {
+   "n": 196,
+   "r2_full": 0.628,
+   "unique": {
+    "rush": 0.081,
+    "pass": 0.17,
+    "to": 0.158,
+    "rz": 0.023
+   },
+   "first": "pass"
+  },
+  "12": {
+   "n": 195,
+   "r2_full": 0.594,
+   "unique": {
+    "rush": 0.045,
+    "pass": 0.148,
+    "to": 0.174,
+    "rz": 0.039
+   },
+   "first": "to"
+  },
+  "13": {
+   "n": 193,
+   "r2_full": 0.552,
+   "unique": {
+    "rush": 0.053,
+    "pass": 0.154,
+    "to": 0.143,
+    "rz": 0.026
+   },
+   "first": "pass"
+  },
+  "14": {
+   "n": 249,
+   "r2_full": 0.593,
+   "unique": {
+    "rush": 0.064,
+    "pass": 0.146,
+    "to": 0.159,
+    "rz": 0.032
+   },
+   "first": "to"
+  }
+ },
+ "games_decided_by_16_or_fewer": {
+  "n": 164,
+  "r2_full": 0.223,
+  "unique": {
+   "rush": 0.006,
+   "pass": 0.093,
+   "to": 0.089,
+   "rz": 0.01
+  },
+  "first": "pass"
+ },
+ "games_decided_by_17_or_more": {
+  "n": 95,
+  "r2_full": 0.658,
+  "unique": {
+   "rush": 0.053,
+   "pass": 0.115,
+   "to": 0.182,
+   "rz": 0.033
+  },
+  "first": "to"
+ }
+}

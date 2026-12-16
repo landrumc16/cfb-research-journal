@@ -286,7 +286,9 @@
    "relevance": "Tells a matchup explanation whether to lead with efficiency or explosiveness when describing how a game is won.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-16T00:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-013",
