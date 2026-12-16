@@ -1,0 +1,75 @@
+{
+ "question": "Q-013",
+ "offense_games": 9414,
+ "games": 4707,
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "early_down_share": "not in retained rows [U]; overall dropback share used",
+ "cells": {
+  "pass_hisack": {
+   "n": 1015,
+   "mean_resid_sr": 0.0065
+  },
+  "pass_other": {
+   "n": 2125,
+   "mean_resid_sr": 0.0008
+  },
+  "mid_hisack": {
+   "n": 1067,
+   "mean_resid_sr": 0.0058
+  },
+  "mid_other": {
+   "n": 2066,
+   "mean_resid_sr": -0.0006
+  },
+  "run_hisack": {
+   "n": 1060,
+   "mean_resid_sr": -0.0018
+  },
+  "run_other": {
+   "n": 2081,
+   "mean_resid_sr": -0.0033
+  }
+ },
+ "did_success_rate": 0.0042,
+ "ci95_did_success_rate": [
+  -0.005,
+  0.013
+ ],
+ "did_dropback_success": -0.0018,
+ "ci95_did_dropback_success": [
+  -0.0143,
+  0.0106
+ ],
+ "did_sacks_per_dropback": -0.0035,
+ "ci95_did_sacks_per_dropback": [
+  -0.0098,
+  0.003
+ ],
+ "did_by_era": {
+  "2016-2020": 0.0156,
+  "2021-2024+2026": -0.0058
+ },
+ "ols_resid_sr_per_sd": {
+  "intercept": 0.0005,
+  "db_share": 0.0021,
+  "sack_rate": 0.0045,
+  "interaction": 0.0015
+ },
+ "threshold": 0.015,
+ "preregistered_verdict": "contradicted"
+}

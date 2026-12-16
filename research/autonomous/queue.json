@@ -292,7 +292,7 @@
   },
   {
    "id": "Q-013",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
    "pillar": "schemes",
@@ -301,8 +301,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-16T04:09:26Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261216T0408Z-Q-013"
   },
   {
    "id": "Q-014",
@@ -472,6 +472,18 @@
    "id": "C-20261216T0010Z-Q-012-S1",
    "status": "backlog",
    "origin": "C-20261216T0010Z-Q-012",
+   "depth": 1
+  },
+  {
+   "pillar": "schemes",
+   "question": "Among the most extreme pass-heavy offenses and pass rushes (top decile of each, 2016-2024 and 2026), is there an extra efficiency loss that C-20261216T0408Z-Q-013's tercile test would dilute? Preregister; that cycle's tercile results have been seen.",
+   "relevance": "Matchup claims are usually made about extreme cases; the tercile test cannot rule out a tail effect.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261216T0408Z-Q-013-S1",
+   "status": "backlog",
+   "origin": "C-20261216T0408Z-Q-013",
    "depth": 1
   }
  ]
