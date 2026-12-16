@@ -440,7 +440,9 @@
    "relevance": "Special teams is part of every complete matchup explanation; the institution must know whether it can be measured before describing it.",
    "value": 2,
    "feasibility": 2,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-16T16:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "pillar": "accountability",

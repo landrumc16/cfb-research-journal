@@ -1,0 +1,33 @@
+{
+ "pairs": 601,
+ "rtm_model_eff1_on_eff": {
+  "slope": 0.6855,
+  "intercept": 15.71
+ },
+ "talent_above_eff_by_20": {
+  "n": 108,
+  "actual_mean_change": 17.19,
+  "predicted_by_regression_alone": 5.96,
+  "beyond_regression": 11.23
+ },
+ "eff_above_talent_by_20": {
+  "n": 114,
+  "actual_mean_change": -16.13,
+  "predicted_by_regression_alone": -5.0,
+  "beyond_regression": -11.13
+ },
+ "P1_with_next_season_talent": {
+  "b_eff": 0.4224,
+  "c_talent_s": -0.1617,
+  "ci95_c_talent_s": [
+   -0.5221,
+   0.1968
+  ],
+  "talent_s1": 0.5631,
+  "ci95_talent_s1": [
+   0.2159,
+   0.9204
+  ],
+  "corr_talent_s_s1": 0.988
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran talent_gap.py and posthoc_two_season.py (python3 -I, repo root): talent_gap.json (8b9f936b...b4fa) and posthoc_two_season.json (9df6bf10...dce5) byte-identical. Input hashes match the record (team-games 2019-2024, research/v6/foundation.json.gz 24214548...). c_talent 0.386 (CI 0.312-0.468), rho_over 0.406 (CI 0.224-0.582); preregistered verdict supported.",
+  "Preregistration: commit 8f25fd99 (2026-12-16 12:10:27 UTC) precedes the result commit 5495836d (12:11:53). The preregistered descriptives are all in the output: without pairs touching 2020, c 0.436 (n 384); same coach c 0.376 (n 459), changed coach c 0.459 (n 98).",
+  "Code read: efficiency from a per-season additive offense/defense success-rate model; talent requires all four classes; percentiles within season; team-clustered bootstrap; 2025 asserted out; postseason filtered. No errors found. The 'gap halved' share compares with this season's talent, as the claim says.",
+  "Grounding and sources: league-wide claims with no named subjects; no web sources; D labels map to hashed outputs; the recruiting-grade limitation is disclosed. No reserved samples.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261216T1208Z-Q-017/review_checks.py), regression to the mean: a model of next-season efficiency on this-season efficiency alone predicts +6.0 percentile points for the 108 under-achievers (talent >= 20 above efficiency) and -5.0 for the 114 over-achievers; the actual changes were +17.2 and -16.1, so about 11 points in each group go beyond ordinary regression.",
+  "Contrary check 2, roster turnover: four-class talent in s and s+1 correlate 0.988 across pairs. Adding talent_{s+1} gives talent_s -0.16 (CI -0.52 to +0.20) and talent_{s+1} 0.56 (CI 0.22 to 0.92); the two cannot be separated, so the data neither shows nor rules out that incoming classes rather than development of the same roster drive the closing."
+ ],
+ "notes": "Upheld. The analysis reproduces exactly, the preregistered rule is correctly applied, and the descriptives the preregistration promised are reported in the output. Two context notes, neither changing a claim. (1) Claim 3's +17.2 and -16.1 percentile changes include ordinary regression to the mean (about 6 and 5 points); roughly 11 points in each group are beyond it, consistent with claim 1. (2) The finding's own caveat that roster turnover is not controlled is confirmed as an identification limit: this-season and next-season four-class talent are nearly collinear (r = 0.988), so attributing the closing to development of the same players is not possible with this data. The publication block names that limit ('cannot separate coaching, development and new arrivals') and says no more than the claims support.",
+ "corrections": [
+  "Context for claim 3: of the +17.2 / -16.1 percentile-point changes, about +6.0 / -5.0 is what regression to the mean alone predicts; about 11 points in each group go beyond it [D, review_checks.py].",
+  "Context for evidence_against item 1: four-class talent in s and s+1 correlate 0.988, so the turnover question is not identifiable from this design [D, review_checks.py]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20261216T1208Z-Q-017",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-16T16:10:01.487764+00:00"
+}
