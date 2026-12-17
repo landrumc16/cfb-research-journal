@@ -566,7 +566,9 @@
    "relevance": "Supports meaningful explanations of team rankings, a launch objective: what separates neighbouring teams and when the order is effectively a tie.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-17T08:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-027",

@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Sources re-read on 2026-12-17 (4 page fetches, all HTTP 200; facts only, no copies kept): theamerican.org 11.19.26 release: 'will be officially joining the American Conference on July 1, 2027.', no other school named as joining; sunbeltsports.org 11/19/2026 release: 'withdraw from the league on July 1, 2027, a year earlier than previously announced.', no replacement or 2027 member count stated; theamerican.org 10.12.26 release: 'admit James Madison University (JMU) as a full member' and 'will begin competition in the American no later than July 1, 2028.'; sunbeltsports.org 7/1/2026 release: 'officially welcomes Louisiana Tech to its 14-member conference', member list including James Madison and Louisiana Tech. Claims 1-4 match the documents.",
+  "Hosts and labels: theamerican.org, sunbeltsports.org, themw.com and www.secsports.com are in limits.json official_document_hosts; V items carry accessed dates; P and U items are labelled as such; claim 6's arithmetic is correctly I. Mountain West and SEC pages (claim 5) were not re-fetched in this review.",
+  "Grounding re-run: cycle.py ground team James Madison 2026 and Louisiana Tech 2026 both 'confirmed' (FBS).",
+  "Retained data re-check: research/v8/team-games/2026.json.gz has 138 FBS teams; Sun Belt 14 and American Athletic 14, James Madison and Louisiana Tech both 'Sun Belt', matching the finding's baseline and the Sun Belt's 14-member list.",
+  "Contrary search (1 web search restricted to official conference and NCAA hosts, 2026-12-17; results are P-level summaries): no other FBS conference change effective in 2027 surfaced; results also showed Louisiana Tech's 2025 'no later than July 1, 2027' announcement, which the finding already resolves with the official July 1, 2026 welcome release, and Sacramento State's MAC football affiliation (Feb. 2026 announcement, already reflected in 2026 rows)."
+ ],
+ "notes": "Upheld. Every verified claim matches the official documents re-read in this review; the baseline counts match retained data; the finding is careful to leave the ACC, Big Ten, Big 12, MAC, CUSA, Pac-12, independents and transition-eligibility questions unverified, and its secondary question carries them forward. The publication block names the uncertainty ('Other conferences' 2027 lineups were not fully checked') and says no more than the claims. Review usage: 5 web requests.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261217T0408Z-Q-027",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-17T08:10:07.417358+00:00"
+}
