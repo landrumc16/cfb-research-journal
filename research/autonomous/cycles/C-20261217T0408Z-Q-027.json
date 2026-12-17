@@ -1,0 +1,269 @@
+{
+ "cycle_id": "C-20261217T0408Z-Q-027",
+ "item_id": "Q-027",
+ "question": "Which programs change FBS status or conference membership for the 2027 season, as stated by official conference or NCAA sources on approved hosts?",
+ "pillar": "competition",
+ "relevance": "Comprehensive 2027 FBS coverage requires the correct program and conference universe before the 2027 season build. Official facts only; unknown stays unknown.",
+ "existing_knowledge": [
+  "Retained 2026 regular-season team-game rows (research/v8/team-games/2026.json.gz, team_conf) give the 2026 baseline: 138 FBS teams; ACC 17, American 14, Big 12 16, Big Ten 18, CUSA 10, MAC 13 (incl. Sacramento State), Mountain West 10 (incl. North Dakota State, Northern Illinois, UTEP, Hawai'i), Pac-12 8, SEC 16, Sun Belt 14 (incl. Louisiana Tech), independents 2 (Notre Dame, UConn).",
+  "cycle.py ground: the master catalog holds no 2027 membership list ('not_in_catalog').",
+  "No prior cycle addresses 2027 membership (cycles/ searched '2027', 'membership' on 2026-12-17)."
+ ],
+ "expected_value": "Fixes the 2027 FBS program and conference list for the 2027 season build, and marks precisely what remains unverified.",
+ "permitted_sources": [
+  "official conference and NCAA documents on limits.json official_document_hosts (theamerican.org, sunbeltsports.org, themw.com, www.secsports.com, theacc.com, conferenceusa.com, getsomemaction.com, pac-12.com, bigten.org, big12sports.com, www.ncaa.org, www.ncaa.com); web search used only to find pages (P)"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no game data used"
+ },
+ "completion_criteria": "Each candidate change confirmed or not on an official conference page read in this cycle; conferences not checked are listed as unknown; stop at 25 web requests.",
+ "period": {
+  "start": "2026-10-12",
+  "end": "2027-07-01",
+  "as_of": "2026-12-17",
+  "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+ },
+ "hypothesis": "H: at least one FBS program changes conference for the 2027 season, and the complete set of 2027 changes can be established from official conference pages within the request allowance.",
+ "method": "Baseline from retained 2026 team-game rows. 7 web searches (conference-domain-restricted where possible) to locate official releases; 8 official pages fetched (7 loaded, the ACC page failed with a redirect loop). Facts recorded with URL and access date; no page copies kept. Subjects grounded with cycle.py ground (2026).",
+ "verdict": "mixed",
+ "confidence": "moderate",
+ "summary": "One 2027 conference change is confirmed by both conferences involved: James Madison leaves the Sun Belt and joins the American Conference on July 1, 2027, ahead of the 2027 season (both releases dated Nov. 19, 2026; the American first announced 'no later than July 1, 2028' on Oct. 12, 2026). Neither release names any other school, and the Sun Belt named no replacement, so on current statements the Sun Belt would have 13 football members in 2027 and the American 15. The Mountain West's chronology has no entry after July 1, 2026, and the SEC's 2027 schedules list the same 16 schools as 2026. Louisiana Tech's Sun Belt move, once announced as 'no later than July 1, 2027', already took effect on July 1, 2026. The ACC page could not be read, and the Big Ten, Big 12, MAC, Conference USA, Pac-12 and independents were not checked on official pages, so the full 2027 list is not established; FBS-transition or postseason-eligibility status for 2027 was not verified.",
+ "claims": [
+  {
+   "text": "James Madison will join the American Conference on July 1, 2027, as stated by the American Conference on Nov. 19, 2026.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://theamerican.org/news/2026/11/19/general-james-madison-to-join-american-conference-on-july-1-2027.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "American Conference release 11.19.26: 'will be officially joining the American Conference on July 1, 2027.'"
+    },
+    {
+     "ref": "cycle.py ground team --team 'James Madison' --season 2026",
+     "label": "C",
+     "stance": "for",
+     "note": "FBS in 2026 (Sun Belt in retained rows)"
+    }
+   ]
+  },
+  {
+   "text": "The Sun Belt Conference and James Madison agreed that James Madison withdraws from the Sun Belt on July 1, 2027, a year earlier than previously announced (Sun Belt release, Nov. 19, 2026); the Sun Belt named no replacement member in that release or in its Oct. 12, 2026 statement.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://sunbeltsports.org/news/2026/11/19/general-sun-belt-conference-james-madison-reach-agreement-on-july-1-2027-departure.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "Sun Belt release 11/19/2026: JMU to 'withdraw from the league on July 1, 2027, a year earlier than previously announced.' No replacement or member count stated."
+    },
+    {
+     "ref": "https://sunbeltsports.org/news/2026/10/12/general-sun-belt-joint-statement-on-conference-realignment.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "Sun Belt joint statement 10/12/2026: 'the conference leadership will examine and evaluate all opportunities.' No other school named."
+    }
+   ]
+  },
+  {
+   "text": "When first announced on Oct. 12, 2026, the American Conference admitted James Madison as a full member to begin competition 'no later than July 1, 2028'; the Nov. 19, 2026 release moved the date to July 1, 2027.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://theamerican.org/news/2026/10/12/general-american-conference-adds-james-madison-university.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "American Conference release 10.12.26: 'admit James Madison University (JMU) as a full member'; 'will begin competition in the American no later than July 1, 2028.'"
+    },
+    {
+     "ref": "https://theamerican.org/news/2026/11/19/general-james-madison-to-join-american-conference-on-july-1-2027.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "11.19.26 release: July 1, 2027"
+    }
+   ]
+  },
+  {
+   "text": "Louisiana Tech's Sun Belt membership, announced in July 2025 as 'no later than July 1, 2027', took effect on July 1, 2026, making the Sun Belt a 14-member conference in 2026; it is not a 2027 change.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://sunbeltsports.org/news/2026/7/1/general-sun-belt-officially-welcomes-louisiana-tech.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "Sun Belt release 7/1/2026: 'officially welcomes Louisiana Tech to its 14-member conference.'"
+    },
+    {
+     "ref": "research/v8/team-games/2026.json.gz",
+     "label": "D",
+     "stance": "for",
+     "note": "Louisiana Tech team_conf 'Sun Belt' in 2026 rows"
+    }
+   ]
+  },
+  {
+   "text": "The Mountain West chronology (read Dec. 17, 2026) lists no membership change dated after July 1, 2026; the SEC's 2027 football schedules (released Dec. 16, 2026) cover the same 16 schools as its 2026 membership.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://themw.com/sports/2026/5/28/chronology.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "Mountain West chronology: latest membership entries July 1, 2026 (UC Davis, Hawai'i, UTEP full members; North Dakota State and Northern Illinois football affiliates; Boise State, Fresno State, Colorado State, San Diego State, Utah State end affiliation); nothing dated 2027."
+    },
+    {
+     "ref": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-17",
+     "note": "SEC 12/16/2026: 'the football schedules for all 16 SEC schools for the 2027 season' (Alabama ... Vanderbilt)."
+    }
+   ]
+  },
+  {
+   "text": "On current official statements the 2027 football membership would be 13 for the Sun Belt and 15 for the American (2026 counts in retained rows minus or plus James Madison), unless further changes are announced.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "research/v8/team-games/2026.json.gz",
+     "label": "D",
+     "stance": "for",
+     "note": "2026 counts: Sun Belt 14, American 14"
+    },
+    {
+     "ref": "https://sunbeltsports.org/news/2026/11/19/general-sun-belt-conference-james-madison-reach-agreement-on-july-1-2027-departure.aspx",
+     "label": "I",
+     "stance": "for",
+     "note": "arithmetic by the researcher; neither conference states a 2027 football count"
+    }
+   ]
+  },
+  {
+   "text": "2027 membership for the ACC (official page failed to load), Big Ten, Big 12, MAC, Conference USA, Pac-12 and FBS independents, and the 2027 postseason-eligibility status of transitioning programs (North Dakota State, Sacramento State, Delaware, Missouri State), are not verified in this cycle.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-10-12",
+    "end": "2027-07-01",
+    "as_of": "2026-12-17",
+    "note": "official conference statements dated 2026-07-01 to 2026-12-16, read 2026-12-17, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://theacc.com/news/2026/9/16/acc-unveils-2027-football-conference-opponents.aspx",
+     "label": "U",
+     "stance": "for",
+     "note": "fetch failed: too many redirects; not retried"
+    },
+    {
+     "ref": "web search summaries 2026-12-17",
+     "label": "P",
+     "stance": "for",
+     "note": "search summaries reported no other confirmed 2027 FBS move and 2026-2027 postseason ineligibility for North Dakota State; pages not opened"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Both conferences involved state the July 1, 2027 date for James Madison in releases of the same day [V].",
+  "Domain-restricted searches of the Sun Belt, American, CUSA, MAC, MW, Pac-12, Big 12 and Big Ten sites returned no other 2027 membership release [P]."
+ ],
+ "evidence_against": [
+  "Search results are not exhaustive; a 2027 change announced only on a school site or a conference page not surfaced by search would be missed [I].",
+  "The ACC page failed and six conferences plus independents were not checked on official pages [U].",
+  "The releases do not state in which conference James Madison's 2027 football schedule is played; competition in the American in 2027 follows from the July 1, 2027 effective date but is not stated in football terms [I].",
+  "Further changes could be announced before the 2027 season; this is a dated snapshot (as of 2026-12-17) [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (2026 baseline)"
+  }
+ ],
+ "scripts": [],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 15,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Sun Belt replacement for James Madison, if any [U].",
+  "2027 membership of the ACC, Big Ten, Big 12, MAC, CUSA, Pac-12 and independents on official pages [U].",
+  "2027 FBS postseason eligibility of transitioning programs [U]."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "competition",
+   "question": "Complete the official 2027 FBS membership list started by C-20261217T0408Z-Q-027: confirm on official conference or NCAA pages the 2027 members of the ACC, Big Ten, Big 12, MAC, Conference USA and Pac-12, FBS independents, any Sun Belt replacement for James Madison, and the 2027 postseason eligibility of North Dakota State, Sacramento State, Delaware and Missouri State.",
+   "relevance": "The 2027 season build needs the full program and conference universe; Q-027 verified one change and left these unverified.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "James Madison moves from the Sun Belt to the American Conference on July 1, 2027",
+  "summary": "The American Conference and the Sun Belt both announced on Nov. 19, 2026 that James Madison changes conferences on July 1, 2027, a year earlier than first planned. Neither named another school or a Sun Belt replacement. Other conferences' 2027 lineups were not fully checked, so further changes remain possible.",
+  "categories": [
+   "evolution"
+  ],
+  "teams": [
+   "James Madison"
+  ],
+  "season": 2026
+ },
+ "started_at": "2026-12-17T04:08:23+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-17T04:12:21+00:00",
+ "status": "researcher_finding"
+}

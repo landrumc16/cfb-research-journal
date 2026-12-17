@@ -570,7 +570,7 @@
   },
   {
    "id": "Q-027",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
    "pillar": "competition",
@@ -579,8 +579,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-17T04:10:02Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261217T0408Z-Q-027"
   },
   {
    "pillar": "accountability",
@@ -604,6 +604,18 @@
    "id": "C-20261217T0010Z-Q-025-S1",
    "status": "backlog",
    "origin": "C-20261217T0010Z-Q-025",
+   "depth": 1
+  },
+  {
+   "pillar": "competition",
+   "question": "Complete the official 2027 FBS membership list started by C-20261217T0408Z-Q-027: confirm on official conference or NCAA pages the 2027 members of the ACC, Big Ten, Big 12, MAC, Conference USA and Pac-12, FBS independents, any Sun Belt replacement for James Madison, and the 2027 postseason eligibility of North Dakota State, Sacramento State, Delaware and Missouri State.",
+   "relevance": "The 2027 season build needs the full program and conference universe; Q-027 verified one change and left these unverified.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2,
+   "id": "C-20261217T0408Z-Q-027-S1",
+   "status": "backlog",
+   "origin": "C-20261217T0408Z-Q-027",
    "depth": 1
   }
  ]
