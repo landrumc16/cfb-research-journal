@@ -578,7 +578,9 @@
    "relevance": "Comprehensive 2027 FBS coverage requires the correct program and conference universe before the 2027 season build. Official facts only; unknown stays unknown.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-17T04:10:02Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "pillar": "accountability",

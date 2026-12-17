@@ -1,0 +1,25 @@
+{
+ "note": "provenance check; 2024 only; no postseason statistic read",
+ "teams_with_postseason_game": {
+  "n": 82,
+  "median_excess_plays": 132.0,
+  "mean_excess_plays": 143.6
+ },
+ "teams_without": {
+  "n": 52,
+  "median_excess_plays": 62.5,
+  "mean_excess_plays": 69.4
+ },
+ "receipt_query_shapes": {
+  "/games year=Y&seasonType=postseason": 2,
+  "/games year=Y&seasonType=regular": 2,
+  "/player/portal year=Y": 6,
+  "/player/returning year=Y": 12,
+  "/rankings year=Y&seasonType=postseason": 2,
+  "/rankings year=Y&seasonType=regular": 2,
+  "/records year=Y": 2,
+  "/stats/season year=Y": 12,
+  "/stats/season/advanced year=Y": 12,
+  "/teams/fbs year=Y": 2
+ }
+}
