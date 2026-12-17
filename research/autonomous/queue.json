@@ -552,7 +552,9 @@
    "relevance": "Public launch traffic arrives in early season, when ratings rest most on priors; this quantifies the early-season uncertainty the app must disclose. Not an authentic archived-forecast evaluation.",
    "value": 3,
    "feasibility": 2,
-   "urgency": 3
+   "urgency": 3,
+   "claimed_at": "2026-12-17T00:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-026",

@@ -1,0 +1,62 @@
+{
+ "games": 774,
+ "last_game_date": "2026-12-06",
+ "home_edge": 3.07,
+ "prior_teams_without_target": [],
+ "corr_with_workbook_results_only": 0.979,
+ "independent_target": {
+  "teams": 136,
+  "pearson_r": 0.799,
+  "spearman_r": 0.795,
+  "calibration": {
+   "a": -0.21,
+   "b": 1.266
+  },
+  "rmse_raw": 9.01,
+  "rmse_after_calibration": 8.67,
+  "sd_target": 14.44,
+  "sd_prior": 9.11,
+  "error_coef_points": {
+   "last_rating": 0.29,
+   "talent_z": 0.51,
+   "returning_z": -2.18,
+   "new_hc": 2.2
+  },
+  "input_sd": {
+   "last_rating": 12.23,
+   "talent_z": 0.996,
+   "returning_z": 0.996,
+   "new_hc": 0.424
+  },
+  "ci95_error_coef": {
+   "last_rating": [
+    -2.0,
+    2.19
+   ],
+   "talent_z": [
+    -1.5,
+    3.29
+   ],
+   "returning_z": [
+    -3.63,
+    -0.62
+   ],
+   "new_hc": [
+    -1.39,
+    5.86
+   ]
+  },
+  "p_largest_abs_coef": {
+   "last_rating": 0.0225,
+   "talent_z": 0.0565,
+   "returning_z": 0.434,
+   "new_hc": 0.487
+  },
+  "mean_error_by_new_hc": {
+   "0.0": -0.7,
+   "1.0": 2.27
+  },
+  "n_new_hc": 32,
+  "excluded_no_numeric_last_rating": []
+ }
+}

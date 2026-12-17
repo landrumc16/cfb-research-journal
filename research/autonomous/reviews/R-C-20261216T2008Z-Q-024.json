@@ -1,0 +1,29 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran prior_accuracy.py (python3 -I, repo root, production overlay at c4325987): prior_accuracy.json byte-identical (9aafd98e...23d0). Input hashes match the record (workbook-snapshot-2026-11-29 194985f5..., data/season-2026-report.json 1d6507ec...). r 0.759, RMSE 7.39 raw / 6.91 calibrated, returning_z -1.47 (CI -2.64 to -0.21); preregistered verdict mixed.",
+  "Preregistration: committed in 7c25dc64 (2026-12-16 20:12:47 UTC) before the result commit b4a70aee (20:14:21). The disclosed glimpse of two results-only rows before analysis does not bear on the error regression.",
+  "Grounding: Wake Forest and Oklahoma State are FBS in 2026 per the record's C evidence; the independent target below contains both. League-wide claims otherwise. No web sources; D and I labels correct (the production module docstring is labelled I, context only).",
+  "Reserved samples: the script reads the PreseasonPrior tab's 2025 end-rating column (B) as a frozen input field and loads no 2025 game, week or result data; postseason is not used. This review re-ran the same read under the same reading of R-2025-W6-14 that desk B escalated on 2026-12-16. The owner's ruling on that escalation governs claim 3's last-rating coefficient; nothing else in the finding depends on that field beyond its role inside the prior.",
+  "Period check: the Results SOS target is from the Nov 29 snapshot; research/v8/team-games 2026 has 10 regular-season FBS games on Dec 4-6 (conference championship week) after it, so the primary target is not the full regular season.",
+  "Contrary check (research/autonomous/work/review-C-20261216T2008Z-Q-024/review_checks.py): an independent results-only least-squares margin rating from all 774 FBS-vs-FBS regular-season games through Dec 6 (correlation 0.979 with the workbook target) gives prior r 0.799, returning_z coefficient -2.18 per SD (CI -3.63 to -0.62; target SD 14.4, so about the same relative size as the finding's -1.47 on SD 10.6), new head coach +2.20 (CI -1.39 to +5.86), no input reaching 90% for the largest coefficient (new head coach 49%, returning 43%). Same direction, same mixed verdict."
+ ],
+ "notes": "Upheld. The analysis reproduces exactly, and its central result (returning production over-credited by the 2026 prior relative to the other inputs; no single input clearly carrying the largest error) replicates on an independent target that includes conference championship week. One correction: the primary target runs through the Nov 29 snapshot, not the end of the regular season. The publication headline states the over-crediting as settled although the finding's confidence is low and the summary calls it suggestive; revised. The reserved-sample question (2025 end-rating field) is the owner's to rule on; under the reading that R-2025-W6-14 reserves 2025 game-level results, the finding is compliant.",
+ "corrections": [
+  "Claims 1-3 and summary: 'after the 2026 regular season' should read 'through the Nov 29, 2026 workbook snapshot (before conference championship week)'. With championship week included (independent target), the returning-production coefficient is -2.18 per SD (CI -3.63 to -0.62) [D, review_checks.py].",
+  "Publication headline revised from stating over-crediting as fact to describing it as a one-season sign."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026 preseason ratings tracked the season fairly well; returning production looked over-credited",
+  "summary": "For 136 FBS teams, 2026 preseason ratings correlated about 0.76 with ratings built only from 2026 results through late November, missing by about 7 points per team on average. Teams with more returning production did somewhat worse than expected. With one season of data that pattern is only suggestive and is not enough to change the formula.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261216T2008Z-Q-024",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-17T00:10:14.404392+00:00"
+}
