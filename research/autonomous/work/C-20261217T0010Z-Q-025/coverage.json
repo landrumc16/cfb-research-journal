@@ -1,0 +1,184 @@
+{
+ "inventory_only": true,
+ "sources": {
+  "research/v8/challenger-features.json.gz": {
+   "what": "incumbent-method retrospective replay rating gap (x.gap) per game, v8; eligibility >= 3 prior FBS games",
+   "seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2026
+   ],
+   "games_by_week": {
+    "4": 31,
+    "5": 354,
+    "6": 474,
+    "7": 504,
+    "8": 523,
+    "9": 512,
+    "10": 544,
+    "11": 558,
+    "12": 503,
+    "13": 538,
+    "14": 251,
+    "15": 62,
+    "16": 302,
+    "17": 72
+   },
+   "games_weeks_1_4": 31,
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94"
+  },
+  "research/v6/research-paired-predictions.json.gz": {
+   "what": "v6 'reference_probability' from a model on lagged completed prior-season results only (no in-season updating; research/v6/prediction-research.json protocol)",
+   "seasons": [
+    2022,
+    2023,
+    2024
+   ],
+   "games_by_week": {
+    "1": 264,
+    "2": 137,
+    "3": 152,
+    "4": 171,
+    "5": 161,
+    "6": 150,
+    "7": 153,
+    "8": 159,
+    "9": 151,
+    "10": 164,
+    "11": 173,
+    "12": 172,
+    "13": 184,
+    "14": 85,
+    "15": 10,
+    "16": 1
+   },
+   "sha256": "a363714e2e793977a879a22a4309cfcb5d175a5d9ab28b3b6626e83ec3ffe102"
+  },
+  "data/pregame-2026-history.json": {
+   "what": "archived 2026 production forecasts",
+   "by_source_week": {
+    "generated_before_kickoff|10": 316,
+    "generated_before_kickoff|11": 323,
+    "generated_before_kickoff|12": 169,
+    "generated_before_kickoff|13": 104,
+    "generated_before_kickoff|14": 33,
+    "generated_before_kickoff|15": 11,
+    "previously_published_forecast|9": 20
+   },
+   "sha256": "bc9f0201bcdf85303cd430010ceaa032ab31f6564f678895f380410d181a476b"
+  },
+  "research/v10/reconstruction/expanded/pregame-2017.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 52,
+    "7": 59,
+    "8": 56,
+    "9": 55,
+    "10": 61,
+    "11": 59,
+    "12": 60,
+    "13": 62,
+    "14": 16
+   },
+   "sha256": "b44d08c090333aeb5c6e863400faf20837bc2d4c49496cde988f59d2b51a5f61"
+  },
+  "research/v10/reconstruction/expanded/pregame-2018.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 55,
+    "7": 54,
+    "8": 54,
+    "9": 55,
+    "10": 61,
+    "11": 61,
+    "12": 60,
+    "13": 64,
+    "14": 14
+   },
+   "sha256": "789977f3af868341fd185d7b5cfc958c5785faca4412195eadda82be74ea2933"
+  },
+  "research/v10/reconstruction/expanded/pregame-2019.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 46,
+    "7": 52,
+    "8": 61,
+    "9": 55,
+    "10": 47,
+    "11": 48,
+    "12": 51,
+    "13": 58,
+    "14": 64
+   },
+   "sha256": "6b73c11c3aa55f21c6c3d7ff968f8518f89c0c27459022fe573f4127d6bac4f8"
+  },
+  "research/v10/reconstruction/expanded/pregame-2020.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 4,
+    "7": 18,
+    "8": 24,
+    "9": 29,
+    "10": 25,
+    "11": 27,
+    "12": 29,
+    "13": 38,
+    "14": 42
+   },
+   "sha256": "26b6969d270e8ddfae2c39c0c34d6f669f1229ac988269e88d397b7691929de3"
+  },
+  "research/v10/reconstruction/expanded/pregame-2022.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 57,
+    "7": 51,
+    "8": 52,
+    "9": 47,
+    "10": 60,
+    "11": 64,
+    "12": 61,
+    "13": 63,
+    "14": 11
+   },
+   "sha256": "37ad64167cff8f2675d9363a931fa665b30cc6253811838af7d336c4ef108df4"
+  },
+  "research/v10/reconstruction/expanded/pregame-2023.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 49,
+    "7": 55,
+    "8": 54,
+    "9": 54,
+    "10": 62,
+    "11": 64,
+    "12": 64,
+    "13": 65,
+    "14": 10
+   },
+   "sha256": "068c8ffe14ad326642d22e647b4954b1e03dcef08b7c2e7adbf9eed654794fd4"
+  },
+  "research/v10/reconstruction/expanded/pregame-2024.json.gz": {
+   "what": "reconstructed pregame assessments (v10), not archived",
+   "games_by_week": {
+    "6": 48,
+    "7": 52,
+    "8": 59,
+    "9": 56,
+    "10": 48,
+    "11": 50,
+    "12": 53,
+    "13": 62,
+    "14": 67
+   },
+   "sha256": "48ccd5903b9777ace62dde9295beda57b61437e373bdb33255af4b1a1ba96998"
+  }
+ },
+ "production_model_code_in_workspace": false
+}

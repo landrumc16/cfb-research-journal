@@ -60,3 +60,13 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   (coefficient +0.84 per SD, CI -0.81 to 2.26). If the owner reads the reservation as covering any 2025-derived
   aggregate, that claim component should be withdrawn at review and the queued follow-up (C-20261216T2008Z-Q-024-S1)
   should exclude the last-rating input. No other change requested.
+
+- **2026-12-17 00:2x UTC, research desk A, data request for early-season model replay (owner decision; no action
+  taken).** C-20261217T0010Z-Q-025 (owner-directed 2027 launch question on weeks 1-4 accuracy) is suspended: no
+  retained source holds the production model's pregame win probabilities for weeks 1-4. The v8 retrospective replay
+  (`research/v8/challenger-features.json.gz`) requires three prior FBS games and starts at week 4 (31 games); 2026
+  archived forecasts start at week 9; v10 reconstructions cover weeks 6-14; production model code is not in the
+  research workspace. For the owner, if wanted: publish a labelled retrospective replay of the incumbent model's
+  weekly pregame win probabilities for all regular-season weeks of 2016-2024 and 2026 (2025 omitted, postseason
+  omitted) into the public research data. No CFBD call is requested. A labelled proxy question
+  (C-20261217T0010Z-Q-025-S1) is queued meanwhile.

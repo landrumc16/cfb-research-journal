@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-17 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-17 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261217T0010Z-Q-025 | accountability | Using retrospective calculations clearly labelled as such (2016-2024 and 2026; 2025 never loaded), are the mod | suspended | researcher_finding |
 | C-20261216T2008Z-Q-024 | accountability | How closely did the frozen 2026 preseason priors track the 2026 end-of-regular-season ratings for FBS teams, a | mixed | independently_reviewed |
 | C-20261216T1610Z-Q-023 | competition | Which special-teams and field-position measures exist in retained repository data, and how much of game margin | suspended | researcher_finding |
 | C-20261216T1208Z-Q-017 | personnel | Do programs whose recruited-talent rank exceeds their on-field efficiency rank close the gap the following sea | supported | independently_reviewed |
@@ -28,6 +29,7 @@ Generated 2026-12-17 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261217T0010Z-Q-025** (suspended, researcher_finding): The comparison cannot be made with retained data. The incumbent model's retrospective replay (v8) needs three prior FBS games per team, so it starts at week 4 with only 31 games (2016-2024, 2026). Archived 2026 forecasts start at week 9, and the reconstructed assessments cover weeks 6-14. The only weeks 1-4 series (v6 paired 'reference' probabilities, 2022-2024) comes from a model built on prior seasons' results that never updates in-season, so it is not the production model. Production model code is not in the research workspace, so a replay cannot be generated here. The question is suspended until a labelled weekly replay of the model, including weeks 1-4, is provided.
 - **C-20261216T2008Z-Q-024** (mixed, independently_reviewed): The frozen 2026 preseason priors tracked the season reasonably but far from perfectly: against ratings built only from 2026 results they correlated 0.76 (rank 0.74), with a typical error of about 7 points per team (RMSE 7.4; 6.9 after linear calibration) on a scale where teams spread about 10.6 points. One input looks over-weighted for 2026: teams with more returning production did worse than the prior expected, by 1.5 points per standard deviation (CI -2.6 to -0.2), against a prior weight of +1.6. New head coaches did 1.4 points better than the prior's -2.9 penalty implied, but that interval includes zero (-1.5 to +4.3), and no input clearly carried the largest error, so the preregistered rule gives mixed. One season of 136 teams is a thin basis for re-weighting; the largest single misses (Wake Forest +20.5, Oklahoma State +20.3) were not explained by any input.
 - **C-20261216T1610Z-Q-023** (suspended, researcher_finding): Retained data has no game-level special-teams or field-position measure: the team-game rows hold drives, drive points and drive time but no starting field position, kicks or returns. Two season-level sources exist for 2014-2025 and 2016-2025 (no 2026): average starting field position and return totals, and counts of field goals by distance, punts, kickoffs, touchbacks, blocks and return touchdowns. The play counts were built from 153 regular-season and 10 postseason play files, so each team-season total includes bowl and CFP games (R-POST); the field-position file came from season-stats calls with no season-type parameter, so its postseason content is unknown. Fitting margin on either would risk using reserved postseason games, so the margin question is suspended until the owner provides regular-season-only (ideally game-level) special-teams data.
 - **C-20261216T1208Z-Q-017** (supported, independently_reviewed): Programs whose recruited talent outranked their on-field efficiency tended to close part of the gap the next season, and programs that out-performed their talent kept part of that edge. Holding this season's efficiency fixed, each percentile point of four-class talent added 0.39 percentile points to next season's efficiency (CI 0.31 to 0.47); about 41% of a program's efficiency above what its talent predicts carried into the next season (CI 0.22 to 0.58), the same rate as for under-performance (0.42). Programs with talent at least 20 points above efficiency gained 17 percentile points on average and about half halved their gap. A post-hoc check adding the previous season's efficiency left the talent effect unchanged (0.43), so it is not only talent standing in for a noisy one-season measure. Recruiting grades are publisher snapshots; nothing here separates coaching from development causally.
@@ -39,11 +41,10 @@ Generated 2026-12-17 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261215T1212Z-Q-001-S1** (inconclusive, reviewed_with_qualifications): Close-game run share adds almost nothing to full-season run share as an identity measure. Under the preregistered estimate, the team-specific gap between close-game and full-season share was no larger than noise, so the shrinkage estimate put under 1% weight on close games and predicted exactly as well as the full-season share (r 0.701 vs 0.701; close-game share alone 0.663). The preregistered noise term was too large because close games are part of the full season. Corrected post hoc, a small real gap remains (SD about 1.7 pp) and the shrinkage weight on close games is 9-18% at 3-7 close games, but prediction still improves by only +0.001 in r (CI -0.002 to +0.005). The preregistered rule gives inconclusive; the practical reading is to use full-season run share, lightly adjusted at most.
 - **C-20261215T0810Z-Q-009-N1** (supported, independently_reviewed): Tim Lester is Iowa's offensive coordinator in the 2026 season. The University of Minnesota's official game notes for the Oct. 24, 2026 Minnesota-Iowa game (Minnesota won 13-10, catalog-confirmed) refer to "Iowa offensive coordinator Tim Lester" and say he was Western Michigan's head coach in 2020-21, having taken over there in 2017. "Delaney" appears nowhere in the 650 KB of extracted text. This positively confirms that the Q-009 premise (Marcus Delaney as Iowa's coordinator) was false. How many seasons Lester has held the role was not stated in the document and remains unverified.
 - **C-20261215T0412Z-Q-007** (supported, reviewed_with_qualifications): Iowa's 2026 drop in run share was not forced by game state or opponents. In 2026 Iowa's margins and opponents would have predicted slightly more running than in 2024 (+2.4 pp), yet Iowa ran 10.0 pp less over its 11 regular-season FBS games (62.0% to 52.0%). Beyond the league-wide expectation, Iowa went from +10.8 pp (8th most run-heavy of 134) to -1.6 pp (78th of 138), a change of -12.4 pp (CI -19.3 to -5.8). The same drop appears in close games (-16.0, 3 games each, descriptive) and in games Iowa led by more than 8 (-12.8). 'Choice' here means not explained by final margin or opponent defence; whether it came from a new offensive coordinator, the quarterback or another cause is not identified.
-- **C-20261214T2013Z-Q-005** (mixed, reviewed_with_qualifications): Sharp first-year tempo changes under a new head coach mostly last into year 2, but no more than equally sharp tempo swings under a continuing coach. The preregistered coefficient puts the retained share at about half (0.50, CI 0.31-0.67), so the rule gives mixed. That coefficient splits the reversion with the prior-level term (they correlate -0.86); taken together, the model implies about 76% of a new staff's year-1 move remains in year 2 (CI 63-87%, post-hoc), against 70% (61-80%) for same-coach swings. The new-coach advantage (+0.06, CI -0.16 to +0.28) is not distinguishable from zero. 88% of new staffs' sharp moves keep the same direction in year 2.
 
 ## Research allocation
 
-accountability: 2, coaching: 3, competition: 1, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 3, teams: 3
+accountability: 3, coaching: 3, competition: 1, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 3, teams: 3
 
 ## Corrections and quarantine
 
@@ -51,7 +52,6 @@ accountability: 2, coaching: 3, competition: 1, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Whether the validation-season variation in T1 (0.07 to 0.22) reflects a real change or noise is not assessed.
 - Share of forecast misses due to field position and special teams [U].
 - Whether the turnover component of misses is forecastable pregame or behaves as noise [U].
 - Whether the underdog explosive route is mainly passing or rushing explosives is untested.
@@ -66,10 +66,10 @@ accountability: 2, coaching: 3, competition: 1, economics: 1, history: 1, matchu
 - Whether /stats/season totals in special_teams-YYYY.json include postseason games.
 - Whether the 2026 returning-production over-weighting recurs across seasons (needs priors for other seasons) [U].
 - Owner interpretation of whether the 2025 end-rating field of the frozen 2026 prior falls outside R-2025-W6-14 (escalated) [U].
+- Early-week vs later-week accuracy of the model's win probabilities: needs a labelled weekly replay including weeks 1-4 (owner decision; escalated 2026-12-17).
 
 ## Queue (top 8)
 
-- Q-025 [accountability, open]: Using retrospective calculations clearly labelled as such (2016-2024 and 2026; 2025 never loaded), are the model's win p
 - Q-027 [competition, open]: Which programs change FBS status or conference membership for the 2027 season, as stated by official conference or NCAA 
 - Q-026 [teams, open]: For adjacent pairs in the published 2026 rankings, which ranking-score components most often decide the order of the two
 - Q-014 [teams, open]: Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from o
@@ -77,6 +77,7 @@ accountability: 2, coaching: 3, competition: 1, economics: 1, history: 1, matchu
 - Q-021 [schemes, open]: When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace misma
 - C-20261215T2010Z-Q-018-S1 [accountability, backlog]: Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date
 - C-20261216T2008Z-Q-024-S1 [accountability, backlog]: Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook prior formu
+- Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
 
 ## Escalations for the owner
 
