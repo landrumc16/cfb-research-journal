@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-17 08:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-17 08:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261217T0810Z-Q-026 | teams | For adjacent pairs in the published 2026 rankings, which ranking-score components most often decide the order  | supported | researcher_finding |
 | C-20261217T0408Z-Q-027 | competition | Which programs change FBS status or conference membership for the 2027 season, as stated by official conferenc | mixed | independently_reviewed |
 | C-20261217T0010Z-Q-025 | accountability | Using retrospective calculations clearly labelled as such (2016-2024 and 2026; 2025 never loaded), are the mod | suspended | researcher_finding |
 | C-20261216T2008Z-Q-024 | accountability | How closely did the frozen 2026 preseason priors track the 2026 end-of-regular-season ratings for FBS teams, a | mixed | independently_reviewed |
@@ -30,6 +31,7 @@ Generated 2026-12-17 08:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261217T0810Z-Q-026** (supported, researcher_finding): In the published 2026 rankings, every adjacent order traded one component against the other: in 84 of 137 neighbouring pairs the higher team had the better rating but fewer projected wins, and in 53 it had more wins but a lower rating. In the top 25 the split was even (12 rating, 13 wins). Under an approximate uncertainty for the ratings, every adjacent order was well within it (median 0.08 standard errors apart), so neighbouring ranks are effectively ties. Post-hoc, a top-25 team's score was clearly above another's only about 16 places further down (range 3 to 23). The uncertainty is an approximation: the report publishes none, and the rating's shrinkage toward its preseason prior is ignored.
 - **C-20261217T0408Z-Q-027** (mixed, independently_reviewed): One 2027 conference change is confirmed by both conferences involved: James Madison leaves the Sun Belt and joins the American Conference on July 1, 2027, ahead of the 2027 season (both releases dated Nov. 19, 2026; the American first announced 'no later than July 1, 2028' on Oct. 12, 2026). Neither release names any other school, and the Sun Belt named no replacement, so on current statements the Sun Belt would have 13 football members in 2027 and the American 15. The Mountain West's chronology has no entry after July 1, 2026, and the SEC's 2027 schedules list the same 16 schools as 2026. Louisiana Tech's Sun Belt move, once announced as 'no later than July 1, 2027', already took effect on July 1, 2026. The ACC page could not be read, and the Big Ten, Big 12, MAC, Conference USA, Pac-12 and independents were not checked on official pages, so the full 2027 list is not established; FBS-transition or postseason-eligibility status for 2027 was not verified.
 - **C-20261217T0010Z-Q-025** (suspended, researcher_finding): The comparison cannot be made with retained data. The incumbent model's retrospective replay (v8) needs three prior FBS games per team, so it starts at week 4 with only 31 games (2016-2024, 2026). Archived 2026 forecasts start at week 9, and the reconstructed assessments cover weeks 6-14. The only weeks 1-4 series (v6 paired 'reference' probabilities, 2022-2024) comes from a model built on prior seasons' results that never updates in-season, so it is not the production model. Production model code is not in the research workspace, so a replay cannot be generated here. The question is suspended until a labelled weekly replay of the model, including weeks 1-4, is provided.
 - **C-20261216T2008Z-Q-024** (mixed, independently_reviewed): The frozen 2026 preseason priors tracked the season reasonably but far from perfectly: against ratings built only from 2026 results they correlated 0.76 (rank 0.74), with a typical error of about 7 points per team (RMSE 7.4; 6.9 after linear calibration) on a scale where teams spread about 10.6 points. One input looks over-weighted for 2026: teams with more returning production did worse than the prior expected, by 1.5 points per standard deviation (CI -2.6 to -0.2), against a prior weight of +1.6. New head coaches did 1.4 points better than the prior's -2.9 penalty implied, but that interval includes zero (-1.5 to +4.3), and no input clearly carried the largest error, so the preregistered rule gives mixed. One season of 136 teams is a thin basis for re-weighting; the largest single misses (Wake Forest +20.5, Oklahoma State +20.3) were not explained by any input.
@@ -41,11 +43,10 @@ Generated 2026-12-17 08:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261215T2010Z-Q-018** (mixed, reviewed_with_qualifications): In 259 FBS regular-season games from weeks 10-14 of 2026 with forecasts archived before kickoff, the forecast missed the final margin by 12.0 points on average and picked the wrong winner 32% of the time. Unanticipated turnover margin and dropback (passing) success gaps together account for most of the explained miss: unique R^2 0.16 and 0.15, against 0.07 for rushing success and 0.03 for red-zone TD rate; all four together explain 59%. Neither turnovers nor passing clearly leads (turnovers rank first in 61% of resamples, passing in 39%), so the preregistered rule gives mixed. In the 26 largest misses, turnovers were the top unit in 12 and passing in 9, about the same mix as in all games, so big misses look like larger versions of ordinary ones. Field position could not be measured. These are post-game accounting relationships, not causes.
 - **C-20261215T1613Z-Q-011** (inconclusive, independently_reviewed): Under the preregistered rule the result is inconclusive. Adding season-to-date rushing and dropback success edges to a points-per-game baseline lowered out-of-sample error by 0.12 points (RMSE 16.47 to 16.35, CI 0.04 to 0.20): a real but small gain, under the preregistered 0.15-point bar. A single unit-blind success-rate edge gave almost the same gain (0.11), and splitting it into rushing and passing units added 0.015 (CI -0.019 to 0.048). Unit edges help mainly as a better strength measure; this test finds no evidence that the run/pass composition of a matchup adds predictive information beyond overall efficiency. Nothing here is causal.
 - **C-20261215T1212Z-Q-001-S1** (inconclusive, reviewed_with_qualifications): Close-game run share adds almost nothing to full-season run share as an identity measure. Under the preregistered estimate, the team-specific gap between close-game and full-season share was no larger than noise, so the shrinkage estimate put under 1% weight on close games and predicted exactly as well as the full-season share (r 0.701 vs 0.701; close-game share alone 0.663). The preregistered noise term was too large because close games are part of the full season. Corrected post hoc, a small real gap remains (SD about 1.7 pp) and the shrinkage weight on close games is 9-18% at 3-7 close games, but prediction still improves by only +0.001 in r (CI -0.002 to +0.005). The preregistered rule gives inconclusive; the practical reading is to use full-season run share, lightly adjusted at most.
-- **C-20261215T0810Z-Q-009-N1** (supported, independently_reviewed): Tim Lester is Iowa's offensive coordinator in the 2026 season. The University of Minnesota's official game notes for the Oct. 24, 2026 Minnesota-Iowa game (Minnesota won 13-10, catalog-confirmed) refer to "Iowa offensive coordinator Tim Lester" and say he was Western Michigan's head coach in 2020-21, having taken over there in 2017. "Delaney" appears nowhere in the 650 KB of extracted text. This positively confirms that the Q-009 premise (Marcus Delaney as Iowa's coordinator) was false. How many seasons Lester has held the role was not stated in the document and remains unverified.
 
 ## Research allocation
 
-accountability: 3, coaching: 3, competition: 2, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 3, teams: 3
+accountability: 3, coaching: 3, competition: 2, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 3, teams: 4
 
 ## Corrections and quarantine
 
@@ -53,7 +54,6 @@ accountability: 3, coaching: 3, competition: 2, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- How much of underdog wins with neither edge is turnovers or special teams is unmeasured here.
 - Early-down dropback share interaction [U].
 - Whether the era difference (2016-2020 vs later) is real or noise [U].
 - A direct early-down test needs play-level down data, which the retained team-game rows lack.
@@ -68,17 +68,18 @@ accountability: 3, coaching: 3, competition: 2, economics: 1, history: 1, matchu
 - Sun Belt replacement for James Madison, if any [U].
 - 2027 membership of the ACC, Big Ten, Big 12, MAC, CUSA, Pac-12 and independents on official pages [U].
 - 2027 FBS postseason eligibility of transitioning programs [U].
+- A published, model-based uncertainty for the rating (e.g. from the production engine) would replace this approximation [U].
 
 ## Queue (top 8)
 
-- Q-026 [teams, open]: For adjacent pairs in the published 2026 rankings, which ranking-score components most often decide the order of the two
 - C-20261217T0408Z-Q-027-S1 [competition, backlog]: Complete the official 2027 FBS membership list started by C-20261217T0408Z-Q-027: confirm on official conference or NCAA
+- Q-021 [schemes, open]: When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace misma
 - Q-014 [teams, open]: Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from o
 - Q-015 [teams, open]: Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or
-- Q-021 [schemes, open]: When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace misma
 - C-20261215T2010Z-Q-018-S1 [accountability, backlog]: Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date
 - C-20261216T2008Z-Q-024-S1 [accountability, backlog]: Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook prior formu
 - Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
+- Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
 
 ## Escalations for the owner
 

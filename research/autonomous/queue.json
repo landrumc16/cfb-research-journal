@@ -558,7 +558,7 @@
   },
   {
    "id": "Q-026",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-16 (2027 public release, target August 1, 2027): direct research toward launch objectives.",
    "pillar": "teams",
@@ -567,8 +567,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-17T08:10Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261217T0810Z-Q-026"
   },
   {
    "id": "Q-027",

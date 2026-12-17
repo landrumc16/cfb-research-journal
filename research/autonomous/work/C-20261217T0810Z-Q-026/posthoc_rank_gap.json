@@ -1,0 +1,22 @@
+{
+ "note": "post-hoc",
+ "places_needed_median_all": 22.0,
+ "places_needed_median_top25": 16.0,
+ "places_needed_range_top25": [
+  3,
+  23
+ ],
+ "teams_with_no_clear_team_below": 9,
+ "top10": {
+  "Georgia": 3,
+  "Utah": 6,
+  "Notre Dame": 6,
+  "Wake Forest": 7,
+  "Miami (FL)": 8,
+  "Texas": 8,
+  "Indiana": 7,
+  "Texas Tech": 7,
+  "Tennessee": 9,
+  "Alabama": 11
+ }
+}

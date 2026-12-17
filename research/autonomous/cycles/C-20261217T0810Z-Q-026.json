@@ -1,0 +1,190 @@
+{
+ "cycle_id": "C-20261217T0810Z-Q-026",
+ "item_id": "Q-026",
+ "question": "For adjacent pairs in the published 2026 rankings, which ranking-score components most often decide the order of the two teams, and how often is the order within the components' own uncertainty?",
+ "pillar": "teams",
+ "relevance": "Supports meaningful explanations of team rankings, a launch objective: what separates neighbouring teams and when the order is effectively a tie.",
+ "existing_knowledge": [
+  "data/season-2026-report.json ranking_explanation: score = standardized projected wins + standardized rating (+ tie-break); 'no separate SOS attribution'. Context from the production output itself.",
+  "C-20261216T2008Z-Q-024 (reviewed, upheld): preseason prior vs results-only ratings; about the prior, not the ranking order.",
+  "No prior cycle analyses ranking-order components or ranking uncertainty (cycles/ searched 'ranking', 'rank_score' on 2026-12-17)."
+ ],
+ "expected_value": "Gives the public app a defensible way to explain why one team ranks above its neighbour and to flag when neighbouring ranks are effectively tied.",
+ "permitted_sources": [
+  "retained repository data only: data/season-2026-report.json (production overlay at 951e1592); no web requests for the investigation"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "completed regular-season games only (R-POST); 2025 not loaded"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 1740bc84, pushed 2026-12-17 08:10:43 UTC before analysis) on the share of rating-decided pairs and the share within 1.96 SE.",
+ "period": {
+  "start": "2026-08-29",
+  "end": "2026-12-14",
+  "as_of": "2026-12-15",
+  "note": "published 2026 rankings in data/season-2026-report.json (generated 2026-12-15, data to 2026-12-14); regular-season games only"
+ },
+ "preregistration": "research/autonomous/work/C-20261217T0810Z-Q-026/preregistration.md",
+ "hypothesis": "H: the rating component decides adjacent order more often than projected wins (over half of pairs), and most adjacent orders are within the components' uncertainty (over half of pairs with |score difference| < 1.96 SE).",
+ "method": "137 adjacent pairs in the published 2026 ranking (138 teams). Score difference split into wins, rating and tie-break contributions; each pair classified by which component favoured the higher team. Uncertainty approximated (none is published): residual SD of margin over 775 completed FBS-vs-FBS games using the report's ratings and 3.0-point home edge (13.28 points); rating SE = SD / sqrt(games); converted to score units by the rating-contribution slope (0.0433 per rating point); projected wins treated as fixed. Post-hoc (no verdict weight): ranking places needed before a lower team's score is clearly below.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "In the published 2026 rankings, every adjacent order traded one component against the other: in 84 of 137 neighbouring pairs the higher team had the better rating but fewer projected wins, and in 53 it had more wins but a lower rating. In the top 25 the split was even (12 rating, 13 wins). Under an approximate uncertainty for the ratings, every adjacent order was well within it (median 0.08 standard errors apart), so neighbouring ranks are effectively ties. Post-hoc, a top-25 team's score was clearly above another's only about 16 places further down (range 3 to 23). The uncertainty is an approximation: the report publishes none, and the rating's shrinkage toward its preseason prior is ignored.",
+ "claims": [
+  {
+   "text": "Of 137 adjacent pairs in the published 2026 rankings (report generated 2026-12-15), the higher-ranked team led on rating but trailed or tied on projected wins in 84, and led on projected wins but trailed on rating in 53; in no pair did one team lead on both. In the top 25 pairs the split was 12 rating, 13 wins.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-29",
+    "end": "2026-12-14",
+    "as_of": "2026-12-15",
+    "note": "published 2026 rankings in data/season-2026-report.json (generated 2026-12-15, data to 2026-12-14); regular-season games only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261217T0810Z-Q-026/adjacent_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "all_pairs.categories, top_25_pairs.categories"
+    }
+   ]
+  },
+  {
+   "text": "Example: Georgia ranked first above Utah because of its higher rating (31.9 vs 20.7), although Utah had more projected wins (13 vs 12); both FBS in 2026.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2026-08-29",
+    "end": "2026-12-14",
+    "as_of": "2026-12-15",
+    "note": "published 2026 rankings in data/season-2026-report.json (generated 2026-12-15, data to 2026-12-14); regular-season games only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261217T0810Z-Q-026/adjacent_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "pairs[0]: rating decided"
+    },
+    {
+     "ref": "cycle.py ground team (Georgia 2026; Utah 2026)",
+     "label": "C",
+     "stance": "for",
+     "note": "FBS membership confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Using an approximate rating uncertainty (game-residual SD 13.28 points over 775 FBS-vs-FBS games, rating SE = SD / sqrt(games)), all 137 adjacent score differences were within 1.96 standard errors and 136 within one; the median was 0.08 standard errors.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-29",
+    "end": "2026-12-14",
+    "as_of": "2026-12-15",
+    "note": "published 2026 rankings in data/season-2026-report.json (generated 2026-12-15, data to 2026-12-14); regular-season games only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261217T0810Z-Q-026/adjacent_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "uncertainty_model, within_1_96_se_share, within_1_se_share, median_abs_z"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc: a top-25 team's ranking score exceeded a lower team's by more than 1.96 standard errors only about 16 places further down (median; range 3 to 23); Georgia's lead was clear over the team three places below it.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-08-29",
+    "end": "2026-12-14",
+    "as_of": "2026-12-15",
+    "note": "published 2026 rankings in data/season-2026-report.json (generated 2026-12-15, data to 2026-12-14); regular-season games only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261217T0810Z-Q-026/posthoc_rank_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc, no verdict weight"
+    }
+   ]
+  },
+  {
+   "text": "Inference for the public app: show neighbouring ranks as effectively tied, and explain an adjacent order by naming the trade-off (better rating vs more wins) rather than presenting it as a clear superiority.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-08-29",
+    "end": "2026-12-14",
+    "as_of": "2026-12-15",
+    "note": "published 2026 rankings in data/season-2026-report.json (generated 2026-12-15, data to 2026-12-14); regular-season games only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261217T0810Z-Q-026/adjacent_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "all_pairs"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Ranks follow the published score exactly (checked), so the component split fully accounts for each order [D].",
+  "All adjacent pairs and the top-25 subset give the same picture of near-ties [D]."
+ ],
+ "evidence_against": [
+  "The uncertainty is an approximation: the published rating shrinks toward a preseason prior, which reduces its game-to-game noise, so the true SE may be smaller; opponent-strength estimation error is ignored, which would make it larger [I].",
+  "The residual SD is computed in-sample from the same ratings, which understates out-of-sample error [I].",
+  "Projected wins are treated as fixed; with the regular season complete this is nearly exact, but any unplayed game would add uncertainty [I].",
+  "The finding describes the 2026 ranking formula as published; it says nothing about whether rating or wins should carry more weight [I]."
+ ],
+ "data": [
+  {
+   "path": "data/season-2026-report.json",
+   "sha256": "1d6507ec10d05d07152ccd37b7c271eff5ba3a3ca748539d877adc43d8b156c2",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261217T0810Z-Q-026/adjacent_pairs.json",
+   "sha256": "ad7a689a1cdabba51a2766c36bb6fced39de21034d4ea8935032e72d9d98c3da",
+   "role": "output of adjacent_pairs.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261217T0810Z-Q-026/posthoc_rank_gap.json",
+   "sha256": "49ad3e841f2c75f04fc2085765273e0adfb0e2de8dd3afd1e78d41d0af4eb840",
+   "role": "output of posthoc_rank_gap.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261217T0810Z-Q-026/adjacent_pairs.py",
+  "research/autonomous/work/C-20261217T0810Z-Q-026/posthoc_rank_gap.py"
+ ],
+ "usage": {
+  "minutes": 11,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "A published, model-based uncertainty for the rating (e.g. from the production engine) would replace this approximation [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Neighbouring teams in the 2026 rankings were effectively tied, separated by rating or by wins",
+  "summary": "In the published 2026 rankings, each team placed just above a neighbour had either the better rating or more wins, but not both: the rating separated 84 of 137 such pairs and wins 53. By an approximate measure of rating uncertainty, no neighbouring order was clear; a top-25 team typically stood clearly above teams only about 16 places lower. The uncertainty measure is an estimate.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-17T08:10:00+00:00",
+ "finished_at": "2026-12-17T08:11:46+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
