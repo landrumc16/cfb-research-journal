@@ -1,0 +1,18 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran coverage.py (python3 -I, repo root, production overlay 7848b186): coverage.json is byte-identical (sha256 e4837485...). The script drops 2025 rows and reads no outcome field, as stated.",
+  "Claims 1-3 confirmed for the sources the finding inventoried: the v8 replay starts at week 4 (31 games); archived 2026 forecasts start at weeks 9-10; v10 reconstructions cover weeks 6-14; the v6 paired series is a lagged prior-season model (research/v6/prediction-research.json protocol).",
+  "Contrary search: the finding did not inventory the legacy workbook snapshot in the overlay (research/archive/legacy-spreadsheet/workbook-snapshot-2026-11-29.json.gz, sha256 194985f5...; the spreadsheet model whose model_id the 2026 forecasts carry, workbook_2026_baseline). Review script work/review-C-20261217T0010Z-Q-025/workbook_coverage.py (coverage only; no score, result or probability value read): PredictionHistory has 2026 rows for weeks 2-8 and 10-13 (43, 52, 53 rows in weeks 2-4), but model-only win probabilities are present only for weeks 7-13; earlier rows' probabilities were line-derived and redacted, and the README says weeks 2-6 carry contamination after results came in and none of the rows have generation timestamps. RatingHistory holds the spreadsheet model's rating for every team after each 2026 week 1-13 except week 8 (136-138 teams per week), and the PreseasonPrior tab holds week-1 starting ratings.",
+  "Implication: a labelled 2026-only retrospective of the spreadsheet model's pregame probabilities for weeks 1-4 could be computed from the PreseasonPrior and RatingHistory ratings with the documented win-probability formula (Model Settings: scale 18, home field 3), without CFBD calls or production code. Whether RatingHistory rows were written at the time and never revised is not documented (the tab says 'appended automatically'), so such a series would be retrospective and of uncertain vintage, and it covers one season only.",
+  "Grounding: no team, game or person subjects. Sources: no web; all evidence D or U."
+ ],
+ "notes": "Qualified. The coverage inventory reproduces and is accurate for the sources it lists, and the conclusion that no certified pregame series of the production model exists for weeks 1-4 stands. But claim 3 ('the only retained series with weeks 1-4') and the summary's 'cannot be made with retained data' overstate the gap: the workbook snapshot's PreseasonPrior and weekly RatingHistory tabs allow a labelled, one-season (2026) retrospective of the spreadsheet model's early-week probabilities, with an undocumented vintage. That is closer to 'the model' than the queued proxy (C-20261217T0010Z-Q-025-S1, an independent rating replay), so the follow-up should consider it first. The suspension remains reasonable for the multi-season question as worded; the owner escalation of 2026-12-17 stands.",
+ "corrections": [
+  "Claim 3 / summary: the workbook snapshot also holds a 2026 weeks 1-13 series of the spreadsheet model's weekly ratings (RatingHistory; week 8 missing) and its week-1 priors (PreseasonPrior), from which a labelled retrospective of weeks 1-4 pregame probabilities can be computed for 2026 only; its write-time vintage is undocumented [D, review script workbook_coverage.py].",
+  "Context added: PredictionHistory model-only probabilities exist only for weeks 7-13; weeks 2-6 rows have redacted line-derived probabilities and known contamination (README) [D, review script workbook_coverage.py; README internal]."
+ ],
+ "cycle_id": "C-20261217T0010Z-Q-025",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-18T20:13:23.446477+00:00"
+}

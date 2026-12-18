@@ -1,0 +1,58 @@
+{
+ "note": "coverage only; no outcome or probability values read",
+ "snapshot_sha256_prefix": "194985f526166547",
+ "prediction_history_headers": {
+  "A1": "Week",
+  "B1": "Home",
+  "C1": "Away",
+  "D1": "Predicted Winner",
+  "E1": "Home Win Prob",
+  "F1": "Confidence",
+  "G1": "GameRow",
+  "H1": "Actual Home Score",
+  "I1": "Actual Away Score",
+  "J1": "Actual Winner",
+  "K1": "Correct",
+  "L1": "Predicted Winner Prob",
+  "M1": "Upset Flag",
+  "N1": "Upset Rank",
+  "O1": "Closing Line (home spread)",
+  "P1": "Model Win Prob (Home)"
+ },
+ "prediction_history_rows_by_week": {
+  "2": 43,
+  "3": 52,
+  "4": 53,
+  "5": 51,
+  "6": 58,
+  "7": 59,
+  "8": 56,
+  "10": 62,
+  "11": 67,
+  "12": 66,
+  "13": 69
+ },
+ "prediction_history_rows_with_model_only_prob_by_week": {
+  "7": 59,
+  "8": 56,
+  "10": 62,
+  "11": 67,
+  "12": 66,
+  "13": 69
+ },
+ "rating_history_teams_by_week": {
+  "1": 136,
+  "2": 136,
+  "3": 136,
+  "4": 136,
+  "5": 136,
+  "6": 138,
+  "7": 138,
+  "9": 138,
+  "10": 138,
+  "11": 138,
+  "12": 138,
+  "13": 138
+ },
+ "readme_caveat": "research/archive/legacy-spreadsheet/README.md: PredictionHistory has no generation timestamps; observational archive records, not certified pregame forecasts; weeks 2-6 carry known contamination after results came in"
+}
