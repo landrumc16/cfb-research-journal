@@ -1,0 +1,195 @@
+{
+ "cycle_id": "C-20261218T2013Z-Q-027-S1",
+ "item_id": "C-20261217T0408Z-Q-027-S1",
+ "question": "Complete the official 2027 FBS membership list started by C-20261217T0408Z-Q-027: confirm on official conference or NCAA pages the 2027 members of the ACC, Big Ten, Big 12, MAC, Conference USA and Pac-12, FBS independents, any Sun Belt replacement for James Madison, and the 2027 postseason eligibility of North Dakota State, Sacramento State, Delaware and Missouri State.",
+ "pillar": "competition",
+ "relevance": "The 2027 season build needs the full program and conference universe; Q-027 verified one change and left these unverified.",
+ "existing_knowledge": [
+  "C-20261217T0408Z-Q-027 (reviewed, upheld 2026-12-17): James Madison moves from the Sun Belt to the American on July 1, 2027 [V]; Louisiana Tech's Sun Belt move took effect July 1, 2026; Mountain West chronology has nothing after July 1, 2026; SEC 2027 schedules cover the same 16 schools; ACC page failed; other conferences unverified.",
+  "Retained 2026 team-game rows: MAC 13 (incl. Sacramento State), Pac-12 8, CUSA 10, Big 12 16, Big Ten 18, ACC 17, independents Notre Dame and UConn."
+ ],
+ "expected_value": "Completes or precisely bounds the 2027 FBS universe for the 2027 season build.",
+ "permitted_sources": [
+  "official conference and NCAA pages on limits.json official_document_hosts; web search only to locate pages (P)"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no game data used"
+ },
+ "completion_criteria": "Each listed conference's 2027 membership and each transition program's 2027 eligibility confirmed on an official page read this cycle, or recorded as unreachable; suspend if official pages cannot be read.",
+ "period": {
+  "start": "2026-02-16",
+  "end": "2027-07-01",
+  "as_of": "2026-12-18",
+  "note": "official conference statements dated 2026-02-16 to 2026-09-15, read 2026-12-18, about membership for the 2027 football season"
+ },
+ "hypothesis": "Verification question: official pages read in this cycle can confirm 2027 membership for the remaining conferences and 2027 eligibility of transitioning programs.",
+ "method": "5 domain-restricted web searches to locate official pages; 8 official pages requested: MAC x2 and Pac-12 loaded with content; Big Ten football page loaded as a navigation shell with no membership text; NCAA.com North Dakota State explainer returned HTTP 202 with an empty body; ACC 2027 opponents page (alternate URL), Big 12 2024-2027 scheduling matrix and Conference USA membership timeline each failed with a redirect loop. No failed page was retried or worked around (constitution section 2).",
+ "verdict": "suspended",
+ "confidence": "moderate",
+ "summary": "The 2027 membership list could not be completed: official pages for the ACC, Big 12 and Conference USA failed to load from the research environment (redirect loops), the Big Ten football page held no membership text, and the NCAA explainer on North Dakota State returned an empty page. What was confirmed: Sacramento State is a MAC football-only affiliate from July 1, 2026 for a five-year term (MAC, Feb. 16, 2026); the MAC keeps an eight-game conference schedule through 2027 (MAC, Sept. 15, 2026); and the Pac-12 has nine full-time members with eight football programs and named no further additions (Pac-12, July 1, 2026). MAC releases give 13 and 12 full members seven months apart without explanation. No official page read states 2027 postseason eligibility for any transitioning program. The item is suspended until those conferences' pages can be read.",
+ "claims": [
+  {
+   "text": "Sacramento State is a Mid-American Conference football-only affiliate member beginning July 1, 2026, for a five-year term (MAC release, Feb. 16, 2026), so its MAC football membership covers the 2027 season.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-02-16",
+    "end": "2027-07-01",
+    "as_of": "2026-12-18",
+    "note": "official conference statements dated 2026-02-16 to 2026-09-15, read 2026-12-18, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://getsomemaction.com/news/2026/2/16/sacramento-state-joins-mid-american-conference-as-football-only-member.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-18",
+     "note": "MAC 02.16.2026: 'beginning July 1, 2026, for a five-year term'; 'football-only affiliate member.'"
+    },
+    {
+     "ref": "cycle.py ground team --team 'Sacramento State' --season 2026",
+     "label": "C",
+     "stance": "for",
+     "note": "FBS in 2026"
+    }
+   ]
+  },
+  {
+   "text": "The MAC will keep an eight-game conference football schedule through the 2027 season and move to nine games in 2028 (MAC release, Sept. 15, 2026).",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-02-16",
+    "end": "2027-07-01",
+    "as_of": "2026-12-18",
+    "note": "official conference statements dated 2026-02-16 to 2026-09-15, read 2026-12-18, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://getsomemaction.com/news/2026/9/14/mac-to-move-to-nine-game-conference-football-schedule-beginning-in-2028.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-18",
+     "note": "MAC 09.15.2026: 'maintain its current eight-game Conference schedule through the 2027 season, with the nine-game model taking effect in 2028.'"
+    }
+   ]
+  },
+  {
+   "text": "MAC releases describe the conference as having 13 full-time members (Feb. 16, 2026) and 12 full member institutions (Sept. 15, 2026); neither gives a football member count for 2027, and the change is not explained.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-02-16",
+    "end": "2027-07-01",
+    "as_of": "2026-12-18",
+    "note": "official conference statements dated 2026-02-16 to 2026-09-15, read 2026-12-18, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://getsomemaction.com/news/2026/2/16/sacramento-state-joins-mid-american-conference-as-football-only-member.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-18",
+     "note": "'serves 13 full-time members'"
+    },
+    {
+     "ref": "https://getsomemaction.com/news/2026/9/14/mac-to-move-to-nine-game-conference-football-schedule-beginning-in-2028.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-18",
+     "note": "'comprised of 12 full member institutions'"
+    }
+   ]
+  },
+  {
+   "text": "The Pac-12 launched with nine full-time members (Boise State, Colorado State, Fresno State, Gonzaga, San Diego State, Texas State, Utah State, Oregon State, Washington State) and refers to eight football programs; the release names no addition for 2027 or later (Pac-12, July 1, 2026).",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-02-16",
+    "end": "2027-07-01",
+    "as_of": "2026-12-18",
+    "note": "official conference statements dated 2026-02-16 to 2026-09-15, read 2026-12-18, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://pac-12.com/news/2026/6/30/general-the-new-pac-12-conference-officially-launches-with-the-addition-of-seven-full-time-members.aspx",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-18",
+     "note": "Pac-12 7/1/2026: 'the new Pac-12 features nine full-time members'; 'the Pac-12's eight programs' (football)."
+    }
+   ]
+  },
+  {
+   "text": "2027 membership of the ACC, Big Ten, Big 12 and Conference USA, any Sun Belt replacement for James Madison, FBS independents, and the 2027 postseason eligibility of North Dakota State, Sacramento State, Delaware and Missouri State remain unverified: the relevant official pages could not be read from the research environment.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-02-16",
+    "end": "2027-07-01",
+    "as_of": "2026-12-18",
+    "note": "official conference statements dated 2026-02-16 to 2026-09-15, read 2026-12-18, about membership for the 2027 football season"
+   },
+   "evidence": [
+    {
+     "ref": "https://theacc.com/sports/2026/9/16/FB_0916262758.aspx",
+     "label": "U",
+     "stance": "for",
+     "note": "redirect loop; not retried"
+    },
+    {
+     "ref": "https://big12sports.com/documents/2023/11/1/FB_Matrix_24_27.pdf",
+     "label": "U",
+     "stance": "for",
+     "note": "redirect loop; not retried"
+    },
+    {
+     "ref": "https://conferenceusa.com/sports/2023/6/20/membership_timeline.aspx",
+     "label": "U",
+     "stance": "for",
+     "note": "redirect loop; not retried"
+    },
+    {
+     "ref": "https://www.ncaa.com/news/football/article/2026-02-09/10-things-know-about-north-dakota-states-move-fbs",
+     "label": "U",
+     "stance": "for",
+     "note": "HTTP 202, empty body"
+    },
+    {
+     "ref": "web search summaries 2026-12-18",
+     "label": "P",
+     "stance": "for",
+     "note": "summaries gave conflicting North Dakota State eligibility timing (2028 in one; bowl-selection exception in another); pages not read"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Three official pages loaded with dated membership statements [V]."
+ ],
+ "evidence_against": [
+  "Most requested official pages failed or were empty, so absence of a 2027 change in other conferences is not established [U].",
+  "The same redirect failure on three different conference hosts suggests an environment or site-configuration problem rather than missing pages [I]."
+ ],
+ "data": [],
+ "scripts": [],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 13,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "ACC, Big Ten, Big 12, CUSA 2027 football membership [U].",
+  "Sun Belt replacement for James Madison [U].",
+  "2027 postseason eligibility of transitioning programs [U].",
+  "MAC full-member count 13 vs 12 [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": null,
+ "started_at": "2026-12-18T20:12:42+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-18T20:15:07+00:00"
+}
