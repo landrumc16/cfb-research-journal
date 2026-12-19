@@ -70,3 +70,18 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   weekly pregame win probabilities for all regular-season weeks of 2016-2024 and 2026 (2025 omitted, postseason
   omitted) into the public research data. No CFBD call is requested. A labelled proxy question
   (C-20261217T0010Z-Q-025-S1) is queued meanwhile.
+
+- **2026-12-19, owner ruling on the 2026-12-16 reserved-sample escalation (C-20261216T2008Z-Q-024), recorded by the
+  owner's operations session.** The owner preserved the original reservation: R-2025-W6-14 reserves 2025 weeks 6-14
+  game-level results for reconstruction validation, and it is not weakened to retain any finding. Frozen preseason inputs
+  may be examined only where consistent with that protection. Verification of Q-024 (`prior_accuracy.py`): it read the
+  workbook snapshot's PreseasonPrior inputs, the 2026 Results SOS and Teams sheets and `data/season-2026-report.json`;
+  it loaded no 2025 game, week, score or result row. The only 2025-derived value is each team's frozen end-of-2025
+  rating, one aggregate per team that was already a published production input before the cycle, used here only as a
+  field of the 2026 prior and regressed against 2026 errors. No leakage path to the reserved test exists: reconstruction
+  validation may use only information available before each reserved game, and an end-of-2025 rating postdates every
+  one of them. Q-024 is therefore compliant and stands as reviewed. Standing safeguards from this ruling: (1) never
+  derive, invert or reconstruct 2025 game-level results from any aggregate; (2) never use an end-of-2025 quantity in an
+  analysis evaluated on, or tuned against, 2025 weeks 6-14 games; (3) follow-ups on earlier seasons exclude 2025 (as
+  C-20261216T2008Z-Q-024-S1 already does). Separately, R-2027 reserves 2027 games for the altitude and weather
+  hypotheses only; it does not restrict production use of 2027 schedules, results or forecasts.
