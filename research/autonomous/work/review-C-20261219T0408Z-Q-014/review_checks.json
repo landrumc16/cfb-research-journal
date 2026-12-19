@@ -1,0 +1,15 @@
+{
+ "split": "alternate games",
+ "team_seasons": 1261,
+ "split_half_r_residual": 0.182,
+ "ci95": [
+  0.125,
+  0.237
+ ],
+ "split_half_r_early_down_proxy": 0.491,
+ "ci95_early": [
+  0.446,
+  0.533
+ ],
+ "rule_applied": "mixed"
+}

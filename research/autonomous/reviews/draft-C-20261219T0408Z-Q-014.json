@@ -1,0 +1,11 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran third_down.py (python3 -I, repo root): third_down.json byte-identical (69157192...d2a2). Input hashes for team-games 2016-2024 and 2026 match the record. Offense split-half r 0.148 (CI 0.092 to 0.206); preregistered verdict mixed.",
+  "Preregistration: committed in 9c095899 (2026-12-19 04:09:13 UTC) before the result commit 59790ed3 (04:10:08). The no-down-split deviation was stated in advance.",
+  "Code read: halves by date with >= 4 games each; residuals from a within-season fit on both halves; team-season bootstrap; season-to-season pairs only for consecutive listed seasons (2025 asserted out, so no 2024->2026 pair); postseason filtered. No errors found.",
+  "Grounding and sources: league-wide claims with no named subjects; no web sources; D labels map to the hashed output; the proxy limitation is labelled U. No reserved samples.",
+  "Contrary check (research/autonomous/work/review-C-20261219T0408Z-Q-014/review_checks.py): splitting each season by alternate games instead of first vs second half (removes in-season drift and schedule-order effects) gives split-half r 0.182 (CI 0.125 to 0.237) for the residual and 0.491 for the early-down proxy; the preregistered rule still gives mixed."
+ ],
+ "notes": "Upheld. The analysis reproduces exactly and the verdict is correctly applied. Context, not a correction: the alternate-game split raises the residual's split-half r from 0.148 to 0.182, closer to the reliability implied by the finding's own noise decomposition (about 0.23), so part of the gap between halves reflects within-season change or schedule order rather than noise; the conclusion (a real but weak trait, mostly noise within a season, near zero across seasons) is unchanged. The publication block matches the claims and names the proxy limitation.",
+ "corrections": [],
+ "publication_check": "approved"}
