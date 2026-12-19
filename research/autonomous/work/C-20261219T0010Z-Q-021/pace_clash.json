@@ -1,0 +1,71 @@
+{
+ "question": "Q-021",
+ "games": 4573,
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)",
+  "pace ties < 0.5 plays"
+ ],
+ "mean_pace_F": 132.9,
+ "mean_pace_S": 120.8,
+ "mean_game_plays": 127.6,
+ "P1": {
+  "b_F": 0.318,
+  "b_S": 0.279,
+  "D_bS_minus_bF": -0.04,
+  "ci95_D": [
+   -0.17,
+   0.089
+  ],
+  "result": "shared"
+ },
+ "margin_model": {
+  "a": -0.09,
+  "b_d": 1.243,
+  "h": 2.84
+ },
+ "P2": {
+  "n_mismatch": 1527,
+  "margin_resid_diff_F_view": 0.08,
+  "ci95_margin": [
+   -0.959,
+   1.049
+  ],
+  "total_resid_diff": 0.29,
+  "ci95_total": [
+   -0.754,
+   1.378
+  ],
+  "result": "no material effect"
+ },
+ "descriptive": {
+  "P1_by_era": {
+   "2016-2020": {
+    "b_F": 0.309,
+    "b_S": 0.393
+   },
+   "2021-2024+2026": {
+    "b_F": 0.319,
+    "b_S": 0.146
+   }
+  },
+  "P1_later_season": {
+   "n": 2254,
+   "b_F": 0.419,
+   "b_S": 0.31
+  }
+ },
+ "preregistered_verdict": "inconclusive"
+}

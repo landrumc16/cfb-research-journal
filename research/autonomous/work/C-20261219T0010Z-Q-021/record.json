@@ -1,0 +1,201 @@
+{
+ "cycle_id": "C-20261219T0010Z-Q-021",
+ "item_id": "Q-021",
+ "question": "When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace mismatch change scoring or margin beyond team strength (eligible retained team-games)?",
+ "pillar": "schemes",
+ "relevance": "Expected game progression in a matchup explanation depends on which team controls pace.",
+ "existing_knowledge": [
+  "research/v10/context/matchup-dynamics-results.json S1 (both offenses fast -> total beyond additive): inconclusive in development (+1.70, CI -1.38 to 4.86) and validation (+1.11, CI -1.60 to 3.67); internal, context only.",
+  "C-20261214T2013Z-Q-005: tempo persistence after head-coach changes; does not address which side governs a mismatch.",
+  "No prior cycle tests which team's pace governs the play count (cycles/ searched 'pace', 'tempo' on 2026-12-19)."
+ ],
+ "expected_value": "Tells a matchup explanation whether to project a fast-vs-slow game's play count from one side or from both, and whether the mismatch itself moves the score.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 regular season; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); all postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit dc41d6d7, pushed 2026-12-19 00:10:35 UTC before analysis) on P1 (b_S - b_F) and P2 (mismatch margin and total residuals).",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261219T0010Z-Q-021/preregistration.md",
+ "hypothesis": "H: one side's season-to-date pace governs the game play count (b_S - b_F CI excluding 0), and a large pace mismatch changes margin (>= 1.5 points) or total points (>= 3 points) beyond the points-based strength expectation.",
+ "method": "4,573 FBS-vs-FBS regular-season games (2016-2024, 2026), both teams >= 3 prior games, pace ties under 0.5 plays excluded. Pace = season-to-date mean game play count (both teams). P1: OLS of game plays on the faster and slower team's pace. P2: top-tercile pace gap vs the rest, on margin residual (faster team's view, from a season-to-date points baseline with home term) and total-points residual. 2,000 game resamples (seed 20261219). The preregistration's total-residual line contains an unfinished fragment before its final definition; the final stated definition was used.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Neither side's pace clearly governed the play count. With the faster team averaging 132.9 game plays to date and the slower 120.8, each team's pace carried about the same weight in predicting the game's plays (0.32 for the faster, 0.28 for the slower; difference -0.04, CI -0.17 to +0.09). The interval is too wide to call the influence equal under the preregistered rule, so the verdict is inconclusive. A large pace mismatch did not change margin (+0.08 points, CI -0.96 to +1.05) or total points (+0.29, CI -0.75 to +1.38) beyond what each team's scoring predicted. The two eras pointed different ways (slower team weightier in 2016-2020, faster team since), which is descriptive only.",
+ "claims": [
+  {
+   "text": "In 4,573 FBS regular-season games (2016-2024, 2026), the game play count depended about equally on both teams' season-to-date pace: 0.318 plays per play of the faster team's pace and 0.279 for the slower team's (difference -0.040, 95% CI -0.170 to +0.089).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0010Z-Q-021/pace_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1"
+    }
+   ]
+  },
+  {
+   "text": "Games in the top third of pace mismatch showed no material change beyond a points-based strength expectation: the faster team's margin residual differed by +0.08 points (CI -0.96 to +1.05) and the total-points residual by +0.29 (CI -0.75 to +1.38), inside the preregistered 1.5- and 3-point thresholds.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0010Z-Q-021/pace_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P2"
+    }
+   ]
+  },
+  {
+   "text": "Descriptive: the slower team's pace carried more weight in 2016-2020 (0.39 vs 0.31) and the faster team's in 2021-2024 and 2026 (0.32 vs 0.15); in later-season games the faster team's weight was 0.42 against 0.31. No interval was preregistered for these splits.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0010Z-Q-021/pace_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "descriptive"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: project a fast-vs-slow game's play count from both teams' paces about equally, with heavy regression toward the league average, and do not treat the pace mismatch itself as changing the expected margin or total.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0010Z-Q-021/pace_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1 and P2"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "P2 intervals sit inside both preregistered thresholds [D].",
+  "P1 point estimates are close (0.32 vs 0.28) [D]."
+ ],
+ "evidence_against": [
+  "P1's interval (-0.17 to +0.09) is too wide to establish equal influence; a modest governing role for either side is not excluded [D].",
+  "The era split reverses which side carries more weight; rule or style changes across eras were not examined here [U].",
+  "Pace is measured as game play count, which also reflects the opponents each team faced and game script (blowouts, clock management), not only chosen tempo [I].",
+  "Both coefficients are small (sum about 0.6), so season-to-date pace predicts a game's play count only loosely; measurement noise attenuates both toward zero [I].",
+  "Garbage-time treatment in the team-game boxes is not verified in this cycle [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261219T0010Z-Q-021/pace_clash.json",
+   "sha256": "c7c8e037639068a5378ae0daeb7047abda0699c483e62d6d35a5133cabffe48b",
+   "role": "output of pace_clash.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261219T0010Z-Q-021/pace_clash.py"
+ ],
+ "usage": {
+  "minutes": 10,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why the weight shifted between eras (2016-2020 vs 2021-2026) is untested."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "In fast-versus-slow games, neither team clearly set the pace, and the mismatch did not move the score",
+  "summary": "Across 4,573 FBS regular-season games from 2016 to 2026 (2025 excluded), the number of plays in a fast-versus-slow game reflected both teams' usual pace about equally, though a modest edge for either side cannot be ruled out. A big pace mismatch did not change the margin or total points beyond what each team's scoring predicted.",
+  "categories": [
+   "matchup",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-19T00:10:00+00:00",
+ "finished_at": "2026-12-19T00:11:37+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

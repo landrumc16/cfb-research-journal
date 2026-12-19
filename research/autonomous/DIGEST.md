@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-19 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-19 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261219T0010Z-Q-021 | schemes | When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the  | inconclusive | researcher_finding |
 | C-20261218T2013Z-Q-027-S1 | competition | Complete the official 2027 FBS membership list started by C-20261217T0408Z-Q-027: confirm on official conferen | suspended | independently_reviewed |
 | C-20261217T0810Z-Q-026 | teams | For adjacent pairs in the published 2026 rankings, which ranking-score components most often decide the order  | supported | researcher_finding |
 | C-20261217T0408Z-Q-027 | competition | Which programs change FBS status or conference membership for the 2027 season, as stated by official conferenc | mixed | independently_reviewed |
@@ -32,6 +33,7 @@ Generated 2026-12-19 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261219T0010Z-Q-021** (inconclusive, researcher_finding): Neither side's pace clearly governed the play count. With the faster team averaging 132.9 game plays to date and the slower 120.8, each team's pace carried about the same weight in predicting the game's plays (0.32 for the faster, 0.28 for the slower; difference -0.04, CI -0.17 to +0.09). The interval is too wide to call the influence equal under the preregistered rule, so the verdict is inconclusive. A large pace mismatch did not change margin (+0.08 points, CI -0.96 to +1.05) or total points (+0.29, CI -0.75 to +1.38) beyond what each team's scoring predicted. The two eras pointed different ways (slower team weightier in 2016-2020, faster team since), which is descriptive only.
 - **C-20261218T2013Z-Q-027-S1** (suspended, independently_reviewed): The 2027 membership list could not be completed: official pages for the ACC, Big 12 and Conference USA failed to load from the research environment (redirect loops), the Big Ten football page held no membership text, and the NCAA explainer on North Dakota State returned an empty page. What was confirmed: Sacramento State is a MAC football-only affiliate from July 1, 2026 for a five-year term (MAC, Feb. 16, 2026); the MAC keeps an eight-game conference schedule through 2027 (MAC, Sept. 15, 2026); and the Pac-12 has nine full-time members with eight football programs and named no further additions (Pac-12, July 1, 2026). MAC releases give 13 and 12 full members seven months apart without explanation. No official page read states 2027 postseason eligibility for any transitioning program. The item is suspended until those conferences' pages can be read.
 - **C-20261217T0810Z-Q-026** (supported, researcher_finding): In the published 2026 rankings, every adjacent order traded one component against the other: in 84 of 137 neighbouring pairs the higher team had the better rating but fewer projected wins, and in 53 it had more wins but a lower rating. In the top 25 the split was even (12 rating, 13 wins). Under an approximate uncertainty for the ratings, every adjacent order was well within it (median 0.08 standard errors apart), so neighbouring ranks are effectively ties. Post-hoc, a top-25 team's score was clearly above another's only about 16 places further down (range 3 to 23). The uncertainty is an approximation: the report publishes none, and the rating's shrinkage toward its preseason prior is ignored.
 - **C-20261217T0408Z-Q-027** (mixed, independently_reviewed): One 2027 conference change is confirmed by both conferences involved: James Madison leaves the Sun Belt and joins the American Conference on July 1, 2027, ahead of the 2027 season (both releases dated Nov. 19, 2026; the American first announced 'no later than July 1, 2028' on Oct. 12, 2026). Neither release names any other school, and the Sun Belt named no replacement, so on current statements the Sun Belt would have 13 football members in 2027 and the American 15. The Mountain West's chronology has no entry after July 1, 2026, and the SEC's 2027 schedules list the same 16 schools as 2026. Louisiana Tech's Sun Belt move, once announced as 'no later than July 1, 2027', already took effect on July 1, 2026. The ACC page could not be read, and the Big Ten, Big 12, MAC, Conference USA, Pac-12 and independents were not checked on official pages, so the full 2027 list is not established; FBS-transition or postseason-eligibility status for 2027 was not verified.
@@ -43,11 +45,10 @@ Generated 2026-12-19 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261216T0408Z-Q-013** (contradicted, reviewed_with_qualifications): No sign that pass-heavy offenses suffer more than run-heavy offenses against defenses that get lots of sacks, once each team's usual efficiency is accounted for. In 9,414 offense-games from 2016-2024 and 2026, the extra loss was +0.4 percentage points of success rate (CI -0.5 to +1.3), in the opposite direction to the hypothesis, and an extra loss of 1.5 points or more is ruled out. Dropback success (-0.2 pp, CI -1.4 to +1.1) and sacks per dropback (-0.35 pp) told the same story. The answer could differ for early-down passing tendency, which the data cannot measure, and the two eras disagree in sign (+1.6 pp in 2016-2020, -0.6 pp after), so the main result is an absence of a large effect, not proof of none.
 - **C-20261216T0010Z-Q-012** (supported, independently_reviewed): The in-game success-rate gap mattered more than the explosive-play gap for who won: its unique contribution was about four times larger (log-loss 0.118 vs 0.031), larger in every resample and every season; the team with the higher success rate won 76% of games, the more explosive team 71%. Underdog wins leaned more on explosiveness: 18.9% of underdog wins came with the explosive edge but not the success edge, against 11.2% of favorite wins (difference 7.7 pp, CI 5.3 to 10.0). Part of that reflects underdog wins being narrower: within final-margin bands the difference falls to 5.0 pp, still positive in each band. These are in-game associations, not causes.
 - **C-20261215T2010Z-Q-018** (mixed, reviewed_with_qualifications): In 259 FBS regular-season games from weeks 10-14 of 2026 with forecasts archived before kickoff, the forecast missed the final margin by 12.0 points on average and picked the wrong winner 32% of the time. Unanticipated turnover margin and dropback (passing) success gaps together account for most of the explained miss: unique R^2 0.16 and 0.15, against 0.07 for rushing success and 0.03 for red-zone TD rate; all four together explain 59%. Neither turnovers nor passing clearly leads (turnovers rank first in 61% of resamples, passing in 39%), so the preregistered rule gives mixed. In the 26 largest misses, turnovers were the top unit in 12 and passing in 9, about the same mix as in all games, so big misses look like larger versions of ordinary ones. Field position could not be measured. These are post-game accounting relationships, not causes.
-- **C-20261215T1613Z-Q-011** (inconclusive, independently_reviewed): Under the preregistered rule the result is inconclusive. Adding season-to-date rushing and dropback success edges to a points-per-game baseline lowered out-of-sample error by 0.12 points (RMSE 16.47 to 16.35, CI 0.04 to 0.20): a real but small gain, under the preregistered 0.15-point bar. A single unit-blind success-rate edge gave almost the same gain (0.11), and splitting it into rushing and passing units added 0.015 (CI -0.019 to 0.048). Unit edges help mainly as a better strength measure; this test finds no evidence that the run/pass composition of a matchup adds predictive information beyond overall efficiency. Nothing here is causal.
 
 ## Research allocation
 
-accountability: 3, coaching: 3, competition: 3, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 3, teams: 4
+accountability: 3, coaching: 3, competition: 3, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 4, teams: 4
 
 ## Corrections and quarantine
 
@@ -55,7 +56,6 @@ accountability: 3, coaching: 3, competition: 3, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- How much of the movement toward talent is new talent arriving (recruits, transfers) versus development of returning players [U].
 - Whether the pattern holds in the 2025-2026 transfer-portal era, which this design cannot reach [U].
 - Margin share of special teams and field position: needs regular-season-only, ideally game-level, special-teams data (owner decision; escalated 2026-12-16).
 - Whether /stats/season totals in special_teams-YYYY.json include postseason games.
@@ -70,10 +70,10 @@ accountability: 3, coaching: 3, competition: 3, economics: 1, history: 1, matchu
 - Sun Belt replacement for James Madison [U].
 - 2027 postseason eligibility of transitioning programs [U].
 - MAC full-member count 13 vs 12 [U].
+- Why the weight shifted between eras (2016-2020 vs 2021-2026) is untested.
 
 ## Queue (top 8)
 
-- Q-021 [schemes, open]: When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the pace misma
 - Q-014 [teams, open]: Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from o
 - Q-015 [teams, open]: Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or
 - C-20261215T2010Z-Q-018-S1 [accountability, backlog]: Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date
@@ -81,6 +81,7 @@ accountability: 3, coaching: 3, competition: 3, economics: 1, history: 1, matchu
 - Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
 - Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
 - C-20261216T1208Z-Q-017-S1 [personnel, backlog]: Does next-season efficiency move toward talent because of the arriving class (talent_{s+1} - talent_s) or toward the ret
+- C-20261217T0010Z-Q-025-S1 [accountability, backlog]: As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built from retain
 
 ## Escalations for the owner
 
