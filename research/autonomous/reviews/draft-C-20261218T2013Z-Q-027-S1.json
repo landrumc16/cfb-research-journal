@@ -1,0 +1,12 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Sources re-read on 2026-12-19, each URL requested once (7 web requests): MAC 02.16.2026 (HTTP 200): 'football-only affiliate member beginning July 1, 2026, for a five-year term', 'the Conference office serves 13 full-time members'; MAC 09.15.2026 (HTTP 200): 'maintain its current eight-game Conference schedule through the 2027 season, with the nine-game model taking effect in 2028', 'comprised of 12 full member institutions'; Pac-12 7/1/2026 (HTTP 200): 'the new Pac-12 features nine full-time members' with the seven additions named, 'eight programs' for football, no 2027-or-later addition named. Claims 1-4 match.",
+  "Failed pages re-requested once each, no alternates or workarounds: theacc.com and big12sports.com and conferenceusa.com URLs all 'Too many redirects (exceeded 10)'; ncaa.com North Dakota State article HTTP 202 with empty body. The finding's U labels and its suspension are confirmed.",
+  "Hosts and labels: getsomemaction.com, pac-12.com, theacc.com, big12sports.com, conferenceusa.com and www.ncaa.com are in limits.json official_document_hosts; V items carry accessed dates; P search summaries are labelled P and not relied on.",
+  "Grounding re-run: cycle.py ground team Sacramento State 2026 'confirmed' (FBS).",
+  "Contrary check against retained data (research/v8/team-games/2026.json.gz, regular season): the 2026 Mid-American football list has 13 teams including Sacramento State (12 without it), and Northern Illinois is not among them; the Pac-12 football list has 8 teams (the nine full members less Gonzaga). Both are consistent with the claims."
+ ],
+ "notes": "Upheld. The confirmed facts match the official documents re-read in this review, the unreachable pages fail the same way from this session, and the suspension is the correct verdict. One context note, not a correction: the MAC's 13-vs-12 full-member discrepancy (claim 3) is consistent with Northern Illinois leaving MAC membership between the two releases: Northern Illinois is absent from the 2026 MAC football rows, and the Mountain West chronology read in C-20261217T0408Z-Q-027 lists it as a football affiliate from July 1, 2026. Neither MAC release says so, so this stays an inference [I]. No publication block (suspended). Review usage: 7 web requests.",
+ "corrections": []
+}

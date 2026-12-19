@@ -416,7 +416,9 @@
    "relevance": "Expected game progression in a matchup explanation depends on which team controls pace.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-19T00:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-022",
