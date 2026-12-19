@@ -1,0 +1,84 @@
+{
+ "question": "Q-015",
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "offense": {
+  "team_seasons": 1260,
+  "r_rz": 0.143,
+  "ci95_r_rz": [
+   0.091,
+   0.196
+  ],
+  "r_sr": 0.467,
+  "ci95_r_sr": [
+   0.42,
+   0.51
+  ],
+  "delta_sr_minus_rz": 0.323,
+  "ci95_delta": [
+   0.259,
+   0.382
+  ],
+  "r_rz_beyond_sr": 0.034,
+  "ci95_r_rz_beyond_sr": [
+   -0.021,
+   0.088
+  ],
+  "mean_trips_per_half": 19.8,
+  "rz_var_pp2": 171.1,
+  "binomial_noise_pp2": 124.7,
+  "noise_share": 0.728,
+  "season_to_season": {
+   "pairs": 934,
+   "r_rz": 0.199,
+   "r_sr": 0.433
+  }
+ },
+ "defense": {
+  "team_seasons": 1260,
+  "r_rz": 0.157,
+  "ci95_r_rz": [
+   0.102,
+   0.214
+  ],
+  "r_sr": 0.47,
+  "ci95_r_sr": [
+   0.424,
+   0.513
+  ],
+  "delta_sr_minus_rz": 0.313,
+  "ci95_delta": [
+   0.248,
+   0.375
+  ],
+  "r_rz_beyond_sr": 0.048,
+  "ci95_r_rz_beyond_sr": [
+   -0.009,
+   0.106
+  ],
+  "mean_trips_per_half": 19.8,
+  "rz_var_pp2": 163.2,
+  "binomial_noise_pp2": 123.0,
+  "noise_share": 0.754,
+  "season_to_season": {
+   "pairs": 933,
+   "r_rz": 0.15,
+   "r_sr": 0.45
+  }
+ },
+ "preregistered_verdict": "supported"
+}

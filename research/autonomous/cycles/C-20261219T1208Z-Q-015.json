@@ -1,0 +1,218 @@
+{
+ "cycle_id": "C-20261219T1208Z-Q-015",
+ "item_id": "Q-015",
+ "question": "Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and defenses, or does it regress to the mean faster than overall efficiency?",
+ "pillar": "teams",
+ "relevance": "Tells matchup analysis whether a red-zone edge is a team trait to carry forward or should be regressed toward what overall efficiency implies.",
+ "existing_knowledge": [
+  "C-20261215T2010Z-Q-018 (reviewed): unanticipated red-zone TD-rate gaps had the smallest unique share of 2026 forecast misses (R^2 0.03); no persistence test.",
+  "C-20261219T0408Z-Q-014 (upheld): third-down conversion beyond early-down success is about 77% binomial noise per half-season; a parallel design for a different situational rate.",
+  "No cycle tests red-zone persistence (cycles/ searched 'red zone', 'rz_td' on 2026-12-19)."
+ ],
+ "expected_value": "Decides how much weight a team's red-zone touchdown rate deserves in a matchup explanation relative to its overall efficiency.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit cd6eb6f4) on the difference between split-half correlations of success rate and red-zone TD rate.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261219T1208Z-Q-015/preregistration.md",
+ "hypothesis": "H: red-zone touchdown rate regresses to the mean faster than overall efficiency (its split-half correlation is lower than success rate's, CI of the difference above zero).",
+ "method": "1,260 FBS offense team-seasons (and 1,260 defense) in 2016-2024 and 2026, each split into first and second halves of its eligible regular-season games by date (>= 4 games and >= 5 red-zone trips per half; mean 19.8 trips per half). Split-half Pearson r of red-zone TD rate and of success rate; difference with team-season bootstrap (2,000 reps, seed 20261219). Descriptive: binomial-noise share, season-to-season r, red-zone rate beyond success rate.",
+ "verdict": "supported",
+ "confidence": "high",
+ "summary": "Red-zone touchdown rate is far less stable than overall efficiency. Between the first and second halves of a season, an offense's red-zone TD rate correlated 0.14 (CI 0.09 to 0.20) against 0.47 for its success rate (difference 0.32, CI 0.26 to 0.38); defenses looked the same (0.16 vs 0.47). About 73% of the red-zone rate's variance is what chance on about 20 trips per half-season would produce. Season to season it correlated 0.20 for offenses and 0.15 for defenses, against about 0.44 for success rate. Red-zone finishing beyond what success rate predicts showed no reliable persistence (split-half r 0.03, CI -0.02 to 0.09). Much of the difference is sample size: a half-season holds about 20 red-zone trips but hundreds of plays.",
+ "claims": [
+  {
+   "text": "In 1,260 FBS offense team-seasons (2016-2024, 2026), red-zone TD rate correlated 0.143 between first and second halves of a season (CI 0.091 to 0.196) against 0.467 for success rate (CI 0.420 to 0.510); difference 0.323 (team-season bootstrap CI 0.259 to 0.382), so the preregistered rule gives supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.json",
+     "label": "D",
+     "stance": "for",
+     "note": "offense.r_rz, r_sr, delta_sr_minus_rz, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Defenses showed the same pattern: red-zone TD rate allowed correlated 0.157 between halves (CI 0.102 to 0.214) against 0.470 for success rate allowed (difference 0.313, CI 0.248 to 0.375).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.json",
+     "label": "D",
+     "stance": "for",
+     "note": "defense"
+    }
+   ]
+  },
+  {
+   "text": "Binomial sampling noise on about 19.8 red-zone trips per half-season accounts for about 73% of offensive red-zone rate variance (124.7 of 171.1 pp^2); season to season the full-season rate correlated 0.199 for offenses and 0.150 for defenses, against 0.433 and 0.450 for success rate.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.json",
+     "label": "D",
+     "stance": "for",
+     "note": "noise_share, season_to_season (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Red-zone TD rate beyond what success rate predicts did not persist reliably within a season: split-half r 0.034 for offenses (CI -0.021 to 0.088) and 0.048 for defenses (CI -0.009 to 0.106).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.json",
+     "label": "D",
+     "stance": "for",
+     "note": "r_rz_beyond_sr (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup analysis: regress a team's red-zone touchdown rate heavily toward what its overall efficiency implies; a red-zone edge beyond efficiency should not be presented as a team trait.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.json",
+     "label": "D",
+     "stance": "for",
+     "note": "offense and defense results"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Difference CI far above zero for offense and defense [D].",
+  "Season-to-season correlations show the same gap [D]."
+ ],
+ "evidence_against": [
+  "The comparison is partly about sample size (about 20 trips vs hundreds of plays per half); red-zone skill could still be real but hard to measure in a season [I].",
+  "The red-zone definition is the data's own (rz_trips, rz_td) and not checked in this cycle; field-goal and turnover outcomes are counted as non-touchdowns [U].",
+  "Within-season halves share schedule context [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.json",
+   "sha256": "686c170e3ed9c3a4a34302a76eb04e499726c9fbe1e114a85b5ab576e9d738fd",
+   "role": "output of red_zone.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261219T1208Z-Q-015/red_zone.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether multi-season pooling (several seasons of trips) reveals a persistent red-zone finishing skill beyond efficiency [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Red-zone touchdown rates swung far more than overall efficiency, 2016-2026",
+  "summary": "Across 1,260 FBS team-seasons, a team's red-zone touchdown rate in the first half of a season said little about its second half, while its overall play success carried over about three times as strongly. Most red-zone swings looked like chance on about 20 trips, and finishing beyond overall efficiency did not persist.",
+  "categories": [
+   "offense",
+   "defense",
+   "identity"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-19T12:08:12+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-19T12:10:12+00:00",
+ "status": "researcher_finding"
+}
