@@ -35,3 +35,10 @@ Verdict for H ("the returning-production over-weighting recurs in 2017-2024"):
 P2 (descriptive, no verdict weight): replace ret_z by pass_z, rush_z, recv_z; add class_z; for 2022-2024 add
 portal_net_z (and portal_in_z separately); coefficients with clustered CIs. Sensitivity: P1 without target seasons
 2020 and 2021. Association only; the production prior is not changed.
+
+## Pre-analysis correction (committed before any coefficient was computed)
+
+The first run stopped with an error before any model was fitted: four-class talent (classes s-3..s) exists only from
+2019 in research/v6/foundation.json.gz (recruiting classes start in 2016), so target seasons 2017 and 2018 have no
+complete inputs. The panel is therefore target seasons 2019-2024 (prior seasons 2018-2023). Everything else is
+unchanged; the 2020/2021 sensitivity becomes "without target seasons 2020 and 2021" on the 2019-2024 panel.
