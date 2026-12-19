@@ -1,0 +1,278 @@
+{
+ "cycle_id": "C-20261219T1609Z-Q-028",
+ "item_id": "Q-028",
+ "question": "Is the 2026 over-weighting of returning production (C-20261216T2008Z-Q-024) also present when roster turnover is measured by its parts (returning offensive versus defensive production, and transfer-portal and recruiting-class inflow as team aggregates where retained), for 2017-2024 and 2026 with 2025 excluded?",
+ "pillar": "accountability",
+ "relevance": "Decides whether the 2026 preseason prior's returning-production weight is a recurring error worth flagging before the 2027 prior is built, and which roster-turnover parts carry signal.",
+ "existing_knowledge": [
+  "C-20261216T2008Z-Q-024 (reviewed, upheld): 2026 prior error fell 1.47 points per SD of returning-production z (CI -2.64 to -0.21) against a prior weight of +1.60; one season.",
+  "C-20261216T1208Z-Q-017 (reviewed, upheld): next-season efficiency moves toward four-class talent; talent measure from research/v6/foundation (four classes, available from 2019).",
+  "Owner ruling 2026-12-19 (ESCALATIONS.md): R-2025-W6-14 preserved; follow-ups on earlier seasons exclude 2025.",
+  "No prior cycle splits returning production into parts or tests portal or class inflow (cycles/ searched 'returning', 'portal' on 2026-12-19)."
+ ],
+ "expected_value": "Tells the 2027 prior build whether returning production is systematically over-weighted and which turnover components deserve weight.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2018-2024, research/v6/foundation.json.gz, data/knowledge/acquired returning-2019..2024 and portal-2022..2024 (production overlay, team-level aggregates); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 file opened (R-2025-W6-14); 2026 not used (would need a 2025 rating); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 0eaa20a2, pushed before analysis; pre-analysis correction 88b55a3b narrowing the panel to 2019-2024 before any coefficient was computed) on the returning-production coefficient against the workbook comparator 0.151.",
+ "period": {
+  "start": "2018",
+  "end": "2024",
+  "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261219T1609Z-Q-028/preregistration.md",
+ "hypothesis": "H: the 2026 over-weighting recurs: in 2019-2024 the actual association of returning offensive production with a team's season rating, beyond prior-season rating and four-class talent, is below the 2026 workbook weight (0.151 target-SD per SD).",
+ "method": "767 FBS team-seasons, target seasons 2019-2024. Season rating = own results-only least-squares margin rating (FBS-vs-FBS regular season), in pooled-SD units. OLS on previous-season rating, four-class talent z and returning offensive production z (percentPPA); team-clustered bootstrap, 2,000 reps (seed 20261219). Descriptive: passing, rushing and receiving parts; recruiting class s; portal net and inflow (2022-2024); without 2020-2021; by season. Planned 2017-2018 targets and 2026 dropped (talent from 2019 only; 2026 needs a 2025 rating and has no returning file); defensive returning production is not retained.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "The 2026 over-weighting of returning production did not show up as a pattern in 2019-2024, though the preregistered rule cannot call it either way. Beyond prior-season rating and recruited talent, each SD of returning offensive production went with 0.149 SD of season rating (CI 0.103 to 0.200), almost exactly the 0.151 the 2026 formula's weight implies; the interval includes that value, so the verdict is inconclusive. By season the weight ranged 0.07 to 0.21 and was never negative. Among the parts, returning receiving production carried the association (0.137, CI 0.084 to 0.187); passing and rushing parts, the incoming recruiting class and transfer-portal counts were near zero. Defensive returning production is not in retained data, and the comparator conversion is approximate.",
+ "claims": [
+  {
+   "text": "In 767 FBS team-seasons (targets 2019-2024), a season's results-only rating rose 0.149 SD per SD of returning offensive production (percentPPA), beyond previous-season rating (0.435) and four-class talent (0.382); team-clustered CI 0.103 to 0.200.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1"
+    }
+   ]
+  },
+  {
+   "text": "That weight is almost the same as the 2026 workbook prior's implied 0.151 SD per SD (+1.60 points over a 10.62-point target SD, from C-20261216T2008Z-Q-024), so the preregistered rule gives inconclusive; by season the coefficient ranged 0.072 (2021) to 0.214 (2019) and was positive in every season.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "preregistered_verdict, ret_coef_by_season_descriptive"
+    },
+    {
+     "ref": "research/autonomous/cycles/C-20261216T2008Z-Q-024.json",
+     "label": "I",
+     "stance": "for",
+     "note": "source of the 2026 weight and target SD; internal finding, used only as the comparator"
+    }
+   ]
+  },
+  {
+   "text": "Split into parts, returning receiving production carried the association (0.137, CI 0.084 to 0.187); returning passing (0.033, CI -0.013 to 0.099) and rushing (0.021, CI -0.026 to 0.081) production, and the incoming recruiting class (0.015, CI -0.120 to 0.159), were not distinguishable from zero.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P2_parts"
+    }
+   ]
+  },
+  {
+   "text": "For 2022-2024 (386 team-seasons), transfer-portal net (0.037, CI -0.035 to 0.109) and transfers in (0.058, CI -0.015 to 0.127) added no clear association beyond returning production and talent.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P2_portal_net_2022_2024, P2_portal_in_2022_2024"
+    }
+   ]
+  },
+  {
+   "text": "Defensive returning production is not in retained data, and 2026 could not be decomposed (no returning-2026 file; a 2025 rating would require reserved games).",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+     "label": "U",
+     "stance": "for",
+     "note": "defensive_returning_production; excluded"
+    }
+   ]
+  },
+  {
+   "text": "Inference for the 2027 prior: the 2026 over-weighting looks like a one-season result rather than a recurring bias in returning offensive production; returning receiving production carries most of that input's signal.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "target seasons 2019-2024 (prior seasons 2018-2023), FBS regular season; 2025 and 2026 not used (R-2025-W6-14; no 2026 returning file); postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1, P2"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Point estimate matches the comparator (0.149 vs 0.151) and is positive in all six seasons [D].",
+  "Sensitivity without 2020-2021: 0.152 (CI 0.099 to 0.206) [D]."
+ ],
+ "evidence_against": [
+  "The workbook's returning-production z is not documented here; if it is built differently from percentPPA (e.g. includes defense), the comparator does not match like for like [U].",
+  "The comparator converts a points weight to SD units using the 2026 target SD (10.62) while this cycle's target has a different scale (13.75-point SD); the conversion is approximate [I].",
+  "The model includes previous-season rating and talent but not coaching changes or other prior inputs; coefficients are associations within this model only [I].",
+  "Whether portal-s counts transfers into season s is not documented [U].",
+  "Two seasons (2021, 2024) had weights near 0.07-0.08, so year-to-year variation is substantial; 2026 could be an extreme of that variation [D]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2019.json",
+   "sha256": "eaeff455fa9878485eaaf09d1626113e47fb1c6f164dadbd1574451afeaba179",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2020.json",
+   "sha256": "28c56247b10a8b33c57b12938abcc2342d48a4f24aee78be6ed79c31490ed3a6",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2021.json",
+   "sha256": "063166f8442f546f0dd2bfe042d5a7fe8586b78e00060d64295dbc1deb44be28",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2022.json",
+   "sha256": "ac8bfaba61d59bab0de23ef9648f08a33a0a6ce947ac3797b39424d2db57276c",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2023.json",
+   "sha256": "d0f9df4a3d936d9867d186a412315c995e06436341a61b2ea934c3512ecb6172",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2024.json",
+   "sha256": "9931ce654932d60b9f674c9f9e54633097a63c5f0b69cd4b0e412b10c82aee78",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/portal-2022.json",
+   "sha256": "145f345ef3792c26bf991d3f9a4f179b7c12dd838c8b616df0415aae7b9e3449",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/portal-2023.json",
+   "sha256": "22f5b3cbbe46ad4e217912b9aae1eb676f630a183f1c609dd4c2e6cf575996b4",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/knowledge/acquired/portal-2024.json",
+   "sha256": "575b73089b23dfd3972b7645518bff8ce5d7e21e82657b9863c7230606010f96",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.json",
+   "sha256": "304ea06051edf352bcc012a1ff938d163f0a1a9b1edd59ca94e73a316a8575e4",
+   "role": "output of returning_parts.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261219T1609Z-Q-028/returning_parts.py"
+ ],
+ "usage": {
+  "minutes": 16,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Defensive returning production and a 2026 decomposition need data not retained.",
+  "How the workbook builds its returning-production z."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Returning offensive production mattered about as much as the 2026 preseason formula assumed, 2019-2024",
+  "summary": "Across 767 FBS team-seasons from 2019 to 2024, teams returning more offensive production rated better than their previous season and talent suggested, by about the amount the 2026 preseason formula assumed. Returning pass-catchers carried most of that link. Whether 2026's over-weighting recurs remains an open question; defensive returners were not measured.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-19T16:09:00+00:00",
+ "finished_at": "2026-12-19T16:12:18+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

@@ -602,7 +602,8 @@
    "id": "C-20261216T2008Z-Q-024-S1",
    "status": "backlog",
    "origin": "C-20261216T2008Z-Q-024",
-   "depth": 1
+   "depth": 1,
+   "note": "2026-12-19, research desk A: C-20261219T1609Z-Q-028 found the returning-offensive-production weight in 2019-2024 (0.149 SD per SD, CI 0.103-0.200) about equal to the 2026 workbook's implied 0.151. This item remains distinct (it applies the workbook formula itself) but should cite that cycle and first establish how the workbook builds its returning-production z."
   },
   {
    "pillar": "accountability",
@@ -632,7 +633,7 @@
   },
   {
    "id": "Q-028",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
    "pillar": "accountability",
@@ -641,8 +642,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 3,
-   "claimed_at": "2026-12-19T16:09Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261219T1609Z-Q-028"
   },
   {
    "id": "Q-029",
