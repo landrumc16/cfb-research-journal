@@ -1,0 +1,24 @@
+{
+ "pairs": 137,
+ "score_order_consistent_with_rank": 137,
+ "categories_recomputed": {
+  "rating_only": 84,
+  "wins_only": 53
+ },
+ "adjacent_equal_projected_wins": 35,
+ "examples_both": [],
+ "finding_uncertainty_model_keys": [
+  "games_used",
+  "residual_sd_points",
+  "home_field",
+  "rating_contribution_per_rating_point",
+  "median_games_per_team"
+ ],
+ "finding_uncertainty_model": {
+  "games_used": 775,
+  "residual_sd_points": 13.28,
+  "home_field": 3.0,
+  "rating_contribution_per_rating_point": 0.04325,
+  "median_games_per_team": 11.0
+ }
+}

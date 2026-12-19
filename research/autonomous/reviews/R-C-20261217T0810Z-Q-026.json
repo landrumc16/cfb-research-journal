@@ -1,0 +1,19 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran adjacent_pairs.py and posthoc_rank_gap.py (python3 -I, repo root, production overlay b3b42b73): adjacent_pairs.json (ad7a689a...) and posthoc_rank_gap.json (49ad3e84...) are byte-identical; the input data/season-2026-report.json hash (1d6507ec...) matches the record. Preregistered verdict 'supported' reproduces.",
+  "Preregistration: commit 1740bc84 (2026-12-17 08:10:43 UTC) precedes result commit 2cedadf7 (08:11:57); it discloses that the first two ranking rows were seen; the code implements the stated categories, uncertainty approximation and rule.",
+  "Independent recomputation (review script work/review-C-20261217T0810Z-Q-026/check_pairs.py, output check_pairs.json; reads the report directly, not the finding's code): rank order matches score order in all 137 pairs; 84 pairs rating-only, 53 wins-only, none where the higher team leads on both. Claim 1 confirmed.",
+  "Detail the summary misses: 35 of the 84 'rating decided' pairs have equal projected wins, so in those the order is set by rating alone with no trade-off. Claim 1's wording ('trailed or tied on projected wins') is correct; the summary's 'every adjacent order traded one component against the other' is not for those 35.",
+  "Uncertainty sensitivity (arithmetic on the finding's own outputs): if the rating's shrinkage toward its prior is modelled as about 5 phantom games (the workbook's ridge setting), the rating SE falls by a factor of about sqrt(11/16) = 0.83 at the median 11 games; with a median adjacent gap of 0.08 SE that becomes about 0.10 SE, so the 'within uncertainty' conclusion is not sensitive to this.",
+  "Grounding: Georgia and Utah are FBS in 2026 (claim 2, C). No reserved samples: regular-season completed games only. Sources: no web."
+ ],
+ "notes": "Upheld. Everything reproduces and the claims are accurate. One wording correction: the summary says every adjacent order traded one component against the other, but in 35 of 137 pairs the two teams had the same projected wins, so rating alone set the order. The publication text ('either the better rating or more wins, but not both') is accurate and is approved. The uncertainty is an approximation, as the finding says; a plausible shrinkage adjustment does not change the conclusion that neighbouring ranks are effectively tied.",
+ "corrections": [
+  "Summary: 'every adjacent order traded one component against the other' should read: in 102 of 137 pairs the higher team traded a better rating for fewer wins or the reverse; in the other 35 the projected wins were equal and the rating alone set the order [D, review script check_pairs.py]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20261217T0810Z-Q-026",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-19T04:08:51.732836+00:00"
+}

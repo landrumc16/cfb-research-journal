@@ -314,7 +314,9 @@
    "relevance": "Decides whether third-down performance belongs in a team profile as identity or as luck.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-19T04:09:13Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-015",
