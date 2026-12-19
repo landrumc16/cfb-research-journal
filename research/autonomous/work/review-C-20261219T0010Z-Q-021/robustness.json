@@ -1,0 +1,34 @@
+{
+ "note": "review checks (exploratory; no verdict weight)",
+ "rows_rebuilt": 4573,
+ "a_later_season_P1": {
+  "n": 2254,
+  "b_fast": 0.419,
+  "b_slow": 0.31,
+  "D": -0.109,
+  "ci95_D": [
+   -0.341,
+   0.104
+  ]
+ },
+ "a_top_decile_gap_P1": {
+  "n": 458,
+  "b_fast": 0.102,
+  "b_slow": 0.421,
+  "D": 0.319,
+  "ci95_D": [
+   -0.361,
+   0.916
+  ]
+ },
+ "b_own_offense_pace_P1": {
+  "n": 4610,
+  "b_fast": 0.482,
+  "b_slow": 0.385,
+  "D": -0.096,
+  "ci95_D": [
+   -0.311,
+   0.118
+  ]
+ }
+}

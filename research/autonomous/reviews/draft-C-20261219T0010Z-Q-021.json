@@ -1,0 +1,11 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran pace_clash.py (python3 -I, repo root, production overlay 2da9eada): pace_clash.json is byte-identical (sha256 c7c8e037...); input hashes for 2016-2024 and 2026 team-games match. P1 D = -0.040 (CI -0.170 to +0.089); P2 margin +0.08, total +0.29; preregistered verdict 'inconclusive' reproduces (D's CI is not inside +/-0.15, so 'contradicted' does not apply).",
+  "Preregistration: commit dc41d6d7 (2026-12-19 00:10:35 UTC) precedes result commit 7d351a92 (00:11:44). The total-residual line contains an unfinished fragment before its final definition, disclosed in the record; the code uses the final definition (expected total = (F ppg + S papg)/2 + (S ppg + F papg)/2), which is the sum of each side's expected points.",
+  "Leakage and reserved samples: profiles from earlier dates only (same-date games processed before updates); season() asserts s != 2025; regular season only.",
+  "Robustness (review script work/review-C-20261219T0010Z-Q-021/robustness.py, output robustness.json; bootstrap seed 20261220): later-season games D = -0.109 (CI -0.341 to +0.104); top-decile pace gap D = +0.319 (CI -0.361 to +0.916, 458 games); pace measured as each team's own offensive plays per game instead of game plays, D = -0.096 (CI -0.311 to +0.118, 4,610 games). Every interval includes zero; none identifies a governing side.",
+  "Grounding: league-wide, no named subjects. Sources: no web; all evidence D, I or U."
+ ],
+ "notes": "Upheld. The finding reproduces, follows its preregistration (with the disclosed fragment resolved to the stated final definition), and its inconclusive verdict survives three alternatives: later-season games, extreme mismatches, and an own-offense pace measure. The descriptive later-season point estimate (faster team weightier) is not distinguishable from zero with an interval (-0.34 to +0.10), consistent with the finding's 'descriptive only' label. Publication text says no more than the result and is approved.",
+ "corrections": [],
+ "publication_check": "approved"}
