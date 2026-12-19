@@ -1,0 +1,28 @@
+{
+ "first_second_half": {
+  "team_seasons": 1260,
+  "red_zone_td_rate": {
+   "r": 0.143,
+   "noise_share": 0.728,
+   "r_noise_corrected": 0.529
+  },
+  "success_rate": {
+   "r": 0.467,
+   "noise_share": 0.268,
+   "r_noise_corrected": 0.637
+  }
+ },
+ "alternate_games": {
+  "team_seasons": 1260,
+  "red_zone_td_rate": {
+   "r": 0.157,
+   "noise_share": 0.736,
+   "r_noise_corrected": 0.594
+  },
+  "success_rate": {
+   "r": 0.545,
+   "noise_share": 0.287,
+   "r_noise_corrected": 0.764
+  }
+ }
+}

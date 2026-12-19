@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran red_zone.py (python3 -I, repo root): red_zone.json byte-identical (686c170e...38fd), matching the record's hash. Offense r_RZ 0.143, r_SR 0.467, difference 0.323 (CI 0.259 to 0.382); preregistered verdict supported.",
+  "Preregistration: committed in cd6eb6f4 (2026-12-19 12:09:20 UTC) before the result commit c778eaa8 (12:10:13).",
+  "Code read: halves by date with >= 4 games and >= 5 trips each; offense and defense from team and opponent rows; team-season bootstrap; season-to-season pairs only within listed seasons (2025 asserted out); postseason filtered. No errors found.",
+  "Grounding and sources: league-wide claims with no named subjects; no web sources; D labels map to the hashed output; the red-zone definition caveat is labelled U. No reserved samples.",
+  "Contrary check (research/autonomous/work/review-C-20261219T1208Z-Q-015/review_checks.py), noise-corrected split-half r = r / (1 - binomial noise share): first/second half, red-zone 0.53 vs success rate 0.64; alternate-game split, red-zone 0.59 vs success rate 0.76 (observed 0.157 vs 0.545). Once sampling noise is removed, the red-zone rate's underlying stability is somewhat lower than success rate's, but the observed gap of 0.32 is mostly sample size."
+ ],
+ "notes": "Upheld. The analysis reproduces exactly and the preregistered verdict (observed red-zone TD rate regresses faster than success rate) is correctly applied. Context, not a correction: the finding's own caveat that the gap is mainly sample size is confirmed. With binomial noise removed the two measures' split-half stability is much closer (0.53 vs 0.64; 0.59 vs 0.76 on alternate games). The practical conclusion stands for preview use, because a team's observed red-zone rate over a season is what analysts see and it carries little signal; but red-zone finishing should be described as hard to measure, not as absent. The noise correction is approximate (it treats plays and trips as independent). The publication block describes observed swings and says most look like chance on about 20 trips; approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261219T1208Z-Q-015",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-19T16:09:52.159344+00:00"
+}

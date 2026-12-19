@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-19 12:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-19 16:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261219T1208Z-Q-015 | teams | Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and de | supported | researcher_finding |
+| C-20261219T1208Z-Q-015 | teams | Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and de | supported | independently_reviewed |
 | C-20261219T0809Z-Q-018-S1 | accountability | Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from seas | contradicted | researcher_finding |
 | C-20261219T0408Z-Q-014 | teams | Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeata | mixed | independently_reviewed |
 | C-20261219T0010Z-Q-021 | schemes | When a fast-tempo offense meets a slow-tempo opponent, whose pace governs the game's play count, and does the  | inconclusive | independently_reviewed |
@@ -36,7 +36,7 @@ Generated 2026-12-19 12:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261219T1208Z-Q-015** (supported, researcher_finding): Red-zone touchdown rate is far less stable than overall efficiency. Between the first and second halves of a season, an offense's red-zone TD rate correlated 0.14 (CI 0.09 to 0.20) against 0.47 for its success rate (difference 0.32, CI 0.26 to 0.38); defenses looked the same (0.16 vs 0.47). About 73% of the red-zone rate's variance is what chance on about 20 trips per half-season would produce. Season to season it correlated 0.20 for offenses and 0.15 for defenses, against about 0.44 for success rate. Red-zone finishing beyond what success rate predicts showed no reliable persistence (split-half r 0.03, CI -0.02 to 0.09). Much of the difference is sample size: a half-season holds about 20 red-zone trips but hundreds of plays.
+- **C-20261219T1208Z-Q-015** (supported, independently_reviewed): Red-zone touchdown rate is far less stable than overall efficiency. Between the first and second halves of a season, an offense's red-zone TD rate correlated 0.14 (CI 0.09 to 0.20) against 0.47 for its success rate (difference 0.32, CI 0.26 to 0.38); defenses looked the same (0.16 vs 0.47). About 73% of the red-zone rate's variance is what chance on about 20 trips per half-season would produce. Season to season it correlated 0.20 for offenses and 0.15 for defenses, against about 0.44 for success rate. Red-zone finishing beyond what success rate predicts showed no reliable persistence (split-half r 0.03, CI -0.02 to 0.09). Much of the difference is sample size: a half-season holds about 20 red-zone trips but hundreds of plays.
 - **C-20261219T0809Z-Q-018-S1** (contradicted, researcher_finding): Turnover surprises behaved like noise. In 2,012 validation games (2022-2024 and 2026), season-to-date turnover and havoc rates explained none of the turnover margin beyond what team strength predicted (out-of-sample R^2 -0.0007, CI -0.0018 to +0.0003); a team expected to be one turnover per game better carried only about 0.03 extra turnovers into the next game. In the 259 2026 forecast games of Q-018, expected turnover margin did not track the turnover surprise (r 0.035, CI -0.10 to +0.17). Matchup analysis should present turnovers as uncertainty, not as a predictable edge.
 - **C-20261219T0408Z-Q-014** (mixed, independently_reviewed): Third-down conversion beyond what a team's early-down success predicts is a weak team trait: mostly noise, with a small real component. Between the first and second halves of a season the offensive residual correlated 0.15 (CI 0.09 to 0.21), against 0.41 for the early-down success proxy itself; about 77% of the residual's variance is what binomial noise on about 76 third-down attempts per half would produce, leaving a true team spread of about 3 percentage points. From one season to the next the residual correlated only 0.08 (offense) and about 0 (defense). The preregistered rule gives mixed: real but below the 0.20 bar. The early-down measure is a proxy built from non-third-down plays.
 - **C-20261219T0010Z-Q-021** (inconclusive, independently_reviewed): Neither side's pace clearly governed the play count. With the faster team averaging 132.9 game plays to date and the slower 120.8, each team's pace carried about the same weight in predicting the game's plays (0.32 for the faster, 0.28 for the slower; difference -0.04, CI -0.17 to +0.09). The interval is too wide to call the influence equal under the preregistered rule, so the verdict is inconclusive. A large pace mismatch did not change margin (+0.08 points, CI -0.96 to +1.05) or total points (+0.29, CI -0.75 to +1.38) beyond what each team's scoring predicted. The two eras pointed different ways (slower team weightier in 2016-2020, faster team since), which is descriptive only.
@@ -77,14 +77,14 @@ accountability: 4, coaching: 3, competition: 3, economics: 1, history: 1, matchu
 
 ## Queue (top 8)
 
-- Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
+- Q-028 [accountability, open]: Is the 2026 over-weighting of returning production (C-20261216T2008Z-Q-024) also present when roster turnover is measure
 - C-20261216T2008Z-Q-024-S1 [accountability, backlog]: Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook prior formu
+- Q-029 [teams, open]: Does the incumbent's schedule adjustment systematically over- or under-rate teams whose conferences play few non-confere
+- Q-030 [teams, open]: How much of the week-to-week movement in published rankings is explainable by rating uncertainty alone, and how stable a
+- Q-031 [accountability, open]: Over 2016-2024 and 2026 (2025 and postseason excluded), how accurate were the incumbent model's end-of-regular-season ra
+- Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
 - C-20261216T1208Z-Q-017-S1 [personnel, backlog]: Does next-season efficiency move toward talent because of the arriving class (talent_{s+1} - talent_s) or toward the ret
 - C-20261214T0414Z-Q-002-S1 [coaching, backlog]: Does returning passing production (quarterback continuity, percentPassingPPA) explain more of the first-year offensive d
-- C-20261214T0815Z-Q-004-S1 [coaching, backlog]: Does adding regular-season defensive performance (points per drive allowed, opponent-adjusted) to the survival model red
-- C-20261214T0815Z-Q-004-S2 [coaching, backlog]: Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordinary progr
-- C-20261214T1610Z-Q-003-S1 [coaching, backlog]: Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover 
-- C-20261215T1613Z-Q-011-S1 [matchups, backlog]: Do season-to-date rushing and dropback success edges add beyond a unit-blind overall success-rate edge in games the poin
 
 ## Escalations for the owner
 
