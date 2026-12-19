@@ -598,7 +598,7 @@
    "relevance": "Distinguishes a one-season miss from a systematic weight error before the 2027 prior feed is built.",
    "value": 3,
    "feasibility": 2,
-   "urgency": 2,
+   "urgency": 3,
    "id": "C-20261216T2008Z-Q-024-S1",
    "status": "backlog",
    "origin": "C-20261216T2008Z-Q-024",
@@ -629,6 +629,54 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
    "closed_by": "C-20261218T2013Z-Q-027-S1"
+  },
+  {
+   "id": "Q-028",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
+   "pillar": "accountability",
+   "question": "Is the 2026 over-weighting of returning production (C-20261216T2008Z-Q-024) also present when roster turnover is measured by its parts (returning offensive versus defensive production, and transfer-portal and recruiting-class inflow as team aggregates where retained), for 2017-2024 and 2026 with 2025 excluded?",
+   "relevance": "Preseason rating accuracy and roster turnover are the first ranking priorities; this tells the 2027 prior work which turnover measure deserves weight. Team aggregates only.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 3
+  },
+  {
+   "id": "Q-029",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
+   "pillar": "teams",
+   "question": "Does the incumbent's schedule adjustment systematically over- or under-rate teams whose conferences play few non-conference games against other conferences' top teams, judged by the following season's cross-conference results (2016-2024, 2026; 2025 excluded)?",
+   "relevance": "Strength-of-schedule adjustment is a named ranking priority; conference isolation is where schedule adjustment is weakest.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-030",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
+   "pillar": "teams",
+   "question": "How much of the week-to-week movement in published rankings is explainable by rating uncertainty alone, and how stable are rating-defined tiers (groups whose internal differences are within uncertainty) from week to week and season to season (2016-2024, 2026; 2025 excluded)?",
+   "relevance": "Ranking stability, meaningful differences and team strength tiers are named priorities; Q-026 found adjacent ranks are usually statistical ties, so tiers may communicate rank more honestly than single positions.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-031",
+   "status": "open",
+   "depth": 0,
+   "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
+   "pillar": "accountability",
+   "question": "Over 2016-2024 and 2026 (2025 and postseason excluded), how accurate were the incumbent model's end-of-regular-season rankings at ordering teams by their later results (conference championship and bowl-season games used only for evaluation, never fitting), compared with the final AP poll?",
+   "relevance": "Historical ranking accuracy is a named priority and gives the launch an honest public benchmark; postseason games are used only for evaluation, as R-POST requires.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2
   }
  ]
 }
