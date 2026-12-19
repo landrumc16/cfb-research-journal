@@ -1,0 +1,65 @@
+{
+ "question": "Q-014",
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "early_down": "proxy: success on non-third-down plays; true early-down success unknown [U]",
+ "offense": {
+  "team_seasons": 1261,
+  "split_half_r_residual": 0.148,
+  "ci95": [
+   0.092,
+   0.206
+  ],
+  "split_half_r_early_down_proxy": 0.411,
+  "ci95_early": [
+   0.365,
+   0.458
+  ],
+  "residual_var_pp2": 40.79,
+  "binomial_noise_var_pp2": 31.4,
+  "noise_share_of_residual_var": 0.77,
+  "implied_true_sd_pp": 3.07,
+  "mean_third_attempts_per_half": 76.3,
+  "season_to_season_residual": {
+   "pairs": 935,
+   "r": 0.082
+  }
+ },
+ "defense_descriptive": {
+  "team_seasons": 1261,
+  "split_half_r_residual": 0.095,
+  "ci95": [
+   0.037,
+   0.149
+  ],
+  "split_half_r_early_down_proxy": 0.424,
+  "ci95_early": [
+   0.379,
+   0.467
+  ],
+  "residual_var_pp2": 38.83,
+  "binomial_noise_var_pp2": 31.55,
+  "noise_share_of_residual_var": 0.812,
+  "implied_true_sd_pp": 2.7,
+  "mean_third_attempts_per_half": 76.3,
+  "season_to_season_residual": {
+   "pairs": 935,
+   "r": -0.004
+  }
+ },
+ "preregistered_verdict": "mixed"
+}

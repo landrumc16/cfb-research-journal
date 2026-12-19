@@ -306,7 +306,7 @@
   },
   {
    "id": "Q-014",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (football intelligence priority; docs/knowledge/MATCHUP-INTELLIGENCE.md)",
    "pillar": "teams",
@@ -315,8 +315,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-19T04:09:13Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261219T0408Z-Q-014"
   },
   {
    "id": "Q-015",

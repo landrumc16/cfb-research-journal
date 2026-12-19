@@ -1,0 +1,217 @@
+{
+ "cycle_id": "C-20261219T0408Z-Q-014",
+ "item_id": "Q-014",
+ "question": "Is third-down conversion rate above what a team's early-down success predicts a persistent team trait (repeatable from one half-season to the next) or mostly noise that regresses?",
+ "pillar": "teams",
+ "relevance": "Tells matchup analysis whether a team's third-down 'clutch' reputation should be carried forward or regressed toward what its early-down efficiency implies.",
+ "existing_knowledge": [
+  "C-20261216T0812Z-Q-020 (reviewed, qualified): third-down share as a 'behind schedule' outcome; no persistence test of conversion.",
+  "C-20261214T0202Z-Q-001 (reviewed): close-game run share is about 63% sampling noise season to season; a comparable noise decomposition, different measure.",
+  "No cycle tests third-down conversion persistence (cycles/ searched 'third' on 2026-12-19)."
+ ],
+ "expected_value": "Decides whether a team's third-down conversion edge belongs in a matchup explanation as a trait or should be treated as mostly luck.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 9c095899) on the split-half correlation of residual third-down conversion.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261219T0408Z-Q-014/preregistration.md",
+ "hypothesis": "H: residual third-down conversion (conversion rate minus what non-third-down success predicts) is a persistent team trait, with a split-half correlation of at least 0.20 and a CI above zero.",
+ "method": "1,261 FBS offense team-seasons (2016-2024, 2026), each split into first and second halves of its eligible regular-season games by date (>= 4 games each; mean 76 third-down attempts per half). Early-down success proxied by success on non-third-down plays. Within season, OLS of half-season conversion rate on the proxy; residuals correlated between halves; team-season bootstrap 2,000 reps (seed 20261219). Positive control: split-half r of the proxy. Descriptive: defense, binomial-noise share, season-to-season r.",
+ "verdict": "mixed",
+ "confidence": "moderate",
+ "summary": "Third-down conversion beyond what a team's early-down success predicts is a weak team trait: mostly noise, with a small real component. Between the first and second halves of a season the offensive residual correlated 0.15 (CI 0.09 to 0.21), against 0.41 for the early-down success proxy itself; about 77% of the residual's variance is what binomial noise on about 76 third-down attempts per half would produce, leaving a true team spread of about 3 percentage points. From one season to the next the residual correlated only 0.08 (offense) and about 0 (defense). The preregistered rule gives mixed: real but below the 0.20 bar. The early-down measure is a proxy built from non-third-down plays.",
+ "claims": [
+  {
+   "text": "In 1,261 FBS offense team-seasons (2016-2024, 2026), third-down conversion beyond what non-third-down success predicts correlated 0.148 between the first and second halves of a season (team-season bootstrap CI 0.092 to 0.206), against 0.411 (CI 0.365 to 0.458) for the non-third-down success rate itself; the preregistered rule gives mixed.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.json",
+     "label": "D",
+     "stance": "for",
+     "note": "offense.split_half_r_residual, split_half_r_early_down_proxy, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Binomial sampling noise on about 76 third-down attempts per half-season accounts for about 77% of the residual's variance (31.4 of 40.8 pp^2), implying a true team-to-team spread of about 3.1 percentage points in conversion beyond early-down success.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.json",
+     "label": "D",
+     "stance": "for",
+     "note": "offense.noise_share_of_residual_var, implied_true_sd_pp"
+    }
+   ]
+  },
+  {
+   "text": "From one season to the next (935 consecutive-season pairs, 2016->17 to 2023->24) the full-season residual correlated 0.08 for offenses and -0.00 for defenses; defensive split-half r was 0.095 (CI 0.037 to 0.149).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.json",
+     "label": "D",
+     "stance": "for",
+     "note": "season_to_season_residual; defense_descriptive (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Early-down success itself cannot be measured from the retained team-game rows; this test uses success on all non-third-down plays (including fourth downs) as a proxy.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.json",
+     "label": "U",
+     "stance": "for",
+     "note": "early_down"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup analysis: describe a team's third-down performance mainly through its early-down efficiency, and regress any conversion edge beyond that strongly toward zero, especially across seasons.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.json",
+     "label": "D",
+     "stance": "for",
+     "note": "offense and defense results"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Split-half CI excludes zero for both offense and defense: a small real component exists [D]."
+ ],
+ "evidence_against": [
+  "Split-half r below the 0.20 bar and season-to-season r near zero: most of the residual is noise or changes between seasons [D].",
+  "The proxy includes fourth-down plays and treats a conversion as a successful third-down play; penalties that convert third downs are counted as the data counts them [I].",
+  "Within-season halves share schedule context; the split-half r could include opponent-schedule effects rather than a team trait [I].",
+  "Whether garbage-time plays are excluded from the team-game boxes is not verified in this cycle [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.json",
+   "sha256": "69157192b1b84c4986bf1c94c1b3de0030a8dda2ee7990cb03657f6a616fd2a2",
+   "role": "output of third_down.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261219T0408Z-Q-014/third_down.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Persistence of true early-down success versus third-down conversion with play-level down data [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Third-down success beyond early-down efficiency was mostly noise, 2016-2026",
+  "summary": "Across 1,261 FBS team-seasons, teams that converted third downs better than their other plays suggested kept only a small part of that edge into the second half of the season, and almost none of it into the next season. Most of the gap looked like chance; early-down efficiency was measured with a proxy.",
+  "categories": [
+   "offense",
+   "identity"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-19T04:08:12+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-19T04:10:08+00:00",
+ "status": "researcher_finding"
+}
