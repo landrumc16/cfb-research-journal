@@ -456,11 +456,11 @@
    "feasibility": 2,
    "urgency": 2,
    "id": "C-20261215T2010Z-Q-018-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261215T2010Z-Q-018",
    "depth": 1,
-   "claimed_at": "2026-12-19T08:09Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261219T0809Z-Q-018-S1"
   },
   {
    "pillar": "competition",

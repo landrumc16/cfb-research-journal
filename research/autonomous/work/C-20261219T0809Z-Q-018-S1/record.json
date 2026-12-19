@@ -1,0 +1,206 @@
+{
+ "cycle_id": "C-20261219T0809Z-Q-018-S1",
+ "item_id": "C-20261215T2010Z-Q-018-S1",
+ "question": "Is the turnover-margin surprise in 2026 forecast misses (C-20261215T2010Z-Q-018) predictable pregame from season-to-date turnover and havoc rates, or does it behave as noise? Preregister; the 259 games of that cycle have been seen.",
+ "pillar": "accountability",
+ "relevance": "Decides whether a matchup analysis can anticipate the largest single source of forecast misses or should only flag it as uncertainty.",
+ "existing_knowledge": [
+  "C-20261215T2010Z-Q-018 (reviewed, qualified): the unanticipated turnover gap had the largest unique share of 2026 forecast-miss variance (0.163, CI 0.105 to 0.225); its 259 games and surprises have been seen.",
+  "research/v10/studies/R3.json: 'underdog forces more turnovers' (pregame) did not mark upsets (excess upset rate +0.031, CI -0.007 to 0.054, 2022-2025 holdout); internal, context only.",
+  "No prior cycle tests pregame predictability of turnover margin (cycles/ searched 'turnover' on 2026-12-19)."
+ ],
+ "expected_value": "Tells matchup analysis and the public app whether turnover-driven misses can be anticipated or must be presented as irreducible uncertainty.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 regular season; data/pregame-2026-history.json (production overlay) via C-20261215T2010Z-Q-018's scripts; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); all postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 8412e59a, pushed 2026-12-19 08:10:27 UTC before analysis) on P1 (out-of-sample R^2) and P2 (r with the Q-018 turnover surprise).",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS (P2: 2026 weeks 10-14 forecast games); 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261219T0809Z-Q-018-S1/preregistration.md",
+ "hypothesis": "H: the turnover-margin surprise is predictable pregame: season-to-date turnover rates and havoc explain at least 2% of out-of-sample turnover-margin variance beyond a points baseline, and correlate positively with Q-018's 2026 turnover surprise.",
+ "method": "P1: 4,707 FBS-vs-FBS regular-season games (fit 2016-2021, 2,695; validate 2022-2024 and 2026, 2,012). Turnover margin residualised on a season-to-date points baseline and home term; residual regressed on expected turnover margin (season-to-date takeaways and giveaways per game) and a havoc gap (z of sack plus stuff rate forced); out-of-sample R^2 with 2,000 game resamples (seed 20261219). P2: Pearson r between Q-018's standardised turnover surprise and the expected turnover margin in its 259 forecast games (all matched).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Turnover surprises behaved like noise. In 2,012 validation games (2022-2024 and 2026), season-to-date turnover and havoc rates explained none of the turnover margin beyond what team strength predicted (out-of-sample R^2 -0.0007, CI -0.0018 to +0.0003); a team expected to be one turnover per game better carried only about 0.03 extra turnovers into the next game. In the 259 2026 forecast games of Q-018, expected turnover margin did not track the turnover surprise (r 0.035, CI -0.10 to +0.17). Matchup analysis should present turnovers as uncertainty, not as a predictable edge.",
+ "claims": [
+  {
+   "text": "In 2,012 FBS regular-season validation games (2022-2024, 2026), season-to-date expected turnover margin and havoc gap, fitted on 2016-2021, explained none of the turnover margin beyond a points-and-home baseline: out-of-sample R^2 -0.0007 (95% CI -0.0018 to +0.0003).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS (P2: 2026 weeks 10-14 forecast games); 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0809Z-Q-018-S1/turnover_predict.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1_all_games.oos_r2, ci95"
+    }
+   ]
+  },
+  {
+   "text": "The fitted coefficients were small: 0.031 turnovers of game margin per turnover-per-game of season-to-date expectation, and 0.009 per standard deviation of havoc gap.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS (P2: 2026 weeks 10-14 forecast games); 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0809Z-Q-018-S1/turnover_predict.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1_all_games.coef"
+    }
+   ]
+  },
+  {
+   "text": "In the 259 2026 forecast games of C-20261215T2010Z-Q-018 (weeks 10-14), the expected turnover margin correlated 0.035 with that cycle's turnover surprise (CI -0.103 to +0.174), and the havoc gap 0.042 (CI -0.080 to +0.156).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS (P2: 2026 weeks 10-14 forecast games); 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0809Z-Q-018-S1/turnover_predict.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P2_forecast_games"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup analysis and the public app: present the turnover battle as a main source of uncertainty around a forecast margin, not as a predictable edge from season-to-date turnover or havoc numbers.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS (P2: 2026 weeks 10-14 forecast games); 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T0809Z-Q-018-S1/turnover_predict.json",
+     "label": "D",
+     "stance": "for",
+     "note": "P1 and P2"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "P1 interval upper bound (0.0003) is below the preregistered 0.01 bar [D].",
+  "P2 interval includes zero in the specific forecast games [D]."
+ ],
+ "evidence_against": [
+  "Turnovers by type (interceptions vs fumbles) and quarterback-level interception tendencies are not separated; a component (e.g. interception rate) could be predictable while fumble luck is not [I].",
+  "Season-to-date rates from as few as 3 games are noisy; a prior-season or multi-season turnover profile was not tested [I].",
+  "The points baseline itself carries some turnover information (better teams win the turnover battle slightly), so 'beyond strength' means beyond this baseline only [D].",
+  "Havoc is a sack-plus-stuff composite; other havoc measures (pass breakups, forced fumbles) are not in the retained rows [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "data/pregame-2026-history.json",
+   "sha256": "bc9f0201bcdf85303cd430010ceaa032ab31f6564f678895f380410d181a476b",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261219T0809Z-Q-018-S1/turnover_predict.json",
+   "sha256": "a5f2f7aa37530aa32cad21fb151d7a84a413d8ba70858fe841f6cf7ee5e733f1",
+   "role": "output of turnover_predict.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261219T0809Z-Q-018-S1/turnover_predict.py",
+  "research/autonomous/work/C-20261215T2010Z-Q-018/miss_units.py"
+ ],
+ "usage": {
+  "minutes": 11,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether interception rates (as distinct from fumbles) carry predictable signal is untested; the retained rows hold total turnovers only."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Turnover swings in 2026 forecast misses could not be predicted from teams' turnover or havoc numbers",
+  "summary": "Across FBS regular-season games from 2022 to 2026 (2025 excluded), teams' season-to-date turnover and havoc rates did not predict the next game's turnover margin beyond overall team strength, and they did not track the turnover surprises behind 2026 forecast misses. Turnovers looked like a source of uncertainty rather than a predictable edge.",
+  "categories": [
+   "accountability",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-19T08:09:00+00:00",
+ "finished_at": "2026-12-19T08:11:28+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

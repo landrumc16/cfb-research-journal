@@ -1,0 +1,42 @@
+{
+ "question": "C-20261215T2010Z-Q-018-S1",
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "P1_all_games": {
+  "n_dev": 2695,
+  "n_val": 2012,
+  "baseline_coef": [
+   -0.0172,
+   0.0287,
+   0.0527
+  ],
+  "coef": {
+   "intercept": 0.0,
+   "exp_to": 0.0309,
+   "havoc_gap": 0.0092
+  },
+  "oos_r2": -0.0007,
+  "ci95": [
+   -0.0018,
+   0.0003
+  ],
+  "oos_r2_raw_margin_share": 0.0122
+ },
+ "P2_forecast_games": {
+  "games_matched": 259,
+  "of": 259,
+  "r_exp_to": 0.035,
+  "ci95": [
+   -0.103,
+   0.174
+  ],
+  "r_havoc_gap_descriptive": 0.042,
+  "ci95_havoc": [
+   -0.08,
+   0.156
+  ]
+ },
+ "preregistered_verdict": "contradicted"
+}
