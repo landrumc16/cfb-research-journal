@@ -1,0 +1,162 @@
+{
+ "cycle_id": "C-20261219T2008Z-Q-024-S1",
+ "item_id": "C-20261216T2008Z-Q-024-S1",
+ "question": "Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook prior formula is applied to earlier seasons with retained inputs (2017-2024, 2025 excluded), evaluated against results-only ratings? Preregister; requires retained returning-production and talent z by season.",
+ "pillar": "accountability",
+ "relevance": "Distinguishes a one-season miss from a systematic weight error before the 2027 prior feed is built.",
+ "existing_knowledge": [
+  "C-20261216T2008Z-Q-024 (reviewed; owner ruling 2026-12-19 confirms compliance): in 2026 the prior over-credited returning production (calibrated error -1.47 points per SD, CI -2.64 to -0.21).",
+  "C-20261219T1609Z-Q-028 (researcher finding, desk A): with its own results-only target, the returning-offensive-production weight in 2019-2024 was 0.149 SD per SD (CI 0.103-0.200), close to the 0.151 the 2026 formula implies; by season 0.07 to 0.21. Queue note asks this item to first establish how the workbook builds its inputs.",
+  "Owner ruling 2026-12-19: follow-ups on earlier seasons exclude 2025."
+ ],
+ "expected_value": "Establishes whether the workbook formula itself can be evaluated on earlier seasons with retained inputs, and what such a test could show.",
+ "permitted_sources": [
+  "retained repository data only (legacy code bundle, workbook snapshot, acquisition receipt, foundation); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded; owner safeguards of 2026-12-19 followed"
+ },
+ "completion_criteria": "Before any outcome analysis: confirm the formula's input definitions and fitting sample, and whether those inputs are retained for 2017-2024; suspend if the formula cannot be reproduced or the test would be in-sample.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "as_of": "2026-12-19",
+  "note": "state of retained repository data (journal main plus production overlay at c5c3fe59) on 2026-12-19, about the workbook prior formula fitted on 2016-2025; no 2025 data loaded"
+ },
+ "hypothesis": "Feasibility first: the workbook prior formula can be re-applied to 2017-2024 with retained inputs and evaluated out of its fitting sample.",
+ "method": "inputs_inventory.py reads the legacy code bundle (prior.py, priorfit.json), the workbook snapshot's Model Settings text, the acquisition receipt's endpoints and the foundation recruiting fields, with hashes; no outcome computed.",
+ "verdict": "suspended",
+ "confidence": "high",
+ "summary": "The question cannot be answered as worded with retained data. The workbook prior's talent input is a team talent composite (mean 672, SD 136) taken from a private roster file; no retained source holds that composite (the acquisitions have no team-talent endpoint, and the foundation file holds recruiting-class grades only). Its returning-production input is returning PPA share (mean 0.418, SD 0.279), which is retained. More fundamentally, the workbook says the formula was fitted on 2016-2025, so applying it to 2017-2024 would test it on its own fitting sample, where its pooled errors are by construction close to uncorrelated with each input; 'recurrence' there cannot be measured out of sample. The substantive question, how returning production relates to season strength in earlier seasons, is addressed by C-20261219T1609Z-Q-028. This item is suspended.",
+ "claims": [
+  {
+   "text": "The workbook's 2026 preseason prior uses, per its code bundle, a team talent composite (z-scored within season; fitted mean 672.0, SD 135.9) and returning PPA share (fitted mean 0.418, SD 0.279) read from a private roster file, with coefficients 0.4569 (previous rating), 4.0926 (talent z), 1.5987 (returning z), -2.9411 (coaching change) and intercept 0.9847; the workbook labels it 'fitted on 2016-2025'.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-19",
+    "note": "state of retained repository data (journal main plus production overlay at c5c3fe59) on 2026-12-19, about the workbook prior formula fitted on 2016-2025; no 2025 data loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T2008Z-Q-024-S1/inputs_inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "priorfit, prior_py_* flags, model_settings_text (hashed inputs)"
+    }
+   ]
+  },
+  {
+   "text": "No retained repository source holds the team talent composite: the acquired data's endpoints are games, portal, returning, rankings, records, season stats, advanced stats and FBS teams (no team-talent endpoint), and the foundation file holds recruiting-class grades, stars and blue-chip shares only; the code that wrote priorfit.json is not in the bundle.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-19",
+    "note": "state of retained repository data (journal main plus production overlay at c5c3fe59) on 2026-12-19, about the workbook prior formula fitted on 2016-2025; no 2025 data loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T2008Z-Q-024-S1/inputs_inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "acquired_endpoints, talent_composite_endpoint_retained, foundation_recruiting_fields, priorfit_fitting_code_in_bundle"
+    }
+   ]
+  },
+  {
+   "text": "Because the formula was fitted on 2016-2025, its pooled error on 2017-2024 would be close to uncorrelated with each input by construction, so a recurrence test on those seasons would be in-sample; only per-season variation or a walk-forward refit (as in C-20261219T1609Z-Q-028) can speak to it.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-19",
+    "note": "state of retained repository data (journal main plus production overlay at c5c3fe59) on 2026-12-19, about the workbook prior formula fitted on 2016-2025; no 2025 data loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T2008Z-Q-024-S1/inputs_inventory.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher's reasoning from the stated fitting sample; least-squares residuals are orthogonal to fitted inputs"
+    }
+   ]
+  },
+  {
+   "text": "Whether the 2026 returning-production over-weighting recurs for the workbook formula itself in earlier seasons is unknown with retained data.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-19",
+    "note": "state of retained repository data (journal main plus production overlay at c5c3fe59) on 2026-12-19, about the workbook prior formula fitted on 2016-2025; no 2025 data loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261219T2008Z-Q-024-S1/inputs_inventory.json",
+     "label": "U",
+     "stance": "for",
+     "note": "talent composite not retained; fitting sample overlaps"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Hashed inventory of the formula's definitions and retained inputs [D]."
+ ],
+ "evidence_against": [
+  "A proxy talent input (four-class recruiting grade) could approximate the composite, but the result would no longer be the workbook formula [I].",
+  "The production repository may hold the private roster file or the fitting code; it is outside the research workspace [U]."
+ ],
+ "data": [
+  {
+   "path": "research/archive/legacy-spreadsheet/research-code-bundle-2026-10-13.txt",
+   "sha256": "ab1e0b50400f74380d5a9c2243d1132b66cc84bbd6b7070e52d80c532219718b",
+   "role": "input"
+  },
+  {
+   "path": "research/archive/legacy-spreadsheet/workbook-snapshot-2026-11-29.json.gz",
+   "sha256": "194985f526166547087fb7fad0b41d119de734ce665a21d7b0c1f22741003820",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/receipt.json",
+   "sha256": "2d1e352560335fe88415683d7dedabc75bda3aae4e5987455f6309da861b29ae",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261219T2008Z-Q-024-S1/inputs_inventory.json",
+   "sha256": "21be2218b4d0ae30c2c038f7b82305980c96eea80d9e7aa5b4679d1ce9b886e4",
+   "role": "output of inputs_inventory.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261219T2008Z-Q-024-S1/inputs_inventory.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Out-of-sample recurrence of the returning-production weight error for the workbook formula needs the team talent composite by season and the formula's fitting code (not retained) [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": null,
+ "started_at": "2026-12-19T20:08:19+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-19T20:10:28+00:00"
+}

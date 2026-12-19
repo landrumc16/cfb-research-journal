@@ -600,10 +600,12 @@
    "feasibility": 2,
    "urgency": 3,
    "id": "C-20261216T2008Z-Q-024-S1",
-   "status": "backlog",
+   "status": "suspended",
    "origin": "C-20261216T2008Z-Q-024",
    "depth": 1,
-   "note": "2026-12-19, research desk A: C-20261219T1609Z-Q-028 found the returning-offensive-production weight in 2019-2024 (0.149 SD per SD, CI 0.103-0.200) about equal to the 2026 workbook's implied 0.151. This item remains distinct (it applies the workbook formula itself) but should cite that cycle and first establish how the workbook builds its returning-production z."
+   "note": "2026-12-19, research desk A: C-20261219T1609Z-Q-028 found the returning-offensive-production weight in 2019-2024 (0.149 SD per SD, CI 0.103-0.200) about equal to the 2026 workbook's implied 0.151. This item remains distinct (it applies the workbook formula itself) but should cite that cycle and first establish how the workbook builds its returning-production z.",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261219T2008Z-Q-024-S1"
   },
   {
    "pillar": "accountability",

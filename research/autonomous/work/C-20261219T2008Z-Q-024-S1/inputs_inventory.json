@@ -1,0 +1,62 @@
+{
+ "note": "inventory only; no outcome computed; 2025 data not loaded",
+ "inputs_sha256": {
+  "research/archive/legacy-spreadsheet/research-code-bundle-2026-10-13.txt": "ab1e0b50400f74380d5a9c2243d1132b66cc84bbd6b7070e52d80c532219718b",
+  "research/archive/legacy-spreadsheet/workbook-snapshot-2026-11-29.json.gz": "194985f526166547087fb7fad0b41d119de734ce665a21d7b0c1f22741003820",
+  "data/knowledge/acquired/receipt.json": "2d1e352560335fe88415683d7dedabc75bda3aae4e5987455f6309da861b29ae",
+  "research/v6/foundation.json.gz": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106"
+ },
+ "bundle_files": [
+  "engine.py",
+  "tune.py",
+  "eff.py",
+  "mk.py",
+  "edge.py",
+  "tuned.json",
+  "prior.py",
+  "prior2.py",
+  "priorfit.json"
+ ],
+ "priorfit": {
+  "coef": [
+   0.45693055343809613,
+   4.092570433379044,
+   1.5987108760291844,
+   -2.9411499472383165
+  ],
+  "intercept": 0.9847203924224215,
+  "mean_talent": 672.0002173913043,
+  "sd_talent": 135.87033321832072,
+  "mean_ret": 0.4182647058823529,
+  "sd_ret": 0.2792797146972804
+ },
+ "prior_py_talent_source": true,
+ "prior_py_returning_source": true,
+ "prior_py_reads_private_roster_pickle": true,
+ "priorfit_fitting_code_in_bundle": false,
+ "model_settings_text": {
+  "A15": "Roster-based preseason prior (fitted on 2016-2025)",
+  "B13": "Evidence: tuned on 10 seasons (walk-forward 2022-25). Roster-based preseason prior (last rating + talent + returning production + coaching change) tested on the true 2026 holdout, weeks 1-6, 329 games: log loss 0.573 with no prior, 0.508 with the old 0.7x last-year prior, 0.4997 with the new prior. The closing betting line remains the ceiling (73.2% / 0.523 on 2022-25)."
+ },
+ "acquired_endpoints": [
+  "/games",
+  "/player/portal",
+  "/player/returning",
+  "/rankings",
+  "/records",
+  "/stats/season",
+  "/stats/season/advanced",
+  "/teams/fbs"
+ ],
+ "talent_composite_endpoint_retained": false,
+ "foundation_recruiting_fields": [
+  "blue_chip_share",
+  "grade_rated",
+  "grade_scale",
+  "mean_publisher_grade",
+  "mean_stars",
+  "players",
+  "source_grades_over_100",
+  "star_rated"
+ ]
+}

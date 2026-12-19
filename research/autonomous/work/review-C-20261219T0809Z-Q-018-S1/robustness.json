@@ -1,0 +1,45 @@
+{
+ "note": "review checks (exploratory; no verdict weight)",
+ "a_later_season_validation": {
+  "n_dev": 2695,
+  "n_val": 909,
+  "coef": [
+   0.0,
+   0.0309,
+   0.0092
+  ],
+  "oos_r2": 0.001,
+  "ci95": [
+   -0.0005,
+   0.0026
+  ]
+ },
+ "b_previous_season_turnover_gap": {
+  "n_dev": 2182,
+  "n_val": 1470,
+  "coef": [
+   0.008,
+   0.0334
+  ],
+  "oos_r2": 0.001,
+  "ci95": [
+   -0.0005,
+   0.0025
+  ]
+ },
+ "b_combined_with_season_to_date": {
+  "n_dev": 2182,
+  "n_val": 1470,
+  "coef": [
+   0.0081,
+   0.0185,
+   -0.0146,
+   0.0355
+  ],
+  "oos_r2": 0.0003,
+  "ci95": [
+   -0.0018,
+   0.0024
+  ]
+ }
+}

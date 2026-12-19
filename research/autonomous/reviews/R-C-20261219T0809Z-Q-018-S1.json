@@ -1,0 +1,15 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran turnover_predict.py (python3 -I, repo root, production overlay c5c3fe59): turnover_predict.json is byte-identical (sha256 a5f2f7aa...); input hashes for 2016-2024 and 2026 team-games and data/pregame-2026-history.json match. P1 out-of-sample R^2 -0.0007 (CI -0.0018 to +0.0003); P2 r 0.035 (CI -0.103 to +0.174); preregistered verdict 'contradicted' reproduces.",
+  "Preregistration: commit 8412e59a (2026-12-19 08:10:27 UTC) precedes result commit 8bfdd20a (08:11:36); code implements the stated predictors, baseline, split, bootstrap and verdict table. Profiles use earlier dates only; season() asserts s != 2025; regular season only.",
+  "Robustness (review script work/review-C-20261219T0809Z-Q-018-S1/robustness.py, output robustness.json; same rows and development fit; seed 20261220): later-season validation games only (909) R^2 0.0010 (CI -0.0005 to +0.0026); previous full-season turnover margin per game as predictor (fit 2017-2021, validate 2022-2024, 1,470 games; 2026 excluded because it would need 2025) R^2 0.0010 (CI -0.0005 to +0.0025); combined with the season-to-date predictors R^2 0.0003 (CI -0.0018 to +0.0024). No version reaches even 0.3% of turnover-margin variance beyond strength.",
+  "Grounding: league-wide, no named subjects. Sources: no web; evidence D. The owner ruling of 2026-12-19 on R-2025-W6-14 does not affect this finding (no 2025 data or end-of-2025 quantity used)."
+ ],
+ "notes": "Upheld. The finding reproduces, follows its preregistration, and its conclusion survives later-season profiles and a prior-season turnover profile: neither season-to-date turnover and havoc rates nor last season's turnover margin predicts the next game's turnover margin beyond team strength. The finding's own caveat that interception and fumble components are not separated remains (the retained rows hold only total turnovers). Publication text is accurate and approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261219T0809Z-Q-018-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-19T20:09:08.613852+00:00"
+}
