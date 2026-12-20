@@ -1,0 +1,45 @@
+{
+ "note": "review checks (exploratory; no verdict weight); independent results-only rating, all regular-season weeks",
+ "team_game_obs": 2696,
+ "pooled_model_like_finding": {
+  "coef": [
+   -0.0,
+   0.745,
+   4.377
+  ],
+  "per_conference_mean_residual": {
+   "ACC": -0.69,
+   "American Athletic": -1.37,
+   "Big 12": 4.86,
+   "Big Ten": 4.14,
+   "Conference USA": -3.38,
+   "Mid-American": -6.27,
+   "Mountain West": -0.19,
+   "Pac-12": -0.51,
+   "SEC": 5.72,
+   "Sun Belt": -1.49
+  },
+  "sd_of_conference_means": 3.59
+ },
+ "with_conference_mean_term": {
+  "coef": [
+   -0.0,
+   0.668,
+   0.218,
+   3.809
+  ],
+  "per_conference_mean_residual": {
+   "ACC": -1.57,
+   "American Athletic": -1.33,
+   "Big 12": 3.69,
+   "Big Ten": 3.2,
+   "Conference USA": -1.85,
+   "Mid-American": -5.1,
+   "Mountain West": 0.66,
+   "Pac-12": -1.93,
+   "SEC": 4.24,
+   "Sun Belt": -0.69
+  },
+  "sd_of_conference_means": 2.83
+ }
+}

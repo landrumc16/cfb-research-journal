@@ -1,0 +1,16 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran conference_exposure.py and posthoc_identification.py (python3 -I, repo root, production overlay b38172f3): conference_exposure.json (8a1829b4...) and posthoc_identification.json (e6cc00bb...) are byte-identical; inputs match the record. Primary effect -0.70 points (CI -5.74 to +3.31); preregistered verdict 'inconclusive' reproduces.",
+  "Preregistration: commit a795d7f5 (2026-12-20 00:10:21 UTC) precedes result commit fdc4b42e (00:11:55); the code implements the stated reconstruction, exposure, outcome, weighting and conference-clustered bootstrap. Pairs 2016->17 ... 2023->24 only; replay records for 2025 are filtered out on load; regular season only.",
+  "Contrary check on the descriptive conference pattern (review script work/review-C-20261220T0009Z-Q-029/alt_rating.py, output alt_rating.json; the finding's own game and conference builders and outcome construction, 2,696 team-game observations): replacing the reconstructed replay rating with an independent results-only rating (least squares on actual regular-season FBS-vs-FBS margins of season s, all weeks, margin cap 45) gives the same direction at about half the size: SEC +5.7, Big 12 +4.9, Big Ten +4.1, Mid-American -6.3, Conference USA -3.4 points per game (SD of conference means 3.6). Adding the difference in conference mean ratings as a predictor (coefficient 0.22) shrinks the spread only to SD 2.8 (SEC +4.2, Big 12 +3.7, Big Ten +3.2, Mid-American -5.1).",
+  "Grounding: conferences only, no named team, game or person. Sources: no web; evidence D, I, U as labelled."
+ ],
+ "notes": "Qualified. The primary result reproduces and the inconclusive verdict is correct. The qualification concerns the summary's reading of the descriptive conference pattern, that it 'may partly reflect the reconstruction rather than the published model'. An independent rating built from actual margins over the whole regular season shows the same direction (power conferences beat their prior-season rating gap in next-season cross-conference games; the MAC and Conference USA fall short), at roughly half the reconstruction's size, and the pattern survives a conference-mean term. So the direction is not specific to the thinly linked late-season reconstruction; the larger magnitudes in the finding (Big 12 +10.8, Mid-American -11.4) probably are partly reconstruction effects. Whether the pattern reflects a schedule-adjustment bias in ratings or real between-season differences between conferences (rosters, resources) is still not identified. The queued follow-up (C-20261220T0009Z-Q-029-S1) should take this into account.",
+ "corrections": [
+  "Context added: with an independent results-only rating (all regular-season weeks), next-season cross-conference residuals keep the same conference direction at about half the size (SEC +5.7, Big 12 +4.9, Big Ten +4.1, Mid-American -6.3, Conference USA -3.4 points per game) and persist after a conference-mean term; the direction is not a reconstruction artefact, though the finding's larger magnitudes may partly be [D, review script alt_rating.py; exploratory]."
+ ],
+ "cycle_id": "C-20261220T0009Z-Q-029",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-20T12:09:08.926682+00:00"
+}
