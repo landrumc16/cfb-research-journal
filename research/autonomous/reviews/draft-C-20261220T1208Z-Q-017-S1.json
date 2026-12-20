@@ -1,0 +1,21 @@
+{"outcome": "qualified",
+ "checks": [
+  "Re-ran arrivals.py (python3 -I, repo root): arrivals.json byte-identical (83914fd6...6d67), matching the record. c0 0.386, c1 0.400, A -0.037 (CI -0.083 to -0.005), d_tal 0.576 (CI 0.236 to 0.912), ret 0.071; preregistered verdict contradicted.",
+  "Preregistration: committed in 34734493 (2026-12-20 12:09:30 UTC) before the result commit 67e2ed94 (12:10:20).",
+  "Grounding and sources: league-wide claims with no named subjects; no web sources; D labels map to the hashed output. No reserved samples (pairs end 2023->24; 2025 not loaded).",
+  "Contrary check (research/autonomous/work/review-C-20261220T1208Z-Q-017-S1/review_checks.py), same rows and bootstrap: M1 written in levels (tal_s and tal_{s+1} instead of tal_s and d_tal) gives tal_{s+1} 0.576 (CI 0.236 to 0.912) and tal_s -0.175 (CI -0.513 to 0.157); the two forms are the same model (0.400 = -0.175 + 0.576). Four-class talent in s and s+1 correlate 0.988. In the levels form next season's talent, which includes the newest class, carries the association and this season's talent does not."
+ ],
+ "notes": "Qualified. The analysis reproduces exactly and the preregistered rule was applied as written, but the rule's metric (A = 1 - c1/c0 with tal_s and d_tal) depends on how the model is parametrised: written with tal_s and tal_{s+1}, the same fit puts the weight on next season's talent. Because the two talent measures share three of four classes (r = 0.988), the data cannot separate the arriving class from the returning classes. What the finding does support: programs moved toward their four-class talent level, and year-to-year changes in that level are small (SD 4.5 percentile points), so they account for little of the movement in variance terms. The summary's 'comes from the talent level already in its four-year classes, not from the change' and the publication's 'not mainly toward their newest recruits' go beyond that.",
+ "corrections": [
+  "Summary and claim 4: the attribution to 'talent already on the roster' rather than the arriving class is not identified; in an equivalent parametrisation next-season talent carries the coefficient (0.576, CI 0.236 to 0.912) and this-season talent is -0.175 (CI -0.513 to 0.157) [D, review_checks.py]. Read as: efficiency moves toward the four-class talent level; whether newest recruits or returning classes drive it cannot be separated with these measures.",
+  "Claim 1 context: the preregistered 'share explained' A is specific to the tal_s + d_tal parametrisation and should not be read as evidence against an arriving-class effect.",
+  "Publication revised to drop the newest-recruits contrast."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Programs tended to move toward their four-year recruiting talent the next season, 2019-2024",
+  "summary": "Across 601 FBS team-seasons from 2019 to 2024, programs whose efficiency lagged their four-year recruiting talent tended to catch up the next season. Whether the newest class or the returning classes drove it cannot be separated with these measures, because they share most of the same players' ratings; transfers and roster changes were not fully measured.",
+  "categories": ["personnel", "trajectory"],
+  "teams": [],
+  "season": 2024
+ }}

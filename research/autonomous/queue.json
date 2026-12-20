@@ -689,7 +689,9 @@
    "relevance": "Historical ranking accuracy is a named priority and gives the launch an honest public benchmark; postseason games are used only for evaluation, as R-POST requires.",
    "value": 3,
    "feasibility": 2,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-20T16:09Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "pillar": "teams",
