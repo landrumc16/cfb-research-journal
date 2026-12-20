@@ -673,7 +673,9 @@
    "relevance": "Ranking stability, meaningful differences and team strength tiers are named priorities; Q-026 found adjacent ranks are usually statistical ties, so tiers may communicate rank more honestly than single positions.",
    "value": 3,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-20T08:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-031",

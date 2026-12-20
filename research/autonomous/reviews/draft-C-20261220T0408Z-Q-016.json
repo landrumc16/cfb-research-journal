@@ -1,0 +1,21 @@
+{"outcome": "qualified",
+ "checks": [
+  "Re-ran finish.py (python3 -I, repo root): finish.json byte-identical (0c20390d...8505), matching the record. Offense within-season r 0.049 (CI -0.016 to 0.116), noise share 0.906; same-coach season-to-season r 0.109 (CI 0.034 to 0.182); preregistered verdict contradicted.",
+  "Preregistration: committed in 2fe259a0 (2026-12-20 04:09:51 UTC) before the result commit a0a795f2 (04:10:44). The substitution of a within-season primary test for the question's across-season test is stated in advance with its reason (the across-season samples were used by C2).",
+  "Grounding and sources: league-wide claims with no named subjects; no web sources; D labels map to the hashed output; the definition caveat is labelled U/I. No reserved samples.",
+  "Contrary check (research/autonomous/work/review-C-20261220T0408Z-Q-016/review_checks.py, from the finding's own output): with 90.6% of half-season finish variance being binomial noise, a perfectly stable trait could show a split-half correlation of at most about 0.094, below the preregistered 0.20 bar, so the 'contradicted' outcome was guaranteed regardless of whether a stable trait exists. Noise-corrected, the within-season r is about 0.52 (interval about -0.17 to 1.2, uninformative). The descriptive same-coach season-to-season r (0.109) corresponds to roughly 0.64 noise-corrected (interval about 0.20 to 1.06, approximate), which points toward a persistent component rather than against one."
+ ],
+ "notes": "Qualified. The analysis reproduces exactly and the preregistered rule was applied as written, but the rule could not have produced any other verdict: the 0.20 bar exceeds the measure's reliability ceiling (about 0.09 per half-season). The data therefore cannot say whether close-late finishing is a stable staff trait; they show that an observed half-season of close-late performance carries almost no predictive information, which is the useful practical point. The summary's 'is not a stable trait even within one season under the same staff' and the publication's framing overstate this. The noise correction is approximate (binomial noise on the late component only; overall success-rate noise ignored), so the corrected values are indicative, not estimates to cite.",
+ "corrections": [
+  "Summary and claim 1 interpretation: 'not a stable trait' is not supported; the preregistered 0.20 bar exceeds the half-season reliability ceiling (about 0.094 with 90.6% noise), so the test could not detect a stable trait. Read as: observed close-late performance over half a season has almost no predictive value; whether a true staff trait exists is unknown [D, review_checks.py].",
+  "Claim 3 context: the same-coach season-to-season r of 0.109 is about 0.64 after an approximate noise correction (interval about 0.20 to 1.06), consistent with a persistent but very hard-to-measure component; descriptive and not independent of C2.",
+  "Publication revised to describe predictability of observed performance rather than absence of a trait."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Close-game fourth-quarter performance over half a season told little about the rest of it, 2016-2026",
+  "summary": "Across 939 FBS team-seasons, how much better or worse an offense played in close fourth quarters than in the rest of its games in the first half of a season said almost nothing about the second half. About 42 such plays per half are mostly chance, so whether coaching staffs have a lasting late-game edge remains an open question; in-game adjustments were not measured.",
+  "categories": ["coaching", "offense"],
+  "teams": [],
+  "season": 2026
+ }}

@@ -1,0 +1,19 @@
+{
+ "half_season_noise_share": 0.906,
+ "half_season_reliability_ceiling": 0.094,
+ "preregistered_bar": 0.2,
+ "bar_exceeds_ceiling": true,
+ "within_season_r": 0.049,
+ "within_season_r_noise_corrected": 0.52,
+ "within_season_ci_noise_corrected": [
+  -0.17,
+  1.23
+ ],
+ "full_season_reliability_approx": 0.171,
+ "same_coach_season_to_season_r": 0.109,
+ "same_coach_r_noise_corrected_approx": 0.64,
+ "same_coach_ci_noise_corrected_approx": [
+  0.2,
+  1.06
+ ]
+}
