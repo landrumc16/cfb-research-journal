@@ -1,0 +1,186 @@
+{
+ "cycle_id": "C-20261220T2008Z-Q-011-S1",
+ "item_id": "C-20261215T1613Z-Q-011-S1",
+ "question": "Do season-to-date rushing and dropback success edges add beyond a unit-blind overall success-rate edge in games the points baseline rates close (|d| < 3), where matchup detail could decide a toss-up? Preregister before looking; validation games of C-20261215T1613Z-Q-011 have been seen in aggregate only.",
+ "pillar": "matchups",
+ "relevance": "Q-011 found no unit-specific gain on average; toss-up games are where a matchup explanation most needs a unit argument.",
+ "existing_knowledge": [
+  "C-20261215T1613Z-Q-011 (upheld): unit split adds +0.015 RMSE points beyond overall success rate over all 2,140 validation games (CI -0.019 to +0.048).",
+  "Review of Q-011 (this desk, 2026-12-16; exploratory): in the 428 validation games with the largest rushing/dropback edge disagreement, +0.114 (CI -0.024 to +0.247).",
+  "C-20261216T0408Z-Q-013 (reviewed): no extra loss for pass-heavy offenses against high-sack defenses; C-20261216T0812Z-Q-020 (reviewed): havoc-by-struggling-offense interaction small."
+ ],
+ "expected_value": "Tells matchup writing whether a run/pass unit argument can decide a toss-up beyond overall efficiency.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 59d53d17) on RMSE(M2) - RMSE(M3) in validation toss-up games.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "development 2016-2021, validation 2022-2024 and 2026 regular seasons, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261220T2008Z-Q-011-S1/preregistration.md",
+ "hypothesis": "H: in validation games the points baseline rates close (|d| < 3), adding season-to-date rushing and dropback success edges to an overall success-rate edge improves margin RMSE by at least 0.15 points with a CI above zero.",
+ "method": "C-20261215T1613Z-Q-011's builder and models; coefficients fitted on all 2,858 development games (2016-2021); evaluated on the 627 validation games (2022-2024, 2026) with |d| < 3. Improvement RMSE(M2) - RMSE(M3); 2,000 game resamples (seed 20261220). Descriptive: winner-pick accuracy, refit on 765 development toss-ups.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Splitting efficiency into rushing and dropback edges did not help predict games the strength baseline rated as toss-ups. In 627 validation games (2022-2024 and 2026) with a points-baseline gap under 3, the split improved margin error by 0.02 points beyond a single overall success-rate edge (CI -0.04 to +0.09), so a gain of 0.15 points or more is ruled out and the preregistered rule gives contradicted. It picked the same winners (63.2% vs 63.0%), and refitting on development toss-ups made it slightly worse (-0.08). In close games, as overall, the run/pass composition of a matchup added nothing detectable to who wins or by how much.",
+ "claims": [
+  {
+   "text": "In 627 FBS validation games (2022-2024, 2026) with a season-to-date points-baseline gap under 3 points, adding rushing and dropback success edges to an overall success-rate edge improved out-of-sample margin RMSE by 0.019 points (16.364 to 16.345; CI -0.042 to +0.085); the preregistered rule gives contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "development 2016-2021, validation 2022-2024 and 2026 regular seasons, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T2008Z-Q-011-S1/tossups.json",
+     "label": "D",
+     "stance": "for",
+     "note": "improvement_M2_minus_M3, ci95, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "In the same games the unit-split model picked the winner 63.2% of the time against 63.0% for the overall-efficiency model (difference +0.2 points, CI -1.6 to +1.9); refitting coefficients on 765 development toss-ups gave an improvement of -0.082 (CI -0.237 to +0.079).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "development 2016-2021, validation 2022-2024 and 2026 regular seasons, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T2008Z-Q-011-S1/tossups.json",
+     "label": "D",
+     "stance": "for",
+     "note": "winner_accuracy, refit_on_dev_tossups (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: in games rated as toss-ups, present the overall efficiency edge, not a rushing-versus-passing unit argument, as the evidence on who should win.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "development 2016-2021, validation 2022-2024 and 2026 regular seasons, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T2008Z-Q-011-S1/tossups.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Interval excludes a 0.15-point gain; winner picks identical within 2 points [D]."
+ ],
+ "evidence_against": [
+  "Season-to-date unit rates are unadjusted for opponents; adjusted unit edges were not tested [I].",
+  "Interactions at the extremes (large single-unit mismatches) are not targeted by the |d| < 3 subset [I].",
+  "The subset is defined by the points baseline, which is itself noisy early in the season [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261215T1613Z-Q-011/unit_edges.py",
+   "sha256": "ca19d64a47b52a58500b2b83224171d1d9ffb7640dbec6913f3008e171d6c0bb",
+   "role": "input (builder and models)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T2008Z-Q-011-S1/tossups.json",
+   "sha256": "2d9fd8a78809f39d9515c5b2d3f7f4a491b116387514953d041a64ca7f5c6d5a",
+   "role": "output of tossups.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261220T2008Z-Q-011-S1/tossups.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether opponent-adjusted unit edges behave differently in toss-ups [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "In toss-up games, run-versus-pass matchups added nothing beyond overall efficiency, 2022-2026",
+  "summary": "Across 627 FBS regular-season games from 2022 to 2026 (2025 excluded) that team strength rated as close, splitting efficiency into rushing and passing matchups did not improve predictions of the margin or the winner beyond one overall efficiency gap. Opponent-adjusted unit measures were not tested.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-20T20:08:19+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-20T20:10:11+00:00",
+ "status": "researcher_finding"
+}
