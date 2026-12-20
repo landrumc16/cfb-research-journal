@@ -1,0 +1,188 @@
+{
+ "cycle_id": "C-20261220T1208Z-Q-017-S1",
+ "item_id": "C-20261216T1208Z-Q-017-S1",
+ "question": "Does next-season efficiency move toward talent because of the arriving class (talent_{s+1} - talent_s) or toward the returning roster's talent? Extend C-20261216T1208Z-Q-017 with the change in four-class talent and roster retention (foundation roster fields); preregister; that cycle's pairs have been seen.",
+ "pillar": "personnel",
+ "relevance": "Separates recruiting replenishment from development when a preview says a program should improve.",
+ "existing_knowledge": [
+  "C-20261216T1208Z-Q-017 (independently reviewed, upheld): next-season efficiency percentile rises 0.386 per four-class talent percentile holding current efficiency (CI 0.312-0.468); robust to a second season of efficiency.",
+  "C-20261219T1609Z-Q-028 (reviewed, qualified): returning offensive production carries about 0.15 SD of season rating per SD beyond prior rating and talent; transfer-portal counts added nothing clear (2022-2024)."
+ ],
+ "expected_value": "Tells a preview whether to expect a program to move toward its talent because of who arrives or because of the talent already on the roster.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games, research/v6/foundation.json.gz); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 34734493) on A = 1 - c1/c0 and the arriving-talent coefficient.",
+ "period": {
+  "start": "2019",
+  "end": "2024",
+  "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261220T1208Z-Q-017-S1/preregistration.md",
+ "hypothesis": "H: movement toward talent comes mainly from the arriving class: the change in four-class talent percentile has a positive coefficient and, with roster retention, absorbs more than half of the season-s talent coefficient.",
+ "method": "601 FBS team-season pairs (128 teams, 2019->20 to 2023->24) rebuilt with C-20261216T1208Z-Q-017's own builders. M0: eff_{s+1} ~ eff_s + talent_s; M1 adds d_tal (talent percentile s+1 minus s) and roster retention (foundation retained_share_of_prior_roster, s+1). A = 1 - c1/c0 for the talent_s coefficient; team-clustered bootstrap 2,000 reps (seed 20261220).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "The movement of a program's efficiency toward its recruited talent comes from the talent level already in its four-year classes, not from the change in talent the next class brings. Adding the change in four-class talent and the share of the roster retained left the talent coefficient unchanged (0.386 to 0.400; share explained -0.04, CI -0.08 to -0.005), so the preregistered rule gives contradicted. The change in talent did add on its own (0.58 next-season percentile points per point, CI 0.24 to 0.91), but it varies little from year to year (SD 4.5 points), so it explains little of the movement. Roster retention added nothing clear (0.07, CI -0.12 to 0.28). Transfers are not in four-class talent, and nothing here separates player development from coaching.",
+ "claims": [
+  {
+   "text": "In 601 FBS team-season pairs (2019->20 to 2023->24), adding the change in four-class talent percentile and roster retention changed the season-s talent coefficient from 0.386 to 0.400; the share explained was -0.037 (team-clustered CI -0.083 to -0.005), below the preregistered 0.5, so the preregistered rule gives contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1208Z-Q-017-S1/arrivals.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.c0, c1, A; ci95; preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The change in four-class talent percentile from s to s+1 carried 0.576 next-season efficiency percentile points per point (CI 0.236 to 0.912) beyond the talent level, but its spread is small (SD 4.52 points) next to the talent level's; roster retention carried 0.071 per percentage point (CI -0.124 to 0.285).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1208Z-Q-017-S1/arrivals.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.d_tal, ret; sd_d_tal"
+    }
+   ]
+  },
+  {
+   "text": "The talent coefficient was not absorbed in any subset: without pairs touching 2020 (384 pairs) 0.436 to 0.458; under an unchanged head coach (459) 0.376 to 0.388; after a coaching change (98) 0.459 to 0.504.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1208Z-Q-017-S1/arrivals.json",
+     "label": "D",
+     "stance": "for",
+     "note": "without_2020_pairs, same_coach, changed_coach (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Inference for previews: expect a program to move toward the talent already in its four recruiting classes; a strong incoming class adds a little on top, and roster turnover as counted here does not change the expectation.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "regular-season FBS team-season pairs 2019->20 to 2023->24; four-class talent from recruiting classes 2016-2024; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1208Z-Q-017-S1/arrivals.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "A's interval lies entirely below zero; the talent level's coefficient is unchanged in every subset [D]."
+ ],
+ "evidence_against": [
+  "Four-class talent in s already includes three of the four classes on the s+1 roster, so 'talent level' and 'returning roster talent' overlap by construction [I].",
+  "Transfers and attrition by talent level are not measured; retention is roster membership, not playing time or quality [I].",
+  "Recruiting grades are publisher snapshots [D: foundation limitations, internal]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T1208Z-Q-017/talent_gap.py",
+   "sha256": "7ba4d26cfb5cb4857c9d9d15e9b25d999914ca0f4e68c4ce89af77ca8e276e86",
+   "role": "input (builders)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T1208Z-Q-017-S1/arrivals.json",
+   "sha256": "83914fd6983489b49550c6eb264a240c00a2a5b9612d0217544f061a1d476d67",
+   "role": "output of arrivals.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261220T1208Z-Q-017-S1/arrivals.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The role of incoming transfers by talent level, which four-class recruiting talent does not include [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Programs moved toward the talent already on their rosters, not mainly toward their newest recruits, 2019-2024",
+  "summary": "Across 601 FBS team-seasons from 2019 to 2024, programs whose efficiency lagged their four-year recruiting talent tended to catch up the next season because of the talent already in those classes; a stronger incoming class added only a little, and roster turnover counts added nothing clear. Transfers were not measured.",
+  "categories": [
+   "personnel",
+   "trajectory"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-20T12:08:19+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-20T12:10:20+00:00",
+ "status": "researcher_finding"
+}
