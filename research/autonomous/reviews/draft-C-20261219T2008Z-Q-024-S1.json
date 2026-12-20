@@ -1,0 +1,10 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran inputs_inventory.py (python3 -I, repo root): inputs_inventory.json byte-identical (21be2218...86e4). Code bundle hash matches the record (ab1e0b50...718b).",
+  "Claim 1 verified directly in research/archive/legacy-spreadsheet/research-code-bundle-2026-10-13.txt: the priorfit.json block lists coef [0.45693, 4.09257, 1.59871, -2.94115], intercept 0.98472, mean_talent 672.0, sd_talent 135.87, mean_ret 0.4183, sd_ret 0.2793; the feature code reads 'talent' and 'retPPA' from a roster frame; the workbook snapshot text reads 'fitted on 2016-2025'.",
+  "Claim 2 checked: the bundle contains prior-experiment code (a feature builder over 2016-2025 and walk-forward Ridge comparisons with test years 2019 and 2021-2025) but no code that writes priorfit.json; grep for 'priorfit' finds only the file block itself. Contrary search: no retained JSON or JSON.GZ under data/ or research/ (outside research/autonomous) holds a team 'talent' composite; data/knowledge/library/review-package.json only names private sources cfb_team_talent_2016... . Claim 2 stands.",
+  "Claim 3 (in-sample argument) is correctly labelled I: a formula fitted on 2016-2025 evaluated on 2017-2024 is in-sample by construction.",
+  "Grounding and sources: no named subjects; no web sources; D labels map to the hashed inventory output. No reserved samples (no 2025 file read; the bundle and workbook are code and text)."
+ ],
+ "notes": "Upheld. The inventory reproduces, the formula facts match the code bundle, and the suspension is the right verdict: the talent composite is not retained and an in-sample recurrence test would not be informative. Context for whoever reopens this: the bundle's own experiment code shows the developer compared walk-forward Ridge models on these same inputs with test years including 2025, in the private environment; those outputs are not retained, and any reuse must keep 2025 out under the owner's 2026-12-19 ruling. No publication block (suspended).",
+ "corrections": []}
