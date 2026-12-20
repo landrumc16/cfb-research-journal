@@ -665,7 +665,7 @@
   },
   {
    "id": "Q-030",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
    "pillar": "teams",
@@ -674,8 +674,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-20T08:10Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261220T0810Z-Q-030"
   },
   {
    "id": "Q-031",

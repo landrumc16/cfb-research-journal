@@ -1,0 +1,11 @@
+{
+ "note": "post-hoc",
+ "flipped_pairs": 3937,
+ "median_z_flipped": 0.2,
+ "p90_z_flipped": 0.672,
+ "max_z_flipped": 1.785,
+ "pairs_within_1_96_se": 45228,
+ "share_of_those_that_flipped": 0.087,
+ "pairs_within_0_5_se": 12947,
+ "share_of_those_that_flipped_0_5": 0.249
+}

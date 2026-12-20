@@ -1,0 +1,195 @@
+{
+ "cycle_id": "C-20261220T0810Z-Q-030",
+ "item_id": "Q-030",
+ "question": "How much of the week-to-week movement in published rankings is explainable by rating uncertainty alone, and how stable are rating-defined tiers (groups whose internal differences are within uncertainty) from week to week and season to season (2016-2024, 2026; 2025 excluded)?",
+ "pillar": "teams",
+ "relevance": "Tells the public app whether week-to-week ranking moves mean anything, and how to present groups of effectively tied teams.",
+ "existing_knowledge": [
+  "C-20261217T0810Z-Q-026 (reviewed, upheld): in the final 2026 rankings all adjacent orders were within an approximate 1.96 SE; that cycle's uncertainty approximation (residual SD / sqrt(games)) is reused here.",
+  "C-20261220T0009Z-Q-029 and research/v6/incumbent-baseline.json: no historical incumbent ratings retained for 2016-2024.",
+  "No prior cycle studies week-to-week ranking movement (cycles/ searched 'weekly', 'movement' on 2026-12-20)."
+ ],
+ "expected_value": "Gives the app a basis for describing weekly ranking changes and tiers to the public.",
+ "permitted_sources": [
+  "retained repository data only: workbook snapshot 2026-11-29 (RatingHistory) and data/season-2026-report.json from the production overlay; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; regular season only (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 4e7bcd3d, pushed 2026-12-20 08:10:57 UTC before analysis) on the share of week-to-week rating-order flips within 1.96 SE.",
+ "period": {
+  "start": "2026-09-19",
+  "end": "2026-11-29",
+  "as_of": "2026-12-15",
+  "note": "2026 regular season, production-model weekly ratings weeks 4-7 and 9-13 (workbook RatingHistory, snapshot Nov 29); 2016-2024 not retained; no 2025 or postseason data"
+ },
+ "preregistration": "research/autonomous/work/C-20261220T0810Z-Q-030/preregistration.md",
+ "hypothesis": "H: most week-to-week order changes in the 2026 production ratings occur between teams already within the ratings' uncertainty (share >= 0.80).",
+ "method": "Workbook RatingHistory: the production model's 2026 rating per team per week (weeks 1-7, 9-13 retained; weeks 4-13 used, teams with >= 3 games). Order by rating (weekly rank scores not retained). SE per team = residual SD (13.28 points, FBS-vs-FBS completed games against the final report ratings) / sqrt(games played). For eight consecutive available intervals, every pair whose order flipped; share flipped within 1.96 SE_diff at the earlier week; team-cluster bootstrap. Descriptive: top-25 moves of 3+ places, tier stability. Post-hoc: distance of flipped pairs in SE units, flip rate among close pairs. Seven teams appear under older spellings before week 9 and drop from those intervals.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Week-to-week changes in the 2026 rating order were shuffles among near-tied teams. All 3,937 order flips across weeks 4-13 were between teams within the ratings' approximate uncertainty at the earlier week, but that preregistered test was close to guaranteed because the band is wide (about 11 to 18 rating points). More informative, post-hoc: flipped pairs had been a median 0.2 standard errors apart (90% within 0.67), and only 9% of all pairs inside the band swapped in a given week. About a third of top-25 teams moved 3 or more places each week, and 60-93% of teams stayed in the same uncertainty tier from one week to the next. 2016-2024 and season-to-season tiers could not be studied.",
+ "claims": [
+  {
+   "text": "Across eight weekly intervals in the 2026 production model's ratings (weeks 4-13), all 3,937 pairwise order flips occurred between teams within 1.96 approximate standard errors of each other at the earlier week (team-cluster CI 1.00 to 1.00); the preregistered rule gives supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-09-19",
+    "end": "2026-11-29",
+    "as_of": "2026-12-15",
+    "note": "2026 regular season, production-model weekly ratings weeks 4-7 and 9-13 (workbook RatingHistory, snapshot Nov 29); 2016-2024 not retained; no 2025 or postseason data"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0810Z-Q-030/rating_movement.json",
+     "label": "D",
+     "stance": "for",
+     "note": "flips, share_within_uncertainty"
+    }
+   ]
+  },
+  {
+   "text": "The preregistered band is wide (1.96 SE of a rating difference is about 18.4 points at 4 games and 10.6 at 12 games, from a 13.28-point residual SD), so the primary share was close to guaranteed; post-hoc, flipped pairs had been a median 0.20 SE apart (90th percentile 0.67, maximum 1.79), and of 45,228 pairs within the band only 8.7% flipped by the next week (24.9% of pairs within 0.5 SE).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-09-19",
+    "end": "2026-11-29",
+    "as_of": "2026-12-15",
+    "note": "2026 regular season, production-model weekly ratings weeks 4-7 and 9-13 (workbook RatingHistory, snapshot Nov 29); 2016-2024 not retained; no 2025 or postseason data"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0810Z-Q-030/posthoc_flip_gaps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc, no verdict weight"
+    }
+   ]
+  },
+  {
+   "text": "Descriptive: 34.5% of top-25 teams moved 3 or more places between consecutive available weeks, and the share of teams keeping the same uncertainty-tier label ranged from 0.60 (weeks 4-5) to 0.93 (weeks 11-12), with 3 to 5 tiers per week.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-09-19",
+    "end": "2026-11-29",
+    "as_of": "2026-12-15",
+    "note": "2026 regular season, production-model weekly ratings weeks 4-7 and 9-13 (workbook RatingHistory, snapshot Nov 29); 2016-2024 not retained; no 2025 or postseason data"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0810Z-Q-030/rating_movement.json",
+     "label": "D",
+     "stance": "for",
+     "note": "top25_share_moving_3plus, tiers"
+    }
+   ]
+  },
+  {
+   "text": "Weekly ratings or rankings for 2016-2024 are not retained, and the 2026 weekly order here is by rating, not by the published rank score; season-to-season tier stability is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-09-19",
+    "end": "2026-11-29",
+    "as_of": "2026-12-15",
+    "note": "2026 regular season, production-model weekly ratings weeks 4-7 and 9-13 (workbook RatingHistory, snapshot Nov 29); 2016-2024 not retained; no 2025 or postseason data"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0810Z-Q-030/rating_movement.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not_retained, order_basis"
+    }
+   ]
+  },
+  {
+   "text": "Inference for the public app: present weekly rank changes inside a tier as shuffles among near-tied teams, and show tiers rather than exact ranks where differences are within uncertainty.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-09-19",
+    "end": "2026-11-29",
+    "as_of": "2026-12-15",
+    "note": "2026 regular season, production-model weekly ratings weeks 4-7 and 9-13 (workbook RatingHistory, snapshot Nov 29); 2016-2024 not retained; no 2025 or postseason data"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0810Z-Q-030/rating_movement.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and tiers"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261220T0810Z-Q-030/posthoc_flip_gaps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Every flip, in every interval, was between teams within the band [D].",
+  "Post-hoc: flips concentrated among the closest pairs [D]."
+ ],
+ "evidence_against": [
+  "The primary test had little power to fail: the band is wider than any plausible one-week rating move [D, I].",
+  "The SE approximation ignores the model's shrinkage toward its preseason prior (which narrows true uncertainty, especially early) and opponent-estimation error (which widens it) [I].",
+  "Rating order is not the published ranking order, which adds projected wins; weekly rank scores are not retained [U].",
+  "Week 8 is missing from the history; the 7-9 interval spans two weeks [D].",
+  "Seven teams appear under older spellings before week 9 and are excluded from those intervals [D]."
+ ],
+ "data": [
+  {
+   "path": "research/archive/legacy-spreadsheet/workbook-snapshot-2026-11-29.json.gz",
+   "sha256": "194985f526166547087fb7fad0b41d119de734ce665a21d7b0c1f22741003820",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/season-2026-report.json",
+   "sha256": "1d6507ec10d05d07152ccd37b7c271eff5ba3a3ca748539d877adc43d8b156c2",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T0810Z-Q-030/rating_movement.json",
+   "sha256": "7c69c668fd9ea92a758c6a0a0e18853f2c1b31977c438a1e8b4579a12675bdaf",
+   "role": "output of rating_movement.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T0810Z-Q-030/posthoc_flip_gaps.json",
+   "sha256": "c2201508b1c68e8f679eadf05ad880b69976d0ff50f54a919feca6320da7e5b4",
+   "role": "output of posthoc_flip_gaps.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261220T0810Z-Q-030/rating_movement.py",
+  "research/autonomous/work/C-20261220T0810Z-Q-030/posthoc_flip_gaps.py"
+ ],
+ "usage": {
+  "minutes": 17,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Weekly rank-score history and 2016-2024 weekly ratings would allow the full question; a model-based rating uncertainty would replace the approximation."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Weekly moves in the 2026 ratings were mostly shuffles among teams that were nearly tied",
+  "summary": "In the 2026 production ratings from mid-September to late November, teams that swapped places from one week to the next had usually been very close the week before, and most closely matched teams kept their order. About a third of top-25 teams moved three or more places in a typical week. Earlier seasons could not be checked, and the uncertainty measure is approximate.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-20T08:10:00+00:00",
+ "finished_at": "2026-12-20T08:12:18+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

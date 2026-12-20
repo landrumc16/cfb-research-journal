@@ -1,0 +1,119 @@
+{
+ "question": "Q-030",
+ "source": "workbook RatingHistory (2026 weekly production ratings) + data/season-2026-report.json",
+ "weeks_used": [
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "order_basis": "rating (weekly rank scores not retained)",
+ "residual_sd_points": 13.28,
+ "names_unmatched_to_schedule": [
+  "Connecticut",
+  "FAU",
+  "FIU",
+  "Hawaii",
+  "North Carolina State",
+  "San Jose State",
+  "UMass"
+ ],
+ "flips": 3937,
+ "share_within_uncertainty": 1.0,
+ "ci95": [
+  1.0,
+  1.0
+ ],
+ "preregistered_verdict": "supported",
+ "by_interval": {
+  "4-5": {
+   "flips": 662,
+   "within_share": 1.0
+  },
+  "5-6": {
+   "flips": 705,
+   "within_share": 1.0
+  },
+  "6-7": {
+   "flips": 1235,
+   "within_share": 1.0
+  },
+  "7-9": {
+   "flips": 329,
+   "within_share": 1.0
+  },
+  "9-10": {
+   "flips": 274,
+   "within_share": 1.0
+  },
+  "10-11": {
+   "flips": 277,
+   "within_share": 1.0
+  },
+  "11-12": {
+   "flips": 223,
+   "within_share": 1.0
+  },
+  "12-13": {
+   "flips": 232,
+   "within_share": 1.0
+  }
+ },
+ "top25_share_moving_3plus": 0.345,
+ "tiers": [
+  {
+   "iv": "4-5",
+   "teams": 129,
+   "tiers_w0": 3,
+   "same_tier_share": 0.597
+  },
+  {
+   "iv": "5-6",
+   "teams": 129,
+   "tiers_w0": 4,
+   "same_tier_share": 0.86
+  },
+  {
+   "iv": "6-7",
+   "teams": 138,
+   "tiers_w0": 4,
+   "same_tier_share": 0.674
+  },
+  {
+   "iv": "7-9",
+   "teams": 138,
+   "tiers_w0": 4,
+   "same_tier_share": 0.92
+  },
+  {
+   "iv": "9-10",
+   "teams": 138,
+   "tiers_w0": 4,
+   "same_tier_share": 0.732
+  },
+  {
+   "iv": "10-11",
+   "teams": 138,
+   "tiers_w0": 5,
+   "same_tier_share": 0.732
+  },
+  {
+   "iv": "11-12",
+   "teams": 138,
+   "tiers_w0": 5,
+   "same_tier_share": 0.928
+  },
+  {
+   "iv": "12-13",
+   "teams": 138,
+   "tiers_w0": 5,
+   "same_tier_share": 0.833
+  }
+ ],
+ "not_retained": "2016-2024 weekly ratings and season-to-season tiers [U]"
+}
