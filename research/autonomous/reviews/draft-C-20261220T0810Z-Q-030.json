@@ -1,0 +1,20 @@
+{"outcome": "qualified",
+ "checks": [
+  "Re-ran rating_movement.py and posthoc_flip_gaps.py (python3 -I, repo root, production overlay 11e995ee): rating_movement.json (7c69c668...) and posthoc_flip_gaps.json (c2201508...) are byte-identical; inputs (workbook snapshot 194985f5..., data/season-2026-report.json 1d6507ec...) match. 3,937 flips, share within uncertainty 1.00; preregistered verdict 'supported' reproduces.",
+  "Preregistration: commit 4e7bcd3d (2026-12-20 08:10:57 UTC) precedes result commit ca498e53 (08:12:25); scope limits (no 2016-2024 weekly ratings; order by rating, not rank score) stated in advance. No 2025 data; postseason not used.",
+  "Interval check (review script work/review-C-20261220T0810Z-Q-030/intervals.py, output intervals.json; the seven older spellings mapped to later names): after week 9 the ratings move little (median absolute weekly change 0.47 to 0.79 points; Spearman 0.993 to 0.996), and teams on a bye move about 0.2 to 0.3 points. Two earlier intervals behave differently: weeks 5-6 show a near-uniform shift (median change 15.4 points for all teams, 15.8 for teams on a bye; Spearman 0.935), and weeks 6-7 show a change of scale (cross-team rating SD 10.0 to 11.6; teams on a bye moved a median 5.5 points; Spearman 0.911). The 6-7 interval holds 1,235 of the 3,937 flips (31%), nearly double its neighbours (662, 705).",
+  "Interpretation: movement of teams that did not play, and a one-week change in the rating spread, are consistent with a change in the model's settings or inputs between those weeks rather than new results alone; the cause is not documented in the retained data. The workbook README notes that its weekly archive has no generation timestamps and that early-week records carry known contamination.",
+  "Grounding: league-wide. Sources: no web; evidence D, I, U."
+ ],
+ "notes": "Qualified. The finding reproduces, its preregistered test is correctly described as close to guaranteed, and the post-hoc results (flipped pairs a median 0.2 SE apart; 8.7% of within-band pairs flipping) are sound. The qualification: the 2026 weekly series is not a clean record of results-driven movement. Between weeks 5 and 6 all ratings shifted by about 15 points, and between weeks 6 and 7 the rating spread widened from 10.0 to 11.6 points while teams with no game moved a median 5.5 points; that interval holds 31% of all flips. Part of the measured week-to-week movement therefore likely reflects a change in the model or its inputs, not football results. From week 9 on, movement is small and the 'near-tied shuffle' reading is well supported. Publication revised to say so.",
+ "corrections": [
+  "Context added: weeks 5-6 (uniform shift of about 15 points, including teams that did not play) and weeks 6-7 (rating SD 10.0 to 11.6; teams on a bye moved a median 5.5 points; 31% of all flips) indicate model or input changes between those weeks; from week 9 the median weekly change is under 0.8 points [D, review script intervals.py]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Late-season moves in the 2026 ratings were mostly shuffles among teams that were nearly tied",
+  "summary": "From early October to late November 2026, teams that swapped places in the production ratings had usually been very close the week before, and most closely matched teams kept their order. One earlier week's large reshuffle coincided with a change in the ratings' overall scale rather than results alone. Earlier seasons could not be checked, and the uncertainty measure is approximate.",
+  "categories": ["accountability"],
+  "teams": [],
+  "season": 2026
+ }}

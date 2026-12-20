@@ -1,0 +1,128 @@
+{
+ "weeks_present": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "intervals": {
+  "1-2": {
+   "teams": 136,
+   "spearman": 0.5798,
+   "median_abs_change": 8.53,
+   "p90_abs_change": 29.5,
+   "sd_week0": 18.17,
+   "sd_week1": 12.37,
+   "bye_teams": 3,
+   "bye_median_abs_change": 0.16
+  },
+  "2-3": {
+   "teams": 136,
+   "spearman": 0.848,
+   "median_abs_change": 4.0,
+   "p90_abs_change": 10.76,
+   "sd_week0": 12.37,
+   "sd_week1": 10.51,
+   "bye_teams": 6,
+   "bye_median_abs_change": 0.58
+  },
+  "3-4": {
+   "teams": 136,
+   "spearman": 0.8879,
+   "median_abs_change": 3.16,
+   "p90_abs_change": 8.93,
+   "sd_week0": 10.51,
+   "sd_week1": 10.17,
+   "bye_teams": 8,
+   "bye_median_abs_change": 2.32
+  },
+  "4-5": {
+   "teams": 136,
+   "spearman": 0.9668,
+   "median_abs_change": 1.75,
+   "p90_abs_change": 5.19,
+   "sd_week0": 10.17,
+   "sd_week1": 10.19,
+   "bye_teams": 22,
+   "bye_median_abs_change": 1.33
+  },
+  "5-6": {
+   "teams": 136,
+   "spearman": 0.935,
+   "median_abs_change": 15.36,
+   "p90_abs_change": 18.37,
+   "sd_week0": 10.19,
+   "sd_week1": 9.93,
+   "bye_teams": 22,
+   "bye_median_abs_change": 15.81
+  },
+  "6-7": {
+   "teams": 138,
+   "spearman": 0.9108,
+   "median_abs_change": 4.45,
+   "p90_abs_change": 9.78,
+   "sd_week0": 10.0,
+   "sd_week1": 11.56,
+   "bye_teams": 17,
+   "bye_median_abs_change": 5.5
+  },
+  "7-9": {
+   "teams": 138,
+   "spearman": 0.9927,
+   "median_abs_change": 0.8,
+   "p90_abs_change": 2.34,
+   "sd_week0": 11.56,
+   "sd_week1": 11.44,
+   "bye_teams": 0,
+   "bye_median_abs_change": null
+  },
+  "9-10": {
+   "teams": 138,
+   "spearman": 0.9941,
+   "median_abs_change": 0.67,
+   "p90_abs_change": 1.88,
+   "sd_week0": 11.44,
+   "sd_week1": 11.55,
+   "bye_teams": 13,
+   "bye_median_abs_change": 0.28
+  },
+  "10-11": {
+   "teams": 138,
+   "spearman": 0.9942,
+   "median_abs_change": 0.79,
+   "p90_abs_change": 1.79,
+   "sd_week0": 11.55,
+   "sd_week1": 11.6,
+   "bye_teams": 4,
+   "bye_median_abs_change": 0.2
+  },
+  "11-12": {
+   "teams": 138,
+   "spearman": 0.9963,
+   "median_abs_change": 0.6,
+   "p90_abs_change": 1.54,
+   "sd_week0": 11.6,
+   "sd_week1": 11.52,
+   "bye_teams": 2,
+   "bye_median_abs_change": 0.24
+  },
+  "12-13": {
+   "teams": 138,
+   "spearman": 0.9956,
+   "median_abs_change": 0.47,
+   "p90_abs_change": 1.52,
+   "sd_week0": 11.52,
+   "sd_week1": 11.58,
+   "bye_teams": 0,
+   "bye_median_abs_change": null
+  }
+ }
+}

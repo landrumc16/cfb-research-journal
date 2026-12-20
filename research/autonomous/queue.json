@@ -384,7 +384,9 @@
    "relevance": "Q-011 found no unit-specific gain on average; toss-up games are where a matchup explanation most needs a unit argument.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-20T20:09:28Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-019",
