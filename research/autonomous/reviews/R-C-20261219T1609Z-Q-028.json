@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran returning_parts.py (python3 -I, repo root, production overlay 528a6e7c): returning_parts.json is byte-identical (sha256 304ea060...). P1 beta_ret 0.149 (CI 0.103 to 0.200); by-season 0.072 to 0.214; sensitivity without 2020-2021 0.152; preregistered verdict 'inconclusive' reproduces.",
+  "Preregistration: commit 0eaa20a2 (16:10:47 UTC) with a pre-analysis correction 88b55a3b (16:11:34, panel 2019-2024 because four-class talent starts in 2019; no coefficient computed) precedes the result commit d91bfc4b (16:12:30). Ordering and disclosure are sound. The script asserts s != 2025 and opens no returning-2025 file; regular season only.",
+  "Comparator check (review script work/review-C-20261219T1609Z-Q-028/comparator.py, output comparator.json; no outcome read): the workbook prior's returning input is 'retPPA' from a private roster file (code bundle prior.py), with fitted mean 0.418 and SD 0.279 (priorfit.json). The retained percentPPA used by this finding has mean 0.588 and SD 0.255 over 1,168 FBS team-seasons 2016-2024 (season means 0.474 to 0.693). The distributions do not match, so the workbook input is either a different measure or computed with different missing-value handling (for example, missing set to zero before the mean). The finding's own [U] on this point is confirmed and sharpened: the like-for-like basis of the 0.151 comparator is not established.",
+  "Units: the comparator converts +1.60 workbook points per SD to target-SD units with the 2026 workbook results-only SD (10.62), while this cycle's target SD is 13.75; if the two rating scales differ only by a multiplicative factor the SD-unit comparison is fair, but the workbook prior was fitted to its own engine ratings (margin cap 45), not to this target, so the conversion remains approximate.",
+  "Grounding: league-wide. Sources: no web. The I-labelled comparator from C-20261216T2008Z-Q-024 is correctly marked as an internal value used only as the comparator."
+ ],
+ "notes": "Qualified. The regression result reproduces and is robust as stated: returning offensive production (percentPPA) carries about 0.15 SD of season rating per SD beyond prior rating and four-class talent in 2019-2024, positive every season, with receiving production carrying most of it. The qualification concerns the comparison with the 2026 formula: the workbook's returning input does not have the same distribution as the retained percentPPA (mean 0.418 vs 0.588), so whether the formula's 1.60-point weight corresponds to 0.151 SD of this cycle's target is not established. Claim 2's 'almost the same as the 2026 workbook prior's implied weight' and the publication headline ('about as much as the 2026 preseason formula assumed') therefore say more than the evidence supports; the verdict 'inconclusive' is right. Publication revised to report the association and leave the comparison open.",
+ "corrections": [
+  "Claim 2 qualification: the workbook's returning-production input (retPPA; fitted mean 0.418, SD 0.279) does not match the retained percentPPA distribution (mean 0.588, SD 0.255, 2016-2024), so the like-for-like comparison with the 0.151 comparator is not established [D, review script comparator.py].",
+  "Publication headline and summary revised: they now report the 2019-2024 association and state that the comparison with the 2026 formula is uncertain."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Teams returning more offensive production rated better than expected, mostly via pass-catchers, 2019-2024",
+  "summary": "Across 767 FBS team-seasons from 2019 to 2024, teams returning more offensive production rated better than their previous season and recruited talent suggested, in every season, with returning pass-catchers carrying most of the link. Whether this matches the weight in the 2026 preseason formula is unclear, because the formula's input is measured differently; defensive returners were not measured.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "cycle_id": "C-20261219T1609Z-Q-028",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-20T04:09:11.640281+00:00"
+}
