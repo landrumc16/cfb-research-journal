@@ -1,0 +1,65 @@
+{
+ "question": "Q-016",
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2026
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "definition": "finish = close-late (4th quarter/OT, within 8) success rate minus overall (non-garbage) success rate",
+ "within_season_offense": {
+  "team_seasons": 939,
+  "r": 0.049,
+  "ci95": [
+   -0.016,
+   0.116
+  ],
+  "mean_late_plays_per_half": 42.3,
+  "finish_var_pp2": 71.7,
+  "late_binomial_noise_pp2": 65.0,
+  "noise_share": 0.906,
+  "mean_finish": -0.0237
+ },
+ "preregistered_verdict": "contradicted",
+ "within_season_defense_descriptive": {
+  "team_seasons": 966,
+  "r": -0.005,
+  "ci95": [
+   -0.063,
+   0.057
+  ],
+  "mean_late_plays_per_half": 41.6,
+  "finish_var_pp2": 70.2,
+  "late_binomial_noise_pp2": 66.3,
+  "noise_share": 0.944,
+  "mean_finish": -0.0219
+ },
+ "season_to_season_offense_descriptive_not_independent_of_C2": {
+  "same_coach": {
+   "pairs": 691,
+   "r": 0.109,
+   "ci95": [
+    0.034,
+    0.182
+   ]
+  },
+  "changed_coach": {
+   "pairs": 135,
+   "r": -0.043,
+   "ci95": [
+    -0.228,
+    0.145
+   ]
+  }
+ }
+}

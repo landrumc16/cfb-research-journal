@@ -1,0 +1,227 @@
+{
+ "cycle_id": "C-20261220T0408Z-Q-016",
+ "item_id": "Q-016",
+ "question": "Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across seasons under the same head coach, or noise?",
+ "pillar": "coaching",
+ "relevance": "Tells matchup analysis whether a staff's reputation for closing games well should be carried into a projection or treated as noise.",
+ "existing_knowledge": [
+  "research/v10/context/coaching-preregistration.md and coaching-results.json (internal, context only): C2 'finishing persistence' season to season at program level, development slope 0.019 (CI -0.106 to 0.135), validation 0.006 (CI -0.084 to 0.101), inconclusive; samples marked used in research/v10/SAMPLE-LEDGER.md.",
+  "src/cfb_analytics/v8_sources.py (production code, read 2026-12-20): late_plays/late_succ = 4th quarter or OT within 8 points; plays/succ exclude garbage time.",
+  "C-20261219T0408Z-Q-014 and C-20261219T1208Z-Q-015 (this desk; reviewed): situational rates beyond overall efficiency are mostly binomial noise per half-season."
+ ],
+ "expected_value": "Decides whether 'this staff finishes close games' belongs in a matchup explanation.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games, research/v6/foundation.json.gz); production code read for field definitions; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 2fe259a0) on the within-season split-half correlation of finish.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261220T0408Z-Q-016/preregistration.md",
+ "hypothesis": "H: 'finish' (close-late success rate minus overall success rate) is a stable staff trait: within a season, where the staff is unchanged, the first-half and second-half values correlate at least 0.20 with a CI above zero.",
+ "method": "939 FBS offense team-seasons (2016-2024, 2026) split by date into halves with >= 4 games and >= 15 close-late plays each (mean 42 close-late plays per half). Pearson r of half-season finish; team-season bootstrap 2,000 reps (seed 20261220). Descriptive: binomial-noise share of the late component, defense, and season-to-season r of full-season finish for same versus changed head coaches (foundation flags; not independent of the earlier C2 test).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "How well an offense plays in close fourth quarters, relative to the rest of its games, is not a stable trait even within one season under the same staff. Between the first and second halves of a season the offensive 'finish' correlated 0.05 (CI -0.02 to 0.12); an association of 0.20 or more is ruled out, so the preregistered rule gives contradicted. About 91% of its variance is what chance on about 42 close-late plays per half would produce. Defenses showed nothing (r -0.01). Season to season under an unchanged head coach the correlation was a small 0.11 (CI 0.03 to 0.18), against -0.04 after a coaching change, but that comparison reuses seasons an earlier test already examined and is descriptive only. 'In-game adjustment' is not observed directly: this measures close-late play against the rest.",
+ "claims": [
+  {
+   "text": "In 939 FBS offense team-seasons (2016-2024, 2026), close-late success rate minus overall success rate correlated 0.049 between the first and second halves of a season (team-season bootstrap CI -0.016 to 0.116); the preregistered rule gives contradicted (CI upper bound below 0.20).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0408Z-Q-016/finish.json",
+     "label": "D",
+     "stance": "for",
+     "note": "within_season_offense, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Binomial noise on about 42 close-late plays per half-season accounts for about 91% of the variance of offensive finish (65.0 of 71.7 pp^2); for defenses the split-half r was -0.005 (CI -0.063 to 0.057) and the noise share 94%.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0408Z-Q-016/finish.json",
+     "label": "D",
+     "stance": "for",
+     "note": "noise_share; within_season_defense_descriptive"
+    }
+   ]
+  },
+  {
+   "text": "Descriptive, not independent of the earlier C2 test: season-to-season r of full-season offensive finish was 0.109 (CI 0.034 to 0.182) for 691 pairs with the same head coach and -0.043 (CI -0.228 to 0.145) for 135 pairs after a coaching change.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0408Z-Q-016/finish.json",
+     "label": "D",
+     "stance": "for",
+     "note": "season_to_season_offense_descriptive_not_independent_of_C2"
+    }
+   ]
+  },
+  {
+   "text": "The measure counts 4th-quarter and overtime plays with the score within 8 points against all non-garbage plays; in-game adjustments themselves (play-calling changes) are not observed.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "src/cfb_analytics/v8_sources.py (production, read 2026-12-20)",
+     "label": "I",
+     "stance": "for",
+     "note": "field definitions from production code; internal, context only"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261220T0408Z-Q-016/finish.json",
+     "label": "U",
+     "stance": "for",
+     "note": "in-game adjustment not directly observed"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: do not present a staff's close-game finishing as a trait; treat late-game performance as following the team's overall efficiency.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0408Z-Q-016/finish.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and noise share"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Within-season r near zero with the interval ruling out 0.20; noise share about 91% [D]."
+ ],
+ "evidence_against": [
+  "The same-coach season-to-season r (0.11, CI excluding zero) hints at a small persistent component; it is descriptive and on samples already used [D].",
+  "Close-late plays are few per half; a real but small staff effect would be hard to detect within a season [I].",
+  "Close-late play is shaped by game state (protecting a lead vs chasing), which differs across halves of a season [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T0408Z-Q-016/finish.json",
+   "sha256": "0c20390d0f4ca2a70cab494d69e07a886c7ae601e667e8631955a8d78b2e8505",
+   "role": "output of finish.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261220T0408Z-Q-016/finish.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether a small staff finishing effect exists across seasons can be tested independently only on 2027+ seasons [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Close-game fourth-quarter performance did not carry over even within a season, 2016-2026",
+  "summary": "Across 939 FBS team-seasons, how much better or worse an offense played in close fourth quarters than in the rest of its games in the first half of a season said almost nothing about the second half. Most of the variation looked like chance on about 42 such plays; actual in-game adjustments were not measured.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-20T04:08:16+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-20T04:10:44+00:00",
+ "status": "researcher_finding"
+}
