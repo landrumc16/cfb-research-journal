@@ -1,0 +1,170 @@
+{
+ "cycle_id": "C-20261220T1609Z-Q-031",
+ "item_id": "Q-031",
+ "question": "Over 2016-2024 and 2026 (2025 and postseason excluded), how accurate were the incumbent model's end-of-regular-season rankings at ordering teams by their later results (conference championship and bowl-season games used only for evaluation, never fitting), compared with the final AP poll?",
+ "pillar": "accountability",
+ "relevance": "Tells the public app how much its season-end rankings can be trusted against an established poll.",
+ "existing_knowledge": [
+  "research/v6/incumbent-baseline.json: historical incumbent replay unavailable for 2016-2024; confirmed again in C-20261220T0009Z-Q-029 and C-20261220T0810Z-Q-030.",
+  "C-20261217T0810Z-Q-026 (reviewed): published 2026 ranking structure (rating vs wins); no accuracy evaluation.",
+  "No prior cycle evaluates season-end rankings against later results (cycles/ searched 'AP', 'bowl' on 2026-12-20)."
+ ],
+ "expected_value": "Would let the app state how well its final rankings ordered teams compared with the AP poll.",
+ "permitted_sources": [
+  "retained repository data only: data/cfbd-2026-postseason.json, data/season-2026-report.json, data/poll-2026-snapshot.json, research/v6/incumbent-baseline.json (production overlay); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "postseason games only for evaluating preserved assessments (R-POST); no 2025 data"
+ },
+ "completion_criteria": "Find retained season-end model rankings and completed later games to evaluate them; if absent, suspend and record the gap.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "as_of": "2026-12-20",
+  "note": "state of retained data on 2026-12-20 (production overlay at 25153c3d); postseason file retrieved 2026-12-15"
+ },
+ "hypothesis": "Coverage question first; no accuracy hypothesis was tested because the required data are not retained or not yet played.",
+ "method": "coverage.py counts completed games in the retained 2026 postseason file, records the published 2026 ranking and AP poll snapshot dates, and reads the incumbent baseline's statement on historical rankings; no margin or accuracy computed.",
+ "verdict": "suspended",
+ "confidence": "high",
+ "summary": "The comparison cannot be made yet. For 2016-2024 the incumbent model's season-end rankings are not retained. For 2026 the published ranking (data to Dec. 14) and the final regular-season AP poll (week 15) are retained, but the retained postseason file (retrieved Dec. 15) holds one completed game, an FCS bowl with neither team in the ranking, so there are no later results to evaluate against. The item is suspended until the 2026 bowl and playoff results are in retained data; that evaluation is allowed under R-POST because the Dec. 14 ranking is a preserved assessment.",
+ "claims": [
+  {
+   "text": "The retained 2026 postseason file (retrieved 2026-12-15) lists 46 games, of which one is completed (the Cricket Celebration Bowl, Dec. 12), with neither team in the published FBS ranking.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-20",
+    "note": "state of retained data on 2026-12-20 (production overlay at 25153c3d); postseason file retrieved 2026-12-15"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1609Z-Q-031/coverage.json",
+     "label": "D",
+     "stance": "for",
+     "note": "postseason_2026"
+    }
+   ]
+  },
+  {
+   "text": "The published 2026 ranking (138 teams, data to 2026-12-14) and the week-15 AP Top 25 (retrieved 2026-12-06) are retained and could be evaluated once postseason results are available.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-20",
+    "note": "state of retained data on 2026-12-20 (production overlay at 25153c3d); postseason file retrieved 2026-12-15"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1609Z-Q-031/coverage.json",
+     "label": "D",
+     "stance": "for",
+     "note": "published_ranking_2026, ap_poll_2026"
+    }
+   ]
+  },
+  {
+   "text": "Season-end incumbent model rankings for 2016-2024 are not retained ('unavailable without season-specific priors'), so the historical part of the question cannot be answered.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-20",
+    "note": "state of retained data on 2026-12-20 (production overlay at 25153c3d); postseason file retrieved 2026-12-15"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1609Z-Q-031/coverage.json",
+     "label": "D",
+     "stance": "for",
+     "note": "historical_incumbent_rankings_2016_2024"
+    }
+   ]
+  },
+  {
+   "text": "How the 2026 published ranking compares with the AP poll at ordering teams by bowl and playoff results is unknown until those games are played and retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-20",
+    "note": "state of retained data on 2026-12-20 (production overlay at 25153c3d); postseason file retrieved 2026-12-15"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T1609Z-Q-031/coverage.json",
+     "label": "U",
+     "stance": "for",
+     "note": "no completed FBS postseason games retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Hashed coverage inventory of the four relevant retained files [D]."
+ ],
+ "evidence_against": [
+  "Conference championship games (Dec. 4-6) are retained but are already inside the Dec. 14 ranking's data, and no pre-championship AP poll is retained, so they cannot serve as a fair held-out test [I]."
+ ],
+ "data": [
+  {
+   "path": "data/cfbd-2026-postseason.json",
+   "sha256": "b8bb31bca6acb3fd477e1fad227146c31a9b5cf585e971bb7a3829bb71bf1ec3",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/season-2026-report.json",
+   "sha256": "1d6507ec10d05d07152ccd37b7c271eff5ba3a3ca748539d877adc43d8b156c2",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "data/poll-2026-snapshot.json",
+   "sha256": "e1f67e29f157028b37e88c1e6ea4db5b2484787a3a2b1d37815bd57a2b1ab922",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/v6/incumbent-baseline.json",
+   "sha256": "9c17973492284ba6ef1aa3199f3c71daf5c5713510bac2874c6b572e1f712ed0",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T1609Z-Q-031/coverage.json",
+   "sha256": "23902ae2109afbb4815cc786ebe192481e61f3a6df475a34e443795a23b97ce8",
+   "role": "output of coverage.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261220T1609Z-Q-031/coverage.py"
+ ],
+ "usage": {
+  "minutes": 6,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Evaluation of the Dec. 14, 2026 published ranking and the week-15 AP poll against 2026 bowl and CFP results, once retained."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by postseason results better or worse than the week-15 AP Top 25 (games between two ranked teams; share of games won by the higher-ranked team; preregister before the results are loaded)? Evaluation only (R-POST); do not start before the bowl season is complete.",
+   "relevance": "Completes Q-031 for 2026 using preserved assessments, as R-POST allows.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "started_at": "2026-12-20T16:09:00+00:00",
+ "finished_at": "2026-12-20T16:11:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

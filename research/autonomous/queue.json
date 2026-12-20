@@ -681,7 +681,7 @@
   },
   {
    "id": "Q-031",
-   "status": "open",
+   "status": "suspended",
    "depth": 0,
    "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
    "pillar": "accountability",
@@ -690,8 +690,8 @@
    "value": 3,
    "feasibility": 2,
    "urgency": 2,
-   "claimed_at": "2026-12-20T16:09Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261220T1609Z-Q-031"
   },
   {
    "pillar": "teams",
@@ -703,6 +703,18 @@
    "id": "C-20261220T0009Z-Q-029-S1",
    "status": "backlog",
    "origin": "C-20261220T0009Z-Q-029",
+   "depth": 1
+  },
+  {
+   "pillar": "accountability",
+   "question": "Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by postseason results better or worse than the week-15 AP Top 25 (games between two ranked teams; share of games won by the higher-ranked team; preregister before the results are loaded)? Evaluation only (R-POST); do not start before the bowl season is complete.",
+   "relevance": "Completes Q-031 for 2026 using preserved assessments, as R-POST allows.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261220T1609Z-Q-031-S1",
+   "status": "backlog",
+   "origin": "C-20261220T1609Z-Q-031",
    "depth": 1
   }
  ]

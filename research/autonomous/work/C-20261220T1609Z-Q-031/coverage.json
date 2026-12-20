@@ -1,0 +1,29 @@
+{
+ "inventory_only": true,
+ "postseason_2026": {
+  "retrieved_at": "2026-12-15T12:25:50.617819+00:00",
+  "games_listed": 46,
+  "completed": 1,
+  "completed_labels": [
+   "Cricket Celebration Bowl"
+  ],
+  "completed_both_teams_in_ranking": 0
+ },
+ "published_ranking_2026": {
+  "generated_at": "2026-12-15T12:25:34.896413+00:00",
+  "data_changed_at": "2026-12-14T02:31:29.256608+00:00",
+  "teams": 138
+ },
+ "ap_poll_2026": {
+  "week": 15,
+  "retrieved_at": "2026-12-06T17:16:56+00:00",
+  "teams": 25
+ },
+ "historical_incumbent_rankings_2016_2024": "unavailable without season-specific priors; no 2026 priors backfilled into older seasons",
+ "sha256": {
+  "data/cfbd-2026-postseason.json": "b8bb31bca6acb3fd477e1fad227146c31a9b5cf585e971bb7a3829bb71bf1ec3",
+  "data/season-2026-report.json": "1d6507ec10d05d07152ccd37b7c271eff5ba3a3ca748539d877adc43d8b156c2",
+  "data/poll-2026-snapshot.json": "e1f67e29f157028b37e88c1e6ea4db5b2484787a3a2b1d37815bd57a2b1ab922",
+  "research/v6/incumbent-baseline.json": "9c17973492284ba6ef1aa3199f3c71daf5c5713510bac2874c6b572e1f712ed0"
+ }
+}
