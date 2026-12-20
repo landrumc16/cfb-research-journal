@@ -1,0 +1,51 @@
+{
+ "note": "post-hoc",
+ "2016": {
+  "late_games": 253,
+  "late_cross_conf": 19,
+  "all_week4plus_games": 510,
+  "all_week4plus_cross_conf": 40
+ },
+ "2017": {
+  "late_games": 259,
+  "late_cross_conf": 26,
+  "all_week4plus_games": 518,
+  "all_week4plus_cross_conf": 53
+ },
+ "2018": {
+  "late_games": 261,
+  "late_cross_conf": 23,
+  "all_week4plus_games": 515,
+  "all_week4plus_cross_conf": 51
+ },
+ "2019": {
+  "late_games": 279,
+  "late_cross_conf": 23,
+  "all_week4plus_games": 517,
+  "all_week4plus_cross_conf": 46
+ },
+ "2020": {
+  "late_games": 216,
+  "late_cross_conf": 11,
+  "all_week4plus_games": 291,
+  "all_week4plus_cross_conf": 19
+ },
+ "2021": {
+  "late_games": 258,
+  "late_cross_conf": 22,
+  "all_week4plus_games": 523,
+  "all_week4plus_cross_conf": 50
+ },
+ "2022": {
+  "late_games": 260,
+  "late_cross_conf": 22,
+  "all_week4plus_games": 521,
+  "all_week4plus_cross_conf": 42
+ },
+ "2023": {
+  "late_games": 266,
+  "late_cross_conf": 20,
+  "all_week4plus_games": 537,
+  "all_week4plus_cross_conf": 42
+ }
+}

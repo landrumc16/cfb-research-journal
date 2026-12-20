@@ -1,0 +1,125 @@
+{
+ "question": "Q-029",
+ "pairs": [
+  [
+   2016,
+   2017
+  ],
+  [
+   2017,
+   2018
+  ],
+  [
+   2018,
+   2019
+  ],
+  [
+   2019,
+   2020
+  ],
+  [
+   2020,
+   2021
+  ],
+  [
+   2021,
+   2022
+  ],
+  [
+   2022,
+   2023
+  ],
+  [
+   2023,
+   2024
+  ]
+ ],
+ "excluded": [
+  "2025 (R-2025-W6-14): no 2024->25 or 2025->26 pair",
+  "postseason (R-POST)"
+ ],
+ "rating_source": "least squares on v8 incumbent-method replay pregame gaps, weeks >= 10 (reconstruction)",
+ "rating_meta": {
+  "2016": {
+   "rated": 128,
+   "late_games": 253,
+   "home_term": 3.1
+  },
+  "2017": {
+   "rated": 129,
+   "late_games": 257,
+   "home_term": 2.76
+  },
+  "2018": {
+   "rated": 127,
+   "late_games": 255,
+   "home_term": 3.12
+  },
+  "2019": {
+   "rated": 130,
+   "late_games": 279,
+   "home_term": 3.13
+  },
+  "2020": {
+   "rated": 99,
+   "late_games": 183,
+   "home_term": 3.12
+  },
+  "2021": {
+   "rated": 128,
+   "late_games": 254,
+   "home_term": 3.19
+  },
+  "2022": {
+   "rated": 128,
+   "late_games": 254,
+   "home_term": 3.18
+  },
+  "2023": {
+   "rated": 132,
+   "late_games": 264,
+   "home_term": 2.95
+  }
+ },
+ "next_season_model": {
+  "a": 0.0,
+  "b": 0.854,
+  "h": 6.05,
+  "team_game_obs": 2442
+ },
+ "conference_seasons": 74,
+ "exposure_10_90_span": 0.216,
+ "effect_points_over_span": -0.7,
+ "ci95": [
+  -5.74,
+  3.31
+ ],
+ "preregistered_verdict": "inconclusive",
+ "descriptive": {
+  "effect_xconf_games_per_team_over_span": -5.79,
+  "per_conference_mean_residual": {
+   "ACC": -1.54,
+   "American Athletic": -2.99,
+   "Big 12": 10.82,
+   "Big Ten": 8.32,
+   "Conference USA": -5.33,
+   "Mid-American": -11.39,
+   "Mountain West": -2.73,
+   "Pac-12": 2.67,
+   "SEC": 4.0,
+   "Sun Belt": -1.86
+  },
+  "conference_exposure_mean": {
+   "ACC": 0.252,
+   "American Athletic": 0.226,
+   "Big 12": 0.162,
+   "Big Ten": 0.172,
+   "Conference USA": 0.194,
+   "Mid-American": 0.179,
+   "Mountain West": 0.176,
+   "Pac-12": 0.277,
+   "SEC": 0.184,
+   "Sun Belt": 0.249
+  }
+ }
+}

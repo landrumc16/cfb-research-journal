@@ -1,0 +1,205 @@
+{
+ "cycle_id": "C-20261220T0009Z-Q-029",
+ "item_id": "Q-029",
+ "question": "Does the incumbent's schedule adjustment systematically over- or under-rate teams whose conferences play few non-conference games against other conferences' top teams, judged by the following season's cross-conference results (2016-2024, 2026; 2025 excluded)?",
+ "pillar": "teams",
+ "relevance": "Whether conference context distorts ratings decides how much to trust cross-conference comparisons in rankings and matchups.",
+ "existing_knowledge": [
+  "research/v6/incumbent-baseline.json: 'historical_incumbent_replay unavailable without season-specific priors' (no published incumbent ratings for 2016-2024).",
+  "research/v8/challenger-features.json.gz: v8 retrospective replay of the incumbent method keeps each game's pregame rating gap (x.gap, includes home field), weeks 4+.",
+  "C-20261217T0810Z-Q-026 (reviewed): published 2026 ranking order is rating vs wins; no conference-bias test.",
+  "No prior cycle tests conference exposure bias (cycles/ searched 'conference', 'schedule adjustment' on 2026-12-20)."
+ ],
+ "expected_value": "Would tell rankings and matchup explanations whether to discount ratings of teams from isolated conferences.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and research/v8/challenger-features.json.gz; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14), so no 2024->25 or 2025->26 pair; postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit a795d7f5, pushed 2026-12-20 00:10:21 UTC before analysis) on the exposure effect over the 10th-90th percentile span.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "rating seasons 2016-2023, outcome seasons 2017-2024, FBS regular season; 2025 and 2026 not used (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "preregistration": "research/autonomous/work/C-20261220T0009Z-Q-029/preregistration.md",
+ "hypothesis": "H: teams from conferences with low exposure to other conferences' top-25 teams are over-rated at season end, so they under-perform next season in cross-conference games (effect of exposure over its 10-90 percentile span >= 2 points with CI above 0).",
+ "method": "Season-end ratings reconstructed by least squares from the v8 incumbent-method replay's pregame gaps in regular-season weeks >= 10 (gap = R_home - R_away + H*site; 99-132 teams per season). Exposure = share of a conference's cross-conference FBS games against top-25 teams by those ratings. Next season (2017-2024), cross-conference FBS games between teams that stayed in their conference: residual = margin - (a + b*rating difference + h*site), pooled fit (b 0.854, 2,442 team-game observations). Conference-season mean residual (74 cells) regressed on exposure, weighted by games; conference-clustered bootstrap (2,000, seed 20261220). Post-hoc diagnostic: cross-conference links in the reconstruction.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "No reliable link between a conference's exposure to other conferences' top teams and how its teams did against expectation the next season: over the 10th-to-90th percentile range of exposure the effect was -0.7 points (CI -5.7 to +3.3), too wide to support or rule out a 2-point bias. Descriptively, next-season cross-conference residuals differed widely by conference (Big 12 +10.8 and Big Ten +8.3 points per game; Mid-American -11.4, Conference USA -5.3), but the ratings here are a reconstruction from pregame gaps in which only about 20 regular-season cross-conference games per season link the conferences (11 in 2020), so these conference-level gaps may partly reflect the reconstruction rather than the published model.",
+ "claims": [
+  {
+   "text": "Across 74 conference-seasons (ratings 2016-2023, outcomes 2017-2024), the association between a conference's season-end exposure to other conferences' top-25 teams and its teams' next-season cross-conference margin residual was -0.70 points over the exposure's 10th-90th percentile span (conference-clustered CI -5.74 to +3.31); the preregistered rule gives inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "rating seasons 2016-2023, outcome seasons 2017-2024, FBS regular season; 2025 and 2026 not used (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0009Z-Q-029/conference_exposure.json",
+     "label": "D",
+     "stance": "for",
+     "note": "effect_points_over_span, ci95"
+    }
+   ]
+  },
+  {
+   "text": "Descriptive: pooled next-season cross-conference residuals by conference were Big 12 +10.8, Big Ten +8.3, SEC +4.0, Pac-12 +2.7, ACC -1.5, Sun Belt -1.9, Mountain West -2.7, American Athletic -3.0, Conference USA -5.3 and Mid-American -11.4 points per game.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "rating seasons 2016-2023, outcome seasons 2017-2024, FBS regular season; 2025 and 2026 not used (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0009Z-Q-029/conference_exposure.json",
+     "label": "D",
+     "stance": "for",
+     "note": "descriptive.per_conference_mean_residual"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc: in the weeks >= 10 reconstruction only 19-26 regular-season cross-conference games per season (11 in 2020) link the conferences, so conference-level rating offsets rest on few games and late-season rating drift.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "rating seasons 2016-2023, outcome seasons 2017-2024, FBS regular season; 2025 and 2026 not used (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261220T0009Z-Q-029/posthoc_identification.json",
+     "label": "D",
+     "stance": "against",
+     "note": "post-hoc diagnostic, regular-season games only"
+    }
+   ]
+  },
+  {
+   "text": "Whether the published incumbent model mis-rates conferences is unknown: its own season-end ratings for 2016-2024 are not retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "rating seasons 2016-2023, outcome seasons 2017-2024, FBS regular season; 2025 and 2026 not used (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/v6/incumbent-baseline.json",
+     "label": "U",
+     "stance": "for",
+     "note": "historical_incumbent_replay unavailable"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Primary interval is centred near zero [D]."
+ ],
+ "evidence_against": [
+  "The primary interval (-5.7 to +3.3) is wide; a bias of several points in either direction is not excluded [D].",
+  "The per-conference pattern (power conferences outperforming next season, Group of Five under-performing) could indicate the replay under-separates conferences, or could come from the thin cross-conference links in the reconstruction, or from roster and talent differences between seasons; this cycle cannot tell which [I].",
+  "Next-season residuals mix any rating bias with ordinary season-to-season change; conference-level talent changes are not controlled [I].",
+  "The v8 replay omits talent, returning production and coaching terms; it is not the published 2026 model [D: research/v8/evaluation-protocol.json baseline description]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T0009Z-Q-029/conference_exposure.json",
+   "sha256": "8a1829b4c34182c9d83f0d85ec843b1ba0a078f1855f58e69a5278355e9b1bb2",
+   "role": "output of conference_exposure.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T0009Z-Q-029/posthoc_identification.json",
+   "sha256": "e6cc00bb6392cac3959c2456e6ea22a7c0148e99f7afec1dfd0cf2488b3fc927",
+   "role": "output of posthoc_identification.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261220T0009Z-Q-029/conference_exposure.py",
+  "research/autonomous/work/C-20261220T0009Z-Q-029/posthoc_identification.py"
+ ],
+ "usage": {
+  "minutes": 18,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the conference-level residual pattern is a model bias or a reconstruction artefact needs the replay's own season-end ratings (not retained)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "teams",
+   "question": "Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conference games (weeks 4-6, where gaps exist) show the same conference pattern as C-20261220T0009Z-Q-029's descriptive residuals (power conferences beating their gap, Group of Five falling short)? Preregister; 2017-2024 only, 2025 excluded.",
+   "relevance": "Separates a real conference bias in the replay from an artefact of reconstructing ratings from thinly linked late-season gaps.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "started_at": "2026-12-20T00:09:00+00:00",
+ "finished_at": "2026-12-20T00:11:48+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

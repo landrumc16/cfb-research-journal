@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-20 00:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-20 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261220T0009Z-Q-029 | teams | Does the incumbent's schedule adjustment systematically over- or under-rate teams whose conferences play few n | inconclusive | researcher_finding |
 | C-20261219T2008Z-Q-024-S1 | accountability | Does the returning-production over-weighting found for 2026 (C-20261216T2008Z-Q-024) recur when the workbook p | suspended | independently_reviewed |
 | C-20261219T1609Z-Q-028 | accountability | Is the 2026 over-weighting of returning production (C-20261216T2008Z-Q-024) also present when roster turnover  | inconclusive | researcher_finding |
 | C-20261219T1208Z-Q-015 | teams | Is red-zone touchdown rate (touchdowns per red-zone trip) stable within and across seasons for offenses and de | supported | independently_reviewed |
@@ -38,6 +39,7 @@ Generated 2026-12-20 00:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261220T0009Z-Q-029** (inconclusive, researcher_finding): No reliable link between a conference's exposure to other conferences' top teams and how its teams did against expectation the next season: over the 10th-to-90th percentile range of exposure the effect was -0.7 points (CI -5.7 to +3.3), too wide to support or rule out a 2-point bias. Descriptively, next-season cross-conference residuals differed widely by conference (Big 12 +10.8 and Big Ten +8.3 points per game; Mid-American -11.4, Conference USA -5.3), but the ratings here are a reconstruction from pregame gaps in which only about 20 regular-season cross-conference games per season link the conferences (11 in 2020), so these conference-level gaps may partly reflect the reconstruction rather than the published model.
 - **C-20261219T2008Z-Q-024-S1** (suspended, independently_reviewed): The question cannot be answered as worded with retained data. The workbook prior's talent input is a team talent composite (mean 672, SD 136) taken from a private roster file; no retained source holds that composite (the acquisitions have no team-talent endpoint, and the foundation file holds recruiting-class grades only). Its returning-production input is returning PPA share (mean 0.418, SD 0.279), which is retained. More fundamentally, the workbook says the formula was fitted on 2016-2025, so applying it to 2017-2024 would test it on its own fitting sample, where its pooled errors are by construction close to uncorrelated with each input; 'recurrence' there cannot be measured out of sample. The substantive question, how returning production relates to season strength in earlier seasons, is addressed by C-20261219T1609Z-Q-028. This item is suspended.
 - **C-20261219T1609Z-Q-028** (inconclusive, researcher_finding): The 2026 over-weighting of returning production did not show up as a pattern in 2019-2024, though the preregistered rule cannot call it either way. Beyond prior-season rating and recruited talent, each SD of returning offensive production went with 0.149 SD of season rating (CI 0.103 to 0.200), almost exactly the 0.151 the 2026 formula's weight implies; the interval includes that value, so the verdict is inconclusive. By season the weight ranged 0.07 to 0.21 and was never negative. Among the parts, returning receiving production carried the association (0.137, CI 0.084 to 0.187); passing and rushing parts, the incoming recruiting class and transfer-portal counts were near zero. Defensive returning production is not in retained data, and the comparator conversion is approximate.
 - **C-20261219T1208Z-Q-015** (supported, independently_reviewed): Red-zone touchdown rate is far less stable than overall efficiency. Between the first and second halves of a season, an offense's red-zone TD rate correlated 0.14 (CI 0.09 to 0.20) against 0.47 for its success rate (difference 0.32, CI 0.26 to 0.38); defenses looked the same (0.16 vs 0.47). About 73% of the red-zone rate's variance is what chance on about 20 trips per half-season would produce. Season to season it correlated 0.20 for offenses and 0.15 for defenses, against about 0.44 for success rate. Red-zone finishing beyond what success rate predicts showed no reliable persistence (split-half r 0.03, CI -0.02 to 0.09). Much of the difference is sample size: a half-season holds about 20 red-zone trips but hundreds of plays.
@@ -49,11 +51,10 @@ Generated 2026-12-20 00:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261217T0408Z-Q-027** (mixed, independently_reviewed): One 2027 conference change is confirmed by both conferences involved: James Madison leaves the Sun Belt and joins the American Conference on July 1, 2027, ahead of the 2027 season (both releases dated Nov. 19, 2026; the American first announced 'no later than July 1, 2028' on Oct. 12, 2026). Neither release names any other school, and the Sun Belt named no replacement, so on current statements the Sun Belt would have 13 football members in 2027 and the American 15. The Mountain West's chronology has no entry after July 1, 2026, and the SEC's 2027 schedules list the same 16 schools as 2026. Louisiana Tech's Sun Belt move, once announced as 'no later than July 1, 2027', already took effect on July 1, 2026. The ACC page could not be read, and the Big Ten, Big 12, MAC, Conference USA, Pac-12 and independents were not checked on official pages, so the full 2027 list is not established; FBS-transition or postseason-eligibility status for 2027 was not verified.
 - **C-20261217T0010Z-Q-025** (suspended, reviewed_with_qualifications): The comparison cannot be made with retained data. The incumbent model's retrospective replay (v8) needs three prior FBS games per team, so it starts at week 4 with only 31 games (2016-2024, 2026). Archived 2026 forecasts start at week 9, and the reconstructed assessments cover weeks 6-14. The only weeks 1-4 series (v6 paired 'reference' probabilities, 2022-2024) comes from a model built on prior seasons' results that never updates in-season, so it is not the production model. Production model code is not in the research workspace, so a replay cannot be generated here. The question is suspended until a labelled weekly replay of the model, including weeks 1-4, is provided.
 - **C-20261216T2008Z-Q-024** (mixed, independently_reviewed): The frozen 2026 preseason priors tracked the season reasonably but far from perfectly: against ratings built only from 2026 results they correlated 0.76 (rank 0.74), with a typical error of about 7 points per team (RMSE 7.4; 6.9 after linear calibration) on a scale where teams spread about 10.6 points. One input looks over-weighted for 2026: teams with more returning production did worse than the prior expected, by 1.5 points per standard deviation (CI -2.6 to -0.2), against a prior weight of +1.6. New head coaches did 1.4 points better than the prior's -2.9 penalty implied, but that interval includes zero (-1.5 to +4.3), and no input clearly carried the largest error, so the preregistered rule gives mixed. One season of 136 teams is a thin basis for re-weighting; the largest single misses (Wake Forest +20.5, Oklahoma State +20.3) were not explained by any input.
-- **C-20261216T1610Z-Q-023** (suspended, independently_reviewed): Retained data has no game-level special-teams or field-position measure: the team-game rows hold drives, drive points and drive time but no starting field position, kicks or returns. Two season-level sources exist for 2014-2025 and 2016-2025 (no 2026): average starting field position and return totals, and counts of field goals by distance, punts, kickoffs, touchbacks, blocks and return touchdowns. The play counts were built from 153 regular-season and 10 postseason play files, so each team-season total includes bowl and CFP games (R-POST); the field-position file came from season-stats calls with no season-type parameter, so its postseason content is unknown. Fitting margin on either would risk using reserved postseason games, so the margin question is suspended until the owner provides regular-season-only (ideally game-level) special-teams data.
 
 ## Research allocation
 
-accountability: 6, coaching: 3, competition: 3, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 4, teams: 6
+accountability: 6, coaching: 3, competition: 3, economics: 1, history: 1, matchups: 3, personnel: 2, schemes: 4, teams: 7
 
 ## Corrections and quarantine
 
@@ -61,7 +62,6 @@ accountability: 6, coaching: 3, competition: 3, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Sun Belt replacement for James Madison, if any [U].
 - 2027 membership of the ACC, Big Ten, Big 12, MAC, CUSA, Pac-12 and independents on official pages [U].
 - 2027 FBS postseason eligibility of transitioning programs [U].
 - A published, model-based uncertainty for the rating (e.g. from the production engine) would replace this approximation [U].
@@ -76,17 +76,18 @@ accountability: 6, coaching: 3, competition: 3, economics: 1, history: 1, matchu
 - Defensive returning production and a 2026 decomposition need data not retained.
 - How the workbook builds its returning-production z.
 - Out-of-sample recurrence of the returning-production weight error for the workbook formula needs the team talent composite by season and the formula's fitting code (not retained) [U].
+- Whether the conference-level residual pattern is a model bias or a reconstruction artefact needs the replay's own season-end ratings (not retained).
 
 ## Queue (top 8)
 
-- Q-029 [teams, open]: Does the incumbent's schedule adjustment systematically over- or under-rate teams whose conferences play few non-confere
-- Q-030 [teams, open]: How much of the week-to-week movement in published rankings is explainable by rating uncertainty alone, and how stable a
 - Q-016 [coaching, open]: Is a team's late-game success-rate change relative to its earlier play (in-game adjustment) a stable staff trait across 
+- Q-030 [teams, open]: How much of the week-to-week movement in published rankings is explainable by rating uncertainty alone, and how stable a
 - C-20261216T1208Z-Q-017-S1 [personnel, backlog]: Does next-season efficiency move toward talent because of the arriving class (talent_{s+1} - talent_s) or toward the ret
 - Q-031 [accountability, open]: Over 2016-2024 and 2026 (2025 and postseason excluded), how accurate were the incumbent model's end-of-regular-season ra
 - C-20261214T0414Z-Q-002-S1 [coaching, backlog]: Does returning passing production (quarterback continuity, percentPassingPPA) explain more of the first-year offensive d
 - C-20261214T0815Z-Q-004-S1 [coaching, backlog]: Does adding regular-season defensive performance (points per drive allowed, opponent-adjusted) to the survival model red
 - C-20261214T0815Z-Q-004-S2 [coaching, backlog]: Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordinary progr
+- C-20261214T1610Z-Q-003-S1 [coaching, backlog]: Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover 
 
 ## Escalations for the owner
 

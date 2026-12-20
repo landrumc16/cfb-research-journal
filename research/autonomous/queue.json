@@ -649,7 +649,7 @@
   },
   {
    "id": "Q-029",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-19 (ranking intelligence for the 2027 launch): investigate how discoveries can improve rankings; experimental improvements stay separate from the protected incumbent engine and are never promoted without validation and owner approval.",
    "pillar": "teams",
@@ -658,8 +658,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-20T00:09Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261220T0009Z-Q-029"
   },
   {
    "id": "Q-030",
@@ -684,6 +684,18 @@
    "value": 3,
    "feasibility": 2,
    "urgency": 2
+  },
+  {
+   "pillar": "teams",
+   "question": "Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conference games (weeks 4-6, where gaps exist) show the same conference pattern as C-20261220T0009Z-Q-029's descriptive residuals (power conferences beating their gap, Group of Five falling short)? Preregister; 2017-2024 only, 2025 excluded.",
+   "relevance": "Separates a real conference bias in the replay from an artefact of reconstructing ratings from thinly linked late-season gaps.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261220T0009Z-Q-029-S1",
+   "status": "backlog",
+   "origin": "C-20261220T0009Z-Q-029",
+   "depth": 1
   }
  ]
 }
