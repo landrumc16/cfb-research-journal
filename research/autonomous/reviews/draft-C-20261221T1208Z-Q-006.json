@@ -1,0 +1,9 @@
+{"outcome": "upheld",
+ "checks": [
+  "Preserved archive verified from production history (commit 8a6ad60037, 2026-12-13 17:08:17 UTC, before the first kickoff): docs/knowledge/matchup/2026-12-13-cfp-first-round-pregame.md gives Miami 70.7% by 6.9, BYU 51.6% by 0.5, Tennessee 72.2% by 7.5, Texas 93.2% by 20.5, and the 80% range of +/-21 points, as the finding and preregistration state.",
+  "Sources re-read once each on 2026-12-21 (2 web requests): https://collegefootballplayoff.com/sports/2026/12/19/R1-iowa-at-tenn and https://collegefootballplayoff.com/news/2026/12/19/R1-TTU-MIA-recap both returned HTTP 200 with title text only (about 80 characters) and no score; no workaround attempted. collegefootballplayoff.com is in limits.json official_document_hosts. Claim 1's V labels support only that the pages exist with those titles, which is all the claim says.",
+  "Arithmetic of the hypothetical claim checked: home-margin errors -4.9, +9.5, -8.5, +5.5 and Brier 0.2115 follow from the archive's forecasts and the P-level reported scores; the claim is correctly classed as hypothetical with P and I evidence, not as fact.",
+  "No scripts or retained data outputs (document-reading cycle); no reserved samples (postseason results used only for evaluating a preserved assessment, R-POST, and none was verified)."
+ ],
+ "notes": "Upheld. The suspension is correct: no final score could be read on an official page, and the finding keeps the search-summary scores at P level and its evaluation hypothetical. The queued secondary question carries the evaluation forward. No publication block (suspended).",
+ "corrections": []}

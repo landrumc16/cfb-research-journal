@@ -219,7 +219,9 @@
    "relevance": "The year-1 signal is used to judge first-year staffs; it is measured only on survivors and may share the same selection artefact.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-21T16:09Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "C-20261214T1211Z-Q-009-N1",
