@@ -1,0 +1,74 @@
+{
+ "question": "Q-022",
+ "offense_games": 10846,
+ "team_seasons": 1035,
+ "seasons": [
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)",
+  "2026 (no returning file)"
+ ],
+ "T_dropback_sr": 0.0108,
+ "ci95": [
+  -0.0092,
+  0.0304
+ ],
+ "preregistered_verdict": "inconclusive",
+ "placebo_other_defenses": {
+  "T": 0.0022,
+  "ci95": [
+   -0.0108,
+   0.0155
+  ]
+ },
+ "T_overall_sr": {
+  "T": 0.0157,
+  "ci95": [
+   0.0005,
+   0.0303
+  ]
+ },
+ "cells": {
+  "LOW_strong_early": {
+   "n": 422,
+   "mean_r_db": 0.0296
+  },
+  "LOW_strong_late": {
+   "n": 783,
+   "mean_r_db": 0.0166
+  },
+  "LOW_other_early": {
+   "n": 794,
+   "mean_r_db": -0.0089
+  },
+  "LOW_other_late": {
+   "n": 1665,
+   "mean_r_db": -0.0126
+  },
+  "HIGH_strong_early": {
+   "n": 376,
+   "mean_r_db": 0.0246
+  },
+  "HIGH_strong_late": {
+   "n": 830,
+   "mean_r_db": 0.0223
+  },
+  "HIGH_other_early": {
+   "n": 835,
+   "mean_r_db": -0.01
+  },
+  "HIGH_other_late": {
+   "n": 1643,
+   "mean_r_db": -0.0116
+  }
+ }
+}
