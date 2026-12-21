@@ -93,3 +93,10 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   hence points per drive) may be affected; earlier cycles and the v10 reconstruction use points per drive. Not
   investigated further: the generating pipeline is production code outside the research workspace. For the owner, if
   wanted: check the v8 drive aggregation and, if confirmed, publish corrected rows or a flag. No CFBD call requested.
+
+- **2026-12-21 08:2x UTC, research desk A, correction to the 00:2x drive-field notice (added, nothing removed).** A
+  check in C-20261221T0810Z-Q-004-S1's preregistration found that in the rows where `off.drive_plays` exceeds 1.2 x
+  `off.plays`, drive counts and drive points are normal (median drives 13 vs 13 in 2017, 12 vs 12 in 2022; drive points
+  equal the final score at the median). The inconsistency therefore affects `drive_plays` (and measures built on it,
+  such as seconds per drive play), not `drives`, `drive_pts` or points per drive. Earlier cycles and the v10
+  reconstruction that use points per drive are not affected by it.

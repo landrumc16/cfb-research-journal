@@ -1,0 +1,204 @@
+{
+ "cycle_id": "C-20261221T0810Z-Q-004-S1",
+ "item_id": "C-20261214T0815Z-Q-004-S1",
+ "question": "Does adding regular-season defensive performance (points per drive allowed, opponent-adjusted) to the survival model reduce the lasting-cohort year-4 offensive gain beyond selection?",
+ "pillar": "coaching",
+ "relevance": "Q-004's selection model omitted defense; if defense drives coach retention, the offensive gain attributed to lasting staffs could be partly selection.",
+ "existing_knowledge": [
+  "C-20261214T0815Z-Q-004 (reviewed): year-4 ppd excess of lasting tenures +14.5 vs survival-weighted null +4.3; gain +10.2 (CI 2.9 to 17.3); defense listed as an unmodelled selection factor.",
+  "Drive-field check in this cycle's preregistration: rows with inflated drive_plays have normal drive counts and drive points, so points per drive is unaffected by the inconsistency escalated on 2026-12-21."
+ ],
+ "expected_value": "Tells coaching explanations whether a lasting staff's offensive improvement survives a fuller control for how staffs are retained.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024, research/v6/foundation.json.gz, research/v10/identity/portability_study.py and C-20261214T0815Z-Q-004's scripts; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit c6c59b23, pushed 2026-12-21 08:10:53 UTC before analysis) on delta = G_def - G_off for ppd year 4.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "tenure starts 2017-2021 followed to year 4 (seasons 2016-2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "preregistration": "research/autonomous/work/C-20261221T0810Z-Q-004-S1/preregistration.md",
+ "hypothesis": "H: adding defensive points-per-drive-allowed excess (years 1-3) to the survival model lowers the lasting cohort's year-4 offensive gain beyond selection (delta CI below zero).",
+ "method": "Q-004's design reused exactly (96 tenure starts 2017-2021, 54 lasting four seasons; 455 non-start program windows; logistic survival model; survival-weighted null; team-cluster bootstrap 2,000 reps with refit, seed 20261214). Added: opponent-adjusted defensive ppd allowed (portability_study's offensive adjustment mirrored; percentile, higher = better), its excess vs all-program lag-k expectation, years 1-3, in the survival model. delta computed within each replicate.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Adding defense to how staffs are retained did not change the lasting cohort's offensive gain. With defensive points per drive allowed (opponent-adjusted, years 1-3) in the survival model, the year-4 offensive gain beyond selection was +10.2 percentile points, the same as without it (difference +0.1, CI -0.9 to +1.2), so the preregistered rule gives contradicted. Defense did matter for which staffs lasted (its year-2 excess had the largest coefficient in the extended model), but defensive trajectories were not tied to offensive ones closely enough to shift the null. Passing (+10.9) and rushing (+8.3) year-4 gains were likewise unchanged.",
+ "claims": [
+  {
+   "text": "For 96 head-coach tenure starts (2017-2021; 54 lasting four seasons), adding opponent-adjusted defensive points-per-drive-allowed excess (years 1-3) to the survival model left the year-4 offensive ppd gain beyond selection at +10.2 percentile points (CI 2.7 to 17.3), against +10.2 (CI 2.9 to 17.3) without it; difference +0.1 (team-clustered CI -0.9 to +1.2).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "tenure starts 2017-2021 followed to year 4 (seasons 2016-2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0810Z-Q-004-S1/defense_selection.json",
+     "label": "D",
+     "stance": "for",
+     "note": "table.ppd_adj.year4"
+    }
+   ]
+  },
+  {
+   "text": "In the extended survival model the standardised coefficient on year-2 defensive excess (0.60) was the largest, so defense mattered for which staffs lasted; the survival-weighted null for year-4 offense moved only from +4.3 to +4.2.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "tenure starts 2017-2021 followed to year 4 (seasons 2016-2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0810Z-Q-004-S1/defense_selection.json",
+     "label": "D",
+     "stance": "for",
+     "note": "selection_coefs_standardized.def_model; table N_off, N_def"
+    }
+   ]
+  },
+  {
+   "text": "Passing (+10.9) and rushing (+8.3) year-4 gains were unchanged by the defensive control (differences 0.0 and -0.2), as were years 1-3.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "tenure starts 2017-2021 followed to year 4 (seasons 2016-2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0810Z-Q-004-S1/defense_selection.json",
+     "label": "D",
+     "stance": "for",
+     "note": "table pass_sr_adj, rush_sr_adj"
+    }
+   ]
+  },
+  {
+   "text": "Inference for coaching explanations: the lasting-staff offensive gain from Q-004 is not an artefact of omitting defense from the retention model; other retention factors (recruiting, buyouts, administration) remain unmodelled.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "tenure starts 2017-2021 followed to year 4 (seasons 2016-2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0810Z-Q-004-S1/defense_selection.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "delta interval inside +/-2 points for every measure and year [D]."
+ ],
+ "evidence_against": [
+  "Selection on factors still unmodelled (recruiting, buyouts, athletic-department changes) could make the null too small [I].",
+  "The Q-004 post-hoc finding stands: the cohort definition also selects on year 4 itself, lowering the ppd gain to +7.9 when in-season year-4 changes count as lasting; this cycle did not revisit that [I].",
+  "The defensive adjustment mirrors the offensive one (opponents' offensive ppd); it is not a full opponent-adjusted model [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v10/identity/portability_study.py",
+   "sha256": "dc3b060267057cead9bfd1d9f83e0c648b8fde04fe946bc9d8fe0669a5d99aee",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T0810Z-Q-004-S1/defense_selection.json",
+   "sha256": "c2346177e0ae83c3e437f77861e85f9d7424f5e7ebc90f46e514daac16a88cc7",
+   "role": "output of defense_selection.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261221T0810Z-Q-004-S1/defense_selection.py",
+  "research/autonomous/work/C-20261214T0815Z-Q-004/survivorship.py"
+ ],
+ "usage": {
+  "minutes": 14,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Retention factors beyond on-field performance are not modelled."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Lasting coaching staffs' offensive gains held up after accounting for defense in who kept their jobs",
+  "summary": "Among 96 FBS head-coach hires from 2017 to 2021, those who lasted four seasons improved their offenses beyond what keeping the better early performers alone would produce, and adding defensive results to that retention model left the gain unchanged. Other reasons staffs are kept, such as recruiting or contracts, were not modelled.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-21T08:10:00+00:00",
+ "finished_at": "2026-12-21T08:11:48+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
