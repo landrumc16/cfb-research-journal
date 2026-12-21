@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran defense_selection.py (python3 -I, repo root, production overlay 9d260d5d): defense_selection.json is byte-identical (sha256 c2346177...). Year-4 ppd gain +10.2 with and without the defensive control; delta +0.1 (CI -0.9 to +1.2); preregistered verdict 'contradicted' reproduces.",
+  "Preregistration: commit c6c59b23 (2026-12-21 08:10:53 UTC) precedes result commit 3e6f8c03 (08:11:57). Loaders: Q-004's patched ps.load keeps regular-season rows only; seasons 2016-2024; 2025 never loaded.",
+  "Drive fields: the finding's defensive measure is points per drive allowed, built from drive_pts and drives. Per production definitions these cover whole drives, including garbage time (see the 2026-12-21 correction in ESCALATIONS.md); points per drive is internally consistent, so the measure is usable as defined.",
+  "Contrary check (review script work/review-C-20261221T0810Z-Q-004-S1/alt_defense.py, output alt_defense.json; the finding's own main() with only the defensive table replaced): with opponent-adjusted success rate allowed (additive per-season model; no drive fields) as the defensive measure, the year-4 ppd gain is again +10.2 (CI 2.9 to 17.3) with delta 0.0 (CI -1.2 to +1.5), 'contradicted' under the same rule; year-2 defensive excess again carries a large selection coefficient (0.56).",
+  "Grounding: league-wide; no named subjects. Sources: no web."
+ ],
+ "notes": "Upheld. The finding reproduces, follows its preregistration, and its conclusion is unchanged when the defensive measure is replaced by an opponent-adjusted success rate allowed that does not use drive fields. Defense affects which staffs last but does not move the survival-weighted null for year-4 offense, so the lasting cohort's offensive gain is not an artefact of leaving defense out of the retention model. The finding's own caveats (other retention factors unmodelled; Q-004's year-4 cohort definition) stand. Publication text is accurate and approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261221T0810Z-Q-004-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-21T20:09:16.382866+00:00"
+}
