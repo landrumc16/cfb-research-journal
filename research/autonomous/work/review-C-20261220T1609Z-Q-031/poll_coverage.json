@@ -1,0 +1,95 @@
+{
+ "weekly_polls_sha256": "8c960ad12e7ed1c503e308d6ef1b25782999f7b56cd590266670e2e6de34069d",
+ "policy": "Weekly placements verified by two publishers; disputed team-weeks excluded (unknown, never unranked); missing weeks skipped; preseason and final from the reviewed two-source archives.",
+ "ap_2026_polls": [
+  {
+   "index": 0,
+   "label": "Preseason",
+   "teams_ranked": 25
+  },
+  {
+   "index": 1,
+   "label": "September 8",
+   "teams_ranked": 25
+  },
+  {
+   "index": 2,
+   "label": "September 13",
+   "teams_ranked": 25
+  },
+  {
+   "index": 3,
+   "label": "September 20",
+   "teams_ranked": 25
+  },
+  {
+   "index": 4,
+   "label": "September 27",
+   "teams_ranked": 25
+  },
+  {
+   "index": 5,
+   "label": "October 4",
+   "teams_ranked": 23
+  },
+  {
+   "index": 6,
+   "label": "October 11",
+   "teams_ranked": 25
+  },
+  {
+   "index": 7,
+   "label": "October 18",
+   "teams_ranked": 25
+  },
+  {
+   "index": 8,
+   "label": "October 25",
+   "teams_ranked": 25
+  },
+  {
+   "index": 9,
+   "label": "November 1",
+   "teams_ranked": 25
+  },
+  {
+   "index": 10,
+   "label": "November 8",
+   "teams_ranked": 25
+  },
+  {
+   "index": 11,
+   "label": "November 16",
+   "teams_ranked": 25
+  },
+  {
+   "index": 12,
+   "label": "November 22",
+   "teams_ranked": 25
+  },
+  {
+   "index": 13,
+   "label": "Week 14",
+   "teams_ranked": 25
+  },
+  {
+   "index": 14,
+   "label": "Week 15",
+   "teams_ranked": 25
+  }
+ ],
+ "workbook_rating_history_weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13
+ ]
+}
