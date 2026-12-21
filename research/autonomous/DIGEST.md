@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-21 04:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-21 04:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261221T0408Z-Q-002-S1 | coaching | Does returning passing production (quarterback continuity, percentPassingPPA) explain more of the first-year o | contradicted | researcher_finding |
 | C-20261221T0010Z-Q-001-S2 | schemes | Is season-to-season tempo (seconds per play) more or less noise-dominated than run share under an unchanged he | contradicted | researcher_finding |
 | C-20261220T2008Z-Q-011-S1 | matchups | Do season-to-date rushing and dropback success edges add beyond a unit-blind overall success-rate edge in game | contradicted | independently_reviewed |
 | C-20261220T1609Z-Q-031 | accountability | Over 2016-2024 and 2026 (2025 and postseason excluded), how accurate were the incumbent model's end-of-regular | suspended | reviewed_with_qualifications |
@@ -45,6 +46,7 @@ Generated 2026-12-21 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261221T0408Z-Q-002-S1** (contradicted, researcher_finding): Returning quarterback production does not explain the year-1 offensive dip after a coaching change better than total returning production; it explains less. On offensive success rate (opponent-adjusted, no drive data), a new head coach went with a 7.5-percentile drop beyond the prior season (CI -11.9 to -2.7). Total returning production absorbed 18% of it (CI 8% to 50%); passing returning production absorbed none (difference -0.19, CI -0.51 to -0.08), so the preregistered rule gives contradicted. That raw passing share is badly behaved (values from -9,000% to +477%). Post hoc, with it clipped or ranked, passing returners do predict offense (about 0.08 percentile per point) but still absorb only 3-6% of the dip against 16-19% for total. Most of the dip remains unexplained by roster continuity.
 - **C-20261221T0010Z-Q-001-S2** (contradicted, researcher_finding): Under an unchanged head coach, run-pass balance carried over from one season to the next far more than tempo did: run share correlated 0.75 year to year, against 0.09 for seconds per play on drives (difference -0.66, CI -0.77 to -0.49), so the preregistered rule gives contradicted: tempo, measured this way, is the noisier trait. Within a season the gap was the same (split-half 0.11 vs 0.75). Post-hoc, 24% of team-game rows have more drive plays than 1.2 times their plays, a data inconsistency; on clean rows seconds per play still persisted only 0.10, while plays per game persisted 0.47, still below run share (0.73). An earlier cycle's game-state-adjusted tempo (0.63) also sat below run share. Raw drive-clock tempo in the retained rows is not a reliable trait measure.
 - **C-20261220T2008Z-Q-011-S1** (contradicted, independently_reviewed): Splitting efficiency into rushing and dropback edges did not help predict games the strength baseline rated as toss-ups. In 627 validation games (2022-2024 and 2026) with a points-baseline gap under 3, the split improved margin error by 0.02 points beyond a single overall success-rate edge (CI -0.04 to +0.09), so a gain of 0.15 points or more is ruled out and the preregistered rule gives contradicted. It picked the same winners (63.2% vs 63.0%), and refitting on development toss-ups made it slightly worse (-0.08). In close games, as overall, the run/pass composition of a matchup added nothing detectable to who wins or by how much.
 - **C-20261220T1609Z-Q-031** (suspended, reviewed_with_qualifications): The comparison cannot be made yet. For 2016-2024 the incumbent model's season-end rankings are not retained. For 2026 the published ranking (data to Dec. 14) and the final regular-season AP poll (week 15) are retained, but the retained postseason file (retrieved Dec. 15) holds one completed game, an FCS bowl with neither team in the ranking, so there are no later results to evaluate against. The item is suspended until the 2026 bowl and playoff results are in retained data; that evaluation is allowed under R-POST because the Dec. 14 ranking is a preserved assessment.
@@ -56,11 +58,10 @@ Generated 2026-12-21 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261219T1609Z-Q-028** (inconclusive, reviewed_with_qualifications): The 2026 over-weighting of returning production did not show up as a pattern in 2019-2024, though the preregistered rule cannot call it either way. Beyond prior-season rating and recruited talent, each SD of returning offensive production went with 0.149 SD of season rating (CI 0.103 to 0.200), almost exactly the 0.151 the 2026 formula's weight implies; the interval includes that value, so the verdict is inconclusive. By season the weight ranged 0.07 to 0.21 and was never negative. Among the parts, returning receiving production carried the association (0.137, CI 0.084 to 0.187); passing and rushing parts, the incoming recruiting class and transfer-portal counts were near zero. Defensive returning production is not in retained data, and the comparator conversion is approximate.
 - **C-20261219T1208Z-Q-015** (supported, independently_reviewed): Red-zone touchdown rate is far less stable than overall efficiency. Between the first and second halves of a season, an offense's red-zone TD rate correlated 0.14 (CI 0.09 to 0.20) against 0.47 for its success rate (difference 0.32, CI 0.26 to 0.38); defenses looked the same (0.16 vs 0.47). About 73% of the red-zone rate's variance is what chance on about 20 trips per half-season would produce. Season to season it correlated 0.20 for offenses and 0.15 for defenses, against about 0.44 for success rate. Red-zone finishing beyond what success rate predicts showed no reliable persistence (split-half r 0.03, CI -0.02 to 0.09). Much of the difference is sample size: a half-season holds about 20 red-zone trips but hundreds of plays.
 - **C-20261219T0809Z-Q-018-S1** (contradicted, independently_reviewed): Turnover surprises behaved like noise. In 2,012 validation games (2022-2024 and 2026), season-to-date turnover and havoc rates explained none of the turnover margin beyond what team strength predicted (out-of-sample R^2 -0.0007, CI -0.0018 to +0.0003); a team expected to be one turnover per game better carried only about 0.03 extra turnovers into the next game. In the 259 2026 forecast games of Q-018, expected turnover margin did not track the turnover surprise (r 0.035, CI -0.10 to +0.17). Matchup analysis should present turnovers as uncertainty, not as a predictable edge.
-- **C-20261219T0408Z-Q-014** (mixed, independently_reviewed): Third-down conversion beyond what a team's early-down success predicts is a weak team trait: mostly noise, with a small real component. Between the first and second halves of a season the offensive residual correlated 0.15 (CI 0.09 to 0.21), against 0.41 for the early-down success proxy itself; about 77% of the residual's variance is what binomial noise on about 76 third-down attempts per half would produce, leaving a true team spread of about 3 percentage points. From one season to the next the residual correlated only 0.08 (offense) and about 0 (defense). The preregistered rule gives mixed: real but below the 0.20 bar. The early-down measure is a proxy built from non-third-down plays.
 
 ## Research allocation
 
-accountability: 7, coaching: 4, competition: 3, economics: 1, history: 1, matchups: 4, personnel: 3, schemes: 5, teams: 8
+accountability: 7, coaching: 5, competition: 3, economics: 1, history: 1, matchups: 4, personnel: 3, schemes: 5, teams: 8
 
 ## Corrections and quarantine
 
@@ -68,7 +69,6 @@ accountability: 7, coaching: 4, competition: 3, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Why the weight shifted between eras (2016-2020 vs 2021-2026) is untested.
 - Persistence of true early-down success versus third-down conversion with play-level down data [U].
 - Whether interception rates (as distinct from fumbles) carry predictable signal is untested; the retained rows hold total turnovers only.
 - Whether multi-season pooling (several seasons of trips) reveals a persistent red-zone finishing skill beyond efficiency [U].
@@ -83,17 +83,18 @@ accountability: 7, coaching: 4, competition: 3, economics: 1, history: 1, matchu
 - Whether opponent-adjusted unit edges behave differently in toss-ups [U].
 - Cause and extent of drive_plays exceeding plays in about 24% of retained team-game rows (escalated 2026-12-21).
 - A same-pairs comparison using game-state-adjusted tempo.
+- Whether the returning starting quarterback (not passing PPA share) moderates the year-1 dip [U].
 
 ## Queue (top 8)
 
-- C-20261214T0414Z-Q-002-S1 [coaching, backlog]: Does returning passing production (quarterback continuity, percentPassingPPA) explain more of the first-year offensive d
+- Q-022 [personnel, open]: Does quarterback continuity (returning passing production, retained research data) change how a team's passing offense p
+- C-20261216T0010Z-Q-012-S1 [matchups, backlog]: Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mai
 - C-20261214T0815Z-Q-004-S1 [coaching, backlog]: Does adding regular-season defensive performance (points per drive allowed, opponent-adjusted) to the survival model red
 - C-20261214T0815Z-Q-004-S2 [coaching, backlog]: Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordinary progr
 - C-20261214T1610Z-Q-003-S1 [coaching, backlog]: Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover 
-- Q-022 [personnel, open]: Does quarterback continuity (returning passing production, retained research data) change how a team's passing offense p
-- C-20261216T0010Z-Q-012-S1 [matchups, backlog]: Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mai
 - C-20261214T1610Z-Q-003-S2 [personnel, backlog]: Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predictor of run
 - Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
+- C-20261215T2010Z-Q-018-S2 [competition, backlog]: Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without CFBD call
 
 ## Escalations for the owner
 

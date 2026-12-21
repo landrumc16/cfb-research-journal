@@ -169,7 +169,7 @@
   },
   {
    "id": "C-20261214T0414Z-Q-002-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261214T0414Z-Q-002",
    "depth": 1,
    "pillar": "coaching",
@@ -178,8 +178,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-21T04:09:35Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261221T0408Z-Q-002-S1"
   },
   {
    "id": "C-20261214T0414Z-Q-002-S2",

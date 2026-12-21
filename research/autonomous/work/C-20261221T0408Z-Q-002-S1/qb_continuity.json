@@ -1,0 +1,96 @@
+{
+ "question": "C-20261214T0414Z-Q-002-S1",
+ "rows": 940,
+ "changes": 163,
+ "teams": 134,
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "outcome": "opponent-adjusted offensive success-rate percentile (no drive fields)",
+ "primary": {
+  "c0": -7.493,
+  "cT": -6.119,
+  "cP": -7.513,
+  "A_T": 0.183,
+  "A_P": -0.003,
+  "D": -0.186,
+  "b_rt": 0.189,
+  "b_rp": 0.001,
+  "both_rt": 0.189,
+  "both_rp": 0.0,
+  "both_change": -6.125
+ },
+ "ci95": {
+  "c0": [
+   -11.864,
+   -2.684
+  ],
+  "cT": [
+   -10.217,
+   -1.423
+  ],
+  "cP": [
+   -11.824,
+   -2.667
+  ],
+  "A_T": [
+   0.079,
+   0.5
+  ],
+  "A_P": [
+   -0.018,
+   0.037
+  ],
+  "D": [
+   -0.505,
+   -0.081
+  ],
+  "b_rt": [
+   0.125,
+   0.254
+  ],
+  "b_rp": [
+   -0.009,
+   0.05
+  ],
+  "both_rt": [
+   0.127,
+   0.293
+  ],
+  "both_rp": [
+   -0.044,
+   0.002
+  ],
+  "both_change": [
+   -10.125,
+   -1.337
+  ]
+ },
+ "c0_ci_includes_zero": false,
+ "preregistered_verdict": "contradicted",
+ "mean_returning": {
+  "change": {
+   "rt": 52.7,
+   "rp": 55.0
+  },
+  "continuity": {
+   "rt": 59.7,
+   "rp": 44.3
+  }
+ },
+ "without_2020_2021_targets": {
+  "rows": 733,
+  "c0": -6.746,
+  "cT": -5.123,
+  "cP": -6.773,
+  "A_T": 0.241,
+  "A_P": -0.004,
+  "D": -0.245,
+  "b_rt": 0.214,
+  "b_rp": 0.002,
+  "both_rt": 0.214,
+  "both_rp": 0.001,
+  "both_change": -5.14
+ }
+}

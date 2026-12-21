@@ -1,0 +1,250 @@
+{
+ "cycle_id": "C-20261221T0408Z-Q-002-S1",
+ "item_id": "C-20261214T0414Z-Q-002-S1",
+ "question": "Does returning passing production (quarterback continuity, percentPassingPPA) explain more of the first-year offensive decline after a head-coach change than total returning production?",
+ "pillar": "coaching",
+ "relevance": "Tells a preview whether a new staff's year-1 offensive dip is mostly a quarterback-continuity story or a whole-roster one.",
+ "existing_knowledge": [
+  "C-20261214T0414Z-Q-002 (upheld): on opponent-adjusted points-per-drive percentile, the change coefficient moved from -7.0 to -5.6 with total returning production; its review's exploratory passing-share control gave -5.64.",
+  "Desk A notice 2026-12-21 (ESCALATIONS.md): 24% of 2016-2024 team-game rows have drive_plays > 1.2 x plays; drive-based outcomes may be affected, so this cycle avoids drive fields."
+ ],
+ "expected_value": "Decides whether quarterback continuity deserves special weight over total returning production in a coaching-change preview.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games, research/v6/foundation.json.gz, data/knowledge/acquired/returning-YYYY.json 2017-2024); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 11c4988a) on D = A_P - A_T, the difference in the share of the change coefficient absorbed.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS team-seasons, targets 2017-2024 with prior seasons 2016-2023, regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/preregistration.md",
+ "hypothesis": "H: returning passing production absorbs more of the year-1 coaching-change coefficient on offensive efficiency than total returning production does (D CI above zero).",
+ "method": "940 FBS team-seasons (163 head-coach changes, 134 teams), targets 2017-2024. Outcome: opponent-adjusted offensive success-rate percentile (additive per-season model; no drive fields). M0: y ~ prior y + change; MT adds total returning PPA share; MP adds passing returning PPA share; A = 1 - c_model/c0; team-clustered bootstrap 2,000 reps (seed 20261221). Post-hoc (labelled): the passing share has extreme values (-9,000 to +477 percentage points in 167 of 940 rows, a ratio with near-zero denominators), so the comparison was repeated with shares clipped to 0-100 and as within-season ranks.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Returning quarterback production does not explain the year-1 offensive dip after a coaching change better than total returning production; it explains less. On offensive success rate (opponent-adjusted, no drive data), a new head coach went with a 7.5-percentile drop beyond the prior season (CI -11.9 to -2.7). Total returning production absorbed 18% of it (CI 8% to 50%); passing returning production absorbed none (difference -0.19, CI -0.51 to -0.08), so the preregistered rule gives contradicted. That raw passing share is badly behaved (values from -9,000% to +477%). Post hoc, with it clipped or ranked, passing returners do predict offense (about 0.08 percentile per point) but still absorb only 3-6% of the dip against 16-19% for total. Most of the dip remains unexplained by roster continuity.",
+ "claims": [
+  {
+   "text": "In 940 FBS team-seasons (targets 2017-2024; 163 head-coach changes), a coaching change went with a 7.49-percentile lower opponent-adjusted offensive success rate beyond the prior season (team-clustered CI -11.86 to -2.68); total returning PPA share absorbed 18.3% of that coefficient (CI 7.9% to 50.0%), passing returning PPA share -0.3% (CI -1.8% to 3.7%); difference -0.186 (CI -0.505 to -0.081), so the preregistered rule gives contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS team-seasons, targets 2017-2024 with prior seasons 2016-2023, regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/qb_continuity.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary, ci95, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The retained passing returning-production share is ill-behaved: 167 of 940 values fall outside 0-100%, ranging from -9,000% to +477%, consistent with a ratio to near-zero prior passing PPA.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS team-seasons, targets 2017-2024 with prior seasons 2016-2023, regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/posthoc_robust.json",
+     "label": "D",
+     "stance": "for",
+     "note": "rows_with_ret_pass_outside_0_100, ret_pass_min_max"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc, with shares clipped to 0-100% or ranked within season, passing returning production predicted offensive success (0.077 percentile per point, CI 0.044 to 0.110, clipped) but absorbed only 5.9% (clipped) or 2.9% (ranked) of the change coefficient against 18.6% and 16.4% for total; differences -0.127 (CI -0.351 to -0.054) and -0.136 (CI -0.381 to -0.061).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS team-seasons, targets 2017-2024 with prior seasons 2016-2023, regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/posthoc_robust.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc; clipped_0_100, within_season_rank"
+    }
+   ]
+  },
+  {
+   "text": "Inference for previews: describe a new staff's year-1 offensive dip mainly as a coaching transition cost; total returning production explains a modest part of it and quarterback continuity adds nothing beyond that.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS team-seasons, targets 2017-2024 with prior seasons 2016-2023, regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/qb_continuity.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/posthoc_robust.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Total returning production's share CI excludes zero while passing share's includes zero, in the preregistered and both post-hoc versions [D].",
+  "Excluding 2020-2021 targets gives the same pattern (A_T 0.24, A_P 0.00) [D]."
+ ],
+ "evidence_against": [
+  "The preregistered passing measure is distorted by extreme ratios; the post-hoc clipped and ranked versions are the more meaningful comparison, though not preregistered [D].",
+  "Returning production can itself be lowered by a coaching change (players transferring with or after a staff change), so it may absorb part of a coaching effect [I].",
+  "Quarterback continuity is proxied by returning passing PPA share, not by whether the starting quarterback returned [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2017.json",
+   "sha256": "8bacde761d15496f64326799523b1b8ac8b559ced4ae34899bc21d946620ae11",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2018.json",
+   "sha256": "451d6a3f52b9304587d6e8c9c35b20ed67c65d282b6b8abf1faab6445a682aa6",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2019.json",
+   "sha256": "eaeff455fa9878485eaaf09d1626113e47fb1c6f164dadbd1574451afeaba179",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2020.json",
+   "sha256": "28c56247b10a8b33c57b12938abcc2342d48a4f24aee78be6ed79c31490ed3a6",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2021.json",
+   "sha256": "063166f8442f546f0dd2bfe042d5a7fe8586b78e00060d64295dbc1deb44be28",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2022.json",
+   "sha256": "ac8bfaba61d59bab0de23ef9648f08a33a0a6ce947ac3797b39424d2db57276c",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2023.json",
+   "sha256": "d0f9df4a3d936d9867d186a412315c995e06436341a61b2ea934c3512ecb6172",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2024.json",
+   "sha256": "9931ce654932d60b9f674c9f9e54633097a63c5f0b69cd4b0e412b10c82aee78",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/qb_continuity.json",
+   "sha256": "6ec2a89762f59ce83ee85e7edf5ed3d9a4e1888813c3ca52dc52e4f5e3192533",
+   "role": "output of qb_continuity.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T0408Z-Q-002-S1/posthoc_robust.json",
+   "sha256": "74edf06474c2ed7013d2122095a17db96375450ea968b89cf3853c24abe38b24",
+   "role": "output of posthoc_robust.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261221T0408Z-Q-002-S1/qb_continuity.py",
+  "research/autonomous/work/C-20261221T0408Z-Q-002-S1/posthoc_robust.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the returning starting quarterback (not passing PPA share) moderates the year-1 dip [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "After coaching changes, a returning quarterback did not explain the first-year offensive dip, 2017-2024",
+  "summary": "Across FBS seasons from 2017 to 2024, offenses under a new head coach fell about 7 percentile points in efficiency beyond what the prior season suggested. Total returning production explained a modest part of that dip; returning passing production explained little or none. Starting-quarterback continuity itself was not measured.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-21T04:08:20+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-21T04:10:56+00:00"
+}
