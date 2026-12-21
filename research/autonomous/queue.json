@@ -155,7 +155,7 @@
   },
   {
    "id": "C-20261214T0202Z-Q-001-S2",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261214T0202Z-Q-001",
    "depth": 1,
    "pillar": "schemes",
@@ -164,8 +164,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-21T00:10Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261221T0010Z-Q-001-S2"
   },
   {
    "id": "C-20261214T0414Z-Q-002-S1",

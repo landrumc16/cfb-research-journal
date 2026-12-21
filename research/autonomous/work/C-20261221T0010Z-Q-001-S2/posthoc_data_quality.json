@@ -1,0 +1,17 @@
+{
+ "note": "post-hoc",
+ "rows_eligible": 12507,
+ "rows_drive_plays_over_1_2x_plays": 3033,
+ "share_bad": 0.243,
+ "clean_rows_same_coach_pairs": 667,
+ "lag1_r_same_coach": {
+  "tempo_secs_per_play": 0.102,
+  "plays_per_game": 0.471,
+  "run_share": 0.734
+ },
+ "split_half_r": {
+  "tempo_secs_per_play": 0.173,
+  "plays_per_game": 0.418,
+  "run_share": 0.724
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "question": "C-20261214T0202Z-Q-001-S2",
+ "pairs_same_coach": 777,
+ "pairs_changed_coach": 163,
+ "excluded": [
+  "2025 (R-2025-W6-14)",
+  "postseason (R-POST)"
+ ],
+ "same_coach": {
+  "r_tempo": 0.087,
+  "ci_tempo": [
+   0.015,
+   0.156
+  ],
+  "r_run_share": 0.746,
+  "ci_run": [
+   0.594,
+   0.828
+  ],
+  "D_tempo_minus_run": -0.659,
+  "ci95_D": [
+   -0.774,
+   -0.488
+  ]
+ },
+ "preregistered_verdict": "contradicted",
+ "descriptive": {
+  "changed_coach": {
+   "r_tempo": -0.084,
+   "r_run_share": 0.344
+  },
+  "same_coach_without_2020_pairs": {
+   "n": 600,
+   "r_tempo": 0.123,
+   "r_run_share": 0.742
+  },
+  "split_half_reliability": {
+   "tempo_half_r_and_full_season": [
+    0.113,
+    0.203
+   ],
+   "run_share_half_r_and_full_season": [
+    0.753,
+    0.859
+   ]
+  }
+ }
+}

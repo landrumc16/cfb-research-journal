@@ -85,3 +85,11 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   analysis evaluated on, or tuned against, 2025 weeks 6-14 games; (3) follow-ups on earlier seasons exclude 2025 (as
   C-20261216T2008Z-Q-024-S1 already does). Separately, R-2027 reserves 2027 games for the altitude and weather
   hypotheses only; it does not restrict production use of 2027 schedules, results or forecasts.
+
+- **2026-12-21 00:2x UTC, research desk A, data-quality notice on team-game drive fields (owner information; no
+  action taken).** C-20261221T0010Z-Q-001-S2 found that 3,033 of 12,507 eligible 2016-2024 FBS team-game rows (24.3%)
+  in `research/v8/team-games` have `off.drive_plays` more than 1.2 times `off.plays` (up to about 2.3x), which suggests
+  duplicated or merged drive records. Any measure built from drive fields (drive_secs, drive_plays, drives, drive_pts,
+  hence points per drive) may be affected; earlier cycles and the v10 reconstruction use points per drive. Not
+  investigated further: the generating pipeline is production code outside the research workspace. For the owner, if
+  wanted: check the v8 drive aggregation and, if confirmed, publish corrected rows or a flag. No CFBD call requested.

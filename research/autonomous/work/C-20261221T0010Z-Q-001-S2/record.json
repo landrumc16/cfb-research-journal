@@ -1,0 +1,219 @@
+{
+ "cycle_id": "C-20261221T0010Z-Q-001-S2",
+ "item_id": "C-20261214T0202Z-Q-001-S2",
+ "question": "Is season-to-season tempo (seconds per play) more or less noise-dominated than run share under an unchanged head coach?",
+ "pillar": "schemes",
+ "relevance": "Tempo is treated as the most portable trait; its reliability decides how confidently a tempo change can be read.",
+ "existing_knowledge": [
+  "C-20261214T0202Z-Q-001 (reviewed): close-game run share same-coach r 0.663; full-season run share predicts next close-game share at 0.701.",
+  "C-20261214T1610Z-Q-003 (reviewed): game-state-adjusted tempo percentile (production season table, secs_per_play_gs_pct) lag-1 r 0.630 under continuity, 0.174 after a change, on its own pairs.",
+  "C-20261214T2013Z-Q-005 (reviewed): about 70-76% of sharp tempo moves persist one year.",
+  "No cycle compared full-season tempo and run share on the same team-season pairs."
+ ],
+ "expected_value": "Tells matchup and identity writing how much to trust a team's tempo versus its run-pass balance from one season to the next.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and research/v6/foundation.json.gz; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 13cbf3ce, pushed 2026-12-21 00:11:10 UTC before analysis) on D = r_lag(tempo) - r_lag(run share) under an unchanged head coach.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "regular-season pairs 2016->17 to 2023->24, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "preregistration": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/preregistration.md",
+ "hypothesis": "H: tempo (seconds per play on drives) is more persistent from one season to the next than run share under an unchanged head coach (D CI above zero).",
+ "method": "777 same-coach team-season pairs (2016->17 to 2023->24). Tempo = drive seconds / drive plays; run share = rushes / (rushes + dropbacks); full regular season, >= 6 eligible games. Lag-1 Pearson r of each; difference with team-clustered bootstrap (2,000, seed 20261221). Descriptive: changed-coach pairs, without 2020, split-half reliability. Post-hoc data-quality diagnostic: rows whose drive plays exceed 1.2 x plays, and plays per game as an alternative pace measure.",
+ "verdict": "contradicted",
+ "confidence": "low",
+ "summary": "Under an unchanged head coach, run-pass balance carried over from one season to the next far more than tempo did: run share correlated 0.75 year to year, against 0.09 for seconds per play on drives (difference -0.66, CI -0.77 to -0.49), so the preregistered rule gives contradicted: tempo, measured this way, is the noisier trait. Within a season the gap was the same (split-half 0.11 vs 0.75). Post-hoc, 24% of team-game rows have more drive plays than 1.2 times their plays, a data inconsistency; on clean rows seconds per play still persisted only 0.10, while plays per game persisted 0.47, still below run share (0.73). An earlier cycle's game-state-adjusted tempo (0.63) also sat below run share. Raw drive-clock tempo in the retained rows is not a reliable trait measure.",
+ "claims": [
+  {
+   "text": "Across 777 same-coach team-season pairs (2016->17 to 2023->24), full-season run share correlated 0.746 with the next season's (CI 0.594 to 0.828) and seconds per drive play 0.087 (CI 0.015 to 0.156); difference -0.659 (team-clustered CI -0.774 to -0.488), so the preregistered rule gives contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "regular-season pairs 2016->17 to 2023->24, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/tempo_vs_runshare.json",
+     "label": "D",
+     "stance": "for",
+     "note": "same_coach"
+    }
+   ]
+  },
+  {
+   "text": "Within a season, first-half and second-half values correlated 0.113 for seconds per drive play and 0.753 for run share.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "regular-season pairs 2016->17 to 2023->24, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/tempo_vs_runshare.json",
+     "label": "D",
+     "stance": "for",
+     "note": "descriptive.split_half_reliability"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc: 3,033 of 12,507 eligible 2016-2024 team-game rows (24.3%) in research/v8/team-games have drive_plays more than 1.2 times plays; excluding them, the same-coach lag-1 r was 0.102 for seconds per drive play, 0.471 for plays per game and 0.734 for run share.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "regular-season pairs 2016->17 to 2023->24, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/posthoc_data_quality.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc data-quality diagnostic"
+    }
+   ]
+  },
+  {
+   "text": "Inference: in identity and matchup writing, treat a team's run-pass balance as a durable trait and its pace as less durable; raw drive-clock seconds per play from the retained rows should not be used as a team trait without game-state adjustment and a fix for the drive-count inconsistency.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "regular-season pairs 2016->17 to 2023->24, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/tempo_vs_runshare.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/posthoc_data_quality.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc"
+    },
+    {
+     "ref": "research/autonomous/cycles/C-20261214T1610Z-Q-003.json",
+     "label": "I",
+     "stance": "for",
+     "note": "game-state-adjusted tempo r 0.63; internal, context only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Run share far more persistent than tempo on the same pairs, within and across seasons [D].",
+  "Direction holds for plays per game and, on other pairs, for game-state-adjusted tempo [D, I]."
+ ],
+ "evidence_against": [
+  "Raw seconds per drive play is confounded by game state (leading teams run the clock) and by a drive-count inconsistency in about a quarter of rows; a cleaner, game-state-adjusted tempo is more persistent (0.63 in C-20261214T1610Z-Q-003), so the size of the gap depends heavily on the measure [D, I].",
+  "Run share is also affected by game state, yet persists strongly; the comparison is between these specific measures [I].",
+  "The cause of the drive_plays inconsistency (duplicate drives, overtime, data merge) is not established [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/tempo_vs_runshare.json",
+   "sha256": "938acc679b11f6789b4959b871f2f193623aa60cf0e2bb3a5dcc98f3c4423e8f",
+   "role": "output of tempo_vs_runshare.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T0010Z-Q-001-S2/posthoc_data_quality.json",
+   "sha256": "846ed1bd67526212198e73ded640ef904d128df13ab12db90c5b32e5d792acf7",
+   "role": "output of posthoc_data_quality.py (post-hoc)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261221T0010Z-Q-001-S2/tempo_vs_runshare.py",
+  "research/autonomous/work/C-20261221T0010Z-Q-001-S2/posthoc_data_quality.py"
+ ],
+ "usage": {
+  "minutes": 14,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Cause and extent of drive_plays exceeding plays in about 24% of retained team-game rows (escalated 2026-12-21).",
+  "A same-pairs comparison using game-state-adjusted tempo."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Run-pass balance carried over between seasons far more reliably than pace, 2016-2024",
+  "summary": "Across 777 FBS team-season pairs with the same head coach from 2016 to 2024, a team's share of runs was a strong guide to the next season, while its seconds per play was not. The pace measure available here is affected by game situations and a data inconsistency, so pace may be more stable than it looks; a cleaner measure still trailed run-pass balance.",
+  "categories": [
+   "identity",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-21T00:10:00+00:00",
+ "finished_at": "2026-12-21T00:12:43+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
