@@ -1,0 +1,158 @@
+{
+ "cycle_id": "C-20261221T1208Z-Q-006",
+ "item_id": "Q-006",
+ "question": "How did the preserved pregame assessments for the 2026 CFP first-round games compare with the results, and what explains the largest discrepancies?",
+ "pillar": "accountability",
+ "relevance": "Learning from completed games against original expectations is part of the permanent objective.",
+ "existing_knowledge": [
+  "Production docs/knowledge/matchup/2026-12-13-cfp-first-round-pregame.md (commit 8a6ad600, 2026-12-13 17:08 UTC; internal, the assessment under evaluation, not evidence): forecasts Miami 70.7% by 6.9 over Texas Tech; BYU 51.6% by 0.5 over Indiana; Tennessee 72.2% by 7.5 over Iowa; Texas 93.2% by 20.5 over Boise State; 80% range +/-21; pre-stated checks in its Part 3.",
+  "Retained data: no 2026 postseason box or result rows (research/v8/team-games/2026 holds regular season only; data/cfbd-2026-postseason.json retrieved 2026-12-15 has one completed game, an FCS bowl).",
+  "No evaluation file exists in production (searched 2026-12-21)."
+ ],
+ "expected_value": "Checks the preserved CFP forecasts against what happened, as the archive's own rules require.",
+ "permitted_sources": [
+  "preserved pregame archive (production, read-only); official College Football Playoff, NCAA and conference pages on limits.json official_document_hosts; web search only to locate pages (P)"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "R-POST: evaluation of preserved assessments only, nothing fitted"
+ },
+ "completion_criteria": "Preregistered (preregistration.md, commit 13849ff3): official final scores for all four games read on official pages, or suspended.",
+ "period": {
+  "start": "2026-12-13",
+  "end": "2026-12-20",
+  "as_of": "2026-12-21",
+  "note": "2026 CFP first round (Dec. 18-19, 2026 US time) against the pregame archive committed 2026-12-13; evaluation only (R-POST)"
+ },
+ "preregistration": "research/autonomous/work/C-20261221T1208Z-Q-006/preregistration.md",
+ "hypothesis": "H: the preserved assessments were calibrated for these games (at least 3 of 4 results inside the 80% range and a Brier score <= 0.25).",
+ "method": "Two web searches restricted to official hosts located the four official College Football Playoff recap pages (collegefootballplayoff.com). Page reads: the fetch tool returned only the page titles (HTTP 200, body not extracted); a direct read of the same four pages hit a redirect loop. Per the constitution, pages that do not yield content are not worked around. Final scores were therefore not read on an official page; search summaries report them [P]. 11 web requests in total.",
+ "verdict": "suspended",
+ "confidence": "moderate",
+ "summary": "The evaluation could not be completed: the official College Football Playoff recap pages for all four first-round games were located but their content could not be read from the research environment (title only, or a redirect loop), so no final score is verified. Search summaries (unverified) report BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; and Miami 35, Texas Tech 33 in double overtime. If those scores hold, the preserved forecasts picked 3 of 4 winners, all four margins fell inside the archive's +/-21-point 80% range, the largest miss was BYU's 10-point win against a 0.5-point forecast, and the Brier score was 0.21; Iowa's upset of Tennessee was the only wrong pick. The archive's detailed checks (sacks, third downs, explosive plays) need box data that is not retained. Suspended until official results or box data are retained.",
+ "claims": [
+  {
+   "text": "Official College Football Playoff recap pages exist for all four 2026 first-round games (collegefootballplayoff.com, located 2026-12-21), but their content could not be read from the research environment: the fetch returned page titles only and a direct read hit a redirect loop.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-20",
+    "as_of": "2026-12-21",
+    "note": "2026 CFP first round (Dec. 18-19, 2026 US time) against the pregame archive committed 2026-12-13; evaluation only (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "https://collegefootballplayoff.com/sports/2026/12/19/R1-iowa-at-tenn",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-21",
+     "note": "title read: 'CFP First Round Recap: No. 11 Iowa at No. 6 Tennessee'; body not extracted"
+    },
+    {
+     "ref": "https://collegefootballplayoff.com/news/2026/12/19/R1-TTU-MIA-recap",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-21",
+     "note": "title read: 'CFP First Round Recap: No. 10 Texas Tech at No. 7 Miami'; body not extracted"
+    }
+   ]
+  },
+  {
+   "text": "Search summaries (pages not read) report the first-round results as BYU 31, Indiana 21 (Dec. 18); Iowa 25, Tennessee 24; Texas 44, Boise State 18; Miami 35, Texas Tech 33 in double overtime (Dec. 19).",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-20",
+    "as_of": "2026-12-21",
+    "note": "2026 CFP first round (Dec. 18-19, 2026 US time) against the pregame archive committed 2026-12-13; evaluation only (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "web search summaries of collegefootballplayoff.com, 2026-12-21",
+     "label": "P",
+     "stance": "for",
+     "note": "preliminary; official pages not read"
+    }
+   ]
+  },
+  {
+   "text": "Hypothetically, if the reported scores hold: the preserved forecasts picked 3 of 4 winners (Iowa over Tennessee the miss), all four home-margin errors were inside +/-21 (Miami -4.9, BYU +9.5, Tennessee -8.5, Texas +5.5 points), and the Brier score of the four win probabilities was 0.212.",
+   "kind": "hypothetical",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-20",
+    "as_of": "2026-12-21",
+    "note": "2026 CFP first round (Dec. 18-19, 2026 US time) against the pregame archive committed 2026-12-13; evaluation only (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "web search summaries of collegefootballplayoff.com, 2026-12-21",
+     "label": "P",
+     "stance": "for",
+     "note": "scores"
+    },
+    {
+     "ref": "production 8a6ad600:docs/knowledge/matchup/2026-12-13-cfp-first-round-pregame.md",
+     "label": "I",
+     "stance": "for",
+     "note": "forecast values from the preserved archive; arithmetic by the researcher"
+    }
+   ]
+  },
+  {
+   "text": "The archive's pre-stated markers (sacks, third-down rates, explosive passes, rushing success, turnover margin) cannot be evaluated: no 2026 postseason box data is retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-20",
+    "as_of": "2026-12-21",
+    "note": "2026 CFP first round (Dec. 18-19, 2026 US time) against the pregame archive committed 2026-12-13; evaluation only (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/v8/team-games/2026.json.gz",
+     "label": "U",
+     "stance": "for",
+     "note": "regular-season rows only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "If the reported scores hold, every result fell within the archive's stated 80% range [P, I]."
+ ],
+ "evidence_against": [
+  "No score is verified on an official page in this cycle [U].",
+  "Four games cannot establish calibration in any case [I]."
+ ],
+ "data": [],
+ "scripts": [],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 11,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Official final scores and box data for the four first-round games [U]."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 2026-12-13 pregame archive against its own Part 3 checks: winners, margins against the +/-21 range, Brier score, and each pre-stated marker (C-20261221T1208Z-Q-006 suspended).",
+   "relevance": "Completes the archive's required post-game evaluation with verified results.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2
+  }
+ ],
+ "depth": 0,
+ "publication": null,
+ "started_at": "2026-12-21T12:08:20+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-21T12:11:27+00:00"
+}

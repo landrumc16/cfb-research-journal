@@ -71,7 +71,7 @@
   },
   {
    "id": "Q-006",
-   "status": "open",
+   "status": "suspended",
    "depth": 0,
    "origin": "Preserved CFP first-round pregame archive (PR #213)",
    "pillar": "accountability",
@@ -81,8 +81,8 @@
    "feasibility": 2,
    "urgency": 3,
    "not_before": "2026-12-21T12:00:00+00:00",
-   "claimed_at": "2026-12-21T12:09:59Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261221T1208Z-Q-006"
   },
   {
    "id": "Q-007",
@@ -725,6 +725,18 @@
    "id": "C-20261220T1609Z-Q-031-S1",
    "status": "backlog",
    "origin": "C-20261220T1609Z-Q-031",
+   "depth": 1
+  },
+  {
+   "pillar": "accountability",
+   "question": "Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 2026-12-13 pregame archive against its own Part 3 checks: winners, margins against the +/-21 range, Brier score, and each pre-stated marker (C-20261221T1208Z-Q-006 suspended).",
+   "relevance": "Completes the archive's required post-game evaluation with verified results.",
+   "value": 3,
+   "feasibility": 2,
+   "urgency": 2,
+   "id": "C-20261221T1208Z-Q-006-S1",
+   "status": "backlog",
+   "origin": "C-20261221T1208Z-Q-006",
    "depth": 1
   }
  ]
