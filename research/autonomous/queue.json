@@ -163,7 +163,9 @@
    "relevance": "Tempo is treated as the most portable trait; its reliability decides how confidently a tempo change can be read.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-21T00:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "C-20261214T0414Z-Q-002-S1",

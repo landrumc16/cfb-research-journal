@@ -1,0 +1,18 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran tossups.py (python3 -I, repo root): tossups.json byte-identical (2d9fd8a7...6d5a), matching the record. 627 validation toss-ups, improvement 0.019 (CI -0.042 to +0.085); preregistered verdict contradicted.",
+  "Preregistration: committed in 59d53d17 (2026-12-20 20:09:28 UTC) before the result commit 35162eb2 (20:10:11); it discloses what had been seen (Q-011 T2 overall and the earlier exploratory disagreement subset).",
+  "Code read: reuses C-20261215T1613Z-Q-011's builder and models; coefficients from all development games, never refitted on validation; subset |d| < 3. 2025 not loaded; postseason excluded. No errors found. (This reviewer is the researcher of Q-011, not of this finding.)",
+  "Grounding and sources: league-wide claims; no web sources; D labels map to the hashed output. No reserved samples.",
+  "Contrary check (research/autonomous/work/review-C-20261220T2008Z-Q-011-S1/review_checks.py): defining toss-ups by the overall-efficiency model's predicted margin (|M2 prediction| < 3, with home term; 437 games) gives an improvement of +0.015 (CI -0.055 to +0.087), the same conclusion."
+ ],
+ "notes": "Upheld. The result reproduces exactly and holds under a second definition of toss-up games; the test had adequate precision (CI half-width about 0.06 points against a 0.15 bar). The publication headline 'added nothing' is slightly stronger than an interval that allows a gain of up to about 0.09 points; revised to 'no detectable edge'.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "In toss-up games, run-versus-pass matchups added no detectable edge beyond overall efficiency, 2022-2026",
+  "summary": "Across 627 FBS regular-season games from 2022 to 2026 (2025 excluded) that team strength rated as close, splitting efficiency into rushing and passing matchups did not improve predictions of the margin or the winner beyond one overall efficiency gap. Opponent-adjusted unit measures were not tested.",
+  "categories": ["matchup"],
+  "teams": [],
+  "season": 2026
+ }}

@@ -1,0 +1,9 @@
+{
+ "definition": "|M2 predicted margin| < 3",
+ "games": 437,
+ "improvement_M3_over_M2": 0.015,
+ "ci95": [
+  -0.055,
+  0.087
+ ]
+}
