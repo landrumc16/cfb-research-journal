@@ -1,0 +1,34 @@
+{
+ "note": "review check; production definitions read 2026-12-21",
+ "by_final_margin": {
+  "0-8": {
+   "rows": 4699,
+   "share_ratio_gt_1_2": 0.007,
+   "median_ratio": 1.029
+  },
+  "9-16": {
+   "rows": 2395,
+   "share_ratio_gt_1_2": 0.02,
+   "median_ratio": 1.029
+  },
+  "17-24": {
+   "rows": 2380,
+   "share_ratio_gt_1_2": 0.204,
+   "median_ratio": 1.047
+  },
+  "25-34": {
+   "rows": 1742,
+   "share_ratio_gt_1_2": 0.708,
+   "median_ratio": 1.295
+  },
+  "35-200": {
+   "rows": 1291,
+   "share_ratio_gt_1_2": 0.954,
+   "median_ratio": 1.532
+  }
+ },
+ "all": {
+  "rows": 12507,
+  "share_ratio_gt_1_2": 0.243
+ }
+}

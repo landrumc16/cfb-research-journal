@@ -80,7 +80,9 @@
    "value": 3,
    "feasibility": 2,
    "urgency": 3,
-   "not_before": "2026-12-21T12:00:00+00:00"
+   "not_before": "2026-12-21T12:00:00+00:00",
+   "claimed_at": "2026-12-21T12:09:59Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-007",

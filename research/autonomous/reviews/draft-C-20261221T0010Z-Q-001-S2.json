@@ -1,0 +1,22 @@
+{"outcome": "qualified",
+ "checks": [
+  "Re-ran tempo_vs_runshare.py and posthoc_data_quality.py (python3 -I, repo root, production overlay acff3cb7): outputs byte-identical to the record (tempo_vs_runshare.json 938acc67..., posthoc_data_quality.json 846ed1bd...). Same-coach lag-1 r: run share 0.746, seconds per drive play 0.087, difference -0.659 (CI -0.774 to -0.488); preregistered verdict 'contradicted' reproduces.",
+  "Preregistration precedes results (claim/preregistration commit 13cbf3ce before result commit d9b3957c); 2016-2024 only; 2025 never loaded; regular season only.",
+  "Field definitions (production src/cfb_analytics/v8_sources.py, offense_counts, read 2026-12-21): 'plays' counts only rush, pass and fumble scrimmage plays on downs 1-4 and skips garbage time (|score margin| above 38, 28, 22 in quarters 2, 3, 4); 'drive_plays' sums each drive's own play count, with no garbage-time or play-type filter; 'drive_secs' likewise covers whole drives. drive_plays > plays is therefore expected by construction.",
+  "Empirical check (review script work/review-C-20261221T0010Z-Q-001-S2/drive_plays_check.py, output drive_plays_check.json; same eligibility, 12,507 rows): the share of rows with drive_plays > 1.2 x plays is 0.7% for final margins 0-8, 2.0% for 9-16, 20.4% for 17-24, 70.8% for 25-34 and 95.4% for 35+, with median ratios 1.03, 1.03, 1.05, 1.30, 1.53. The excess is garbage time in lopsided games, not duplicated or merged drives.",
+  "Consequences: (1) the post-hoc 'clean rows' exclusion removes mostly blowouts, a selection on game margin rather than a data fix; (2) seconds per drive play is a whole-drive pace measure that includes garbage time and clock management, which helps explain its low persistence; (3) desk A's 2026-12-21 notices describe a data inconsistency that the production definitions explain.",
+  "Grounding: league-wide. Sources: no web; evidence D, I, U."
+ ],
+ "notes": "Qualified. The preregistered comparison reproduces and its conclusion stands for the measures as defined: full-season run share persists far more than seconds per drive play under an unchanged coach. But the finding's 'data inconsistency' reading is wrong. drive_plays and drive_secs cover whole drives including garbage time, while plays excludes garbage time and non-scrimmage plays; the ratio exceeds 1.2 in 95% of 35-plus-point games and under 1% of one-score games. The post-hoc 'clean rows' are therefore mostly the closer games, and the inference that raw drive-clock tempo needs 'a fix for the drive-count inconsistency' should read: it needs game-state adjustment (it includes garbage time). Publication revised accordingly. A correction to desk A's owner notices is added to ESCALATIONS.md.",
+ "corrections": [
+  "Claim 3 and summary: rows with drive_plays > 1.2 x plays are not a data inconsistency; per production definitions drive_plays includes garbage-time and non-scrimmage plays that 'plays' excludes, and the excess is concentrated in lopsided games (95.4% of rows with final margin 35+, 0.7% with margin 0-8) [D, review script drive_plays_check.py]. The 'clean rows' sensitivity is a selection on closer games.",
+  "Inference (claim 4): replace 'a fix for the drive-count inconsistency' with 'removal of garbage time': seconds per drive play includes garbage time and clock management."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Run-pass balance carried over between seasons far more reliably than pace, 2016-2024",
+  "summary": "Across 777 FBS team-season pairs with the same head coach from 2016 to 2024, a team's share of runs was a strong guide to the next season, while its seconds per play was not. The pace measure available here counts whole drives, including blowout garbage time and clock management, so pace may be more stable than it looks; a cleaner measure still trailed run-pass balance.",
+  "categories": ["identity", "offense"],
+  "teams": [],
+  "season": 2024
+ }}

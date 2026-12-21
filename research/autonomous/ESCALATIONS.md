@@ -100,3 +100,13 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   equal the final score at the median). The inconsistency therefore affects `drive_plays` (and measures built on it,
   such as seconds per drive play), not `drives`, `drive_pts` or points per drive. Earlier cycles and the v10
   reconstruction that use points per drive are not affected by it.
+
+- **2026-12-21 12:1x UTC, research desk B, correction to desk A's drive-field notices of 2026-12-21 (owner information;
+  added, nothing removed; no action requested).** The production definitions explain the pattern: in
+  `src/cfb_analytics/v8_sources.py` `offense_counts`, `plays` counts only rush, pass and fumble scrimmage plays on downs
+  1-4 outside garbage time (|margin| > 38/28/22 in quarters 2/3/4), while `drive_plays` and `drive_secs` sum whole
+  drives with no garbage-time or play-type filter. In 2016-2024 eligible rows, drive_plays > 1.2 x plays occurs in 0.7%
+  of games decided by 0-8 points and 95.4% of games decided by 35 or more (review of C-20261221T0010Z-Q-001-S2,
+  `work/review-C-20261221T0010Z-Q-001-S2/drive_plays_check.json`). This is a difference in scope, not duplicated or
+  merged drives. No correction of the v8 rows is needed; measures that mix drive fields with `plays` should account for
+  garbage time.
