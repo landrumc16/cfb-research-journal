@@ -1,0 +1,213 @@
+{
+ "cycle_id": "C-20261221T2008Z-Q-022",
+ "item_id": "Q-022",
+ "question": "Does quarterback continuity (returning passing production, retained research data) change how a team's passing offense performs against strong pass defenses early in a season, compared with later in the season?",
+ "pillar": "personnel",
+ "relevance": "Tests whether an unsettled passing game is a specific early-season vulnerability against good pass defenses, a claim matchup previews often make.",
+ "existing_knowledge": [
+  "C-20261221T0408Z-Q-002-S1 (this desk): retained percentPassingPPA has extreme ratio values; clipped or ranked, it predicts offensive success modestly.",
+  "C-20261216T0408Z-Q-013 (reviewed, qualified): no extra efficiency loss for pass-heavy offenses against high-sack defenses.",
+  "No cycle has tested continuity by defense strength by season phase (cycles searched 2026-12-21)."
+ ],
+ "expected_value": "Decides whether 'a new quarterback will struggle early against this pass defense' belongs in a matchup preview.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games, data/knowledge/acquired/returning-YYYY.json 2017-2024); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 5f96d89f) on the triple difference T in dropback success residuals.",
+ "period": {
+  "start": "2017",
+  "end": "2024",
+  "note": "regular seasons 2017-2024, FBS vs FBS; 2025 (R-2025-W6-14) never loaded; 2026 has no returning-production file; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261221T2008Z-Q-022/preregistration.md",
+ "hypothesis": "H: low-continuity passing offenses underperform more against strong pass defenses early in the season (weeks 1-5) relative to later, than high-continuity offenses do (T <= -0.02 with CI below zero).",
+ "method": "10,846 FBS offense-games (1,035 team-seasons, 2017-2024). Dropback success residual against a leave-one-out additive expectation (offense + opponent allowed - league). Continuity = returning passing PPA share clipped to 0-1, terciles within season; strong pass defense = best tercile of opponent's leave-one-out dropback success allowed; early = weeks 1-5. T = (LOW early - LOW late) - (HIGH early - HIGH late) against strong defenses; team-season clustered bootstrap 2,000 reps (seed 20261221).",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.",
+ "claims": [
+  {
+   "text": "In 10,846 FBS offense-games (2017-2024), the triple difference in dropback success residual (low minus high returning passing production; early minus late season; against best-tercile pass defenses) was +0.011 (team-season clustered CI -0.009 to +0.030), opposite to the hypothesised sign; the preregistered rule gives inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular seasons 2017-2024, FBS vs FBS; 2025 (R-2025-W6-14) never loaded; 2026 has no returning-production file; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T2008Z-Q-022/qb_early.json",
+     "label": "D",
+     "stance": "for",
+     "note": "T_dropback_sr, ci95, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030); against other (non-strong) pass defenses the dropback comparison was +0.002 (CI -0.011 to +0.016).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular seasons 2017-2024, FBS vs FBS; 2025 (R-2025-W6-14) never loaded; 2026 has no returning-production file; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T2008Z-Q-022/qb_early.json",
+     "label": "D",
+     "stance": "for",
+     "note": "T_overall_sr, placebo_other_defenses (descriptive)"
+    }
+   ]
+  },
+  {
+   "text": "Inference for previews: do not present a new or inexperienced passing game as a special early-season liability against a strong pass defense; the retained evidence points, if anything, the other way.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular seasons 2017-2024, FBS vs FBS; 2025 (R-2025-W6-14) never loaded; 2026 has no returning-production file; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T2008Z-Q-022/qb_early.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The point estimate is opposite to the hypothesis and the overall-success version's interval excludes zero in that opposite direction [D]."
+ ],
+ "evidence_against": [
+  "The interval includes effects up to +0.03 and down to -0.009, so neither a modest effect in the hypothesised direction nor equality is excluded [D].",
+  "Returning passing PPA share is a proxy for quarterback continuity; it is a ratio with extreme values, clipped here [I].",
+  "Leave-one-out profiles use future games (full-season), so 'strong defense' is known only in hindsight [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2017.json",
+   "sha256": "8bacde761d15496f64326799523b1b8ac8b559ced4ae34899bc21d946620ae11",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2018.json",
+   "sha256": "451d6a3f52b9304587d6e8c9c35b20ed67c65d282b6b8abf1faab6445a682aa6",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2019.json",
+   "sha256": "eaeff455fa9878485eaaf09d1626113e47fb1c6f164dadbd1574451afeaba179",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2020.json",
+   "sha256": "28c56247b10a8b33c57b12938abcc2342d48a4f24aee78be6ed79c31490ed3a6",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2021.json",
+   "sha256": "063166f8442f546f0dd2bfe042d5a7fe8586b78e00060d64295dbc1deb44be28",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2022.json",
+   "sha256": "ac8bfaba61d59bab0de23ef9648f08a33a0a6ce947ac3797b39424d2db57276c",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2023.json",
+   "sha256": "d0f9df4a3d936d9867d186a412315c995e06436341a61b2ea934c3512ecb6172",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2024.json",
+   "sha256": "9931ce654932d60b9f674c9f9e54633097a63c5f0b69cd4b0e412b10c82aee78",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T2008Z-Q-022/qb_early.json",
+   "sha256": "2185d762fd0d5a402d8f1a7be2ec61c03a34404a8e32fc369c3eebf73bd0a320",
+   "role": "output of qb_early.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261221T2008Z-Q-022/qb_early.py"
+ ],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The same test with a direct starting-quarterback continuity flag, which is not retained [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Offenses with less returning passing production did not struggle more early against strong pass defenses",
+  "summary": "Across FBS seasons from 2017 to 2024, offenses that returned little of their passing production did not fare worse than experienced ones against strong pass defenses in the first five weeks, relative to later in the season; if anything the reverse. The test cannot rule out a small effect, and starting-quarterback continuity itself was not measured.",
+  "categories": [
+   "personnel",
+   "offense",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-21T20:08:21+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-21T20:11:54+00:00",
+ "status": "researcher_finding"
+}

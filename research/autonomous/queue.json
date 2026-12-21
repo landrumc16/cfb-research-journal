@@ -440,7 +440,7 @@
   },
   {
    "id": "Q-022",
-   "status": "open",
+   "status": "closed",
    "depth": 0,
    "origin": "Owner direction 2026-12-15 (applied football intelligence): Q-011 tested additive aggregate efficiency only; it is not evidence that football matchups are unimportant. Test interactions, and record what the evidence cannot reach.",
    "pillar": "personnel",
@@ -449,8 +449,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1,
-   "claimed_at": "2026-12-21T20:09:36Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261221T2008Z-Q-022"
   },
   {
    "id": "Q-023",

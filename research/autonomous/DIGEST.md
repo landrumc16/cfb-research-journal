@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-21 20:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-21 20:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261221T2008Z-Q-022 | personnel | Does quarterback continuity (returning passing production, retained research data) change how a team's passing | inconclusive | researcher_finding |
 | C-20261221T1609Z-Q-004-S2 | coaching | Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordi | inconclusive | researcher_finding |
 | C-20261221T1208Z-Q-006 | accountability | How did the preserved pregame assessments for the 2026 CFP first-round games compare with the results, and wha | suspended | independently_reviewed |
 | C-20261221T0810Z-Q-004-S1 | coaching | Does adding regular-season defensive performance (points per drive allowed, opponent-adjusted) to the survival | contradicted | independently_reviewed |
@@ -49,6 +50,7 @@ Generated 2026-12-21 20:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261221T2008Z-Q-022** (inconclusive, researcher_finding): No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.
 - **C-20261221T1609Z-Q-004-S2** (inconclusive, researcher_finding): New staffs' first-year offense was somewhat more tied to their third year than in ordinary continuing-coach windows, but not clearly so. Rebuilt on regular-season data only, the year-1/year-3 correlation of points-per-drive excess was 0.37 for 105 staffs that reached year 3 (close to the published 0.40) and 0.25 for 327 continuing-coach windows; the difference of +0.13 (CI -0.05 to +0.29) leaves the preregistered rule inconclusive. Passing (+0.13) and rushing (+0.11) differences pointed the same way with intervals including zero. New staffs whose year-1 offense beat expectation stood +18.8 points above it in year 3, against +6.9 for continuing coaches.
 - **C-20261221T1208Z-Q-006** (suspended, independently_reviewed): The evaluation could not be completed: the official College Football Playoff recap pages for all four first-round games were located but their content could not be read from the research environment (title only, or a redirect loop), so no final score is verified. Search summaries (unverified) report BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; and Miami 35, Texas Tech 33 in double overtime. If those scores hold, the preserved forecasts picked 3 of 4 winners, all four margins fell inside the archive's +/-21-point 80% range, the largest miss was BYU's 10-point win against a 0.5-point forecast, and the Brier score was 0.21; Iowa's upset of Tennessee was the only wrong pick. The archive's detailed checks (sacks, third downs, explosive plays) need box data that is not retained. Suspended until official results or box data are retained.
 - **C-20261221T0810Z-Q-004-S1** (contradicted, independently_reviewed): Adding defense to how staffs are retained did not change the lasting cohort's offensive gain. With defensive points per drive allowed (opponent-adjusted, years 1-3) in the survival model, the year-4 offensive gain beyond selection was +10.2 percentile points, the same as without it (difference +0.1, CI -0.9 to +1.2), so the preregistered rule gives contradicted. Defense did matter for which staffs lasted (its year-2 excess had the largest coefficient in the extended model), but defensive trajectories were not tied to offensive ones closely enough to shift the null. Passing (+10.9) and rushing (+8.3) year-4 gains were likewise unchanged.
@@ -60,11 +62,10 @@ Generated 2026-12-21 20:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261220T0810Z-Q-030** (supported, reviewed_with_qualifications): Week-to-week changes in the 2026 rating order were shuffles among near-tied teams. All 3,937 order flips across weeks 4-13 were between teams within the ratings' approximate uncertainty at the earlier week, but that preregistered test was close to guaranteed because the band is wide (about 11 to 18 rating points). More informative, post-hoc: flipped pairs had been a median 0.2 standard errors apart (90% within 0.67), and only 9% of all pairs inside the band swapped in a given week. About a third of top-25 teams moved 3 or more places each week, and 60-93% of teams stayed in the same uncertainty tier from one week to the next. 2016-2024 and season-to-season tiers could not be studied.
 - **C-20261220T0408Z-Q-016** (contradicted, reviewed_with_qualifications): How well an offense plays in close fourth quarters, relative to the rest of its games, is not a stable trait even within one season under the same staff. Between the first and second halves of a season the offensive 'finish' correlated 0.05 (CI -0.02 to 0.12); an association of 0.20 or more is ruled out, so the preregistered rule gives contradicted. About 91% of its variance is what chance on about 42 close-late plays per half would produce. Defenses showed nothing (r -0.01). Season to season under an unchanged head coach the correlation was a small 0.11 (CI 0.03 to 0.18), against -0.04 after a coaching change, but that comparison reuses seasons an earlier test already examined and is descriptive only. 'In-game adjustment' is not observed directly: this measures close-late play against the rest.
 - **C-20261220T0009Z-Q-029** (inconclusive, reviewed_with_qualifications): No reliable link between a conference's exposure to other conferences' top teams and how its teams did against expectation the next season: over the 10th-to-90th percentile range of exposure the effect was -0.7 points (CI -5.7 to +3.3), too wide to support or rule out a 2-point bias. Descriptively, next-season cross-conference residuals differed widely by conference (Big 12 +10.8 and Big Ten +8.3 points per game; Mid-American -11.4, Conference USA -5.3), but the ratings here are a reconstruction from pregame gaps in which only about 20 regular-season cross-conference games per season link the conferences (11 in 2020), so these conference-level gaps may partly reflect the reconstruction rather than the published model.
-- **C-20261219T2008Z-Q-024-S1** (suspended, independently_reviewed): The question cannot be answered as worded with retained data. The workbook prior's talent input is a team talent composite (mean 672, SD 136) taken from a private roster file; no retained source holds that composite (the acquisitions have no team-talent endpoint, and the foundation file holds recruiting-class grades only). Its returning-production input is returning PPA share (mean 0.418, SD 0.279), which is retained. More fundamentally, the workbook says the formula was fitted on 2016-2025, so applying it to 2017-2024 would test it on its own fitting sample, where its pooled errors are by construction close to uncorrelated with each input; 'recurrence' there cannot be measured out of sample. The substantive question, how returning production relates to season strength in earlier seasons, is addressed by C-20261219T1609Z-Q-028. This item is suspended.
 
 ## Research allocation
 
-accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchups: 4, personnel: 3, schemes: 5, teams: 8
+accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchups: 4, personnel: 4, schemes: 5, teams: 8
 
 ## Corrections and quarantine
 
@@ -72,7 +73,6 @@ accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Defensive returning production and a 2026 decomposition need data not retained.
 - How the workbook builds its returning-production z.
 - Out-of-sample recurrence of the returning-production weight error for the workbook formula needs the team talent composite by season and the formula's fitting code (not retained) [U].
 - Whether the conference-level residual pattern is a model bias or a reconstruction artefact needs the replay's own season-end ratings (not retained).
@@ -87,17 +87,18 @@ accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchu
 - Retention factors beyond on-field performance are not modelled.
 - Official final scores and box data for the four first-round games [U].
 - Whether reaching year 3 selection explains the modest extra link for new staffs.
+- The same test with a direct starting-quarterback continuity flag, which is not retained [U].
 
 ## Queue (top 8)
 
-- Q-022 [personnel, open]: Does quarterback continuity (returning passing production, retained research data) change how a team's passing offense p
-- C-20261214T1610Z-Q-003-S2 [personnel, backlog]: Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predictor of run
 - C-20261216T0010Z-Q-012-S1 [matchups, backlog]: Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mai
 - C-20261216T0408Z-Q-013-S1 [schemes, backlog]: Among the most extreme pass-heavy offenses and pass rushes (top decile of each, 2016-2024 and 2026), is there an extra e
 - C-20261214T1610Z-Q-003-S1 [coaching, backlog]: Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover 
+- C-20261214T1610Z-Q-003-S2 [personnel, backlog]: Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predictor of run
 - Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
 - C-20261215T2010Z-Q-018-S2 [competition, backlog]: Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without CFBD call
 - C-20261221T1208Z-Q-006-S1 [accountability, backlog]: Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 202
+- C-20261216T0812Z-Q-020-S1 [matchups, backlog]: Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct e
 
 ## Escalations for the owner
 
