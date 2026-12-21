@@ -1,0 +1,203 @@
+{
+ "cycle_id": "C-20261221T1609Z-Q-004-S2",
+ "item_id": "C-20261214T0815Z-Q-004-S2",
+ "question": "Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordinary program windows conditioned on reaching year 3 would show?",
+ "pillar": "coaching",
+ "relevance": "Whether a new staff's first year predicts its third more than usual decides how much to read into year-1 results.",
+ "existing_knowledge": [
+  "research/v10/identity/coaching-transitions.json installation_horizon (internal, exploratory): ppd_adj r(year1 excess, year3 excess) 0.40 over 143 tenure starts; built from adjusted-identity files whose coverage may include 2025 and postseason, not loaded here.",
+  "C-20261214T0815Z-Q-004 and C-20261221T0810Z-Q-004-S1 (this desk): lasting-staff year-4 offensive gains exceed selection by about 10 percentile points, unchanged by a defensive control."
+ ],
+ "expected_value": "Tells coaching explanations whether a new staff's year-1 offense is a stronger signal for year 3 than an ordinary year-to-year link.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 via research/v10/identity/portability_study.py, research/v6/foundation.json.gz; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 86198821, pushed 2026-12-21 16:10:21 UTC before analysis) on D = r_tenure - r_null for ppd_adj.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "windows starting 2017-2022 (prior seasons 2016-2021, year 3 up to 2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "preregistration": "research/autonomous/work/C-20261221T1609Z-Q-004-S2/preregistration.md",
+ "hypothesis": "H: among staffs reaching year 3, year-1 and year-3 offensive excess correlate more strongly than in continuing-coach program windows of the same length (D CI above zero).",
+ "method": "Regular-season opponent-adjusted offensive percentiles (portability_study.season_table, 2016-2024). Excess_k relative to the season before the window, using all-program lag-k correlations. 105 tenure windows (new head coach reaching year 3, starts 2017-2022) and 327 continuing-coach windows (same coach through all three seasons). Pearson r of year-1 vs year-3 excess in each group; team-clustered bootstrap (2,000, seed 20261221).",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "New staffs' first-year offense was somewhat more tied to their third year than in ordinary continuing-coach windows, but not clearly so. Rebuilt on regular-season data only, the year-1/year-3 correlation of points-per-drive excess was 0.37 for 105 staffs that reached year 3 (close to the published 0.40) and 0.25 for 327 continuing-coach windows; the difference of +0.13 (CI -0.05 to +0.29) leaves the preregistered rule inconclusive. Passing (+0.13) and rushing (+0.11) differences pointed the same way with intervals including zero. New staffs whose year-1 offense beat expectation stood +18.8 points above it in year 3, against +6.9 for continuing coaches.",
+ "claims": [
+  {
+   "text": "For 105 FBS head-coach tenure starts (2017-2022) that reached year 3, year-1 and year-3 points-per-drive excess correlated 0.371 (team-clustered CI 0.224 to 0.506); for 327 continuing-coach windows it was 0.245 (CI 0.135 to 0.356); difference +0.126 (CI -0.046 to +0.292), so the preregistered rule gives inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "windows starting 2017-2022 (prior seasons 2016-2021, year 3 up to 2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T1609Z-Q-004-S2/installation_horizon.json",
+     "label": "D",
+     "stance": "for",
+     "note": "results.ppd_adj"
+    }
+   ]
+  },
+  {
+   "text": "Passing success (0.344 vs 0.217; difference +0.127, CI -0.052 to +0.302) and rushing success (0.241 vs 0.135; +0.106, CI -0.099 to +0.297) showed the same direction.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "windows starting 2017-2022 (prior seasons 2016-2021, year 3 up to 2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T1609Z-Q-004-S2/installation_horizon.json",
+     "label": "D",
+     "stance": "for",
+     "note": "results.pass_sr_adj, rush_sr_adj"
+    }
+   ]
+  },
+  {
+   "text": "New staffs whose year-1 points-per-drive excess was positive averaged +18.8 points of excess in year 3 (against -1.8 when year 1 was negative); for continuing coaches the figures were +6.9 and -5.0.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "windows starting 2017-2022 (prior seasons 2016-2021, year 3 up to 2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T1609Z-Q-004-S2/installation_horizon.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_year1_sign"
+    }
+   ]
+  },
+  {
+   "text": "Inference for coaching explanations: a new staff's first-year offense is a useful but not clearly special signal for year 3; treat it like an ordinary year-to-year link with possibly a modest extra weight.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "windows starting 2017-2022 (prior seasons 2016-2021, year 3 up to 2024), regular season; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261221T1609Z-Q-004-S2/installation_horizon.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Point estimates favour a stronger link for new staffs in all three measures [D]."
+ ],
+ "evidence_against": [
+  "Every difference interval includes zero [D].",
+  "Tenure windows condition on the staff reaching year 3, a selection on early results that can itself raise the year-1/year-3 link; continuing-coach windows are not selected the same way [I].",
+  "The higher year-3 level of new staffs with a good year 1 mixes selection (retained staffs) with improvement; it is not a test of installation [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v10/identity/portability_study.py",
+   "sha256": "dc3b060267057cead9bfd1d9f83e0c648b8fde04fe946bc9d8fe0669a5d99aee",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261221T1609Z-Q-004-S2/installation_horizon.json",
+   "sha256": "30e3856c45f51fd1c19b0ddb55193da48e95623c36a38cc8a13303872609d1df",
+   "role": "output of installation_horizon.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261221T1609Z-Q-004-S2/installation_horizon.py"
+ ],
+ "usage": {
+  "minutes": 12,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether reaching year 3 selection explains the modest extra link for new staffs."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "A new coach's first-year offense hinted at year three a little more than usual, 2017-2024",
+  "summary": "Among 105 FBS head coaches hired from 2017 to 2022 who reached a third season, first-year offensive results lined up with third-year results somewhat more than they did for coaches already in place, but the difference was within the range of chance. Coaches who reached year three were also those kept on, which can strengthen the link.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-21T16:09:00+00:00",
+ "finished_at": "2026-12-21T16:11:09+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

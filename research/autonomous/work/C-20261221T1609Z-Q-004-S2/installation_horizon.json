@@ -1,0 +1,108 @@
+{
+ "question": "C-20261214T0815Z-Q-004-S2",
+ "n_tenure": 105,
+ "n_null": 327,
+ "rho": {
+  "ppd_adj": {
+   "1": 0.457,
+   "3": 0.297
+  },
+  "pass_sr_adj": {
+   "1": 0.383,
+   "3": 0.189
+  },
+  "rush_sr_adj": {
+   "1": 0.413,
+   "3": 0.292
+  }
+ },
+ "results": {
+  "ppd_adj": {
+   "r_tenure": 0.371,
+   "ci_tenure": [
+    0.224,
+    0.506
+   ],
+   "r_null": 0.245,
+   "ci_null": [
+    0.135,
+    0.356
+   ],
+   "D": 0.126,
+   "ci_D": [
+    -0.046,
+    0.292
+   ],
+   "by_year1_sign": {
+    "tenure": {
+     "year3_mean_when_year1_neg": -1.8,
+     "year3_mean_when_year1_pos": 18.8
+    },
+    "null": {
+     "year3_mean_when_year1_neg": -5.0,
+     "year3_mean_when_year1_pos": 6.9
+    }
+   }
+  },
+  "pass_sr_adj": {
+   "r_tenure": 0.344,
+   "ci_tenure": [
+    0.191,
+    0.49
+   ],
+   "r_null": 0.217,
+   "ci_null": [
+    0.12,
+    0.315
+   ],
+   "D": 0.127,
+   "ci_D": [
+    -0.052,
+    0.302
+   ],
+   "by_year1_sign": {
+    "tenure": {
+     "year3_mean_when_year1_neg": -1.7,
+     "year3_mean_when_year1_pos": 13.3
+    },
+    "null": {
+     "year3_mean_when_year1_neg": -4.0,
+     "year3_mean_when_year1_pos": 6.0
+    }
+   }
+  },
+  "rush_sr_adj": {
+   "r_tenure": 0.241,
+   "ci_tenure": [
+    0.057,
+    0.408
+   ],
+   "r_null": 0.135,
+   "ci_null": [
+    0.033,
+    0.246
+   ],
+   "D": 0.106,
+   "ci_D": [
+    -0.099,
+    0.297
+   ],
+   "by_year1_sign": {
+    "tenure": {
+     "year3_mean_when_year1_neg": -3.0,
+     "year3_mean_when_year1_pos": 11.8
+    },
+    "null": {
+     "year3_mean_when_year1_neg": -2.9,
+     "year3_mean_when_year1_pos": 7.3
+    }
+   }
+  }
+ },
+ "preregistered_verdict": "inconclusive",
+ "excluded": [
+  "2025 (R-2025-W6-14)",
+  "postseason (R-POST)",
+  "adjusted-identity.json not loaded"
+ ]
+}
