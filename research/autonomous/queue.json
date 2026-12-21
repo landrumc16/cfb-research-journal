@@ -203,7 +203,9 @@
    "relevance": "The Q-004 null omits defense; if retention also selects on defense that correlates with later offense, the staff effect is smaller than estimated.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-21T08:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "C-20261214T0815Z-Q-004-S2",

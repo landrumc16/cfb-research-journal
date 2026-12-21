@@ -1,0 +1,18 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran qb_continuity.py and posthoc_robust.py (python3 -I, repo root): qb_continuity.json (6ec2a897...2533) and posthoc_robust.json (74edf064...8b24) byte-identical, matching the record. c0 -7.49 (CI -11.86 to -2.68); A_T 0.183; A_P -0.003; D -0.186 (CI -0.505 to -0.081); preregistered verdict contradicted.",
+  "Preregistration: committed in 11c4988a (2026-12-21 04:09:35 UTC) before the result commit 07373a4e (04:10:57). The outcome avoids drive fields, as the preregistration states, following this desk's data-quality notice.",
+  "Code read: unambiguous-coach filter, same rows across models, team-clustered bootstrap; returning files 2017-2024 only; 2025 not loaded; postseason excluded. No errors found.",
+  "Grounding and sources: league-wide claims; no web sources; D labels map to hashed outputs. No reserved samples.",
+  "Contrary check (research/autonomous/work/review-C-20261221T0408Z-Q-002-S1/review_checks.py): with returning passingUsage (share of passing plays by returning players, bounded 0-100%, same retained files) in place of the ill-behaved passing PPA share, on the finding's 940 rows: usage absorbs 6.1% of the change coefficient (CI -0.3% to 19.6%) against 18.3% for total returning production; difference -0.122 (CI -0.338 to -0.048); usage itself predicts offense (0.072 percentile per point, CI 0.038 to 0.109). Same conclusion as the finding's post-hoc versions."
+ ],
+ "notes": "Upheld. The preregistered result relied on a badly behaved passing measure, which the finding disclosed and checked post hoc; an independent, bounded quarterback-continuity proxy gives the same answer: returning passers explain a little of the first-year dip (about 6%), less than total returning production (about 18%). The publication headline 'did not explain' is slightly too strong given that; revised to 'explained little of'.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "After coaching changes, returning passers explained little of the first-year offensive dip, 2017-2024",
+  "summary": "Across FBS seasons from 2017 to 2024, offenses under a new head coach fell about 7 percentile points in efficiency beyond what the prior season suggested. Total returning production explained a modest part of that dip; returning passing production explained little. Whether the starting quarterback returned was not measured directly.",
+  "categories": ["coaching", "offense"],
+  "teams": [],
+  "season": 2024
+ }}
