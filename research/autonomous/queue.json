@@ -502,7 +502,9 @@
    "id": "C-20261216T0010Z-Q-012-S1",
    "status": "backlog",
    "origin": "C-20261216T0010Z-Q-012",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-22T04:09:38Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "pillar": "schemes",

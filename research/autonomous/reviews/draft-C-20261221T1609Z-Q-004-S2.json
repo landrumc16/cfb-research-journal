@@ -1,0 +1,13 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran installation_horizon.py (python3 -I, repo root, production overlay 53ab9544): installation_horizon.json is byte-identical (sha256 30e3856c...). r_tenure 0.371, r_null 0.245, D +0.126 (CI -0.046 to +0.292); preregistered verdict 'inconclusive' reproduces.",
+  "Preregistration: commit 86198821 (2026-12-21 16:10:21 UTC) precedes result commit ccb09335 (16:11:16). The script patches portability_study.load to regular-season rows and excludes 2025; it does not load adjusted-identity.json, as preregistered.",
+  "Drive fields: the primary measure is points per drive (drive_pts / drives), consistent per production definitions (whole drives, including garbage time); see the 2026-12-21 correction in ESCALATIONS.md.",
+  "Contrary check on the comparison group (review script work/review-C-20261221T1609Z-Q-004-S2/matched_null.py, output matched_null.json; the finding's own window definitions rebuilt with the continuing coach's tenure year kept; seed 20261222): replication D +0.126. Against continuing-coach windows whose coach was in tenure year 2 at the window start (77 windows; recently hired staffs that also survived), r_null is 0.319 and D shrinks to +0.052 (CI -0.209 to +0.309). Against continuing coaches in tenure year 4 or later (158), r_null 0.198 and D +0.173 (CI -0.034 to +0.377). Excluding windows that include 2020, D +0.064 (CI -0.211 to +0.315).",
+  "Grounding: league-wide; no named subjects. Sources: no web."
+ ],
+ "notes": "Upheld. The finding reproduces, follows its preregistration and correctly reports an inconclusive result with the selection caveat. The review check sharpens that caveat: most of the gap between new staffs and continuing coaches disappears when the comparison is limited to continuing coaches in their second year, who were also recently hired and retained (r 0.32 vs 0.37), while established coaches show a weaker link (0.20). The year-1/year-3 link therefore looks like a feature of early tenure that survives selection, not something specific to the first year of a new staff. The finding's inference ('possibly a modest extra weight') should be read in that light. Publication text says no more than the result and is approved.",
+ "corrections": [
+  "Context added: against continuing coaches in tenure year 2 at the window start, the difference shrinks to +0.052 (CI -0.209 to +0.309); against coaches in year 4 or later it is +0.173 (CI -0.034 to +0.377). The link appears to be an early-tenure pattern shared by recently hired surviving staffs [D, review script matched_null.py; exploratory]."
+ ],
+ "publication_check": "approved"}
