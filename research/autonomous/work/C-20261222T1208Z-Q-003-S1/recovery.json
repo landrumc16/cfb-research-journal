@@ -1,0 +1,56 @@
+{
+ "question": "C-20261214T1610Z-Q-003-S1",
+ "windows": 429,
+ "tenure_windows": 83,
+ "teams": 125,
+ "excluded": [
+  "postseason (R-POST)",
+  "2025 (R-2025-W6-14)"
+ ],
+ "run_defense": {
+  "c1": -12.111,
+  "c2": -1.267,
+  "R": 0.895,
+  "interaction_strong_inherited": -2.461,
+  "tenure_not_strong": -11.327
+ },
+ "ci95": {
+  "c1": [
+   -18.11,
+   -6.271
+  ],
+  "c2": [
+   -7.953,
+   5.891
+  ],
+  "R": [
+   0.31,
+   1.613
+  ],
+  "interaction_strong_inherited": [
+   -14.004,
+   10.896
+  ],
+  "tenure_not_strong": [
+   -18.771,
+   -4.44
+  ]
+ },
+ "c1_ci_includes_zero": false,
+ "preregistered_verdict": "inconclusive",
+ "pass_defense_descriptive": {
+  "c1": -5.483,
+  "c2": -3.06,
+  "R": 0.442,
+  "interaction_strong_inherited": 1.777,
+  "tenure_not_strong": -5.923
+ },
+ "without_2020_windows": {
+  "windows": 178,
+  "c1": -12.508,
+  "c2": -3.373,
+  "R": 0.73,
+  "interaction_strong_inherited": -1.975,
+  "tenure_not_strong": -12.137
+ }
+}

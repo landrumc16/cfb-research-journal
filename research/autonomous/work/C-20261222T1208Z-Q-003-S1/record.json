@@ -1,0 +1,214 @@
+{
+ "cycle_id": "C-20261222T1208Z-Q-003-S1",
+ "item_id": "C-20261214T1610Z-Q-003-S1",
+ "question": "Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover in year 2, and is it larger when the inherited defense was strong?",
+ "pillar": "coaching",
+ "relevance": "Tells a preview whether a new staff's first-year run-defense dip should be carried into its second season.",
+ "existing_knowledge": [
+  "C-20261214T1610Z-Q-003 (reviewed): a head-coach change lowers year-1 run-defense quality by about 8 percentile points (CI -12.4 to -3.4) beyond talent and prior level; run-defense rank persists about as well through a change as without one.",
+  "C-20261222T0011Z-Q-013-S1 and other cycles: no defensive recovery question tested before (cycles searched 2026-12-22)."
+ ],
+ "expected_value": "Decides whether a second-year staff's run defense should be projected at its pre-change level or still discounted.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games via Q-003's builder, research/v6/foundation.json.gz); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit e556d6b8) on the recovery share R = 1 - c2/c1.",
+ "period": {
+  "start": "2018",
+  "end": "2024",
+  "note": "three-season windows s-1..s+1 with s = 2019-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/preregistration.md",
+ "hypothesis": "H: more than half of the year-1 run-defense cost after a head-coach change is recovered by year 2 (R CI lower bound above 0.5).",
+ "method": "429 three-season windows (83 new coaches who stayed two seasons; 346 with the same coach throughout; 125 teams), s = 2019-2023. Run-defense quality = Q-003's opponent-adjusted rushing success allowed percentile. M1: q_s ~ q_{s-1} + blue-chip share_s + tenure (c1); M2: q_{s+1} ~ q_{s-1} + blue-chip share_{s+1} + tenure (c2); R = 1 - c2/c1; team-clustered bootstrap 2,000 reps (seed 20261222). Secondary: tenure x strong inherited defense (top third of q_{s-1}).",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "New head coaches' first-year run-defense dip looks largely temporary, but the evidence cannot confirm it. Among 83 new coaches who stayed at least two seasons (2019-2023 starts), run-defense quality in year 1 was 12.1 percentile points below what the prior level and recruited talent predicted (CI -18.1 to -6.3); two seasons after the last pre-change year it was 1.3 points below (CI -8.0 to +5.9). The point estimate is that about 90% of the cost was recovered, but the interval (31% to 161%) leaves the preregistered rule inconclusive. Whether the cost is larger after a strong inherited defense is not determined (-2.5, CI -14.0 to +10.9). Pass defense showed a smaller dip (-5.5) with less recovery (-3.1 in year 2).",
+ "claims": [
+  {
+   "text": "In 429 FBS three-season windows (2018-2024; 83 new head coaches who stayed two seasons), year-1 run-defense quality was 12.11 percentile points below expectation from the prior season and four-class blue-chip share (team-clustered CI -18.11 to -6.27), and two seasons after the last pre-change season 1.27 points below (CI -7.95 to +5.89).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "three-season windows s-1..s+1 with s = 2019-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.json",
+     "label": "D",
+     "stance": "for",
+     "note": "run_defense.c1, c2, ci95"
+    }
+   ]
+  },
+  {
+   "text": "The recovered share of the year-1 cost was 0.895 (CI 0.310 to 1.613), so the preregistered rule (lower bound above 0.5) gives inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "three-season windows s-1..s+1 with s = 2019-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.json",
+     "label": "D",
+     "stance": "for",
+     "note": "run_defense.R, ci95.R, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Whether the year-1 cost was larger when the inherited run defense was in the top third was not determined: interaction -2.46 percentile points (CI -14.00 to +10.90).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "three-season windows s-1..s+1 with s = 2019-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.json",
+     "label": "D",
+     "stance": "for",
+     "note": "interaction_strong_inherited (secondary)"
+    }
+   ]
+  },
+  {
+   "text": "Descriptively, pass-defense quality fell 5.5 points in year 1 and was 3.1 points below expectation in year 2; without windows touching 2020 (178), the run-defense figures were -12.5 and -3.4.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "three-season windows s-1..s+1 with s = 2019-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.json",
+     "label": "D",
+     "stance": "for",
+     "note": "pass_defense_descriptive, without_2020_windows"
+    }
+   ]
+  },
+  {
+   "text": "Inference for previews: treat a new staff's first-year run-defense dip as likely temporary, while noting that year-2 recovery is not established.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2018",
+    "end": "2024",
+    "note": "three-season windows s-1..s+1 with s = 2019-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "c2's point estimate is near zero while c1's interval excludes zero [D]."
+ ],
+ "evidence_against": [
+  "R's interval is wide (0.31 to 1.61) [D].",
+  "The tenure group conditions on the coach staying two seasons, which may select staffs whose defenses recovered [I].",
+  "The year-1 cost on these windows (-12.1) is larger than Q-003's -8 on its broader sample, partly a sample difference [D]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v10/identity/portability_study.py",
+   "sha256": "dc3b060267057cead9bfd1d9f83e0c648b8fde04fe946bc9d8fe0669a5d99aee",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261214T1610Z-Q-003/run_defense.py",
+   "sha256": "305a57797adddfcca3caa258e7242c8a7881c80e64ff11303618660c790f729e",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.json",
+   "sha256": "6207e43b4921aca4862fada77ceb12fa5e6115cfdac03a35ce87566dc199a944",
+   "role": "output of recovery.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261222T1208Z-Q-003-S1/recovery.py"
+ ],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether recovery reflects the staff or selection on staying two seasons [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "New coaches' first-year run-defense dip looked mostly temporary, though not confirmed, 2019-2024",
+  "summary": "Among 83 FBS head coaches hired from 2019 to 2023 who stayed at least two seasons, run defenses fell about 12 percentile points below expectation in year one and were close to expectation a season later. The uncertainty is wide, and coaches who stayed may differ from those who did not.",
+  "categories": [
+   "coaching",
+   "defense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-22T12:08:57+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-22T12:11:58+00:00"
+}
