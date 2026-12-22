@@ -1,0 +1,239 @@
+{
+ "cycle_id": "C-20261222T0810Z-Q-019",
+ "item_id": "Q-019",
+ "question": "Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 2016-2023 mean of -0.5)? First step: verify Iowa's 2024 offensive coordinator and starting quarterback(s) in official game notes on a listed host, then compare with 2026 (Tim Lester, verified as of 2026-10-24).",
+ "pillar": "teams",
+ "relevance": "Decides whether Iowa's 2026 balance is a new approach or a return to its norm, which changes how Iowa is described in any matchup.",
+ "existing_knowledge": [
+  "Review of C-20261215T0412Z-Q-007 (this desk): Iowa's 2024 run-share residual +10.8 pp was its highest of 2016-2024 and 2026; 2016-2023 mean -0.5.",
+  "C-20261215T0810Z-Q-009-N1 (reviewed, upheld): Tim Lester verified as Iowa offensive coordinator as of Oct. 24, 2026 (Minnesota game notes on s3.us-east-2.amazonaws.com).",
+  "Iowa's own athletics site is not in the institution directory, so only listed official hosts can verify Iowa staff."
+ ],
+ "expected_value": "Separates a coordinator change from other explanations of Iowa's 2024 run-heavy season.",
+ "permitted_sources": [
+  "official documents on limits.json official_document_hosts (s3.us-east-2.amazonaws.com sidearm documents, bigten.org); web search only to locate pages (P); retained repository data for the descriptive profile"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Verify Iowa's 2024 offensive coordinator and starting quarterback on an official listed-host document; describe Iowa's season profiles; state what remains unexplained.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "Iowa regular seasons 2016-2024 and 2026; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "hypothesis": "Working question, not a statistical test: Iowa's 2024 run-heavy season coincided with a coordinator change (the 2026 coordinator differing from 2024's).",
+ "method": "Two web searches restricted to official hosts; two document requests: a bigten.org article (HTTP 404, not read) and Michigan State's Oct. 19, 2024 flip card vs Iowa (sidearm S3; text extracted locally with pdftotext into the session scratchpad, not committed). Persons grounded with cycle.py ground (not in catalog; verified by the document). Descriptive profile: iowa_profile.py, portability_study season_table restricted to regular seasons, Iowa percentiles 2016-2024 and 2026.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "A coordinator change does not explain Iowa's 2024 run-heavy season or its 2026 return to balance: Michigan State's official flip card for the Oct. 19, 2024 game lists Iowa's offensive coordinator as Tim Lester, the same coordinator verified for 2026. The card lists several Iowa quarterbacks but marks no starter, so 2024 quarterback continuity remains unverified. Descriptively, 2024's run share (94th percentile) came with weak passing efficiency (10th percentile) and above-average rushing (68th), while 2026's balance (47th) came with strong passing (82nd) and similar rushing (66th). That fits a mix that leaned on the working unit, but the cause (quarterback play, personnel, game plans) is not identified.",
+ "claims": [
+  {
+   "text": "Michigan State's official game flip card for its Oct. 19, 2024 game against Iowa lists Iowa's head coach as Kirk Ferentz and Iowa's offensive coordinator as Tim Lester.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2024-10-19",
+    "end": "2024-10-19",
+    "note": "Michigan State flip card for the Oct. 19, 2024 game vs Iowa, read 2026-12-22; dated history"
+   },
+   "evidence": [
+    {
+     "ref": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/msuspartans.com/documents/2024/10/18/2024_MSU_Flipcard_-_Iowa.pdf",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-22",
+     "note": "Iowa coaching staff column: 'Head Coach: Kirk Ferentz', 'OC: Tim Lester'; header 'MICHIGAN STATE ... vs. RV/RV IOWA ... Oct. 19, 2024'"
+    },
+    {
+     "ref": "cycle.py ground team --team Iowa --season 2024",
+     "label": "C",
+     "stance": "for",
+     "note": "Iowa FBS in 2024"
+    }
+   ]
+  },
+  {
+   "text": "Iowa's offensive coordinator was therefore the same person in 2024 (as of Oct. 19, 2024) and 2026 (as of Oct. 24, 2026, C-20261215T0810Z-Q-009-N1), so a coordinator change does not explain the 2024-to-2026 shift in run share.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "Iowa regular seasons 2016-2024 and 2026; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/msuspartans.com/documents/2024/10/18/2024_MSU_Flipcard_-_Iowa.pdf",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-22",
+     "note": "2024 OC"
+    },
+    {
+     "ref": "research/autonomous/cycles/C-20261215T0810Z-Q-009-N1.json",
+     "label": "I",
+     "stance": "for",
+     "note": "2026 OC verified in that cycle from Minnesota game notes; internal record, context"
+    }
+   ]
+  },
+  {
+   "text": "Iowa's starting quarterback(s) in 2024 are not verified: the flip card lists several Iowa quarterbacks without a starter marker.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2024-10-19",
+    "end": "2024-10-19",
+    "note": "Michigan State flip card for the Oct. 19, 2024 game vs Iowa, read 2026-12-22; dated history"
+   },
+   "evidence": [
+    {
+     "ref": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/msuspartans.com/documents/2024/10/18/2024_MSU_Flipcard_-_Iowa.pdf",
+     "label": "U",
+     "stance": "for",
+     "note": "no depth-chart or starter marker for Iowa quarterbacks"
+    }
+   ]
+  },
+  {
+   "text": "Iowa's regular-season percentiles: 2024 run share (game-state adjusted) 94, passing success (opponent-adjusted) 10, rushing success 68; 2026 run share 47, passing 82, rushing 66; 2023 run share 74, passing 11, rushing 2.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "Iowa regular seasons 2016-2024 and 2026; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0810Z-Q-019/iowa_profile.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season"
+    }
+   ]
+  },
+  {
+   "text": "Inference: Iowa's 2024 run-heavy mix coincided with its weakest passing efficiency of the period and decent rushing, and its 2026 balance with much stronger passing under the same coordinator; what changed the passing game is not identified.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "Iowa regular seasons 2016-2024 and 2026; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0810Z-Q-019/iowa_profile.json",
+     "label": "D",
+     "stance": "for",
+     "note": "profile"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Official document read this cycle names Iowa's 2024 offensive coordinator [V].",
+  "Retained-data profile shows the 2024/2026 contrast in passing efficiency [D]."
+ ],
+ "evidence_against": [
+  "The source is Michigan State's publication about Iowa; Iowa's own site is not in the institution directory, so this rests on an opponent's official document, as in C-20261215T0810Z-Q-009-N1 [I].",
+  "A flip card states the coordinator as of mid-October 2024; any later change in 2024 is not covered [I].",
+  "Run share and passing efficiency influence each other (game script, defenses selling out against the run); the descriptive link is not causal [I].",
+  "The bigten.org article located by search returned 404 and was not used [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/v10/identity/portability_study.py",
+   "sha256": "dc3b060267057cead9bfd1d9f83e0c648b8fde04fe946bc9d8fe0669a5d99aee",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261222T0810Z-Q-019/iowa_profile.json",
+   "sha256": "9c5822e33b6850439d81ab169a3ead64ead0b20e8705515e5816d58937688442",
+   "role": "output of iowa_profile.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261222T0810Z-Q-019/iowa_profile.py"
+ ],
+ "usage": {
+  "minutes": 15,
+  "web_requests": 4,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Iowa's 2024 starting quarterback(s) and their availability by game.",
+  "What improved Iowa's passing efficiency from 2024 to 2026."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Iowa had the same offensive coordinator in its run-heavy 2024 and its more balanced 2026",
+  "summary": "Michigan State's official notes for their October 2024 game list Tim Lester as Iowa's offensive coordinator, the same coordinator as in 2026. Iowa's 2024 offense leaned hard on the run while its passing was among the least efficient in FBS; by 2026 its passing was strong and its play mix balanced. What changed the passing game is not established.",
+  "categories": [
+   "identity",
+   "evolution",
+   "coaching"
+  ],
+  "teams": [
+   "Iowa"
+  ],
+  "season": 2026
+ },
+ "started_at": "2026-12-22T08:10:00+00:00",
+ "finished_at": "2026-12-22T08:11:54+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

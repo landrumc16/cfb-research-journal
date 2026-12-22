@@ -1,0 +1,66 @@
+{
+ "team": "Iowa",
+ "note": "percentiles within season (higher = more run-heavy / better)",
+ "by_season": {
+  "2016": {
+   "run_share_gs_pct": 76,
+   "pass_sr_adj_pct": 25,
+   "rush_sr_adj_pct": 83,
+   "ppd_adj_pct": 52
+  },
+  "2017": {
+   "run_share_gs_pct": 50,
+   "pass_sr_adj_pct": 58,
+   "rush_sr_adj_pct": 39,
+   "ppd_adj_pct": 78
+  },
+  "2018": {
+   "run_share_gs_pct": 36,
+   "pass_sr_adj_pct": 71,
+   "rush_sr_adj_pct": 10,
+   "ppd_adj_pct": 74
+  },
+  "2019": {
+   "run_share_gs_pct": 32,
+   "pass_sr_adj_pct": 56,
+   "rush_sr_adj_pct": 60,
+   "ppd_adj_pct": 62
+  },
+  "2020": {
+   "run_share_gs_pct": 38,
+   "pass_sr_adj_pct": 54,
+   "rush_sr_adj_pct": 81,
+   "ppd_adj_pct": 61
+  },
+  "2021": {
+   "run_share_gs_pct": 51,
+   "pass_sr_adj_pct": 12,
+   "rush_sr_adj_pct": 17,
+   "ppd_adj_pct": 28
+  },
+  "2022": {
+   "run_share_gs_pct": 41,
+   "pass_sr_adj_pct": 27,
+   "rush_sr_adj_pct": 38,
+   "ppd_adj_pct": 25
+  },
+  "2023": {
+   "run_share_gs_pct": 74,
+   "pass_sr_adj_pct": 11,
+   "rush_sr_adj_pct": 2,
+   "ppd_adj_pct": 9
+  },
+  "2024": {
+   "run_share_gs_pct": 94,
+   "pass_sr_adj_pct": 10,
+   "rush_sr_adj_pct": 68,
+   "ppd_adj_pct": 57
+  },
+  "2026": {
+   "run_share_gs_pct": 47,
+   "pass_sr_adj_pct": 82,
+   "rush_sr_adj_pct": 66,
+   "ppd_adj_pct": 51
+  }
+ }
+}
