@@ -1,0 +1,152 @@
+{
+ "cycle_id": "C-20261222T2008Z-Q-018-S2",
+ "item_id": "C-20261215T2010Z-Q-018-S2",
+ "question": "Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without CFBD calls, so field position can enter miss and matchup analyses?",
+ "pillar": "competition",
+ "relevance": "Field position was the one requested unit C-20261215T2010Z-Q-018 could not measure.",
+ "existing_knowledge": [
+  "C-20261216T1610Z-Q-023 (upheld with corrections): no game-level special-teams or field-position measure in research/v8/team-games; season-level special_teams and advanced_stats files exist for 2014-2025; the review found the year-only season files very likely include postseason games.",
+  "ESCALATIONS.md 2026-12-16 (desk A): owner data request for regular-season special-teams counts and drive start position; open.",
+  "Production src/cfb_analytics/v8_sources.py (read 2026-12-21): the v8 pipeline reads drive startYardsToGoal only to count red-zone trips; it does not retain start position in team-game rows."
+ ],
+ "expected_value": "Tells future miss and matchup analyses whether field position can be added from retained data or must wait for the owner's data decision.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 files not opened (R-2025-W6-14)"
+ },
+ "completion_criteria": "Every retained JSON / JSON.gz file under research/ and data/ scanned for field-position keys; answer recorded with levels and coverage.",
+ "period": {
+  "start": "2014",
+  "end": "2026",
+  "as_of": "2026-12-22",
+  "note": "state of retained repository data (journal main plus production overlay at e7b70599) on 2026-12-22; 2025 files listed, not opened"
+ },
+ "hypothesis": "Feasibility: drive or game-level starting field position for 2016-2026 can be derived from retained data without CFBD calls.",
+ "method": "fieldpos_inventory.py scans 852 retained JSON and JSON.gz files (journal plus production overlay; 2025-named files not opened) for keys matching start yard line, yards to goal, yard line, field position, average start. Matching files inspected for level and coverage.",
+ "verdict": "contradicted",
+ "confidence": "high",
+ "summary": "Drive or game-level starting field position cannot be derived from retained data. Across 852 retained data files, field-position values exist only as season averages per team: data/knowledge/acquired/advanced_stats-YYYY.json (offense and defense fieldPosition.averageStart) and special_teams-YYYY.json (offense_average_start, defense_average_start, copied from the same source), for 2014-2024 plus an unopened 2025 file, and none for 2026. Those season files come from year-only season-statistics calls that very likely include postseason games. The other matches are knowledge documents that define the indicator, not data. No retained file holds drive start positions, play yard lines or yards-to-goal by play or drive; the v8 pipeline reads drive start only to count red-zone trips. Field position therefore waits on the owner's open data request of 2026-12-16.",
+ "claims": [
+  {
+   "text": "No retained repository data file holds drive-level or play-level starting field position (start yard line or yards to goal) for any season; the team-game rows do not retain it.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-22",
+    "note": "state of retained repository data (journal main plus production overlay at e7b70599) on 2026-12-22; 2025 files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T2008Z-Q-018-S2/fieldpos_inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "files_with_field_position_keys: no drive- or play-level source among 852 files"
+    }
+   ]
+  },
+  {
+   "text": "Team-season average starting field position exists for 2014-2024 in data/knowledge/acquired/advanced_stats-YYYY.json (fieldPosition.averageStart, offense and defense) and in special_teams-YYYY.json (offense_average_start, defense_average_start); a 2025 file exists but was not opened, and there is no 2026 file.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-22",
+    "note": "state of retained repository data (journal main plus production overlay at e7b70599) on 2026-12-22; 2025 files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T2008Z-Q-018-S2/fieldpos_inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "files_with_field_position_keys; files_named_2025_not_opened"
+    }
+   ]
+  },
+  {
+   "text": "Those season averages come from year-only season-statistics calls and, by the 2024 play-count check in the review of C-20261216T1610Z-Q-023, very likely include postseason games, so they cannot be used to fit regular-season models without touching R-POST.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-22",
+    "note": "state of retained repository data (journal main plus production overlay at e7b70599) on 2026-12-22; 2025 files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/review-C-20261216T1610Z-Q-023/provenance.json",
+     "label": "D",
+     "stance": "for",
+     "note": "postseason teams' season play totals exceed regular-season plays by about one game (2024)"
+    }
+   ]
+  },
+  {
+   "text": "Inference: field position can enter miss and matchup analyses only after the owner's open data request (ESCALATIONS.md, 2026-12-16) for regular-season drive start positions is met.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-22",
+    "note": "state of retained repository data (journal main plus production overlay at e7b70599) on 2026-12-22; 2025 files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T2008Z-Q-018-S2/fieldpos_inventory.json",
+     "label": "U",
+     "stance": "for",
+     "note": "gap recorded"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Exhaustive scan of retained data files with hashed output [D]."
+ ],
+ "evidence_against": [
+  "Key-pattern scanning could miss an oddly named field; all season-level field-position files found are consistent with the earlier inventory (Q-023) [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261222T2008Z-Q-018-S2/fieldpos_inventory.json",
+   "sha256": "3a8316a3d261d3400b12deaf360eebf52d5e70bffd421b6056cbd1cd40bc5765",
+   "role": "output of fieldpos_inventory.py"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams-2024.json",
+   "sha256": "0d84e94de17cff71497e0891d4e91455dfcd9faea41256e9fb914bedf6959457",
+   "role": "input (inspected)"
+  },
+  {
+   "path": "data/knowledge/acquired/advanced_stats-2024.json",
+   "sha256": "f86bf38049ba3e90f9c760b3a6fb8a65262cbc48402daeb23bc1d5fa20331904",
+   "role": "input (inspected)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261222T2008Z-Q-018-S2/fieldpos_inventory.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Drive start position for 2016-2026 regular seasons (owner data request open since 2026-12-16) [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": null,
+ "started_at": "2026-12-22T20:08:28+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-22T20:10:30+00:00",
+ "status": "researcher_finding"
+}

@@ -494,11 +494,11 @@
    "feasibility": 2,
    "urgency": 1,
    "id": "C-20261215T2010Z-Q-018-S2",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261215T2010Z-Q-018",
    "depth": 1,
-   "claimed_at": "2026-12-22T20:09:42Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261222T2008Z-Q-018-S2"
   },
   {
    "pillar": "matchups",

@@ -1,0 +1,154 @@
+{
+ "note": "inventory only; no outcome computed; 2025 files not opened",
+ "files_opened": 852,
+ "files_with_field_position_keys": {
+  "data/knowledge/acquired/advanced_stats-2014.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 98210,
+   "sha256": "0b4eca01730cd8e52f3e7dc1209c31f92fa06d1d87efca450960208afa84e8d3"
+  },
+  "data/knowledge/acquired/advanced_stats-2015.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 98384,
+   "sha256": "528ef16c967490f35a871c5b8ebcf5b5193a528639a8533407b6b5e55bb63924"
+  },
+  "data/knowledge/acquired/advanced_stats-2016.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 99236,
+   "sha256": "344a4613dda8f756696ab34f6eecc90de6d87cb27a3e26efad2eee721ad40875"
+  },
+  "data/knowledge/acquired/advanced_stats-2017.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 100854,
+   "sha256": "099ec71977b6d477e31a5084202292e2936704858b20872096a9b7666b504d75"
+  },
+  "data/knowledge/acquired/advanced_stats-2018.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 100819,
+   "sha256": "f5734a1b4d1a818396a19f579bf192bf48a237cc52bb31c602cacc17dbe85ebc"
+  },
+  "data/knowledge/acquired/advanced_stats-2019.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 100970,
+   "sha256": "bac3f22f13ded8d300d3d048d4348efce0250119529c16c473c4d65ea60d4ea6"
+  },
+  "data/knowledge/acquired/advanced_stats-2020.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 99200,
+   "sha256": "37d1820746cb382872e3e2f1aa253bebfb6c8bfb092a1fb5a5cbbf08a42e908b"
+  },
+  "data/knowledge/acquired/advanced_stats-2021.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 100837,
+   "sha256": "29ae3c41ffd94aa3ba9ffe1775dbb21b7879c347480d12efb988319447334a44"
+  },
+  "data/knowledge/acquired/advanced_stats-2022.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 101821,
+   "sha256": "d7f7910919bc7d2212f389e02402a6881828b30f2926ff91c18a6ec14faa7c18"
+  },
+  "data/knowledge/acquired/advanced_stats-2023.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 103127,
+   "sha256": "5680931fa9eb82dd5f61ac701690ce2341e09d83c950d898f9e0f6fcf5e4ec48"
+  },
+  "data/knowledge/acquired/advanced_stats-2024.json": {
+   "keys": [
+    "averageStart",
+    "fieldPosition"
+   ],
+   "bytes": 103834,
+   "sha256": "f86bf38049ba3e90f9c760b3a6fb8a65262cbc48402daeb23bc1d5fa20331904"
+  },
+  "data/knowledge/expertise/coaching.json": {
+   "keys": [
+    "off_field_position"
+   ],
+   "bytes": 16235,
+   "sha256": "39cf8ffe7b5e7441a2305c577eb4501eda172d0acdb2ccc2410b58910ba553e6"
+  },
+  "data/knowledge/expertise/indicators.json": {
+   "keys": [
+    "def_field_position",
+    "off_field_position"
+   ],
+   "bytes": 13319,
+   "sha256": "5a3490ca10eefe508cce1b57aa82488f12f3fdb976afbbc56cb1d29c9a71b66a"
+  },
+  "data/knowledge/expertise/positions.json": {
+   "keys": [
+    "def_field_position",
+    "off_field_position"
+   ],
+   "bytes": 30311,
+   "sha256": "566360d5b71e06963ae05a3a74f40a8f07b71eccb0efb967e51838dcc0d97ff9"
+  },
+  "data/knowledge/expertise/special_teams.json": {
+   "keys": [
+    "def_field_position",
+    "off_field_position"
+   ],
+   "bytes": 15389,
+   "sha256": "659b541402c4a75be37170b35b4864d2e3a53f29be9b3477978e2b646512ad85"
+  },
+  "data/knowledge/library/blind-review/library-review-chatgpt-work.json": {
+   "keys": [
+    "def_field_position"
+   ],
+   "bytes": 157429,
+   "sha256": "d3817478687db7ce0501d7869d10243129200d6c4d09f3f97a2c5b41962f677c"
+  },
+  "data/knowledge/library/blind-review/library-review-grok.json": {
+   "keys": [
+    "def_field_position"
+   ],
+   "bytes": 157397,
+   "sha256": "cffc6dc4a21894a69258d91f104c337876cd4946956cfb549b12af05378520a1"
+  },
+  "data/knowledge/library/correction-verification-20261212.json": {
+   "keys": [
+    "def_field_position"
+   ],
+   "bytes": 269756,
+   "sha256": "dbd3786597cf4ad82576f73231e4741fa638baf4cd94833c6ac0c0b3d1fcf92d"
+  },
+  "data/knowledge/library/review-package.json": {
+   "keys": [
+    "def_field_position"
+   ],
+   "bytes": 101541,
+   "sha256": "9e98099aff4465f8c06208e8e3cfc5f2cb32212558ee955b2a85584cfc2bbd78"
+  }
+ },
+ "files_named_2025_not_opened": 18
+}
