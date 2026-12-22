@@ -1,0 +1,15 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran decile_clash.py (python3 -I, repo root, production overlay 7990ead0): decile_clash.json is byte-identical (sha256 a1310ded...). DiD +0.0199 (CI -0.0063 to +0.0452); preregistered verdict 'contradicted' reproduces.",
+  "Preregistration: commit bf579b1c (2026-12-22 00:11:51 UTC) precedes result commit 642295f3 (00:13:50); it discloses this desk's earlier exploratory quintile and later-season results; the disclosed serialisation fix changed no logic. Q-013's season_rows() keeps regular-season rows, 2016-2024 and 2026; 2025 never loaded.",
+  "Clustering check (review script work/review-C-20261222T0011Z-Q-013-S1/clustered.py, output clustered.json; same rows and deciles): bootstrap over offense team-seasons gives CI -0.0049 to +0.0439, over defense team-seasons -0.0050 to +0.0452, essentially the game-level interval; the extreme cells are not dominated by a few programs (pass-heavy vs high-sack: 93 games from 74 offense team-seasons and 49 teams; run-heavy vs high-sack: 95 games, 79 team-seasons, 48 teams). The 'contradicted' verdict (CI lower bound above -0.015) holds under either clustering.",
+  "Grounding: league-wide. Sources: no web."
+ ],
+ "notes": "Upheld. The finding reproduces, follows its preregistration, and its verdict is robust to clustering by offense or defense team-season. With the earlier tercile result (C-20261216T0408Z-Q-013), the evidence now covers the extremes too: the most pass-heavy offenses did not lose extra efficiency against the most sack-prone defenses. Publication text is accurate and approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261222T0011Z-Q-013-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-22T12:10:24.877402+00:00"
+}

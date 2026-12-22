@@ -1,0 +1,40 @@
+{
+ "did": 0.0199,
+ "rows": 9414,
+ "ci_offense_teamseason_clusters": [
+  [
+   -0.0049,
+   0.0439
+  ],
+  1304
+ ],
+ "ci_defense_teamseason_clusters": [
+  [
+   -0.005,
+   0.0452
+  ],
+  1304
+ ],
+ "cells": {
+  "pass_hisack": {
+   "games": 93,
+   "offense_team_seasons": 74,
+   "offense_teams": 49
+  },
+  "pass_other": {
+   "games": 852,
+   "offense_team_seasons": 227,
+   "offense_teams": 92
+  },
+  "run_hisack": {
+   "games": 95,
+   "offense_team_seasons": 79,
+   "offense_teams": 48
+  },
+  "run_other": {
+   "games": 850,
+   "offense_team_seasons": 206,
+   "offense_teams": 86
+  }
+ }
+}

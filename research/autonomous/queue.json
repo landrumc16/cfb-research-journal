@@ -246,7 +246,9 @@
    "relevance": "Tells matchup analysis how long to discount a new staff's run defense.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-22T12:11:02Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "C-20261214T1610Z-Q-003-S2",
