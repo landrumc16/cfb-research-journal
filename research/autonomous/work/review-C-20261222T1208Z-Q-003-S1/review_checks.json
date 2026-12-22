@@ -1,0 +1,19 @@
+{
+ "all_new_coaches_year1_cost": {
+  "rows": 687,
+  "new_coach_seasons": 122,
+  "coef": -9.68,
+  "ci95": [
+   -14.94,
+   -4.9
+  ]
+ },
+ "direct_year2_gain_given_year1": {
+  "rows": 429,
+  "coef": 1.92,
+  "ci95": [
+   -4.86,
+   8.78
+  ]
+ }
+}

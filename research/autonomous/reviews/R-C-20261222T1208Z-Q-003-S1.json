@@ -1,0 +1,17 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran recovery.py (python3 -I, repo root): recovery.json byte-identical (sha256 6207e43b...), matching the record; git status clean afterwards. c1 -12.11 (CI -18.11 to -6.27), c2 -1.27 (CI -7.95 to +5.89), R 0.895 (CI 0.310 to 1.613); preregistered verdict inconclusive.",
+  "Preregistration committed in e556d6b8 (2026-12-22 12:11:02 UTC) before the result commit 8acd6200 (12:11:59).",
+  "All 8 cited sources verified with cycle.py sources; claims re-grounded against recovery.json fields (run_defense, interaction, pass defense, without-2020 sensitivity).",
+  "Code read: build() uses the Q-003 defense table, four-class blue-chip share, and consecutive_observed_seasons for tenure; comparison windows keep the same coach for s-1..s+1; seasons 2018-2024 only, 2025 never loaded, postseason excluded. No errors found.",
+  "Contrary check 1, selection (research/autonomous/work/review-C-20261222T1208Z-Q-003-S1/review_checks.py): including every new coach regardless of whether he reached year 2 (two-season windows s = 2019-2024, 687 rows, 122 new-coach seasons), the year-1 cost is -9.68 percentile points (CI -14.94 to -4.90). The year-1 dip is not an artefact of keeping only coaches who stayed; it is somewhat smaller in the full set.",
+  "Contrary check 2, direct year-2 change: on the finding's 429 windows, year-2 run-defense quality regressed on year-1 quality, year-2 blue-chip share and tenure gives a new-staff coefficient of +1.92 (CI -4.86 to +8.78). Given the year-1 level, new staffs' run defenses did not gain detectably more than continuing staffs' in year 2, so the recovery the finding measures is consistent with ordinary reversion of a one-season shortfall rather than a distinct second-year improvement."
+ ],
+ "notes": "Upheld. The result reproduces, the preregistered rule was applied correctly, and the inconclusive verdict stands. The selection caveat in the summary is appropriate: the full set of new coaches shows a slightly smaller but still clear year-1 dip (-9.7). The direct year-2 model does not separate a new-staff gain from general reversion, which is compatible with the finding's wording that recovery was 'not confirmed'. The publication's hedged headline ('looked mostly temporary, though not confirmed') is acceptable.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261222T1208Z-Q-003-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-22T16:11:23.460723+00:00"
+}
