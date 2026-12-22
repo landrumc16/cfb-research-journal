@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran explosive_split.py (python3 -I, repo root): explosive_split.json byte-identical (733e42bd...6bb6), matching the record. Dropback share 0.361 (underdog) vs 0.287 (favorite); D +0.074 (CI -0.047 to +0.198); preregistered verdict inconclusive.",
+  "Preregistration: committed in 9915b39c (2026-12-22 04:09:38 UTC) before the result commit e54717e7 (04:10:28).",
+  "Claim 3 source verified directly: production src/cfb_analytics/v8_sources.py line 37 reads 'EXPLOSIVE_RUSH, EXPLOSIVE_PASS = 10, 20  # yards; published definitions', and lines 169-175 apply them to rush_expl and db_expl. The claim is accurate; its supporting evidence in the record is labelled I (code read) plus D, which this check confirms.",
+  "Code read: reuses Q-012's games and favorite definition; seasons 2016-2024 and 2026; 2025 not loaded; postseason excluded. No errors found. (This reviewer is the researcher of Q-012, not of this finding.)",
+  "Contrary check (research/autonomous/work/review-C-20261222T0408Z-Q-012-S1/review_checks.py): scaling each gap by its type's league mean rate per play (dropback 0.050, rush 0.073 explosives per play) to offset the looser run threshold: underdog dropback share 0.452 (CI 0.340 to 0.551), favorite 0.370 (CI 0.283 to 0.449); D +0.082 (CI -0.052 to +0.218). Underdogs' scaled edge is close to an even split; favorites still lean to runs."
+ ],
+ "notes": "Qualified. The preregistered result reproduces and stays inconclusive under scaling. But the finding's main descriptive message, that underdogs' big-play wins came 'mostly from explosive runs', depends on the looser run threshold it itself flags: once gaps are scaled to each type's base rate, the underdogs' edge is roughly balanced between passes and runs (share 0.45, interval including 0.5), while favorites still lean to runs. The publication headline is revised accordingly.",
+ "corrections": [
+  "Summary and claims 2 and 4: 'mostly from explosive runs' holds for raw gaps only; scaled to each type's league rate, the underdog explosive-only edge is about evenly split (dropback share 0.452, CI 0.340 to 0.551), and favorites' about 0.37 (CI 0.283 to 0.449) [D, review_checks.py].",
+  "Publication revised to avoid presenting runs as the usual underdog route."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Underdogs who won on big plays got them from both runs and passes, 2016-2026",
+  "summary": "In FBS games from 2016 to 2026 (2025 excluded) where the underdog won with more big plays but not more efficiency, its big-play edge came from both long runs and long passes once each is measured against how common it is; favorites in the same spot leaned more on runs. Whether underdogs rely more on passes than favorites remains open.",
+  "categories": [
+   "matchup",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261222T0408Z-Q-012-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-22T08:10:04.890863+00:00"
+}

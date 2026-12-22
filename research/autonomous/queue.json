@@ -408,7 +408,9 @@
    "relevance": "Decides whether Iowa's 2026 balance is a new approach or a return to its norm, which changes how Iowa is described in any matchup.",
    "value": 2,
    "feasibility": 2,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-22T08:10Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-020",

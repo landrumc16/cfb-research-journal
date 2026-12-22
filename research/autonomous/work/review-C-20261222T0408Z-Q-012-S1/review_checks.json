@@ -1,0 +1,23 @@
+{
+ "league_mean_rate_per_play": {
+  "dropback_explosive": 0.0501,
+  "rush_explosive": 0.073
+ },
+ "underdog_ex_only": 259,
+ "favorite_ex_only": 364,
+ "scaled_pass_share_underdog": 0.452,
+ "ci_underdog": [
+  0.34,
+  0.551
+ ],
+ "scaled_pass_share_favorite": 0.37,
+ "ci_favorite": [
+  0.283,
+  0.449
+ ],
+ "D_scaled": 0.082,
+ "ci_D": [
+  -0.052,
+  0.218
+ ]
+}
