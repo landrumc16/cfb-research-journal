@@ -110,3 +110,13 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   `work/review-C-20261221T0010Z-Q-001-S2/drive_plays_check.json`). This is a difference in scope, not duplicated or
   merged drives. No correction of the v8 rows is needed; measures that mix drive fields with `plays` should account for
   garbage time.
+
+## 2026-12-22 16:4x UTC: data request, defensive recruiting aggregates (C-20261222T1609Z-Q-003-S2)
+
+- Need: a team-level, four-class defensive-only blue-chip share (and defensive recruit count) per FBS team-season for
+  the 2015-2024 classes, with no recruit names retained, to run the preregistered comparison in
+  research/autonomous/work/C-20261222T1609Z-Q-003-S2/preregistration.md (step 2).
+- Why owner authority: the retained foundation holds class totals only; the player-level 247-derived class files listed
+  in research/v6/sources.json (raw.githubusercontent.com mirror) are person-level records from a host not in the
+  approved register. The research desk did not fetch them.
+- Status: item suspended; it can resume unchanged once such an aggregate is retained.

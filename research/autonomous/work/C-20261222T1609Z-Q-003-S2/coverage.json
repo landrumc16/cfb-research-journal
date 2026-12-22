@@ -1,0 +1,65 @@
+{
+ "foundation": {
+  "path": "research/v6/foundation.json.gz",
+  "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+  "team_seasons": 1452,
+  "recruiting_fields": [
+   "blue_chip_share",
+   "grade_rated",
+   "grade_scale",
+   "mean_publisher_grade",
+   "mean_stars",
+   "players",
+   "source_grades_over_100",
+   "star_rated"
+  ],
+  "team_season_fields": [
+   "coaching",
+   "conference",
+   "espn_team_id",
+   "four_class_recruits",
+   "historical_pregame_eligible",
+   "recruiting",
+   "roster",
+   "season",
+   "season_complete",
+   "source_ids",
+   "team"
+  ],
+  "position_like_fields": [],
+  "limitations": [
+   "Season labels are not original publication times; historical pregame use is blocked",
+   "Historical roster biography experience excluded due to backfill risk",
+   "Roster overlap measures membership, not returning playing production",
+   "Dominant head-coach continuity is not a causal coaching score or exact effective-date history",
+   "247-derived recruiting and roster observations are publisher snapshots, not independently corroborated player facts",
+   "2020 remains retained for source coverage but excluded from V5 trajectory and primary V6 evaluation"
+  ]
+ },
+ "recruit_sources": {
+  "path": "research/v6/sources.json",
+  "sha256": "737866519d8360801bc40397193403a34a407ddf174dff087e18d79384022c4c",
+  "count": 12,
+  "ids": [
+   "cfb_recruits_2015",
+   "cfb_recruits_2016",
+   "cfb_recruits_2017",
+   "cfb_recruits_2018",
+   "cfb_recruits_2019",
+   "cfb_recruits_2020",
+   "cfb_recruits_2021",
+   "cfb_recruits_2022",
+   "cfb_recruits_2023",
+   "cfb_recruits_2024",
+   "cfb_recruits_2025",
+   "cfb_recruits_2026"
+  ],
+  "hosts": [
+   "raw.githubusercontent.com"
+  ],
+  "upstream_family": [
+   "247Sports"
+  ]
+ },
+ "local_player_level_recruit_files": []
+}

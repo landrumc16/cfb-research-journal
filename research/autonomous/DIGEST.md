@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-22 16:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-22 16:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261222T1609Z-Q-003-S2 | personnel | Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predic | suspended | researcher_finding |
 | C-20261222T1208Z-Q-003-S1 | coaching | Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent | inconclusive | independently_reviewed |
 | C-20261222T0810Z-Q-019 | teams | Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8  | inconclusive | researcher_finding |
 | C-20261222T0408Z-Q-012-S1 | matchups | Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosiv | inconclusive | reviewed_with_qualifications |
@@ -54,6 +55,7 @@ Generated 2026-12-22 16:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261222T1609Z-Q-003-S2** (suspended, researcher_finding): The comparison cannot be made with retained data. The foundation's recruiting blocks for all 1,452 team-seasons hold only class totals (players, blue-chip share, mean stars, mean publisher grade); no position or defensive split exists. The underlying player-level 247-derived class files (2015-2026) are recorded in research/v6/sources.json at a GitHub-hosted mirror but are not in the checkout. Fetching them would bring person-level records from a host outside the approved register, which needs owner approval, so the item is suspended and an escalation filed.
 - **C-20261222T1208Z-Q-003-S1** (inconclusive, independently_reviewed): New head coaches' first-year run-defense dip looks largely temporary, but the evidence cannot confirm it. Among 83 new coaches who stayed at least two seasons (2019-2023 starts), run-defense quality in year 1 was 12.1 percentile points below what the prior level and recruited talent predicted (CI -18.1 to -6.3); two seasons after the last pre-change year it was 1.3 points below (CI -8.0 to +5.9). The point estimate is that about 90% of the cost was recovered, but the interval (31% to 161%) leaves the preregistered rule inconclusive. Whether the cost is larger after a strong inherited defense is not determined (-2.5, CI -14.0 to +10.9). Pass defense showed a smaller dip (-5.5) with less recovery (-3.1 in year 2).
 - **C-20261222T0810Z-Q-019** (inconclusive, researcher_finding): A coordinator change does not explain Iowa's 2024 run-heavy season or its 2026 return to balance: Michigan State's official flip card for the Oct. 19, 2024 game lists Iowa's offensive coordinator as Tim Lester, the same coordinator verified for 2026. The card lists several Iowa quarterbacks but marks no starter, so 2024 quarterback continuity remains unverified. Descriptively, 2024's run share (94th percentile) came with weak passing efficiency (10th percentile) and above-average rushing (68th), while 2026's balance (47th) came with strong passing (82nd) and similar rushing (66th). That fits a mix that leaned on the working unit, but the cause (quarterback play, personnel, game plans) is not identified.
 - **C-20261222T0408Z-Q-012-S1** (inconclusive, reviewed_with_qualifications): When underdogs won with the big-play edge but not the efficiency edge, that edge came mostly from explosive runs, as it did for favorites. The dropback share of the explosive edge was 0.36 (CI 0.26 to 0.46) in 259 underdog wins and 0.29 (CI 0.21 to 0.36) in 364 favorite wins; the difference of +0.07 (CI -0.05 to +0.20) leaves the preregistered rule inconclusive. Part of the rushing lean is definitional: the data counts a run of 10 yards as explosive but a pass only at 20, so explosive runs are more common by construction.
@@ -65,11 +67,10 @@ Generated 2026-12-22 16:11 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261221T0408Z-Q-002-S1** (contradicted, independently_reviewed): Returning quarterback production does not explain the year-1 offensive dip after a coaching change better than total returning production; it explains less. On offensive success rate (opponent-adjusted, no drive data), a new head coach went with a 7.5-percentile drop beyond the prior season (CI -11.9 to -2.7). Total returning production absorbed 18% of it (CI 8% to 50%); passing returning production absorbed none (difference -0.19, CI -0.51 to -0.08), so the preregistered rule gives contradicted. That raw passing share is badly behaved (values from -9,000% to +477%). Post hoc, with it clipped or ranked, passing returners do predict offense (about 0.08 percentile per point) but still absorb only 3-6% of the dip against 16-19% for total. Most of the dip remains unexplained by roster continuity.
 - **C-20261221T0010Z-Q-001-S2** (contradicted, reviewed_with_qualifications): Under an unchanged head coach, run-pass balance carried over from one season to the next far more than tempo did: run share correlated 0.75 year to year, against 0.09 for seconds per play on drives (difference -0.66, CI -0.77 to -0.49), so the preregistered rule gives contradicted: tempo, measured this way, is the noisier trait. Within a season the gap was the same (split-half 0.11 vs 0.75). Post-hoc, 24% of team-game rows have more drive plays than 1.2 times their plays, a data inconsistency; on clean rows seconds per play still persisted only 0.10, while plays per game persisted 0.47, still below run share (0.73). An earlier cycle's game-state-adjusted tempo (0.63) also sat below run share. Raw drive-clock tempo in the retained rows is not a reliable trait measure.
 - **C-20261220T2008Z-Q-011-S1** (contradicted, independently_reviewed): Splitting efficiency into rushing and dropback edges did not help predict games the strength baseline rated as toss-ups. In 627 validation games (2022-2024 and 2026) with a points-baseline gap under 3, the split improved margin error by 0.02 points beyond a single overall success-rate edge (CI -0.04 to +0.09), so a gain of 0.15 points or more is ruled out and the preregistered rule gives contradicted. It picked the same winners (63.2% vs 63.0%), and refitting on development toss-ups made it slightly worse (-0.08). In close games, as overall, the run/pass composition of a matchup added nothing detectable to who wins or by how much.
-- **C-20261220T1609Z-Q-031** (suspended, reviewed_with_qualifications): The comparison cannot be made yet. For 2016-2024 the incumbent model's season-end rankings are not retained. For 2026 the published ranking (data to Dec. 14) and the final regular-season AP poll (week 15) are retained, but the retained postseason file (retrieved Dec. 15) holds one completed game, an FCS bowl with neither team in the ranking, so there are no later results to evaluate against. The item is suspended until the 2026 bowl and playoff results are in retained data; that evaluation is allowed under R-POST because the Dec. 14 ranking is a preserved assessment.
 
 ## Research allocation
 
-accountability: 8, coaching: 8, competition: 3, economics: 1, history: 1, matchups: 5, personnel: 4, schemes: 6, teams: 9
+accountability: 8, coaching: 8, competition: 3, economics: 1, history: 1, matchups: 5, personnel: 5, schemes: 6, teams: 9
 
 ## Corrections and quarantine
 
@@ -77,7 +78,6 @@ accountability: 8, coaching: 8, competition: 3, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- The role of incoming transfers by talent level, which four-class recruiting talent does not include [U].
 - Evaluation of the Dec. 14, 2026 published ranking and the week-15 AP poll against 2026 bowl and CFP results, once retained.
 - Whether opponent-adjusted unit edges behave differently in toss-ups [U].
 - Cause and extent of drive_plays exceeding plays in about 24% of retained team-game rows (escalated 2026-12-21).
@@ -92,10 +92,10 @@ accountability: 8, coaching: 8, competition: 3, economics: 1, history: 1, matchu
 - Iowa's 2024 starting quarterback(s) and their availability by game.
 - What improved Iowa's passing efficiency from 2024 to 2026.
 - Whether recovery reflects the staff or selection on staying two seasons [U].
+- Defensive-only four-class blue-chip share per team-season (team-level aggregate, no names) for 2015-2024 classes; with it, the preregistered step 2 can run unchanged.
 
 ## Queue (top 8)
 
-- C-20261214T1610Z-Q-003-S2 [personnel, backlog]: Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predictor of run
 - C-20261215T2010Z-Q-018-S2 [competition, backlog]: Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without CFBD call
 - C-20261221T1208Z-Q-006-S1 [accountability, backlog]: Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 202
 - C-20261214T0414Z-Q-002-S2 [coaching, backlog]: Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coach than af
@@ -103,6 +103,7 @@ accountability: 8, coaching: 8, competition: 3, economics: 1, history: 1, matchu
 - C-20261216T1610Z-Q-023-S1 [competition, backlog]: Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of
 - C-20261217T0010Z-Q-025-S1 [accountability, backlog]: As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built from retain
 - C-20261214T2013Z-Q-005-S1 [schemes, backlog]: Under a continuing head coach, are sharp season-to-season tempo swings concentrated in seasons with a new offensive coor
+- C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
 
 ## Escalations for the owner
 
