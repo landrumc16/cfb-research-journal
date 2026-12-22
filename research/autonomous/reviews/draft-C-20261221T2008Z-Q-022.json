@@ -1,0 +1,20 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran qb_early.py (python3 -I, repo root): qb_early.json byte-identical (2185d762...a320), matching the record. 10,846 offense-games; T +0.011 (CI -0.009 to +0.030); preregistered verdict inconclusive.",
+  "Preregistration: committed in 5f96d89f (2026-12-21 20:09:36 UTC) before the result commits 14bdbdb2 (20:11:54) and 787dcf45 (20:12:04, filing only). The clipping of percentPassingPPA was stated in advance.",
+  "Code read: leave-one-out season profiles, within-season terciles, team-season clustered bootstrap; seasons 2017-2024 only; 2025 not loaded; postseason excluded. No errors found.",
+  "Grounding and sources: league-wide claims; no web sources; D labels map to the hashed output. No reserved samples.",
+  "Contrary check (research/autonomous/work/review-C-20261221T2008Z-Q-022/review_checks.py): replacing the clipped passing PPA share with returning passingUsage (bounded 0-1, same retained files), everything else unchanged: T +0.004 (CI -0.016 to +0.023), still inconclusive and closer to zero."
+ ],
+ "notes": "Upheld. The result reproduces and the inconclusive verdict holds with a cleaner continuity measure. Context: the finding's 'if anything the reverse' rests on the clipped PPA proxy; with returning passer usage the estimate is about zero, so the fair reading is no detectable difference either way. The publication summary is revised accordingly.",
+ "corrections": [
+  "Claim 3 and summary context: with returning passingUsage in place of clipped percentPassingPPA, T is +0.004 (CI -0.016 to +0.023); the 'opposite direction' reading depends on the proxy [D, review_checks.py]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Offenses with less returning passing production did not struggle more early against strong pass defenses",
+  "summary": "Across FBS seasons from 2017 to 2024, offenses that returned little of their passing production did not fare detectably worse than experienced ones against strong pass defenses in the first five weeks, relative to later in the season. The test cannot rule out a small effect either way, and starting-quarterback continuity itself was not measured.",
+  "categories": ["personnel", "offense", "matchup"],
+  "teams": [],
+  "season": 2024
+ }}

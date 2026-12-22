@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-21 20:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-22 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261221T2008Z-Q-022 | personnel | Does quarterback continuity (returning passing production, retained research data) change how a team's passing | inconclusive | researcher_finding |
+| C-20261221T2008Z-Q-022 | personnel | Does quarterback continuity (returning passing production, retained research data) change how a team's passing | inconclusive | independently_reviewed |
 | C-20261221T1609Z-Q-004-S2 | coaching | Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordi | inconclusive | researcher_finding |
 | C-20261221T1208Z-Q-006 | accountability | How did the preserved pregame assessments for the 2026 CFP first-round games compare with the results, and wha | suspended | independently_reviewed |
 | C-20261221T0810Z-Q-004-S1 | coaching | Does adding regular-season defensive performance (points per drive allowed, opponent-adjusted) to the survival | contradicted | independently_reviewed |
@@ -50,7 +50,7 @@ Generated 2026-12-21 20:12 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261221T2008Z-Q-022** (inconclusive, researcher_finding): No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.
+- **C-20261221T2008Z-Q-022** (inconclusive, independently_reviewed): No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.
 - **C-20261221T1609Z-Q-004-S2** (inconclusive, researcher_finding): New staffs' first-year offense was somewhat more tied to their third year than in ordinary continuing-coach windows, but not clearly so. Rebuilt on regular-season data only, the year-1/year-3 correlation of points-per-drive excess was 0.37 for 105 staffs that reached year 3 (close to the published 0.40) and 0.25 for 327 continuing-coach windows; the difference of +0.13 (CI -0.05 to +0.29) leaves the preregistered rule inconclusive. Passing (+0.13) and rushing (+0.11) differences pointed the same way with intervals including zero. New staffs whose year-1 offense beat expectation stood +18.8 points above it in year 3, against +6.9 for continuing coaches.
 - **C-20261221T1208Z-Q-006** (suspended, independently_reviewed): The evaluation could not be completed: the official College Football Playoff recap pages for all four first-round games were located but their content could not be read from the research environment (title only, or a redirect loop), so no final score is verified. Search summaries (unverified) report BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; and Miami 35, Texas Tech 33 in double overtime. If those scores hold, the preserved forecasts picked 3 of 4 winners, all four margins fell inside the archive's +/-21-point 80% range, the largest miss was BYU's 10-point win against a 0.5-point forecast, and the Brier score was 0.21; Iowa's upset of Tennessee was the only wrong pick. The archive's detailed checks (sacks, third downs, explosive plays) need box data that is not retained. Suspended until official results or box data are retained.
 - **C-20261221T0810Z-Q-004-S1** (contradicted, independently_reviewed): Adding defense to how staffs are retained did not change the lasting cohort's offensive gain. With defensive points per drive allowed (opponent-adjusted, years 1-3) in the survival model, the year-4 offensive gain beyond selection was +10.2 percentile points, the same as without it (difference +0.1, CI -0.9 to +1.2), so the preregistered rule gives contradicted. Defense did matter for which staffs lasted (its year-2 excess had the largest coefficient in the extended model), but defensive trajectories were not tied to offensive ones closely enough to shift the null. Passing (+10.9) and rushing (+8.3) year-4 gains were likewise unchanged.
@@ -91,8 +91,8 @@ accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchu
 
 ## Queue (top 8)
 
-- C-20261216T0010Z-Q-012-S1 [matchups, backlog]: Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mai
 - C-20261216T0408Z-Q-013-S1 [schemes, backlog]: Among the most extreme pass-heavy offenses and pass rushes (top decile of each, 2016-2024 and 2026), is there an extra e
+- C-20261216T0010Z-Q-012-S1 [matchups, backlog]: Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mai
 - C-20261214T1610Z-Q-003-S1 [coaching, backlog]: Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover 
 - C-20261214T1610Z-Q-003-S2 [personnel, backlog]: Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predictor of run
 - Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
