@@ -1,0 +1,210 @@
+{
+ "cycle_id": "C-20261222T0408Z-Q-012-S1",
+ "item_id": "C-20261216T0010Z-Q-012-S1",
+ "question": "Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mainly in dropback or in rushing explosives, compared with favorite wins? Preregister; the overall shares of that cycle have been seen.",
+ "pillar": "matchups",
+ "relevance": "Tells matchup writing which kind of big play an underdog's explosive route usually comes through.",
+ "existing_knowledge": [
+  "C-20261216T0010Z-Q-012 (upheld): explosive-only wins were 18.9% of underdog wins and 11.2% of favorite wins; robust to favorite definitions (review, this desk).",
+  "Production src/cfb_analytics/v8_sources.py (read 2026-12-22): explosive thresholds 10 yards for rushes and 20 yards for dropbacks."
+ ],
+ "expected_value": "Names whether an underdog's big-play path is usually through the run game or the passing game.",
+ "permitted_sources": [
+  "retained repository data only (research/v8/team-games); production code read for definitions; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit 9915b39c) on D = dropback share of the explosive edge in underdog minus favorite explosive-only wins.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261222T0408Z-Q-012-S1/preregistration.md",
+ "hypothesis": "H: underdog explosive-only wins lean more on dropback explosives than favorite explosive-only wins (D CI above zero).",
+ "method": "Q-012's games with a season-to-date favorite (4,624; 2016-2024 and 2026). In each explosive-only win, the explosive-rate gap split into dropback (db_expl/plays) and rushing (rush_expl/plays) parts; dropback share = sum of dropback gaps / sum of total gaps per group; 2,000 game resamples (seed 20261222).",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "When underdogs won with the big-play edge but not the efficiency edge, that edge came mostly from explosive runs, as it did for favorites. The dropback share of the explosive edge was 0.36 (CI 0.26 to 0.46) in 259 underdog wins and 0.29 (CI 0.21 to 0.36) in 364 favorite wins; the difference of +0.07 (CI -0.05 to +0.20) leaves the preregistered rule inconclusive. Part of the rushing lean is definitional: the data counts a run of 10 yards as explosive but a pass only at 20, so explosive runs are more common by construction.",
+ "claims": [
+  {
+   "text": "In 259 underdog explosive-only wins (2016-2024, 2026), dropback explosives made up 36.1% of the winner's explosive-rate edge (CI 26.1% to 45.8%), against 28.7% (CI 21.3% to 35.8%) in 364 favorite explosive-only wins; difference +0.074 (CI -0.047 to +0.198), so the preregistered rule gives inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0408Z-Q-012-S1/explosive_split.json",
+     "label": "D",
+     "stance": "for",
+     "note": "pass_share_underdog, pass_share_favorite, D, ci95_D"
+    }
+   ]
+  },
+  {
+   "text": "In both groups the explosive edge came mainly from rushing explosives (mean rushing gap 0.028 and 0.037 explosive plays per play, against dropback gaps of 0.016 and 0.015).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0408Z-Q-012-S1/explosive_split.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_gaps"
+    }
+   ]
+  },
+  {
+   "text": "The retained explosive definitions are a rush of 10 or more yards and a dropback of 20 or more yards, so explosive runs are more frequent by construction and a rushing-heavy split partly reflects the definition.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "as_of": "2026-12-22",
+    "note": "production code read 2026-12-22"
+   },
+   "evidence": [
+    {
+     "ref": "src/cfb_analytics/v8_sources.py (production, read 2026-12-22)",
+     "label": "I",
+     "stance": "for",
+     "note": "EXPLOSIVE_RUSH, EXPLOSIVE_PASS = 10, 20; internal code, context"
+    },
+    {
+     "ref": "research/autonomous/work/C-20261222T0408Z-Q-012-S1/explosive_split.json",
+     "label": "D",
+     "stance": "for",
+     "note": "split computed with these definitions"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: when describing an underdog's big-play route, explosive runs are the more common source; whether underdogs lean more on passing explosives than favorites is not established.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 (contains R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0408Z-Q-012-S1/explosive_split.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Point estimate in the hypothesised direction (+0.07) [D]."
+ ],
+ "evidence_against": [
+  "Interval includes zero [D].",
+  "The 10-yard and 20-yard thresholds make rush explosives more frequent, shaping both shares [I].",
+  "Dropback explosives here exclude scrambles counted as rushes in the source data [U]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261216T0010Z-Q-012/sr_vs_ex.py",
+   "sha256": "ced842d8affd580cd64a6f21b3d755fc7837702ab16ba5f5e7699738aae98332",
+   "role": "input (builder)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261222T0408Z-Q-012-S1/explosive_split.json",
+   "sha256": "733e42bd1b92464546b92fced0a17676196ed9be92dbc79b012e38067e7a6bb6",
+   "role": "output of explosive_split.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261222T0408Z-Q-012-S1/explosive_split.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The same split with yardage-matched explosive thresholds for runs and passes [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Underdogs who won on big plays usually did it with long runs, like favorites, 2016-2026",
+  "summary": "In FBS games from 2016 to 2026 (2025 excluded) where the underdog won with more big plays but not more efficiency, most of its big-play edge came from explosive runs, as it did for favorites in the same situation. Long runs are counted from 10 yards and long passes from 20, which favours runs.",
+  "categories": [
+   "matchup",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-22T04:08:25+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-22T04:10:28+00:00",
+ "status": "researcher_finding"
+}

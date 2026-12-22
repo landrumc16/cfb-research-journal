@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-22 04:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-22 04:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261222T0408Z-Q-012-S1 | matchups | Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosiv | inconclusive | researcher_finding |
 | C-20261222T0011Z-Q-013-S1 | schemes | Among the most extreme pass-heavy offenses and pass rushes (top decile of each, 2016-2024 and 2026), is there  | contradicted | researcher_finding |
 | C-20261221T2008Z-Q-022 | personnel | Does quarterback continuity (returning passing production, retained research data) change how a team's passing | inconclusive | independently_reviewed |
 | C-20261221T1609Z-Q-004-S2 | coaching | Is the installation-horizon correlation between year-1 and year-3 offensive excess (r = 0.40) larger than ordi | inconclusive | independently_reviewed |
@@ -51,6 +52,7 @@ Generated 2026-12-22 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261222T0408Z-Q-012-S1** (inconclusive, researcher_finding): When underdogs won with the big-play edge but not the efficiency edge, that edge came mostly from explosive runs, as it did for favorites. The dropback share of the explosive edge was 0.36 (CI 0.26 to 0.46) in 259 underdog wins and 0.29 (CI 0.21 to 0.36) in 364 favorite wins; the difference of +0.07 (CI -0.05 to +0.20) leaves the preregistered rule inconclusive. Part of the rushing lean is definitional: the data counts a run of 10 yards as explosive but a pass only at 20, so explosive runs are more common by construction.
 - **C-20261222T0011Z-Q-013-S1** (contradicted, researcher_finding): Even at the extremes, the most pass-heavy offenses did not lose extra efficiency against the most sack-prone defenses. With top-decile cells (about 93-95 offense-games each), the difference-in-differences was +0.020 success rate (CI -0.006 to +0.045), the opposite of the hypothesised loss, and a loss of 0.015 or more is ruled out, so the preregistered rule gives contradicted. Descriptively, those offenses did better than expected on dropbacks (+0.040, CI +0.004 to +0.076) and took fewer sacks than expected (-0.032 per dropback, CI -0.054 to -0.010) against top pass rushes. Later-season games pointed the same way (+0.030). Cells are small, and no scheme explanation is tested.
 - **C-20261221T2008Z-Q-022** (inconclusive, independently_reviewed): No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.
 - **C-20261221T1609Z-Q-004-S2** (inconclusive, independently_reviewed): New staffs' first-year offense was somewhat more tied to their third year than in ordinary continuing-coach windows, but not clearly so. Rebuilt on regular-season data only, the year-1/year-3 correlation of points-per-drive excess was 0.37 for 105 staffs that reached year 3 (close to the published 0.40) and 0.25 for 327 continuing-coach windows; the difference of +0.13 (CI -0.05 to +0.29) leaves the preregistered rule inconclusive. Passing (+0.13) and rushing (+0.11) differences pointed the same way with intervals including zero. New staffs whose year-1 offense beat expectation stood +18.8 points above it in year 3, against +6.9 for continuing coaches.
@@ -62,11 +64,10 @@ Generated 2026-12-22 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261220T1609Z-Q-031** (suspended, reviewed_with_qualifications): The comparison cannot be made yet. For 2016-2024 the incumbent model's season-end rankings are not retained. For 2026 the published ranking (data to Dec. 14) and the final regular-season AP poll (week 15) are retained, but the retained postseason file (retrieved Dec. 15) holds one completed game, an FCS bowl with neither team in the ranking, so there are no later results to evaluate against. The item is suspended until the 2026 bowl and playoff results are in retained data; that evaluation is allowed under R-POST because the Dec. 14 ranking is a preserved assessment.
 - **C-20261220T1208Z-Q-017-S1** (contradicted, reviewed_with_qualifications): The movement of a program's efficiency toward its recruited talent comes from the talent level already in its four-year classes, not from the change in talent the next class brings. Adding the change in four-class talent and the share of the roster retained left the talent coefficient unchanged (0.386 to 0.400; share explained -0.04, CI -0.08 to -0.005), so the preregistered rule gives contradicted. The change in talent did add on its own (0.58 next-season percentile points per point, CI 0.24 to 0.91), but it varies little from year to year (SD 4.5 points), so it explains little of the movement. Roster retention added nothing clear (0.07, CI -0.12 to 0.28). Transfers are not in four-class talent, and nothing here separates player development from coaching.
 - **C-20261220T0810Z-Q-030** (supported, reviewed_with_qualifications): Week-to-week changes in the 2026 rating order were shuffles among near-tied teams. All 3,937 order flips across weeks 4-13 were between teams within the ratings' approximate uncertainty at the earlier week, but that preregistered test was close to guaranteed because the band is wide (about 11 to 18 rating points). More informative, post-hoc: flipped pairs had been a median 0.2 standard errors apart (90% within 0.67), and only 9% of all pairs inside the band swapped in a given week. About a third of top-25 teams moved 3 or more places each week, and 60-93% of teams stayed in the same uncertainty tier from one week to the next. 2016-2024 and season-to-season tiers could not be studied.
-- **C-20261220T0408Z-Q-016** (contradicted, reviewed_with_qualifications): How well an offense plays in close fourth quarters, relative to the rest of its games, is not a stable trait even within one season under the same staff. Between the first and second halves of a season the offensive 'finish' correlated 0.05 (CI -0.02 to 0.12); an association of 0.20 or more is ruled out, so the preregistered rule gives contradicted. About 91% of its variance is what chance on about 42 close-late plays per half would produce. Defenses showed nothing (r -0.01). Season to season under an unchanged head coach the correlation was a small 0.11 (CI 0.03 to 0.18), against -0.04 after a coaching change, but that comparison reuses seasons an earlier test already examined and is descriptive only. 'In-game adjustment' is not observed directly: this measures close-late play against the rest.
 
 ## Research allocation
 
-accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchups: 4, personnel: 4, schemes: 6, teams: 8
+accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchups: 5, personnel: 4, schemes: 6, teams: 8
 
 ## Corrections and quarantine
 
@@ -74,7 +75,6 @@ accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Out-of-sample recurrence of the returning-production weight error for the workbook formula needs the team talent composite by season and the formula's fitting code (not retained) [U].
 - Whether the conference-level residual pattern is a model bias or a reconstruction artefact needs the replay's own season-end ratings (not retained).
 - Whether a small staff finishing effect exists across seasons can be tested independently only on 2027+ seasons [U].
 - Weekly rank-score history and 2016-2024 weekly ratings would allow the full question; a model-based rating uncertainty would replace the approximation.
@@ -89,17 +89,18 @@ accountability: 8, coaching: 7, competition: 3, economics: 1, history: 1, matchu
 - Whether reaching year 3 selection explains the modest extra link for new staffs.
 - The same test with a direct starting-quarterback continuity flag, which is not retained [U].
 - Why extreme pass-heavy offenses fared better than expected against top pass rushes (protection, release time) is not observable in the retained rows.
+- The same split with yardage-matched explosive thresholds for runs and passes [U].
 
 ## Queue (top 8)
 
-- C-20261216T0010Z-Q-012-S1 [matchups, backlog]: Among underdog wins with the explosive edge but not the success edge (C-20261216T0010Z-Q-012), is the explosive edge mai
 - C-20261214T1610Z-Q-003-S1 [coaching, backlog]: Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent) recover 
 - C-20261214T1610Z-Q-003-S2 [personnel, backlog]: Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predictor of run
 - Q-019 [teams, open]: Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8 pp vs a 20
 - C-20261215T2010Z-Q-018-S2 [competition, backlog]: Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without CFBD call
 - C-20261221T1208Z-Q-006-S1 [accountability, backlog]: Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 202
-- C-20261216T0812Z-Q-020-S1 [matchups, backlog]: Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct e
 - C-20261214T0414Z-Q-002-S2 [coaching, backlog]: Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coach than af
+- C-20261216T0812Z-Q-020-S1 [matchups, backlog]: Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct e
+- C-20261216T1610Z-Q-023-S1 [competition, backlog]: Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of
 
 ## Escalations for the owner
 
