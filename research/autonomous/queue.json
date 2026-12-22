@@ -512,11 +512,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261216T0408Z-Q-013-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261216T0408Z-Q-013",
    "depth": 1,
-   "claimed_at": "2026-12-22T00:11Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261222T0011Z-Q-013-S1"
   },
   {
    "pillar": "matchups",

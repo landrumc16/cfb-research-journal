@@ -1,0 +1,184 @@
+{
+ "cycle_id": "C-20261222T0011Z-Q-013-S1",
+ "item_id": "C-20261216T0408Z-Q-013-S1",
+ "question": "Among the most extreme pass-heavy offenses and pass rushes (top decile of each, 2016-2024 and 2026), is there an extra efficiency loss that C-20261216T0408Z-Q-013's tercile test would dilute? Preregister; that cycle's tercile results have been seen.",
+ "pillar": "schemes",
+ "relevance": "Matchup claims are usually made about extreme cases; the tercile test cannot rule out a tail effect.",
+ "existing_knowledge": [
+  "C-20261216T0408Z-Q-013 (reviewed, qualified): tercile DiD +0.0042 (CI -0.0050 to +0.0130), no extra loss; later-season games -0.0057 (CI -0.0195 to +0.0072).",
+  "This desk's review of Q-013 ran an exploratory quintile version: +0.0122 (CI -0.0012 to +0.0260); disclosed in the preregistration."
+ ],
+ "expected_value": "Tells matchup writing whether 'this pass rush will wreck this pass-heavy offense' holds at the extremes where it is usually said.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 via C-20261216T0408Z-Q-013's season_rows(); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "completion_criteria": "Preregistered rule (preregistration.md, commit bf579b1c, pushed 2026-12-22 00:11:51 UTC before analysis) on the decile difference-in-differences of success-rate residual.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+ },
+ "preregistration": "research/autonomous/work/C-20261222T0011Z-Q-013-S1/preregistration.md",
+ "hypothesis": "H: top-decile pass-heavy offenses lose more success rate beyond the additive expectation against top-decile sack-rate defenses than bottom-decile (run-heavy) offenses do, by at least 0.015.",
+ "method": "Q-013's season_rows() (9,414 offense-games; season-to-date profiles, both teams >= 3 prior games; success-rate residual vs offense + defense allowed - league). Deciles within season: pass-heavy = top decile of dropback share, run-heavy = bottom decile; high-sack = top decile of defensive sack rate. DiD with 2,000 game resamples (seed 20261222). Descriptive: dropback success and sacks-per-dropback residuals; later-season games. A first run stopped on a JSON serialisation error before any output was written; the type conversion was fixed and nothing else changed.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Even at the extremes, the most pass-heavy offenses did not lose extra efficiency against the most sack-prone defenses. With top-decile cells (about 93-95 offense-games each), the difference-in-differences was +0.020 success rate (CI -0.006 to +0.045), the opposite of the hypothesised loss, and a loss of 0.015 or more is ruled out, so the preregistered rule gives contradicted. Descriptively, those offenses did better than expected on dropbacks (+0.040, CI +0.004 to +0.076) and took fewer sacks than expected (-0.032 per dropback, CI -0.054 to -0.010) against top pass rushes. Later-season games pointed the same way (+0.030). Cells are small, and no scheme explanation is tested.",
+ "claims": [
+  {
+   "text": "In FBS regular-season games (2016-2024, 2026), top-decile pass-heavy offenses against top-decile sack-rate defenses, relative to bottom-decile run-heavy offenses, had a success-rate residual difference-in-differences of +0.0199 (game-resampling CI -0.0063 to +0.0452; cells of 93 and 95 offense-games); the preregistered rule gives contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0011Z-Q-013-S1/decile_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "did_success_rate, ci95, cells"
+    }
+   ]
+  },
+  {
+   "text": "Descriptive: on dropback success the same comparison was +0.0398 (CI +0.0039 to +0.0763), and on sacks per dropback -0.0315 (CI -0.0543 to -0.0095): the most pass-heavy offenses took fewer sacks than expected against the strongest pass rushes; later-season games gave +0.0300 (CI -0.0087 to +0.0734).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0011Z-Q-013-S1/decile_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "descriptive"
+    }
+   ]
+  },
+  {
+   "text": "Inference for matchup writing: do not present an elite pass rush as a special threat to a pass-heavy offense beyond both sides' averages; at the extremes the data lean, if anything, the other way. Why (for example quicker throws) is not tested.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "regular seasons 2016-2024 and 2026, FBS vs FBS; 2025 never loaded (R-2025-W6-14); postseason excluded (R-POST)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261222T0011Z-Q-013-S1/decile_clash.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary and descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Point estimate opposite to the hypothesis; loss of 0.015 or more excluded [D].",
+  "Dropback and sack residuals point the same way [D]."
+ ],
+ "evidence_against": [
+  "Top-decile cells are small (93-95 offense-games), so intervals are wide [D].",
+  "Season-to-date deciles from as few as 3 games misclassify some teams early in the season [I].",
+  "Extreme pass-heavy offenses may be selected for pass protection or quick passing; this is a description of matchups as they occurred, not a controlled comparison [I].",
+  "The descriptive results were not preregistered tests and carry no verdict weight [D]."
+ ],
+ "data": [
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261222T0011Z-Q-013-S1/decile_clash.json",
+   "sha256": "a1310ded25282722e180ca771da89431b081662c35c347b9b0bbca6d102f8c86",
+   "role": "output of decile_clash.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261222T0011Z-Q-013-S1/decile_clash.py",
+  "research/autonomous/work/C-20261216T0408Z-Q-013/sack_clash.py"
+ ],
+ "usage": {
+  "minutes": 10,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why extreme pass-heavy offenses fared better than expected against top pass rushes (protection, release time) is not observable in the retained rows."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Even the most pass-heavy offenses did not fare worse than expected against the best pass rushes, 2016-2026",
+  "summary": "Across FBS regular-season games from 2016 to 2026 (2025 excluded), the most pass-heavy offenses lost no extra efficiency against the most sack-prone defenses and, if anything, took fewer sacks than expected. These matchups are rare, so the estimates are uncertain, and the reasons were not tested.",
+  "categories": [
+   "matchup",
+   "offense",
+   "defense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-22T00:11:00+00:00",
+ "finished_at": "2026-12-22T00:13:43+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
