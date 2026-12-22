@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Source re-read (1 web request, 2026-12-22 ~20:1x UTC): fetched https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/msuspartans.com/documents/2024/10/18/2024_MSU_Flipcard_-_Iowa.pdf (HTTP 200, application/pdf, 957,402 bytes, sha256 03b1b57c965b1225...); text extracted with pdftotext -layout in the session scratchpad and deleted after reading; nothing committed. Header: 'MICHIGAN STATE (3-3, 1-2 B1G) vs. RV/RV IOWA (4-2, 2-1 B1G) | Oct. 19, 2024'. Iowa coaching-staff column: 'Head Coach: Kirk Ferentz' and 'OC: Tim Lester'. Claim 1 matches the document.",
+  "Claim 3 check: the Iowa roster on the card lists several quarterbacks (e.g. #12 Cade McNamara, #1 Brendan Sullivan) and the text contains no starter, depth-chart or projected-lineup marker; the 2024 starter is correctly left unverified.",
+  "Host and label: s3.us-east-2.amazonaws.com is in limits.json official_document_hosts; V items carry accessed dates; claim 1 names Iowa (an opponent's official document, as accepted for C-20261215T0810Z-Q-009-N1). Grounding re-run: Iowa FBS in 2024 (cycle.py ground). Tim Lester is not in the catalog and is verified by the document.",
+  "Descriptive profile: re-ran iowa_profile.py (python3 -I): iowa_profile.json byte-identical (sha256 9c5822e3...); regular seasons only; 2025 not loaded.",
+  "Contrary search: no other coordinator name appears for Iowa on the card; the claim that the coordinator was the same in 2024 and 2026 rests on two opponents' documents (Michigan State, Oct. 2024; Minnesota, Oct. 2026), each dated, and is correctly filed as an unresolved hypothesis, not a fact about the whole period."
+ ],
+ "notes": "Upheld. The 2024 coordinator fact is verified at V level in an official document read again in this review, and the quarterback question is correctly left open. The finding's conclusion (a coordinator change does not explain Iowa's 2024-to-2026 shift; passing efficiency changed instead) says no more than the evidence supports, and it names the remaining unknowns. Publication text is accurate and approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261222T0810Z-Q-019",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-22T20:09:22.079530+00:00"
+}
