@@ -1,0 +1,9 @@
+{
+ "files_scanned": 853,
+ "files_with_coordinator_like_keys": {
+  "research/v10/identity/coordinator-portability.json": [
+   "coordinator",
+   "coordinator_prior_pct"
+  ]
+ }
+}

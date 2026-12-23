@@ -1,0 +1,13 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran feasibility.py (python3 -I, repo root): feasibility.json byte-identical (sha256 32d33d1d...14f2, matching the record); git status clean afterwards. The 514 continuing-coach transitions and 143 sharp swings reproduce.",
+  "No game, school or person subjects asserted as fact; sources are repository files labelled D with hashes.",
+  "Contrary check (research/autonomous/work/review-C-20261223T1208Z-Q-005-S1/review_checks.py): all 853 retained JSON, JSON.gz and CSV files outside research/autonomous (2025-named files skipped) searched for coordinator-like keys or columns. One further file has them: research/v10/identity/coordinator-portability.json (production overlay, sha256 832028319f79...e8b9), an internal research document listing 5 coordinator moves (Texas Tech 2022 and 2025, Wake Forest 2025, Miami 2025). Only one falls in 2016-2024 and all are moves to new teams rather than team-by-season histories, so the finding's conclusion holds; the file is internal research, not independent evidence."
+ ],
+ "notes": "Upheld. The feasibility counts reproduce exactly and the only additional coordinator data in the repository (5 internal coordinator-move records, one before 2025) does not change the gap. The suspension and the escalation for a coordinator-history source are appropriate.",
+ "corrections": [],
+ "cycle_id": "C-20261223T1208Z-Q-005-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-23T16:09:50.145069+00:00"
+}
