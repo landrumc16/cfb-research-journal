@@ -1,0 +1,138 @@
+{
+ "n_rows": 974,
+ "n_teams": 134,
+ "n_INS": 80,
+ "n_INS_late": 48,
+ "n_INS_mid": 32,
+ "n_OFF": 116,
+ "n_continuity": 778,
+ "drops": {
+  "ambiguous_or_unknown": 33,
+  "no_prior_stats": 22
+ },
+ "mean_prior_ppd_pct": {
+  "INS": 45.1,
+  "OFF": 46.0,
+  "continuity": 51.9
+ },
+ "primary": {
+  "INS": {
+   "coef": -2.35,
+   "ci95": [
+    -8.0,
+    3.54
+   ]
+  },
+  "OFF": {
+   "coef": -10.25,
+   "ci95": [
+    -15.49,
+    -4.63
+   ]
+  },
+  "D_INS_minus_OFF": {
+   "coef": 7.91,
+   "ci95": [
+    -0.15,
+    15.89
+   ]
+  }
+ },
+ "preregistered_verdict": "inconclusive",
+ "secondary": {
+  "a_INS_split_late_vs_mid": {
+   "INS_late": {
+    "coef": -2.65,
+    "ci95": [
+     -10.43,
+     5.06
+    ]
+   },
+   "INS_mid": {
+    "coef": -1.89,
+    "ci95": [
+     -11.75,
+     7.97
+    ]
+   },
+   "OFF": {
+    "coef": -10.25,
+    "ci95": [
+     -15.49,
+     -4.62
+    ]
+   }
+  },
+  "b_with_returning_production": {
+   "INS": {
+    "coef": -0.66,
+    "ci95": [
+     -6.29,
+     5.17
+    ]
+   },
+   "OFF": {
+    "coef": -8.96,
+    "ci95": [
+     -14.22,
+     -3.27
+    ]
+   },
+   "D_INS_minus_OFF": {
+    "coef": 8.29,
+    "ci95": [
+     0.42,
+     16.16
+    ]
+   }
+  },
+  "c_targets_without_2020_2021": {
+   "INS": {
+    "coef": -0.4,
+    "ci95": [
+     -6.69,
+     6.08
+    ]
+   },
+   "OFF": {
+    "coef": -10.37,
+    "ci95": [
+     -16.43,
+     -4.2
+    ]
+   },
+   "D_INS_minus_OFF": {
+    "coef": 9.97,
+    "ci95": [
+     0.68,
+     18.59
+    ]
+   },
+   "n_INS": 70,
+   "n_OFF": 90
+  },
+  "d_pass_success_outcome": {
+   "INS": {
+    "coef": -3.1,
+    "ci95": [
+     -10.06,
+     3.69
+    ]
+   },
+   "OFF": {
+    "coef": -6.06,
+    "ci95": [
+     -11.64,
+     -0.63
+    ]
+   },
+   "D_INS_minus_OFF": {
+    "coef": 2.96,
+    "ci95": [
+     -5.24,
+     10.93
+    ]
+   }
+  }
+ }
+}

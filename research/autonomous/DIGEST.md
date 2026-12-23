@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-23 08:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-23 08:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261223T0808Z-Q-002-S2 | coaching | Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coa | inconclusive | researcher_finding |
 | C-20261223T0408Z-Q-020-S1 | matchups | Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow  | contradicted | independently_reviewed |
 | C-20261223T0008Z-Q-006-S1 | accountability | Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evalua | supported | researcher_finding |
 | C-20261222T2008Z-Q-018-S2 | competition | Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without | contradicted | independently_reviewed |
@@ -58,6 +59,7 @@ Generated 2026-12-23 08:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261223T0808Z-Q-002-S2** (inconclusive, researcher_finding): The evidence leans the other way from the question but does not settle it. After a prior season with two or more listed head coaches (80 changes), offenses fell 2.4 percentile points beyond expectation in the new coach's first year (CI -8.0 to +3.5); after an off-season change with a single prior coach (116), they fell 10.3 (CI -15.5 to -4.6). The difference, +7.9 (CI -0.15 to +15.9), just includes zero, so the preregistered rule gives inconclusive. All three preregistered sensitivity checks on points per drive point the same way (difference +8.3 with returning production, +10.0 without 2020-21 targets, both excluding zero); on passing success the gap is smaller (+3.0, CI -5.2 to +10.9). The proxy cannot separate mid-season firings from interims who coached only a bowl, and it cannot say why off-season changes were followed by bigger drops.
 - **C-20261223T0408Z-Q-020-S1** (contradicted, independently_reviewed): Retained data cannot support a direct early-down test. Across 852 retained data files there is no play- or drive-level down or distance and no first-, second-, standard- or passing-down split. The only down-related fields are season first-down totals (season_stats, 2014-2024) and the team-game third-down counts (third, third_conv) already used by Q-020; the season advanced-stats files hold success rate, PPA, explosiveness, havoc, field position and points per opportunity only, without standard/passing-down splits. The v8 pipeline reads down and distance from a private play snapshot but keeps only aggregates. A direct early-down havoc test needs an owner data decision.
 - **C-20261223T0008Z-Q-006-S1** (supported, researcher_finding): Official NCAA.com pages give the first-round results: BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; Miami 35, Texas Tech 33 (2OT). The preserved forecasts picked 3 of 4 winners, all four margins fell inside the +/-21 range (mean absolute error 7.1 points), and the Brier score was 0.212, so the preregistered rule gives supported. The support is thin: four games, a wide range, and a Brier score only modestly better than a coin flip's 0.25, driven up by Iowa's win over a 72% Tennessee favourite. The largest margin miss was BYU's 10-point win against a 0.5-point forecast. Iowa-Tennessee produced 49 points against the archive's noted 36.5 market total. Box-score markers (sacks, third downs, explosive plays, success rates, half-time leads) remain unknown: no official box page could be read and no box data are retained.
 - **C-20261222T2008Z-Q-018-S2** (contradicted, independently_reviewed): Drive or game-level starting field position cannot be derived from retained data. Across 852 retained data files, field-position values exist only as season averages per team: data/knowledge/acquired/advanced_stats-YYYY.json (offense and defense fieldPosition.averageStart) and special_teams-YYYY.json (offense_average_start, defense_average_start, copied from the same source), for 2014-2024 plus an unopened 2025 file, and none for 2026. Those season files come from year-only season-statistics calls that very likely include postseason games. The other matches are knowledge documents that define the indicator, not data. No retained file holds drive start positions, play yard lines or yards-to-goal by play or drive; the v8 pipeline reads drive start only to count red-zone trips. Field position therefore waits on the owner's open data request of 2026-12-16.
@@ -69,11 +71,10 @@ Generated 2026-12-23 08:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261221T2008Z-Q-022** (inconclusive, independently_reviewed): No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.
 - **C-20261221T1609Z-Q-004-S2** (inconclusive, independently_reviewed): New staffs' first-year offense was somewhat more tied to their third year than in ordinary continuing-coach windows, but not clearly so. Rebuilt on regular-season data only, the year-1/year-3 correlation of points-per-drive excess was 0.37 for 105 staffs that reached year 3 (close to the published 0.40) and 0.25 for 327 continuing-coach windows; the difference of +0.13 (CI -0.05 to +0.29) leaves the preregistered rule inconclusive. Passing (+0.13) and rushing (+0.11) differences pointed the same way with intervals including zero. New staffs whose year-1 offense beat expectation stood +18.8 points above it in year 3, against +6.9 for continuing coaches.
 - **C-20261221T1208Z-Q-006** (suspended, independently_reviewed): The evaluation could not be completed: the official College Football Playoff recap pages for all four first-round games were located but their content could not be read from the research environment (title only, or a redirect loop), so no final score is verified. Search summaries (unverified) report BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; and Miami 35, Texas Tech 33 in double overtime. If those scores hold, the preserved forecasts picked 3 of 4 winners, all four margins fell inside the archive's +/-21-point 80% range, the largest miss was BYU's 10-point win against a 0.5-point forecast, and the Brier score was 0.21; Iowa's upset of Tennessee was the only wrong pick. The archive's detailed checks (sacks, third downs, explosive plays) need box data that is not retained. Suspended until official results or box data are retained.
-- **C-20261221T0810Z-Q-004-S1** (contradicted, independently_reviewed): Adding defense to how staffs are retained did not change the lasting cohort's offensive gain. With defensive points per drive allowed (opponent-adjusted, years 1-3) in the survival model, the year-4 offensive gain beyond selection was +10.2 percentile points, the same as without it (difference +0.1, CI -0.9 to +1.2), so the preregistered rule gives contradicted. Defense did matter for which staffs lasted (its year-2 excess had the largest coefficient in the extended model), but defensive trajectories were not tied to offensive ones closely enough to shift the null. Passing (+10.9) and rushing (+8.3) year-4 gains were likewise unchanged.
 
 ## Research allocation
 
-accountability: 9, coaching: 8, competition: 4, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 6, teams: 9
+accountability: 9, coaching: 9, competition: 4, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 6, teams: 9
 
 ## Corrections and quarantine
 
@@ -81,8 +82,6 @@ accountability: 9, coaching: 8, competition: 4, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Whether the returning starting quarterback (not passing PPA share) moderates the year-1 dip [U].
-- Retention factors beyond on-field performance are not modelled.
 - Official final scores and box data for the four first-round games [U].
 - Whether reaching year 3 selection explains the modest extra link for new staffs.
 - The same test with a direct starting-quarterback continuity flag, which is not retained [U].
@@ -96,12 +95,14 @@ accountability: 9, coaching: 8, competition: 4, economics: 1, history: 1, matchu
 - Part 3 box-score markers and half-time leads for all four games, once official box data are readable or retained.
 - Classification of each miss (understood, misunderstood, not foreseeable) needs those markers.
 - Early-down counts per team-game for 2016-2024 and 2026 (owner data decision) [U].
+- Reasons for off-season departures (hired away, retired, fired after the season) are not retained.
+- Whether an in-season change helps the next staff or simply follows an unusually bad season.
 
 ## Queue (top 8)
 
-- C-20261214T0414Z-Q-002-S2 [coaching, backlog]: Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coach than af
 - C-20261214T2013Z-Q-005-S1 [schemes, backlog]: Under a continuing head coach, are sharp season-to-season tempo swings concentrated in seasons with a new offensive coor
 - C-20261217T0010Z-Q-025-S1 [accountability, backlog]: As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built from retain
+- C-20261223T0808Z-Q-002-S2-S1 [coaching, backlog]: Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive decline larger w
 - C-20261216T1610Z-Q-023-S1 [competition, backlog]: Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of
 - C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post

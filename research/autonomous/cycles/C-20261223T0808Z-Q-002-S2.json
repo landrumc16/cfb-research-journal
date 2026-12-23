@@ -1,0 +1,181 @@
+{
+ "cycle_id": "C-20261223T0808Z-Q-002-S2",
+ "item_id": "C-20261214T0414Z-Q-002-S2",
+ "question": "Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coach than after an off-season departure?",
+ "pillar": "coaching",
+ "relevance": "Tells matchup analysis whether the circumstances of a coaching change should change how much to discount a new staff's offense.",
+ "existing_knowledge": [
+  "C-20261214T0414Z-Q-002 (reviewed): year-1 offensive decline about -7.0 ppd percentile points after a head-coach change; returning production explains about a fifth.",
+  "C-20261221T0408Z-Q-002-S1 (reviewed): returning quarterback production does not explain the dip better than total returning production.",
+  "No prior cycle splits changes by how the prior season ended (cycles/ searched 'interim', 'in-season', 'fired' on 2026-12-23)."
+ ],
+ "expected_value": "Would say whether a team coming out of a midseason change should be discounted more, or less, than one whose coach left after the season.",
+ "permitted_sources": [
+  "retained repository data only: research/v6/foundation.json.gz, research/v8/team-games via portability_study.season_table, data/knowledge/acquired/returning-YYYY.json; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; postseason results not used (coaching counts used only as labels)"
+ },
+ "completion_criteria": "Preregistered model fitted on the Q-002 sample and the decision rule applied; suspend if fewer than 30 change rows fall in either group.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+ },
+ "preregistration": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/preregistration.md",
+ "hypothesis": "H: the year-1 decline (beyond the prior season's level) is larger after a prior season with two or more listed head coaches (INS) than after one with a single coach (OFF). Supported if D = c_INS - c_OFF has a 95% CI entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "interim.py rebuilds Q-002's sample (974 team-seasons, 134 teams, targets 2017-2024) and fits ppd percentile ~ prior ppd percentile + INS + OFF by OLS, continuity as baseline; team-clustered bootstrap 2,000 reps (seed 20261223). INS/OFF from coaching.reported_assignments of the prior season. Preregistered secondaries: INS split by whether the prior season still had a dominant coach, adding returning production, excluding 2020-21 targets, and passing success as outcome.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "The evidence leans the other way from the question but does not settle it. After a prior season with two or more listed head coaches (80 changes), offenses fell 2.4 percentile points beyond expectation in the new coach's first year (CI -8.0 to +3.5); after an off-season change with a single prior coach (116), they fell 10.3 (CI -15.5 to -4.6). The difference, +7.9 (CI -0.15 to +15.9), just includes zero, so the preregistered rule gives inconclusive. All three preregistered sensitivity checks on points per drive point the same way (difference +8.3 with returning production, +10.0 without 2020-21 targets, both excluding zero); on passing success the gap is smaller (+3.0, CI -5.2 to +10.9). The proxy cannot separate mid-season firings from interims who coached only a bowl, and it cannot say why off-season changes were followed by bigger drops.",
+ "claims": [
+  {
+   "text": "In 974 FBS team-seasons (targets 2017-2024; 80 new coaches after a prior season with two or more listed head coaches, 116 after one), year-1 points-per-drive percentile relative to the prior season and continuing staffs was -2.35 after the former (CI -8.00 to +3.54) and -10.25 after the latter (CI -15.49 to -4.63).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.INS, primary.OFF"
+    }
+   ]
+  },
+  {
+   "text": "The difference between the two groups was +7.91 percentile points (CI -0.15 to +15.89), so the preregistered rule gives inconclusive; the point estimate is a smaller, not larger, decline after in-season or interim endings.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.D_INS_minus_OFF, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Preregistered sensitivity: the difference was +8.29 (CI +0.42 to +16.16) with returning production added and +9.97 (CI +0.68 to +18.59) without 2020-21 targets; on adjusted passing success it was +2.96 (CI -5.24 to +10.93). Late changes (prior season still with a dominant coach, 48) and substantial mid-season splits (32) both showed small declines (-2.65 and -1.89, wide intervals).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary"
+    }
+   ]
+  },
+  {
+   "text": "Prior-season offense was similar in the two groups (mean ppd percentile 45.1 after two or more coaches, 46.0 after one), so the gap is not explained by a difference in the starting level.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_prior_ppd_pct"
+    }
+   ]
+  },
+  {
+   "text": "Why off-season changes were followed by larger offensive drops is unknown; one possibility, not tested, is that off-season departures include successful coaches hired away.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher inference; departure reasons are not retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The point estimates in the primary model and all sensitivity models on points per drive put the in-season/interim decline smaller than the off-season decline [D]."
+ ],
+ "evidence_against": [
+  "The primary interval includes zero (-0.15), and the passing-success outcome shows a much smaller gap [D].",
+  "The proxy (number of head coaches listed for the prior season) cannot separate a mid-season firing from an interim who coached only the bowl after the coach left, and its count may include the bowl game [I].",
+  "Selection: an in-season change may follow a season already depressed by circumstances the prior-season control does not fully capture, so some of the smaller decline may be recovery from a bad year [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.json",
+   "sha256": "c7ce8dc3c3fbbaa254a70e2498d1cd1dd3f883e3d6478bd84238eaf2ac88490e",
+   "role": "output of interim.py"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input (production overlay, read-only)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.py"
+ ],
+ "usage": {
+  "minutes": 30,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Reasons for off-season departures (hired away, retired, fired after the season) are not retained.",
+  "Whether an in-season change helps the next staff or simply follows an unusually bad season."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "coaching",
+   "question": "Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive decline larger when the prior season's offense was in the top third (a proxy for a successful coach hired away) than otherwise, 2017-2024, regular season, 2025 excluded?",
+   "relevance": "Tests one explanation for the larger off-season decline found in C-20261223T0808Z-Q-002-S2.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 1,
+ "publication": {
+  "headline": "Offenses dipped less, not more, in year one after midseason coaching changes, 2017-2024, though not confirmed",
+  "summary": "From 2017 to 2024, new head coaches who followed a season with an interim or midseason change saw a smaller first-year offensive dip than those who replaced a coach after the season, but the difference was just short of the preset bar. Why off-season changes were followed by larger drops is still open.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-23T08:08:46+00:00",
+ "finished_at": "2026-12-23T08:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

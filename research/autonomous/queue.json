@@ -185,7 +185,7 @@
   },
   {
    "id": "C-20261214T0414Z-Q-002-S2",
-   "status": "claimed",
+   "status": "closed",
    "origin": "C-20261214T0414Z-Q-002",
    "depth": 1,
    "pillar": "coaching",
@@ -194,8 +194,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1,
-   "claimed_at": "2026-12-23T08:25Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261223T0808Z-Q-002-S2"
   },
   {
    "id": "C-20261214T0815Z-Q-004-S1",
@@ -760,6 +760,18 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261223T0008Z-Q-006-S1"
+  },
+  {
+   "pillar": "coaching",
+   "question": "Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive decline larger when the prior season's offense was in the top third (a proxy for a successful coach hired away) than otherwise, 2017-2024, regular season, 2025 excluded?",
+   "relevance": "Tests one explanation for the larger off-season decline found in C-20261223T0808Z-Q-002-S2.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261223T0808Z-Q-002-S2-S1",
+   "status": "backlog",
+   "origin": "C-20261223T0808Z-Q-002-S2",
+   "depth": 2
   }
  ]
 }
