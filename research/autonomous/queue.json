@@ -185,7 +185,7 @@
   },
   {
    "id": "C-20261214T0414Z-Q-002-S2",
-   "status": "backlog",
+   "status": "claimed",
    "origin": "C-20261214T0414Z-Q-002",
    "depth": 1,
    "pillar": "coaching",
@@ -193,7 +193,9 @@
    "relevance": "Distinguishes turmoil from installation as the source of the first-year cost.",
    "value": 2,
    "feasibility": 2,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-23T08:25Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "C-20261214T0815Z-Q-004-S1",
