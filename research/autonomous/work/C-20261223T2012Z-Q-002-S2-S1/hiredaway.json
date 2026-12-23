@@ -1,0 +1,216 @@
+{
+ "n_rows": 974,
+ "n_OFF_top": 36,
+ "n_OFF_rest": 80,
+ "n_CONT_top": 278,
+ "n_INS": 80,
+ "mean_prior_ppd_pct": {
+  "OFF_top": 84.2,
+  "OFF_rest": 28.9,
+  "CONT_top": 83.7
+ },
+ "raw_mean_change_ppd_pct": {
+  "OFF_top": -34.1,
+  "OFF_rest": 6.7,
+  "CONT_top": -14.7
+ },
+ "primary": {
+  "INS": {
+   "coef": -2.22,
+   "ci95": [
+    -7.99,
+    3.69
+   ]
+  },
+  "OFF_top": {
+   "coef": -17.8,
+   "ci95": [
+    -26.78,
+    -7.39
+   ]
+  },
+  "OFF_rest": {
+   "coef": -6.69,
+   "ci95": [
+    -13.08,
+    0.12
+   ]
+  },
+  "D_top_minus_rest": {
+   "coef": -11.1,
+   "ci95": [
+    -23.23,
+    1.36
+   ]
+  }
+ },
+ "preregistered_verdict": "inconclusive",
+ "secondary": {
+  "a1_quadratic_prior": {
+   "INS": {
+    "coef": -2.05,
+    "ci95": [
+     -7.86,
+     3.98
+    ]
+   },
+   "OFF_top": {
+    "coef": -18.86,
+    "ci95": [
+     -27.7,
+     -8.48
+    ]
+   },
+   "OFF_rest": {
+    "coef": -6.64,
+    "ci95": [
+     -12.93,
+     0.19
+    ]
+   },
+   "D_top_minus_rest": {
+    "coef": -12.22,
+    "ci95": [
+     -24.5,
+     0.42
+    ]
+   }
+  },
+  "a2_top_continuity_indicator": {
+   "INS": {
+    "coef": -0.9,
+    "ci95": [
+     -7.16,
+     5.49
+    ]
+   },
+   "OFF_top": {
+    "coef": -14.23,
+    "ci95": [
+     -24.63,
+     -3.14
+    ]
+   },
+   "OFF_rest": {
+    "coef": -6.3,
+    "ci95": [
+     -12.62,
+     0.53
+    ]
+   },
+   "CONT_top": {
+    "coef": 4.8,
+    "ci95": [
+     -0.72,
+     10.68
+    ]
+   },
+   "D_top_minus_rest": {
+    "coef": -7.93,
+    "ci95": [
+     -20.93,
+     5.09
+    ]
+   },
+   "OFF_top_minus_CONT_top": {
+    "coef": -19.03,
+    "ci95": [
+     -28.22,
+     -8.65
+    ]
+   }
+  },
+  "b_with_returning_production": {
+   "INS": {
+    "coef": -0.52,
+    "ci95": [
+     -6.22,
+     5.4
+    ]
+   },
+   "OFF_top": {
+    "coef": -16.75,
+    "ci95": [
+     -25.6,
+     -6.68
+    ]
+   },
+   "OFF_rest": {
+    "coef": -5.27,
+    "ci95": [
+     -11.55,
+     1.43
+    ]
+   },
+   "D_top_minus_rest": {
+    "coef": -11.48,
+    "ci95": [
+     -23.32,
+     0.84
+    ]
+   }
+  },
+  "c_targets_without_2020_2021": {
+   "INS": {
+    "coef": -0.33,
+    "ci95": [
+     -6.66,
+     6.16
+    ]
+   },
+   "OFF_top": {
+    "coef": -17.12,
+    "ci95": [
+     -27.87,
+     -4.99
+    ]
+   },
+   "OFF_rest": {
+    "coef": -7.49,
+    "ci95": [
+     -14.28,
+     -0.27
+    ]
+   },
+   "D_top_minus_rest": {
+    "coef": -9.63,
+    "ci95": [
+     -21.6,
+     3.86
+    ]
+   },
+   "n_OFF_top": 26,
+   "n_OFF_rest": 64
+  },
+  "d_pass_success_outcome": {
+   "INS": {
+    "coef": -3.07,
+    "ci95": [
+     -10.06,
+     3.73
+    ]
+   },
+   "OFF_top": {
+    "coef": -9.47,
+    "ci95": [
+     -17.79,
+     -0.42
+    ]
+   },
+   "OFF_rest": {
+    "coef": -4.45,
+    "ci95": [
+     -11.01,
+     2.21
+    ]
+   },
+   "D_top_minus_rest": {
+    "coef": -5.02,
+    "ci95": [
+     -14.85,
+     5.46
+    ]
+   }
+  }
+ }
+}

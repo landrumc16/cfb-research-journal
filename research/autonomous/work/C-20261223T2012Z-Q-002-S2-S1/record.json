@@ -1,0 +1,160 @@
+{
+ "cycle_id": "C-20261223T2012Z-Q-002-S2-S1",
+ "item_id": "C-20261223T0808Z-Q-002-S2-S1",
+ "question": "Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive decline larger when the prior season's offense was in the top third (a proxy for a successful coach hired away) than otherwise, 2017-2024, regular season, 2025 excluded?",
+ "pillar": "coaching",
+ "relevance": "Tests one explanation for the larger off-season decline found in C-20261223T0808Z-Q-002-S2.",
+ "existing_knowledge": [
+  "C-20261214T0414Z-Q-002 (desk A, reviewed): new head coaches' first-year offense declined beyond the prior-season level on average; sample code reused here.",
+  "C-20261223T0808Z-Q-002-S2 (desk A, qualified by desk B review 2026-12-23): after an off-season change (116 cases) offense fell 10.3 percentile points beyond expectation vs 2.4 after a prior season with two or more listed coaches; difference inconclusive; reasons for departures not retained.",
+  "Departure reasons (hired away, fired, retired) and coach identities are not retained; prior offensive level is only a proxy."
+ ],
+ "expected_value": "Says whether the off-season decline is concentrated in teams losing coaches after strong offensive seasons, which matters for evaluating teams whose successful coach leaves.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Primary model fitted with clustered bootstrap and the preregistered rule applied; secondaries (a)-(d) reported; otherwise suspended.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+ },
+ "hypothesis": "H: D = c(OFF_top) - c(OFF_rest) < 0, where OFF_top are off-season changes after a prior ppd percentile >= 66.67. Supported if the 95% CI of D is entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "hiredaway.py imports the origin's sample construction (974 team-seasons, targets 2017-2024) without rerunning its output, splits the 116 off-season changes by prior ppd percentile (36 top third, 80 rest), and fits ppd percentile ~ prior + INS + OFF_top + OFF_rest by OLS with continuity as baseline; team-clustered bootstrap 2,000 reps, seed 20261223. Preregistered secondaries: quadratic prior term; a separate top-third continuity indicator; returning production; excluding 2020-21 targets; passing success as outcome.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "Off-season changes after a top-third offense (36) fell 17.8 percentile points beyond expectation in year one (CI -26.78 to -7.39); the other 80 fell 6.7 (CI -13.08 to 0.12). The difference, -11.1 (CI -23.23 to 1.36), includes zero, so the preregistered rule gives inconclusive. Against top-third teams that kept their coach, the gap was -19.03 (CI -28.22 to -8.65). Top third is only a proxy for a coach hired away.",
+ "claims": [
+  {
+   "text": "Among 116 off-season head-coach changes (targets 2017-2024), the 36 after a top-third prior offense (mean prior ppd percentile 84.2) declined 17.80 percentile points beyond the prior-level expectation set by continuing staffs (CI -26.78 to -7.39); the 80 others (mean prior 28.9) declined 6.69 (CI -13.08 to 0.12).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T2012Z-Q-002-S2-S1/hiredaway.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.OFF_top, primary.OFF_rest, mean_prior_ppd_pct"
+    }
+   ]
+  },
+  {
+   "text": "The difference was -11.1 (CI -23.23 to 1.36), so the preregistered rule gives inconclusive; the point estimate is in the hypothesised direction, and it stayed negative with intervals including zero under a quadratic prior term (-12.22), returning production (-11.48), without 2020-21 (-9.63) and on passing success (-5.02).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T2012Z-Q-002-S2-S1/hiredaway.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.D_top_minus_rest, preregistered_verdict, secondary.*.D_top_minus_rest"
+    }
+   ]
+  },
+  {
+   "text": "Compared with the 278 top-third offenses that kept their head coach (mean prior 83.7), top-third offenses with an off-season change fell 19.03 points further (CI -28.22 to -8.65); raw year-on-year changes were -34.1 and -14.7 percentile points. This is a preregistered secondary, not the deciding test.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T2012Z-Q-002-S2-S1/hiredaway.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.a2_top_continuity_indicator, raw_mean_change_ppd_pct"
+    }
+   ]
+  },
+  {
+   "text": "Whether top-third off-season departures were coaches hired away is unknown; departure reasons and identities are not retained, so the result is about strong prior offenses losing their coach, not about hiring away as such.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target seasons 2017-2024 with priors 2016-2023, FBS regular season; 2025 (R-2025-W6-14) never loaded; postseason results (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T2012Z-Q-002-S2-S1/hiredaway.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a: data limitation"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Top-third off-season changes declined well beyond expectation in the primary and every secondary model [D].",
+  "Against matched top-third continuity teams the extra decline excludes zero [D]."
+ ],
+ "evidence_against": [
+  "The primary interval includes zero (upper bound +1.36) and the passing-success gap is about half the size [D].",
+  "Only 36 top-third off-season changes; a few large drops could drive the estimate [I].",
+  "Top-third continuity teams also regressed (raw -14.7), so part of any top-third decline is regression to the mean that a linear prior term handles only approximately; with a separate continuity indicator D shrinks to -7.93 [D].",
+  "Departure reasons are not retained, so 'hired away' is untested; strong-offense teams may also lose coordinators and players at the same time [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261223T2012Z-Q-002-S2-S1/hiredaway.json",
+   "sha256": "eb981117e4e51dab9ee7831af03899bc292f08e10303152dd0f022dc9c532ba3",
+   "role": "output of hiredaway.py"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T0808Z-Q-002-S2/interim.py",
+   "sha256": "bf01fa65e5698e4b072a6687bd572fe06de954cad9b4b05eab5548404e887328",
+   "role": "sample construction imported"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261223T2012Z-Q-002-S2-S1/hiredaway.py"
+ ],
+ "usage": {
+  "minutes": 3,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Departure reasons for off-season changes (hired away, fired after the season, retired) are not retained.",
+  "Whether coordinator and player departures accompany strong-offense coaching losses."
+ ],
+ "secondary_questions": [],
+ "depth": 2,
+ "publication": {
+  "headline": "Strong offenses that lost their coach after the season fell further in year one, 2017-2024; not confirmed",
+  "summary": "From 2017 to 2024, teams whose head coach left after a top-third offensive season fell more in the new coach's first year than other off-season changes, but the gap missed the preset bar. They also fell further than strong offenses that kept their coach. Whether those coaches were hired away is not known.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-23T20:12:54Z",
+ "finished_at": "2026-12-23T20:14:59Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}
