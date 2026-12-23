@@ -1,0 +1,492 @@
+{
+ "reproduced_primary": {
+  "INS": {
+   "coef": -2.35,
+   "ci95": [
+    -8.0,
+    3.54
+   ]
+  },
+  "OFF": {
+   "coef": -10.25,
+   "ci95": [
+    -15.49,
+    -4.63
+   ]
+  },
+  "D_INS_minus_OFF": {
+   "coef": 7.91,
+   "ci95": [
+    -0.15,
+    15.89
+   ]
+  }
+ },
+ "n_rows": 974,
+ "INS_cases": [
+  [
+   "Fresno State",
+   2017,
+   "mid"
+  ],
+  [
+   "Georgia State",
+   2017,
+   "late"
+  ],
+  [
+   "Houston",
+   2017,
+   "late"
+  ],
+  [
+   "Indiana",
+   2017,
+   "late"
+  ],
+  [
+   "LSU",
+   2017,
+   "mid"
+  ],
+  [
+   "Purdue",
+   2017,
+   "mid"
+  ],
+  [
+   "Florida",
+   2018,
+   "mid"
+  ],
+  [
+   "Florida State",
+   2018,
+   "late"
+  ],
+  [
+   "Georgia Southern",
+   2018,
+   "mid"
+  ],
+  [
+   "Mississippi State",
+   2018,
+   "late"
+  ],
+  [
+   "Oregon State",
+   2018,
+   "mid"
+  ],
+  [
+   "Tennessee",
+   2018,
+   "late"
+  ],
+  [
+   "Texas A&M",
+   2018,
+   "late"
+  ],
+  [
+   "UCLA",
+   2018,
+   "late"
+  ],
+  [
+   "UTEP",
+   2018,
+   "mid"
+  ],
+  [
+   "Appalachian State",
+   2019,
+   "late"
+  ],
+  [
+   "Bowling Green",
+   2019,
+   "mid"
+  ],
+  [
+   "Colorado",
+   2019,
+   "late"
+  ],
+  [
+   "East Carolina",
+   2019,
+   "late"
+  ],
+  [
+   "Louisville",
+   2019,
+   "late"
+  ],
+  [
+   "Ohio State",
+   2019,
+   "mid"
+  ],
+  [
+   "Temple",
+   2019,
+   "late"
+  ],
+  [
+   "Texas State",
+   2019,
+   "late"
+  ],
+  [
+   "Utah State",
+   2019,
+   "late"
+  ],
+  [
+   "Appalachian State",
+   2020,
+   "late"
+  ],
+  [
+   "Arkansas",
+   2020,
+   "late"
+  ],
+  [
+   "Florida State",
+   2020,
+   "mid"
+  ],
+  [
+   "Rutgers",
+   2020,
+   "mid"
+  ],
+  [
+   "Auburn",
+   2021,
+   "late"
+  ],
+  [
+   "Illinois",
+   2021,
+   "late"
+  ],
+  [
+   "South Carolina",
+   2021,
+   "mid"
+  ],
+  [
+   "Southern Miss",
+   2021,
+   "mid"
+  ],
+  [
+   "Utah State",
+   2021,
+   "mid"
+  ],
+  [
+   "Vanderbilt",
+   2021,
+   "late"
+  ],
+  [
+   "Akron",
+   2022,
+   "mid"
+  ],
+  [
+   "Florida",
+   2022,
+   "late"
+  ],
+  [
+   "Fresno State",
+   2022,
+   "late"
+  ],
+  [
+   "Georgia Southern",
+   2022,
+   "mid"
+  ],
+  [
+   "LSU",
+   2022,
+   "late"
+  ],
+  [
+   "Louisiana",
+   2022,
+   "late"
+  ],
+  [
+   "Massachusetts",
+   2022,
+   "mid"
+  ],
+  [
+   "Miami (FL)",
+   2022,
+   "late"
+  ],
+  [
+   "Nevada",
+   2022,
+   "late"
+  ],
+  [
+   "Notre Dame",
+   2022,
+   "late"
+  ],
+  [
+   "Oklahoma",
+   2022,
+   "late"
+  ],
+  [
+   "Oregon",
+   2022,
+   "late"
+  ],
+  [
+   "SMU",
+   2022,
+   "late"
+  ],
+  [
+   "TCU",
+   2022,
+   "mid"
+  ],
+  [
+   "Texas Tech",
+   2022,
+   "mid"
+  ],
+  [
+   "Troy",
+   2022,
+   "late"
+  ],
+  [
+   "UConn",
+   2022,
+   "late"
+  ],
+  [
+   "USC",
+   2022,
+   "late"
+  ],
+  [
+   "Virginia Tech",
+   2022,
+   "mid"
+  ],
+  [
+   "Washington",
+   2022,
+   "mid"
+  ],
+  [
+   "Washington State",
+   2022,
+   "mid"
+  ],
+  [
+   "Arizona State",
+   2023,
+   "mid"
+  ],
+  [
+   "Auburn",
+   2023,
+   "mid"
+  ],
+  [
+   "Charlotte",
+   2023,
+   "mid"
+  ],
+  [
+   "Cincinnati",
+   2023,
+   "late"
+  ],
+  [
+   "Coastal Carolina",
+   2023,
+   "late"
+  ],
+  [
+   "Colorado",
+   2023,
+   "mid"
+  ],
+  [
+   "Georgia Tech",
+   2023,
+   "mid"
+  ],
+  [
+   "Liberty",
+   2023,
+   "late"
+  ],
+  [
+   "Louisville",
+   2023,
+   "late"
+  ],
+  [
+   "Mississippi State",
+   2023,
+   "late"
+  ],
+  [
+   "Nebraska",
+   2023,
+   "mid"
+  ],
+  [
+   "North Texas",
+   2023,
+   "late"
+  ],
+  [
+   "Purdue",
+   2023,
+   "late"
+  ],
+  [
+   "South Florida",
+   2023,
+   "mid"
+  ],
+  [
+   "Wisconsin",
+   2023,
+   "mid"
+  ],
+  [
+   "Boise State",
+   2024,
+   "mid"
+  ],
+  [
+   "Duke",
+   2024,
+   "late"
+  ],
+  [
+   "James Madison",
+   2024,
+   "late"
+  ],
+  [
+   "Michigan State",
+   2024,
+   "late"
+  ],
+  [
+   "Mississippi State",
+   2024,
+   "late"
+  ],
+  [
+   "Oregon State",
+   2024,
+   "late"
+  ],
+  [
+   "Syracuse",
+   2024,
+   "late"
+  ],
+  [
+   "Texas A&M",
+   2024,
+   "mid"
+  ],
+  [
+   "Troy",
+   2024,
+   "late"
+  ],
+  [
+   "Tulane",
+   2024,
+   "late"
+  ]
+ ],
+ "n_INS_by_season": {
+  "2017": 6,
+  "2018": 9,
+  "2019": 9,
+  "2020": 4,
+  "2021": 6,
+  "2022": 21,
+  "2023": 15,
+  "2024": 10
+ },
+ "n_OFF_by_season": {
+  "2017": 17,
+  "2018": 13,
+  "2019": 18,
+  "2020": 15,
+  "2021": 11,
+  "2022": 9,
+  "2023": 11,
+  "2024": 22
+ },
+ "two_prior_control": {
+  "n": 827,
+  "n_INS": 70,
+  "n_OFF": 94,
+  "same_rows_no_control": {
+   "coef": 8.25,
+   "ci95": [
+    -1.01,
+    17.66
+   ]
+  },
+  "with_control": {
+   "coef": 7.6,
+   "ci95": [
+    -1.67,
+    16.81
+   ]
+  }
+ },
+ "leave_one_season_out_D": {
+  "2017": 8.97,
+  "2018": 7.92,
+  "2019": 8.78,
+  "2020": 8.41,
+  "2021": 9.26,
+  "2022": 4.52,
+  "2023": 7.81,
+  "2024": 7.07
+ },
+ "mid_only_vs_OFF": {
+  "n_INS": 32,
+  "D": {
+   "coef": 8.36,
+   "ci95": [
+    -3.46,
+    19.92
+   ]
+  }
+ },
+ "mean_prior_ppd_pct_by_group": {
+  "INS_late": 51.0,
+  "INS_mid": 36.2,
+  "OFF": 46.0
+ }
+}

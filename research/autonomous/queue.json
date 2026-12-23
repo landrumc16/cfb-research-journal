@@ -775,7 +775,9 @@
    "id": "C-20261223T0808Z-Q-002-S2-S1",
    "status": "backlog",
    "origin": "C-20261223T0808Z-Q-002-S2",
-   "depth": 2
+   "depth": 2,
+   "claimed_at": "2026-12-23T20:12:54Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "pillar": "accountability",

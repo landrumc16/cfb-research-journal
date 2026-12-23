@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran interim.py (python3 -I, repo root): interim.json byte-identical (sha256 c7ce8dc3...490e, matching the record); foundation.json.gz hash matches (24214548...b106); git status clean afterwards. 974 rows, 80 INS, 116 OFF, D = +7.91 (CI -0.15 to +15.89) reproduce.",
+  "Preregistration (b6abad8e, 08:11:07Z) was committed before the filing commit (c674ece3, 08:12:38Z), as the protocol requires; the decision rule in the record matches it.",
+  "No named school, game or person is asserted; claims are league-wide statistical inferences labelled D with hashes, plus one unresolved hypothesis labelled I. Coach identities are not retained, so individual INS cases cannot be checked against named coaches; the team-seasons are listed in review.json.",
+  "Contrary checks (work/review-C-20261223T0808Z-Q-002-S2/review.py, review.json sha256 3f7a75a2...d7b9): adding the two-seasons-prior ppd percentile as a control for a depressed prior year leaves D = +7.60 (CI -1.67 to +16.81, 827 rows); leave-one-target-season-out D ranges +4.52 (without 2022) to +9.26; mid-season splits alone vs OFF D = +8.36 (CI -3.46 to +19.92, 32 cases).",
+  "Subgroup starting levels differ: mean prior ppd percentile 51.0 for late (bowl-only interim) cases, 36.2 for mid-season splits, 46.0 for OFF. The pooled 45.1 vs 46.0 comparison in claim 4 hides this; the regression controls for prior level linearly, so claim 4 is narrowed rather than wrong.",
+  "2022 targets hold 21 of the 80 INS cases; dropping them roughly halves D (+4.52). The direction is stable but the size depends on that one season."
+ ],
+ "notes": "Qualified. Every number reproduces and the inconclusive verdict follows the preregistered rule. The direction (smaller year-1 dip after an in-season or interim ending) survives a two-seasons-prior control and leave-one-season-out, but its size leans on the 2022 cohort, and the INS group mixes 48 bowl-only interims (prior offense above average) with 32 true mid-season splits (prior offense well below average). The publication headline said 'midseason coaching changes', which describes only 32 of the 80 cases; revised.",
+ "corrections": [
+  "Claim 4: the two pooled groups had similar prior offense (45.1 vs 46.0), but the INS group combines bowl-only interim cases (mean 51.0) and mid-season splits (36.2); the regression's linear prior control, not the similar pooled means, is what addresses starting level.",
+  "Add to evidence_against: dropping 2022 targets (21 of 80 INS cases) reduces D from +7.91 to +4.52 [D, review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Offenses dipped less in year one when the prior season had an interim coach, 2017-2024; not confirmed",
+  "summary": "From 2017 to 2024, new head coaches who followed a season with an interim or midseason change saw a smaller first-year offensive dip than those who replaced a coach after the season, but the difference was just short of the preset bar and leaned on the 2022 group. Why off-season changes were followed by larger drops is still open.",
+  "categories": [
+   "coaching",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "cycle_id": "C-20261223T0808Z-Q-002-S2",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-23T20:12:34.200860+00:00"
+}
