@@ -651,9 +651,11 @@
    "feasibility": 2,
    "urgency": 2,
    "id": "C-20261217T0010Z-Q-025-S1",
-   "status": "backlog",
+   "status": "claimed",
    "origin": "C-20261217T0010Z-Q-025",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-23T16:25Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "pillar": "competition",
