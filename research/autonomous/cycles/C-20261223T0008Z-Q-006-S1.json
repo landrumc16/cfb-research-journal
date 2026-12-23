@@ -1,0 +1,199 @@
+{
+ "cycle_id": "C-20261223T0008Z-Q-006-S1",
+ "item_id": "C-20261221T1208Z-Q-006-S1",
+ "question": "Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 2026-12-13 pregame archive against its own Part 3 checks: winners, margins against the +/-21 range, Brier score, and each pre-stated marker (C-20261221T1208Z-Q-006 suspended).",
+ "pillar": "accountability",
+ "relevance": "Completes the archive's required post-game evaluation with verified results.",
+ "existing_knowledge": [
+  "C-20261221T1208Z-Q-006 (suspended, reviewed): official CFP recap pages located but unreadable; scores known only from search summaries [P].",
+  "production 8a6ad600:docs/knowledge/matchup/2026-12-13-cfp-first-round-pregame.md (sha256 735809d9...6960; internal, the assessment under evaluation, not evidence): Miami 70.7% by 6.9; BYU 51.6% by 0.5; Tennessee 72.2% by 7.5; Texas 93.2% by 20.5; 80% range +/-21; Part 3 markers.",
+  "Retained data: overlay postseason file (retrieved 2026-12-15) still holds one completed game; no 2026 postseason box data retained (checked 2026-12-23)."
+ ],
+ "expected_value": "Gives the archive its first verified accountability record and tells readers how far its playoff numbers could be trusted.",
+ "permitted_sources": [
+  "preserved pregame archive (production, read-only); official NCAA, conference and CFP pages on limits.json official_document_hosts; verified institution site broncosports.com (Boise State facts only); web search only to locate pages (P)"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "postseason games used only to evaluate a preserved assessment (R-POST); no fitting; no 2025 data"
+ },
+ "completion_criteria": "Official final scores for all four games read on an official page and the preregistered rules applied; markers evaluated only from official box data, otherwise unknown; suspend if scores cannot be read.",
+ "period": {
+  "start": "2026-12-13",
+  "end": "2026-12-19",
+  "as_of": "2026-12-23",
+  "note": "2026 CFP first round (Dec. 18-19, 2026) against the pregame archive committed 2026-12-13; evaluation only (R-POST), nothing fitted"
+ },
+ "preregistration": "research/autonomous/work/C-20261223T0008Z-Q-006-S1/preregistration.md",
+ "hypothesis": "H (from Q-006): the preserved assessments were calibrated for these four games. Supported if at least 3 of 4 margins fall inside +/-21 and Brier <= 0.25; contradicted if at most 1 inside or Brier > 0.35; mixed otherwise.",
+ "method": "One web search restricted to official hosts located NCAA.com pages; the NCAA.com schedule article and the NCAA.com bracket page were read (both list all four final scores). The ACC recap hit a redirect loop and four NCAA.com team-stats pages returned empty bodies (HTTP 202); none was worked around. evaluate.py applies the preregistered rules to the archive's forecasts and the official scores. 8 web requests.",
+ "verdict": "supported",
+ "confidence": "low",
+ "summary": "Official NCAA.com pages give the first-round results: BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; Miami 35, Texas Tech 33 (2OT). The preserved forecasts picked 3 of 4 winners, all four margins fell inside the +/-21 range (mean absolute error 7.1 points), and the Brier score was 0.212, so the preregistered rule gives supported. The support is thin: four games, a wide range, and a Brier score only modestly better than a coin flip's 0.25, driven up by Iowa's win over a 72% Tennessee favourite. The largest margin miss was BYU's 10-point win against a 0.5-point forecast. Iowa-Tennessee produced 49 points against the archive's noted 36.5 market total. Box-score markers (sacks, third downs, explosive plays, success rates, half-time leads) remain unknown: no official box page could be read and no box data are retained.",
+ "claims": [
+  {
+   "text": "Final scores of the 2026 CFP first round: BYU 31, Indiana 21 (Dec. 18); Iowa 25, Tennessee 24; Texas 44, Boise State 18; Miami (FL) 35, Texas Tech 33 in double overtime (Dec. 19).",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "as_of": "2026-12-23",
+    "note": "2026 CFP first round (Dec. 18-19, 2026) against the pregame archive committed 2026-12-13; evaluation only (R-POST), nothing fitted"
+   },
+   "evidence": [
+    {
+     "ref": "https://www.ncaa.com/news/football/article/2026-12-19/college-football-playoff-bracket-schedule-scores-rankings",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-23",
+     "note": "schedule rows for Dec. 18 and Dec. 19 list all four scores"
+    },
+    {
+     "ref": "https://www.ncaa.com/brackets/football/fbs/2026",
+     "label": "V",
+     "stance": "for",
+     "accessed": "2026-12-23",
+     "note": "bracket lists all four as FINAL; Texas Tech-Miami as FINAL (2OT)"
+    }
+   ]
+  },
+  {
+   "text": "Against those scores, the preserved forecasts picked 3 of 4 winners, all four home-margin errors were inside +/-21 (Miami -4.9, BYU +9.5, Tennessee -8.5, Texas +5.5 points; mean absolute 7.1), and the Brier score of the four win probabilities was 0.212, which meets the preregistered rule for supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "as_of": "2026-12-23",
+    "note": "2026 CFP first round (Dec. 18-19, 2026) against the pregame archive committed 2026-12-13; evaluation only (R-POST), nothing fitted"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0008Z-Q-006-S1/evaluation.json",
+     "label": "D",
+     "stance": "for",
+     "note": "games, winners_correct, inside_range, brier, preregistered_verdict"
+    },
+    {
+     "ref": "production 8a6ad600:docs/knowledge/matchup/2026-12-13-cfp-first-round-pregame.md",
+     "label": "I",
+     "stance": "for",
+     "note": "forecast values copied from the preserved archive"
+    }
+   ]
+  },
+  {
+   "text": "The only wrong pick was Iowa's one-point win over Tennessee, a 72.2% forecast favourite; that game contributes 0.52 of the 0.85 Brier total, and without it the score would be 0.11.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "as_of": "2026-12-23",
+    "note": "2026 CFP first round (Dec. 18-19, 2026) against the pregame archive committed 2026-12-13; evaluation only (R-POST), nothing fitted"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0008Z-Q-006-S1/evaluation.json",
+     "label": "D",
+     "stance": "for",
+     "note": "games[2].brier_term"
+    }
+   ]
+  },
+  {
+   "text": "Iowa-Tennessee produced 49 total points, 12.5 above the 36.5 market total the archive named as a marker.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "as_of": "2026-12-23",
+    "note": "2026 CFP first round (Dec. 18-19, 2026) against the pregame archive committed 2026-12-13; evaluation only (R-POST), nothing fitted"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0008Z-Q-006-S1/evaluation.json",
+     "label": "D",
+     "stance": "for",
+     "note": "iowa_tennessee_total_points_vs_36_5_market"
+    }
+   ]
+  },
+  {
+   "text": "The archive's other pre-stated markers (sacks, dropback and rushing success, third-down rates, explosive passes and runs, turnover margin, half-time leads, named-player involvement) are unknown: no 2026 postseason box data are retained and the official box pages tried returned no content.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "as_of": "2026-12-23",
+    "note": "2026 CFP first round (Dec. 18-19, 2026) against the pregame archive committed 2026-12-13; evaluation only (R-POST), nothing fitted"
+   },
+   "evidence": [
+    {
+     "ref": "https://www.ncaa.com/game/6677592/team-stats",
+     "label": "U",
+     "stance": "for",
+     "accessed": "2026-12-23",
+     "note": "HTTP 202, empty body; same for games 6677591, 6677588, 6677595"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Official NCAA.com schedule and bracket pages agree on all four scores [V].",
+  "4 of 4 margins inside +/-21 and Brier 0.212 <= 0.25 [D]."
+ ],
+ "evidence_against": [
+  "A Brier score of 0.212 is only modestly better than the 0.25 of a 50% forecast for every game; four games cannot establish calibration [I].",
+  "An 80% range should contain about 3.2 of 4 outcomes; 4 of 4 is consistent with it but also with a range that is too wide [I].",
+  "The 72.2% Tennessee pick lost, and BYU's margin (10) was 9.5 points beyond a near-even forecast [D].",
+  "The master catalog lists these games as 2026 week 1 'regular' with no scores (postseason file convention); grounding confirmed the pairings, not the scores [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261223T0008Z-Q-006-S1/evaluation.json",
+   "sha256": "90035715e5971f642ef5e5e02f79dd01cc58e822d6374f55a52854ad1f631c91",
+   "role": "output of evaluate.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261223T0008Z-Q-006-S1/evaluate.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 8,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Part 3 box-score markers and half-time leads for all four games, once official box data are readable or retained.",
+  "Classification of each miss (understood, misunderstood, not foreseeable) needs those markers."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Playoff first-round forecasts picked 3 of 4 winners and kept every margin in range, 2026",
+  "summary": "The site's preserved forecasts for the four 2026 first-round playoff games picked three winners and kept all four margins inside their stated range, but missed Iowa's one-point upset of Tennessee. With only four games, this is a thin early check, not evidence the forecasts are well calibrated.",
+  "categories": [
+   "accountability",
+   "matchup"
+  ],
+  "teams": [
+   "Miami (FL)",
+   "Texas Tech",
+   "BYU",
+   "Indiana",
+   "Tennessee",
+   "Iowa",
+   "Texas",
+   "Boise State"
+  ],
+  "season": 2026
+ },
+ "started_at": "2026-12-23T00:08:40+00:00",
+ "finished_at": "2026-12-23T00:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

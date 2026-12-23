@@ -751,11 +751,11 @@
    "feasibility": 2,
    "urgency": 2,
    "id": "C-20261221T1208Z-Q-006-S1",
-   "status": "claimed",
+   "status": "closed",
    "origin": "C-20261221T1208Z-Q-006",
    "depth": 1,
-   "claimed_at": "2026-12-23T00:20Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261223T0008Z-Q-006-S1"
   }
  ]
 }

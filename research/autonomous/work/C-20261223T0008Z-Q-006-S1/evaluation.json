@@ -1,0 +1,68 @@
+{
+ "games": [
+  {
+   "home": "Miami (FL)",
+   "away": "Texas Tech",
+   "forecast_home_win_prob": 0.707,
+   "forecast_home_margin": 6.9,
+   "home_pts": 35,
+   "away_pts": 33,
+   "actual_home_margin": 2,
+   "winner_correct": true,
+   "margin_error": -4.9,
+   "inside_80pct_range_21": true,
+   "brier_term": 0.0858,
+   "total_points": 68
+  },
+  {
+   "home": "BYU",
+   "away": "Indiana",
+   "forecast_home_win_prob": 0.516,
+   "forecast_home_margin": 0.5,
+   "home_pts": 31,
+   "away_pts": 21,
+   "actual_home_margin": 10,
+   "winner_correct": true,
+   "margin_error": 9.5,
+   "inside_80pct_range_21": true,
+   "brier_term": 0.2343,
+   "total_points": 52
+  },
+  {
+   "home": "Tennessee",
+   "away": "Iowa",
+   "forecast_home_win_prob": 0.722,
+   "forecast_home_margin": 7.5,
+   "home_pts": 24,
+   "away_pts": 25,
+   "actual_home_margin": -1,
+   "winner_correct": false,
+   "margin_error": -8.5,
+   "inside_80pct_range_21": true,
+   "brier_term": 0.5213,
+   "total_points": 49
+  },
+  {
+   "home": "Texas",
+   "away": "Boise State",
+   "forecast_home_win_prob": 0.932,
+   "forecast_home_margin": 20.5,
+   "home_pts": 44,
+   "away_pts": 18,
+   "actual_home_margin": 26,
+   "winner_correct": true,
+   "margin_error": 5.5,
+   "inside_80pct_range_21": true,
+   "brier_term": 0.0046,
+   "total_points": 62
+  }
+ ],
+ "winners_correct": 3,
+ "inside_range": 4,
+ "brier": 0.2115,
+ "brier_coin_flip_reference": 0.25,
+ "mean_abs_margin_error": 7.1,
+ "largest_abs_error_game": "Indiana at BYU",
+ "preregistered_verdict": "supported",
+ "iowa_tennessee_total_points_vs_36_5_market": 12.5
+}
