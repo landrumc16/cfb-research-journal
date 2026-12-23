@@ -1,0 +1,11 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran fieldpos_inventory.py (python3 -I, repo root): fieldpos_inventory.json byte-identical (sha256 3a8316a3...bc5765, matching the record); git status clean afterwards.",
+  "No game, school or person subjects to ground; the question concerns retained data only. Sources are repository files (D), cited with hashes.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261222T2008Z-Q-018-S2/review_checks.py): every nested key of the 1,838 2024 v8 team-game rows listed; the only key containing yard/start/field/goal is off.yards (total yards), so the team-game rows hold no start-position field, as the finding says.",
+  "Contrary check 2: a filesystem-wide search (home, root, tmp, opt, srv, data, mnt) found no play- or drive-level snapshot files (plays-*, drives-*) anywhere in this environment, not only the checkout.",
+  "Contrary check 3: data/knowledge/acquired/special_teams_plays-receipt.json records that the special-teams counts were extracted on 2026-12-09 under owner decision DR-3 from 173 files of an 'existing permitted private play snapshot' (e.g. plays-seasonTypepostseason-week1-year2016.json.gz). That snapshot is not retained here, so the finding's conclusion stands, but it identifies a likely owner-side route: a team-game extraction of drive start position from the same private snapshot, as DR-3 did for special teams."
+ ],
+ "notes": "Upheld. The inventory reproduces exactly and independent checks find no retained drive- or play-level field position. Addition for the owner's open data request (2026-12-16): the special-teams receipt shows a permitted private play snapshot already exists outside the repository, so an approved extraction like DR-3 (regular-season drive start position per team-game, no person-level fields) may meet the request without CFBD calls.",
+ "corrections": []
+}

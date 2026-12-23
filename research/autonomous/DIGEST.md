@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-22 20:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-23 00:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261222T2008Z-Q-018-S2 | competition | Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without | contradicted | researcher_finding |
+| C-20261222T2008Z-Q-018-S2 | competition | Can drive starting field position be derived from retained repository drive or play data for 2016-2026 without | contradicted | independently_reviewed |
 | C-20261222T1609Z-Q-003-S2 | personnel | Is defensive blue-chip share (defensive recruits only, from the retained recruiting classes) a stronger predic | suspended | researcher_finding |
 | C-20261222T1208Z-Q-003-S1 | coaching | Does the first-year run-defense level cost after a head-coach change (about -8 percentile points beyond talent | inconclusive | independently_reviewed |
 | C-20261222T0810Z-Q-019 | teams | Why was Iowa's 2024 regular-season run share its most run-heavy of 2016-2026 beyond league expectation (+10.8  | inconclusive | independently_reviewed |
@@ -56,7 +56,7 @@ Generated 2026-12-22 20:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261222T2008Z-Q-018-S2** (contradicted, researcher_finding): Drive or game-level starting field position cannot be derived from retained data. Across 852 retained data files, field-position values exist only as season averages per team: data/knowledge/acquired/advanced_stats-YYYY.json (offense and defense fieldPosition.averageStart) and special_teams-YYYY.json (offense_average_start, defense_average_start, copied from the same source), for 2014-2024 plus an unopened 2025 file, and none for 2026. Those season files come from year-only season-statistics calls that very likely include postseason games. The other matches are knowledge documents that define the indicator, not data. No retained file holds drive start positions, play yard lines or yards-to-goal by play or drive; the v8 pipeline reads drive start only to count red-zone trips. Field position therefore waits on the owner's open data request of 2026-12-16.
+- **C-20261222T2008Z-Q-018-S2** (contradicted, independently_reviewed): Drive or game-level starting field position cannot be derived from retained data. Across 852 retained data files, field-position values exist only as season averages per team: data/knowledge/acquired/advanced_stats-YYYY.json (offense and defense fieldPosition.averageStart) and special_teams-YYYY.json (offense_average_start, defense_average_start, copied from the same source), for 2014-2024 plus an unopened 2025 file, and none for 2026. Those season files come from year-only season-statistics calls that very likely include postseason games. The other matches are knowledge documents that define the indicator, not data. No retained file holds drive start positions, play yard lines or yards-to-goal by play or drive; the v8 pipeline reads drive start only to count red-zone trips. Field position therefore waits on the owner's open data request of 2026-12-16.
 - **C-20261222T1609Z-Q-003-S2** (suspended, researcher_finding): The comparison cannot be made with retained data. The foundation's recruiting blocks for all 1,452 team-seasons hold only class totals (players, blue-chip share, mean stars, mean publisher grade); no position or defensive split exists. The underlying player-level 247-derived class files (2015-2026) are recorded in research/v6/sources.json at a GitHub-hosted mirror but are not in the checkout. Fetching them would bring person-level records from a host outside the approved register, which needs owner approval, so the item is suspended and an escalation filed.
 - **C-20261222T1208Z-Q-003-S1** (inconclusive, independently_reviewed): New head coaches' first-year run-defense dip looks largely temporary, but the evidence cannot confirm it. Among 83 new coaches who stayed at least two seasons (2019-2023 starts), run-defense quality in year 1 was 12.1 percentile points below what the prior level and recruited talent predicted (CI -18.1 to -6.3); two seasons after the last pre-change year it was 1.3 points below (CI -8.0 to +5.9). The point estimate is that about 90% of the cost was recovered, but the interval (31% to 161%) leaves the preregistered rule inconclusive. Whether the cost is larger after a strong inherited defense is not determined (-2.5, CI -14.0 to +10.9). Pass defense showed a smaller dip (-5.5) with less recovery (-3.1 in year 2).
 - **C-20261222T0810Z-Q-019** (inconclusive, independently_reviewed): A coordinator change does not explain Iowa's 2024 run-heavy season or its 2026 return to balance: Michigan State's official flip card for the Oct. 19, 2024 game lists Iowa's offensive coordinator as Tim Lester, the same coordinator verified for 2026. The card lists several Iowa quarterbacks but marks no starter, so 2024 quarterback continuity remains unverified. Descriptively, 2024's run share (94th percentile) came with weak passing efficiency (10th percentile) and above-average rushing (68th), while 2026's balance (47th) came with strong passing (82nd) and similar rushing (66th). That fits a mix that leaned on the working unit, but the cause (quarterback play, personnel, game plans) is not identified.
@@ -99,12 +99,12 @@ accountability: 8, coaching: 8, competition: 4, economics: 1, history: 1, matchu
 
 - C-20261221T1208Z-Q-006-S1 [accountability, backlog]: Once official 2026 CFP first-round results and box data are retained (or an official page can be read), evaluate the 202
 - C-20261216T0812Z-Q-020-S1 [matchups, backlog]: Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct e
-- C-20261214T0414Z-Q-002-S2 [coaching, backlog]: Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coach than af
 - C-20261217T0010Z-Q-025-S1 [accountability, backlog]: As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built from retain
+- C-20261214T0414Z-Q-002-S2 [coaching, backlog]: Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coach than af
+- C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261214T2013Z-Q-005-S1 [schemes, backlog]: Under a continuing head coach, are sharp season-to-season tempo swings concentrated in seasons with a new offensive coor
 - C-20261216T1610Z-Q-023-S1 [competition, backlog]: Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of
 - C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
-- C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
 

@@ -1,0 +1,66 @@
+{
+ "team_game_rows_2024": 1838,
+ "team_game_keys": [
+  "date",
+  "game_id",
+  "has_drives",
+  "has_plays",
+  "off",
+  "off.db",
+  "off.db_expl",
+  "off.db_succ",
+  "off.db_yds",
+  "off.drive_plays",
+  "off.drive_pts",
+  "off.drive_secs",
+  "off.drives",
+  "off.expl",
+  "off.late_plays",
+  "off.late_succ",
+  "off.plays",
+  "off.ppa",
+  "off.ppa_n",
+  "off.rush",
+  "off.rush_expl",
+  "off.rush_stuff",
+  "off.rush_succ",
+  "off.rush_yds",
+  "off.rz_pts",
+  "off.rz_td",
+  "off.rz_trips",
+  "off.sacks",
+  "off.succ",
+  "off.third",
+  "off.third_conv",
+  "off.turnovers",
+  "off.yards",
+  "opp",
+  "opp_conf",
+  "opp_fbs",
+  "pa",
+  "pf",
+  "season",
+  "season_type",
+  "site",
+  "team",
+  "team_conf",
+  "team_fbs",
+  "week"
+ ],
+ "position_like_keys": [
+  "off.yards"
+ ],
+ "play_or_drive_snapshot_files_found": [],
+ "special_teams_receipt": {
+  "approval": {
+   "approved_by": "owner",
+   "approved_on": "2026-12-09",
+   "decision": "DR-3",
+   "text": "Approve extraction and filing of special-teams play types from the existing permitted private play snapshot."
+  },
+  "input_files": 173,
+  "input_example": [
+   "plays-seasonTypepostseason-week1-year2016.json.gz"
+  ]
+ }
+}
