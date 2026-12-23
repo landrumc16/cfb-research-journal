@@ -35,6 +35,9 @@ ROOT = AUTO.parents[1]
 LIMITS = json.loads((HERE / "limits.json").read_text())
 QUEUE = AUTO / "queue.json"
 CYCLES, REVIEWS, QUARANTINE = AUTO / "cycles", AUTO / "reviews", AUTO / "quarantine"
+# Operational record of every cycle (owner authorization, 2026-12-23): one line when preflight runs, pass or fail, and
+# one when filing succeeds or is refused, so an interrupted or missing cycle can be investigated afterwards.
+RUNS = AUTO / "operations" / "runs.jsonl"
 ALIASES = {"App State": "Appalachian State", "Miami": "Miami (FL)", "Sam Houston": "Sam Houston State",
            "UL Monroe": "ULM", "Louisiana Monroe": "ULM", "Southern Miss": "Southern Mississippi", "UConn": "Connecticut"}
 ASSIGNMENT = ("question", "pillar", "relevance", "existing_knowledge", "expected_value", "permitted_sources", "limits",
@@ -528,6 +531,43 @@ def allowance_problems(rec, today=None):
     return []
 
 
+# ---- operational records --------------------------------------------------------------------------------------------
+def record_run(event, **fields):
+    """Append one operational line: when, which session, and what happened. Never research content."""
+    RUNS.parent.mkdir(parents=True, exist_ok=True)
+    head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    line = {"at": now().isoformat(), "event": event, "session": os.environ.get("CLAUDE_CODE_REMOTE_SESSION_ID", ""),
+            "head": head, **fields}
+    with RUNS.open("a") as f:
+        f.write(json.dumps(line, sort_keys=True) + "\n")
+
+
+def runs_report(days=7, today=None):
+    """Per day: cycles started (preflight), passed, filed, refused, and sessions that started but never filed."""
+    cut = ((today or now()) - timedelta(days=days)).isoformat()
+    rows = [json.loads(l) for l in RUNS.read_text().splitlines() if l.strip()] if RUNS.exists() else []
+    rows = [r for r in rows if r.get("at", "") >= cut]
+    days_out = {}
+    for r in rows:
+        d = days_out.setdefault(r["at"][:10], {"started": 0, "preflight_failed": 0, "filed": 0, "refused": 0})
+        if r["event"] == "preflight":
+            d["started"] += 1
+            d["preflight_failed"] += bool(r.get("problems"))
+        elif r["event"] == "filed":
+            d["filed"] += 1
+        elif r["event"] == "file_refused":
+            d["refused"] += 1
+    started = {(r["session"], r["at"][:13]) for r in rows if r["event"] == "preflight" and not r.get("problems")}
+    finished = [(r["session"], r["at"]) for r in rows if r["event"] in ("filed", "file_refused")]
+    unfinished = sorted(f"{s or 'unknown session'} at {h}:00" for s, h in started
+                        if not any(fs == s and h <= at[:13] <= _hour_after(h, 6) for fs, at in finished))
+    return {"days": dict(sorted(days_out.items())), "started_without_filing": unfinished}
+
+
+def _hour_after(hour, n):
+    return (datetime.fromisoformat(hour + ":00:00+00:00") + timedelta(hours=n)).isoformat()[:13]
+
+
 # ---- filing ---------------------------------------------------------------------------------------------------------
 def file_record(rec, root=ROOT):
     over = allowance_problems(rec)
@@ -665,6 +705,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("preflight"); p.add_argument("--pinned", required=True)
     sub.add_parser("select"); sub.add_parser("digest"); sub.add_parser("unreviewed"); sub.add_parser("sources")
+    sub.add_parser("runs")
     g = sub.add_parser("ground"); g.add_argument("type", choices=["game", "team", "person"])
     for a in ("--season", "--team", "--opponent", "--week", "--score", "--name", "--program", "--role"):
         g.add_argument(a)
@@ -674,6 +715,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
     if args.cmd == "preflight":
         problems = preflight(args.pinned)
+        record_run("preflight", pinned=args.pinned, problems=problems)
         print(json.dumps({"ok": not problems, "problems": problems}, indent=1))
         return 1 if problems else 0
     if args.cmd == "select":
@@ -691,6 +733,9 @@ def main(argv=None):
     if args.cmd == "digest":
         digest()
         return 0
+    if args.cmd == "runs":
+        print(json.dumps(runs_report(), indent=1))
+        return 0
     if args.cmd == "ground":
         cat = Catalog()
         if args.type == "game":
@@ -704,6 +749,9 @@ def main(argv=None):
     if args.cmd in ("check", "file"):
         rec = json.loads(Path(args.record).read_text())
         errors = check(rec) if args.cmd == "check" else file_record(rec)
+        if args.cmd == "file":
+            record_run("file_refused" if errors else "filed", cycle_id=rec.get("cycle_id"), verdict=rec.get("verdict"),
+                       errors=len(errors))
         print(json.dumps({"ok": not errors, "errors": errors}, indent=1))
         return 1 if errors else 0
     if args.cmd == "review":

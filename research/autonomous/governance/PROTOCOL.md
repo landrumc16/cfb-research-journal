@@ -11,7 +11,10 @@ Throughout, `T` means `research/autonomous/governance/cycle.py`.
    production repository's public data under the workspace; it is git-ignored and never committed.
 3. Run `python3 T preflight --pinned <PINNED>`, where `<PINNED>` is `approved_governance_commit` in the owner-controlled
    `operations/research-publication.json` on the production repository's `main`, read as your stored prompt directs.
-4. If preflight fails, do no research: append the problem to `ESCALATIONS.md`, commit, push, and stop.
+4. Preflight appends one line to `research/autonomous/operations/runs.jsonl`, pass or fail. Commit that file and push
+   it to `origin main` straight away (pull with rebase and retry if rejected), before any research, so a cycle that
+   is interrupted later still leaves a record. Filing adds a second line. `python3 T runs` summarizes the last 7 days.
+5. If preflight fails, do no research: append the problem to `ESCALATIONS.md`, commit, push, and stop.
 
 ## 1. Independent review first
 

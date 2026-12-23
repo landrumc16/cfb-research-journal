@@ -122,3 +122,48 @@ def test_reviewed_finding_is_never_refiled(isolated):
     assert errors and "never re-filed" in errors[0]
     assert json.loads((T.CYCLES / "C-ACCEPT.json").read_text())["status"] == "independently_reviewed"
     assert not T.QUARANTINE.exists()
+
+
+# ---- operational records (owner authorization, 2026-12-23) ----------------------------------------------------------
+def test_every_preflight_and_filing_leaves_an_operational_record(tmp_path, monkeypatch):
+    cycle = _load("cycle")
+    monkeypatch.setattr(cycle, "RUNS", tmp_path / "operations" / "runs.jsonl")
+    monkeypatch.setenv("CLAUDE_CODE_REMOTE_SESSION_ID", "cse_test")
+    monkeypatch.setattr(cycle, "preflight", lambda pinned: ["governance files differ from the owner-pinned commit: x"])
+    assert cycle.main(["preflight", "--pinned", "abc"]) == 1              # a failed preflight is recorded too
+    monkeypatch.setattr(cycle, "preflight", lambda pinned: [])
+    assert cycle.main(["preflight", "--pinned", "abc"]) == 0
+    monkeypatch.setattr(cycle, "file_record", lambda rec: [])
+    record = tmp_path / "rec.json"
+    record.write_text(json.dumps({"cycle_id": "C-1", "verdict": "supported"}))
+    assert cycle.main(["file", str(record)]) == 0
+    monkeypatch.setattr(cycle, "file_record", lambda rec: ["e1", "e2"])
+    assert cycle.main(["file", str(record)]) == 1
+    rows = [json.loads(l) for l in cycle.RUNS.read_text().splitlines()]
+    assert [r["event"] for r in rows] == ["preflight", "preflight", "filed", "file_refused"]
+    assert rows[0]["problems"] and rows[1]["problems"] == [] and rows[0]["pinned"] == "abc"
+    assert all(r["session"] == "cse_test" and r["at"] for r in rows) and rows[3]["errors"] == 2
+    assert set(rows[2]) == {"at", "event", "session", "head", "cycle_id", "verdict", "errors"}   # no research content
+    monkeypatch.setattr(cycle, "check", lambda rec: [])
+    assert cycle.main(["check", str(record)]) == 0 and len(cycle.RUNS.read_text().splitlines()) == 4   # check is not a run
+
+
+def test_runs_report_finds_cycles_that_started_but_never_filed(tmp_path, monkeypatch):
+    cycle = _load("cycle")
+    monkeypatch.setattr(cycle, "RUNS", tmp_path / "runs.jsonl")
+    line = lambda at, event, session, **k: json.dumps({"at": at, "event": event, "session": session, **k})
+    cycle.RUNS.write_text("\n".join([
+        line("2026-12-17T08:08:00+00:00", "preflight", "A", problems=[]),
+        line("2026-12-17T08:13:00+00:00", "filed", "A", cycle_id="C-1"),
+        line("2026-12-17T12:08:00+00:00", "preflight", "B", problems=[]),          # never filed: interrupted
+        line("2026-12-17T16:08:00+00:00", "preflight", "A", problems=["pin"]),     # failed preflight: not unfinished
+    ]) + "\n")
+    out = cycle.runs_report(today=cycle.datetime(2026, 12, 18, tzinfo=cycle.timezone.utc))
+    assert out["days"]["2026-12-17"] == {"started": 3, "preflight_failed": 1, "filed": 1, "refused": 0}
+    assert out["started_without_filing"] == ["B at 2026-12-17T12:00"]
+
+
+def test_protocol_commits_the_start_record_before_research():
+    text = (GOV / "PROTOCOL.md").read_text()
+    step = text[text.index("4. Preflight appends one line"):text.index("5. If preflight fails")]
+    assert "runs.jsonl" in step and "push" in step and "before any research" in step
