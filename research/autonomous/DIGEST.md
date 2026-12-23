@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-23 16:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-23 16:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261223T1608Z-Q-025-S1 | accountability | As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built f | inconclusive | researcher_finding |
 | C-20261223T1208Z-Q-005-S1 | schemes | Under a continuing head coach, are sharp season-to-season tempo swings concentrated in seasons with a new offe | suspended | independently_reviewed |
 | C-20261223T0808Z-Q-002-S2 | coaching | Is the first-year offensive decline larger when the prior season ended with an in-season firing or interim coa | inconclusive | researcher_finding |
 | C-20261223T0408Z-Q-020-S1 | matchups | Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow  | contradicted | independently_reviewed |
@@ -60,6 +61,7 @@ Generated 2026-12-23 16:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261223T1608Z-Q-025-S1** (inconclusive, researcher_finding): In an independent rating replay (not the production model), early-season win probabilities were not detectably worse than later ones when a preseason prior from the previous season was used. Over 2016-2024, weeks 1-4 had a Brier score of 0.179 (1,663 games) and weeks 5-14 0.185 (4,652); the difference, -0.005 (CI -0.016 to +0.006), includes zero, so the preregistered rule gives inconclusive. Early weeks had more lopsided games (mean absolute margin 18.6 vs 16.2 points), which makes them easier to call, and the replay's early probabilities were slightly too cautious (calibration slope 1.15, CI 1.03 to 1.31). Without a prior (2026, since 2025 is reserved), weeks 1-4 scored 0.227 against 0.212 later, with a calibration slope of 0.32 (CI -0.26 to 1.32): unreliable early probabilities. The result concerns this replay only.
 - **C-20261223T1208Z-Q-005-S1** (suspended, independently_reviewed): The test cannot be run with retained data or within a cycle's source limits. Only 12 coordinator records are retained, nearly all for 2025-2026 (one 2022 record). Under Q-005's definitions there are 514 continuing-coach team-season transitions in 2016-2024 regular seasons, 143 of them sharp tempo swings (25 percentile points or more), so at least 286 verified offensive-coordinator facts would be needed for the swings alone, plus a comparison set of non-sharp seasons. At 10 official documents per cycle, with the institution directory covering 8 schools, gathering them would take dozens of cycles of document reading. Suspended pending an owner decision on a coordinator-history source.
 - **C-20261223T0808Z-Q-002-S2** (inconclusive, researcher_finding): The evidence leans the other way from the question but does not settle it. After a prior season with two or more listed head coaches (80 changes), offenses fell 2.4 percentile points beyond expectation in the new coach's first year (CI -8.0 to +3.5); after an off-season change with a single prior coach (116), they fell 10.3 (CI -15.5 to -4.6). The difference, +7.9 (CI -0.15 to +15.9), just includes zero, so the preregistered rule gives inconclusive. All three preregistered sensitivity checks on points per drive point the same way (difference +8.3 with returning production, +10.0 without 2020-21 targets, both excluding zero); on passing success the gap is smaller (+3.0, CI -5.2 to +10.9). The proxy cannot separate mid-season firings from interims who coached only a bowl, and it cannot say why off-season changes were followed by bigger drops.
 - **C-20261223T0408Z-Q-020-S1** (contradicted, independently_reviewed): Retained data cannot support a direct early-down test. Across 852 retained data files there is no play- or drive-level down or distance and no first-, second-, standard- or passing-down split. The only down-related fields are season first-down totals (season_stats, 2014-2024) and the team-game third-down counts (third, third_conv) already used by Q-020; the season advanced-stats files hold success rate, PPA, explosiveness, havoc, field position and points per opportunity only, without standard/passing-down splits. The v8 pipeline reads down and distance from a private play snapshot but keeps only aggregates. A direct early-down havoc test needs an owner data decision.
@@ -71,11 +73,10 @@ Generated 2026-12-23 16:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261222T0408Z-Q-012-S1** (inconclusive, reviewed_with_qualifications): When underdogs won with the big-play edge but not the efficiency edge, that edge came mostly from explosive runs, as it did for favorites. The dropback share of the explosive edge was 0.36 (CI 0.26 to 0.46) in 259 underdog wins and 0.29 (CI 0.21 to 0.36) in 364 favorite wins; the difference of +0.07 (CI -0.05 to +0.20) leaves the preregistered rule inconclusive. Part of the rushing lean is definitional: the data counts a run of 10 yards as explosive but a pass only at 20, so explosive runs are more common by construction.
 - **C-20261222T0011Z-Q-013-S1** (contradicted, independently_reviewed): Even at the extremes, the most pass-heavy offenses did not lose extra efficiency against the most sack-prone defenses. With top-decile cells (about 93-95 offense-games each), the difference-in-differences was +0.020 success rate (CI -0.006 to +0.045), the opposite of the hypothesised loss, and a loss of 0.015 or more is ruled out, so the preregistered rule gives contradicted. Descriptively, those offenses did better than expected on dropbacks (+0.040, CI +0.004 to +0.076) and took fewer sacks than expected (-0.032 per dropback, CI -0.054 to -0.010) against top pass rushes. Later-season games pointed the same way (+0.030). Cells are small, and no scheme explanation is tested.
 - **C-20261221T2008Z-Q-022** (inconclusive, independently_reviewed): No sign that offenses with less returning passing production struggle more against strong pass defenses early in the season. The preregistered comparison came out in the opposite direction from the hypothesis: +0.011 dropback success rate (CI -0.009 to +0.030); because the interval does not rule out a 0.02 effect either way, the rule gives inconclusive. On overall success rate the same comparison was +0.016 (CI +0.001 to +0.030), again the opposite direction, and against weaker defenses it was +0.002. Continuity here is returning passing production share, not whether the starting quarterback returned.
-- **C-20261221T1609Z-Q-004-S2** (inconclusive, independently_reviewed): New staffs' first-year offense was somewhat more tied to their third year than in ordinary continuing-coach windows, but not clearly so. Rebuilt on regular-season data only, the year-1/year-3 correlation of points-per-drive excess was 0.37 for 105 staffs that reached year 3 (close to the published 0.40) and 0.25 for 327 continuing-coach windows; the difference of +0.13 (CI -0.05 to +0.29) leaves the preregistered rule inconclusive. Passing (+0.13) and rushing (+0.11) differences pointed the same way with intervals including zero. New staffs whose year-1 offense beat expectation stood +18.8 points above it in year 3, against +6.9 for continuing coaches.
 
 ## Research allocation
 
-accountability: 9, coaching: 9, competition: 4, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 7, teams: 9
+accountability: 10, coaching: 9, competition: 4, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 7, teams: 9
 
 ## Corrections and quarantine
 
@@ -83,8 +84,6 @@ accountability: 9, coaching: 9, competition: 4, economics: 1, history: 1, matchu
 
 ## Unresolved questions
 
-- Whether reaching year 3 selection explains the modest extra link for new staffs.
-- The same test with a direct starting-quarterback continuity flag, which is not retained [U].
 - Why extreme pass-heavy offenses fared better than expected against top pass rushes (protection, release time) is not observable in the retained rows.
 - The same split with yardage-matched explosive thresholds for runs and passes [U].
 - Iowa's 2024 starting quarterback(s) and their availability by game.
@@ -98,14 +97,16 @@ accountability: 9, coaching: 9, competition: 4, economics: 1, history: 1, matchu
 - Reasons for off-season departures (hired away, retired, fired after the season) are not retained.
 - Whether an in-season change helps the next staff or simply follows an unusually bad season.
 - A team-by-season FBS offensive-coordinator history for 2016-2024 from an official or approved source [U].
+- The production model's weeks 1-4 accuracy (needs the owner's model replay, escalated 2026-12-17).
+- Why 2026 weeks 5-14 were harder to call than 2016-2024's in this replay.
 
 ## Queue (top 8)
 
-- C-20261217T0010Z-Q-025-S1 [accountability, backlog]: As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built from retain
-- C-20261223T0808Z-Q-002-S2-S1 [coaching, backlog]: Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive decline larger w
 - C-20261216T1610Z-Q-023-S1 [competition, backlog]: Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of
+- C-20261223T0808Z-Q-002-S2-S1 [coaching, backlog]: Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive decline larger w
 - C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- C-20261223T1608Z-Q-025-S1-S1 [accountability, backlog]: In the C-20261223T1608Z-Q-025-S1 replay, does the early-season advantage of a preseason prior survive a difficulty adjus
 
 ## Escalations for the owner
 
