@@ -1,0 +1,15 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran down_inventory.py (python3 -I, repo root): down_inventory.json byte-identical (sha256 f5ab8bee...c9fe, matching the record); git status clean afterwards.",
+  "No game, school or person subjects to ground; sources are repository files labelled D with hashes.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261223T0408Z-Q-020-S1/review_checks.py): every nested key path of advanced_stats-YYYY.json for 2014-2024 (3,460 to 3,622 paths a season; 2025 not opened) searched for down, standard, passing-down, to-go and distance names: none. The season files hold no standard- or passing-down splits in any year, not only 2024.",
+  "Contrary check 2: every nested key path of the v8 team-game rows for 2016-2024 and 2026 (2025 not opened) searched the same way: none; the only down-related fields remain third and third_conv, as the finding states.",
+  "Contrary check 3: no play- or drive-level snapshot files (plays-*, drives-*) exist anywhere in this environment; the private play snapshot named in the special-teams receipt is outside the repository, consistent with the finding."
+ ],
+ "notes": "Upheld. The inventory reproduces exactly, and an all-season key-path search of the advanced-stats files and team-game rows finds no down or distance split. The escalation for per-team-game early-down counts is appropriate and parallels the drive start-position route noted in the review of C-20261222T2008Z-Q-018-S2.",
+ "corrections": [],
+ "cycle_id": "C-20261223T0408Z-Q-020-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-23T08:09:52.410870+00:00"
+}

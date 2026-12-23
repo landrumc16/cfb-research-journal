@@ -1,0 +1,61 @@
+{
+ "advanced_stats_down_like_keys": {
+  "2014": {
+   "key_paths": 3460,
+   "down_like": []
+  },
+  "2015": {
+   "key_paths": 3460,
+   "down_like": []
+  },
+  "2016": {
+   "key_paths": 3460,
+   "down_like": []
+  },
+  "2017": {
+   "key_paths": 3514,
+   "down_like": []
+  },
+  "2018": {
+   "key_paths": 3514,
+   "down_like": []
+  },
+  "2019": {
+   "key_paths": 3514,
+   "down_like": []
+  },
+  "2020": {
+   "key_paths": 3460,
+   "down_like": []
+  },
+  "2021": {
+   "key_paths": 3514,
+   "down_like": []
+  },
+  "2022": {
+   "key_paths": 3541,
+   "down_like": []
+  },
+  "2023": {
+   "key_paths": 3595,
+   "down_like": []
+  },
+  "2024": {
+   "key_paths": 3622,
+   "down_like": []
+  }
+ },
+ "team_game_down_like_keys": {
+  "2016": [],
+  "2017": [],
+  "2018": [],
+  "2019": [],
+  "2020": [],
+  "2021": [],
+  "2022": [],
+  "2023": [],
+  "2024": [],
+  "2026": []
+ },
+ "play_or_drive_snapshot_files": []
+}
