@@ -276,7 +276,9 @@
    "relevance": "Would separate staff-driven tempo changes from noise when reading a team's tempo shift.",
    "value": 2,
    "feasibility": 1,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-23T12:10:14Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-011",
