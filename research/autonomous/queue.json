@@ -538,7 +538,9 @@
    "id": "C-20261216T0812Z-Q-020-S1",
    "status": "backlog",
    "origin": "C-20261216T0812Z-Q-020",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-23T04:09:42Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "pillar": "personnel",

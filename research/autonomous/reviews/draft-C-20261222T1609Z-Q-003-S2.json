@@ -1,0 +1,10 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran coverage.py (python3 -I, repo root, production overlay 17dd0c40): coverage.json is unchanged from the committed file (git status clean; sha256 874b42f7...). Inputs research/v6/foundation.json.gz (24214548...) and research/v6/sources.json (73786651...) match the record.",
+  "Independent search: no retained JSON under research/ or data/ (production overlay, excluding research/autonomous/) contains recruit-level position values (pattern 'position'/'pos' set to DL, DE, DT, LB, CB, S, EDGE or DB); data/knowledge/acquired holds team-level portal, returning-production and season-stat files only. Claim 1 (class totals only) and claim 2 (player-level class files not in the checkout) confirmed.",
+  "Governance: acquiring player-level recruit records from a host outside the approved register is correctly treated as an owner decision; the escalation of 2026-12-22 asks only for a team-level defensive aggregate with no names, which fits the restricted person-level rule.",
+  "Record completeness: the record's data list does not include the hash of its own output coverage.json; minor, the output is committed and reproduces.",
+  "Grounding: no named subjects. Sources: no web."
+ ],
+ "notes": "Upheld. The coverage finding reproduces and is confirmed by an independent search: retained recruiting data carry class totals only, so defensive-only blue-chip share cannot be computed, and the suspension with an owner data request is the correct outcome. Minor: the output file's hash should have been listed in data.",
+ "corrections": ["Record completeness: add research/autonomous/work/C-20261222T1609Z-Q-003-S2/coverage.json (sha256 874b42f7...) as the script output in data."]}
