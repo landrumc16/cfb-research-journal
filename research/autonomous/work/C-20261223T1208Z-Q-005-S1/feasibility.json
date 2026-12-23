@@ -1,0 +1,32 @@
+{
+ "note": "counts only; no tempo-coordinator association examined",
+ "staff_records_sha256": "62dbe756a6fe414e636d23ed317405de118c10feb188640d70ce97409f389ae7",
+ "retained_coordinator_records": 12,
+ "records_by_season_role": {
+  "2026 Offensive coordinator / quarterbacks": 1,
+  "2026 Defensive coordinator / inside linebackers": 1,
+  "2026 Run game coordinator / tight ends": 1,
+  "2022 Offensive coordinator / quarterbacks": 1,
+  "2026 Staff list": 2,
+  "2025 Staff": 4,
+  "2026 Head coach": 1,
+  "2026 Quarterback (starter in the week-2 win over Iowa State)": 1
+ },
+ "records_with_V_evidence": 11,
+ "continuing_coach_transitions": 514,
+ "sharp_continuing_transitions_25pt": 143,
+ "sharp_by_season": {
+  "2017": 16,
+  "2018": 18,
+  "2019": 16,
+  "2020": 24,
+  "2021": 26,
+  "2022": 18,
+  "2023": 25
+ },
+ "coordinator_facts_needed_minimum": 286,
+ "allowance_per_cycle": {
+  "institution_documents": 10,
+  "web_requests": 25
+ }
+}

@@ -128,3 +128,11 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   offense and allowed, regular season only, 2016-2024 and 2026) to `research/v8/team-games`, computed from the existing
   snapshot with the same garbage-time rule. Team aggregates only; no CFBD call requested. This would let the
   early-down havoc and quarterback-continuity questions be tested directly.
+
+- **2026-12-23 12:1x UTC, research desk B, coordinator-history source (owner decision; no action taken).**
+  C-20261223T1208Z-Q-005-S1 is suspended: testing whether tempo swings under continuing head coaches coincide with new
+  offensive coordinators needs at least 286 verified coordinator facts (143 sharp swings, 2017-2023 starts), but only
+  12 coordinator records are retained (mostly 2025-2026), and official documents can be read at most 10 per cycle
+  with 8 schools in the institution directory. For the owner, if wanted: designate or approve a source for a
+  team-by-season FBS offensive-coordinator history 2016-2024 (staff roles only, as already recorded for 2026), or
+  approve a multi-cycle verification programme within current limits. No CFBD call requested.

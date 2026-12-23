@@ -1,0 +1,129 @@
+{
+ "cycle_id": "C-20261223T1208Z-Q-005-S1",
+ "item_id": "C-20261214T2013Z-Q-005-S1",
+ "question": "Under a continuing head coach, are sharp season-to-season tempo swings concentrated in seasons with a new offensive coordinator, using officially verified coordinator records where available?",
+ "pillar": "schemes",
+ "relevance": "Tells matchup writing whether a pace change under the same head coach is a coordinator signal.",
+ "existing_knowledge": [
+  "C-20261214T2013Z-Q-005 (reviewed): sharp first-year tempo changes under a new head coach mostly last into year 2, no more than equally sharp swings under a continuing coach.",
+  "research/v10/identity/staff-and-venue-records.json (internal; 12 records, mostly 2025-2026, V or P labelled) is the only retained coordinator record set.",
+  "C-20261222T0810Z-Q-019 shows a single coordinator fact can be verified from an opponent's official game notes; institution directory covers 8 schools."
+ ],
+ "expected_value": "Establishes what the coordinator test needs before anyone spends web allowance on it.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 game data never loaded (R-2025-W6-14)"
+ },
+ "completion_criteria": "Count retained coordinator records and the coordinator facts the test needs; suspend if they cannot be met within the per-cycle source limits.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "as_of": "2026-12-23",
+  "note": "retained coordinator records and 2016-2024 regular-season tempo transitions (Q-005 builder) as of 2026-12-23; 2025 game data never loaded"
+ },
+ "hypothesis": "Feasibility first: enough officially verified coordinator records exist, or can be gathered within one cycle's limits, to test the question.",
+ "method": "feasibility.py counts retained coordinator records by season and role and, with Q-005's own builder and 25-point threshold, the continuing-coach tempo transitions and sharp swings 2016-2024 that would each need verified coordinator facts for both seasons. No tempo-coordinator association examined.",
+ "verdict": "suspended",
+ "confidence": "high",
+ "summary": "The test cannot be run with retained data or within a cycle's source limits. Only 12 coordinator records are retained, nearly all for 2025-2026 (one 2022 record). Under Q-005's definitions there are 514 continuing-coach team-season transitions in 2016-2024 regular seasons, 143 of them sharp tempo swings (25 percentile points or more), so at least 286 verified offensive-coordinator facts would be needed for the swings alone, plus a comparison set of non-sharp seasons. At 10 official documents per cycle, with the institution directory covering 8 schools, gathering them would take dozens of cycles of document reading. Suspended pending an owner decision on a coordinator-history source.",
+ "claims": [
+  {
+   "text": "The retained coordinator record set (research/v10/identity/staff-and-venue-records.json) holds 12 staff records, 11 with V evidence, covering 2026 (9), 2025 (4 grouped as one staff list) and one 2022 record; there is no team-by-season coordinator history for 2016-2024.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-23",
+    "note": "retained coordinator records and 2016-2024 regular-season tempo transitions (Q-005 builder) as of 2026-12-23; 2025 game data never loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1208Z-Q-005-S1/feasibility.json",
+     "label": "D",
+     "stance": "for",
+     "note": "retained_coordinator_records, records_by_season_role"
+    }
+   ]
+  },
+  {
+   "text": "Under Q-005's builder (regular seasons 2016-2024), there are 514 continuing-coach tempo transitions, 143 of them sharp (|change| >= 25 percentile points), requiring at least 286 verified coordinator facts.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-23",
+    "note": "retained coordinator records and 2016-2024 regular-season tempo transitions (Q-005 builder) as of 2026-12-23; 2025 game data never loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1208Z-Q-005-S1/feasibility.json",
+     "label": "D",
+     "stance": "for",
+     "note": "continuing_coach_transitions, sharp_continuing_transitions_25pt, coordinator_facts_needed_minimum"
+    }
+   ]
+  },
+  {
+   "text": "Whether sharp tempo swings under continuing coaches coincide with coordinator changes is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "as_of": "2026-12-23",
+    "note": "retained coordinator records and 2016-2024 regular-season tempo transitions (Q-005 builder) as of 2026-12-23; 2025 game data never loaded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1208Z-Q-005-S1/feasibility.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not examined"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Counts computed from retained data with hashed inputs [D]."
+ ],
+ "evidence_against": [
+  "A small verified subset (about 10 cases per cycle) could support a descriptive check, though not a test of concentration [I]."
+ ],
+ "data": [
+  {
+   "path": "research/v10/identity/staff-and-venue-records.json",
+   "sha256": "62dbe756a6fe414e636d23ed317405de118c10feb188640d70ce97409f389ae7",
+   "role": "input"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1208Z-Q-005-S1/feasibility.json",
+   "sha256": "32d33d1d204ed14889aca95082b2e478924dbebaa0f62e57896a6ffa5a3814f2",
+   "role": "output of feasibility.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261223T1208Z-Q-005-S1/feasibility.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "A team-by-season FBS offensive-coordinator history for 2016-2024 from an official or approved source [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": null,
+ "started_at": "2026-12-23T12:08:50+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-23T12:10:46+00:00",
+ "status": "researcher_finding"
+}
