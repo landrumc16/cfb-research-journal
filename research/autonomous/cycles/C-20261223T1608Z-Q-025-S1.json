@@ -1,0 +1,167 @@
+{
+ "cycle_id": "C-20261223T1608Z-Q-025-S1",
+ "item_id": "C-20261217T0010Z-Q-025-S1",
+ "question": "As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built from retained team-games (2016-2024, 2026 regular season; preseason prior = previous season's final rating for 2016-2024, none for 2026 week 1 beyond what is retained), how much worse are weeks 1-4 win probabilities than weeks 5-14 in Brier score and calibration slope? Preregister; state clearly it is not the production model.",
+ "pillar": "accountability",
+ "relevance": "Gives a first, clearly labelled estimate of how much early-season win probabilities should be trusted while the production model's own early-season replay is unavailable.",
+ "existing_knowledge": [
+  "C-20261217T0010Z-Q-025 (suspended, reviewed): the production model's replay starts at week 4 with 31 games; no weeks 1-4 production series exists; escalation for a model replay (ESCALATIONS.md, 2026-12-17).",
+  "C-20261223T0008Z-Q-006-S1: four 2026 playoff forecasts evaluated; unrelated to early-season accuracy.",
+  "No prior cycle builds an independent rating replay (cycles/ searched 'replay', 'Brier' on 2026-12-23)."
+ ],
+ "expected_value": "Tells readers whether early-season probabilities from a simple prior-plus-results rating are much less reliable than mid-season ones, and how much a preseason prior matters.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026, data/knowledge/acquired/games-2015.json; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data (2026 therefore has no prior); postseason excluded"
+ },
+ "completion_criteria": "Preregistered replay run and decision rule applied to 2016-2024; 2026 reported as a no-prior secondary.",
+ "period": {
+  "start": "2015",
+  "end": "2026",
+  "note": "regular-season FBS vs FBS games 2016-2024 and 2026 (2015 used only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/preregistration.md",
+ "hypothesis": "H: weeks 1-4 Brier score is worse (higher) than weeks 5-14. Supported if dB = B(1-4) - B(5-14) has a 95% CI entirely above 0; contradicted if entirely below 0; inconclusive otherwise.",
+ "method": "replay.py fits ridge margin ratings (home edge unpenalised) on each season's games before week w, shrunk with weight 3 toward 0.6 x the previous season's final rating, and gives p = Phi(margin/16) for week-w games; FBS vs FBS regular season, one row per game. Brier and logistic calibration slope per period; bootstrap over (season, week) blocks, 2,000 reps, seed 20261223. One coding fix before any result was read: an empty fit (2026 week 1, no games and no prior) now returns zero ratings and the fixed 2.5-point home edge, as the preregistration specifies.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "In an independent rating replay (not the production model), early-season win probabilities were not detectably worse than later ones when a preseason prior from the previous season was used. Over 2016-2024, weeks 1-4 had a Brier score of 0.179 (1,663 games) and weeks 5-14 0.185 (4,652); the difference, -0.005 (CI -0.016 to +0.006), includes zero, so the preregistered rule gives inconclusive. Early weeks had more lopsided games (mean absolute margin 18.6 vs 16.2 points), which makes them easier to call, and the replay's early probabilities were slightly too cautious (calibration slope 1.15, CI 1.03 to 1.31). Without a prior (2026, since 2025 is reserved), weeks 1-4 scored 0.227 against 0.212 later, with a calibration slope of 0.32 (CI -0.26 to 1.32): unreliable early probabilities. The result concerns this replay only.",
+ "claims": [
+  {
+   "text": "In the independent replay over 2016-2024 regular-season FBS games, the weeks 1-4 Brier score was 0.1794 (1,663 games) and weeks 5-14 was 0.1845 (4,652 games); the difference -0.0052 (CI -0.0162 to +0.0063) includes zero, so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2026",
+    "note": "regular-season FBS vs FBS games 2016-2024 and 2026 (2015 used only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_2016_2024.weeks_1_4.brier, weeks_5_14.brier, dB_early_minus_late, ci95_dB, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Calibration slope was 1.154 (CI 1.029 to 1.313) in weeks 1-4 and 1.017 (CI 0.954 to 1.086) in weeks 5-14: with a prior, early probabilities were slightly underconfident rather than overconfident.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2026",
+    "note": "regular-season FBS vs FBS games 2016-2024 and 2026 (2015 used only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_2016_2024 calibration_slope, ci95_slope"
+    }
+   ]
+  },
+  {
+   "text": "Weeks 1-4 games were more lopsided than later ones (mean absolute final margin 18.6 vs 16.2 points; home-win rate 0.612 vs 0.574), so equal Brier scores do not mean equal difficulty.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2026",
+    "note": "regular-season FBS vs FBS games 2016-2024 and 2026 (2015 used only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_2016_2024 mean_abs_margin, home_win_rate"
+    }
+   ]
+  },
+  {
+   "text": "Without any preseason prior (2026, because 2025 is reserved), weeks 1-4 Brier was 0.2272 (215 games) against 0.2123 for weeks 5-14 (559), difference +0.0149 (CI -0.0175 to +0.0462), with an early calibration slope of 0.32 (CI -0.26 to 1.32).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2026",
+    "note": "regular-season FBS vs FBS games 2016-2024 and 2026 (2015 used only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_2026_no_prior"
+    }
+   ]
+  },
+  {
+   "text": "How the production model's weeks 1-4 probabilities compare is unknown; this replay is a different, simpler model.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2015",
+    "end": "2026",
+    "note": "regular-season FBS vs FBS games 2016-2024 and 2026 (2015 used only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/cycles/C-20261217T0010Z-Q-025.json",
+     "label": "U",
+     "stance": "for",
+     "note": "no production weeks 1-4 replay retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Weeks 1-4 Brier was lower, not higher, than weeks 5-14 with a prior [D]."
+ ],
+ "evidence_against": [
+  "2026 without a prior points the other way (early Brier higher, slope far below 1), though its interval includes zero [D].",
+  "Early-season schedules are more lopsided, so a skill comparison adjusted for game difficulty could differ from the raw Brier comparison [I].",
+  "2026 weeks 5-14 Brier (0.212) is worse than 2016-2024's (0.185), so 2026 differs for reasons beyond the missing prior that this cycle did not examine [D].",
+  "The replay's settings (0.6 regression, weight 3, sigma 16) were fixed in advance, not tuned; other settings could change the early-season gap [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.json",
+   "sha256": "9f33bcd841062b1029f086269d976a44dfef0d1b98df04a3df579a667540a614",
+   "role": "output of replay.py"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py"
+ ],
+ "usage": {
+  "minutes": 35,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The production model's weeks 1-4 accuracy (needs the owner's model replay, escalated 2026-12-17).",
+  "Why 2026 weeks 5-14 were harder to call than 2016-2024's in this replay."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "In the C-20261223T1608Z-Q-025-S1 replay, does the early-season advantage of a preseason prior survive a difficulty adjustment (Brier skill against a margin-only baseline, or restricting to games with |predicted margin| under 14), 2016-2024, regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates the prior's value from the easier early-season schedule.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 1,
+ "started_at": "2026-12-23T16:08:35+00:00",
+ "finished_at": "2026-12-23T16:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
