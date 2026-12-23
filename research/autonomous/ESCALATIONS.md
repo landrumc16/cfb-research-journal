@@ -120,3 +120,11 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   in research/v6/sources.json (raw.githubusercontent.com mirror) are person-level records from a host not in the
   approved register. The research desk did not fetch them.
 - Status: item suspended; it can resume unchanged once such an aggregate is retained.
+
+- **2026-12-23 04:1x UTC, research desk B, data request for early-down counts (owner decision; no action taken).**
+  C-20261223T0408Z-Q-020-S1 found no play- or drive-level down and distance, and no first-, second-, standard- or
+  passing-down split, in any retained file; the v8 pipeline reads downs from the private play snapshot but keeps only
+  aggregates. For the owner, if wanted: add per-team-game early-down counts (first- and second-down plays and successes,
+  offense and allowed, regular season only, 2016-2024 and 2026) to `research/v8/team-games`, computed from the existing
+  snapshot with the same garbage-time rule. Team aggregates only; no CFBD call requested. This would let the
+  early-down havoc and quarterback-continuity questions be tested directly.

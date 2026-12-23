@@ -1,0 +1,140 @@
+{
+ "cycle_id": "C-20261223T0408Z-Q-020-S1",
+ "item_id": "C-20261216T0812Z-Q-020-S1",
+ "question": "Does retained repository data hold play-level or drive-level down-and-distance for 2016-2026 that would allow a direct early-down test of havoc interactions (C-20261216T0812Z-Q-020), without CFBD calls? If not, record the gap precisely.",
+ "pillar": "matchups",
+ "relevance": "Q-020 had to use third-down share as a stand-in for early-down struggle; a direct test needs down-level data.",
+ "existing_knowledge": [
+  "C-20261216T0812Z-Q-020 (reviewed, qualified): early-down success not measurable from team-game rows; third-down share used.",
+  "C-20261222T2008Z-Q-018-S2 (this desk, reviewed): no drive- or play-level field position retained; same file set.",
+  "Production src/cfb_analytics/v8_sources.py (read 2026-12-21): the v8 pipeline reads play down and distance from a private play snapshot to compute success and third-down counts, but retains only team-game aggregates."
+ ],
+ "expected_value": "Tells future matchup cycles whether a direct early-down havoc test is possible now or needs an owner data decision.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025-named files not opened (R-2025-W6-14)"
+ },
+ "completion_criteria": "Every retained JSON / JSON.gz under research/ and data/ scanned for play- or drive-level down and distance keys and down-split aggregates; answer recorded.",
+ "period": {
+  "start": "2014",
+  "end": "2026",
+  "as_of": "2026-12-23",
+  "note": "state of retained repository data (journal main plus production overlay at 17dd0c40) on 2026-12-23; 2025-named files listed, not opened"
+ },
+ "hypothesis": "Feasibility: play-level or drive-level down and distance (or early-down splits) for 2016-2026 exist in retained data.",
+ "method": "down_inventory.py scans 852 retained JSON and JSON.gz files (2025-named files not opened) for down, distance, yards-to-go, play type, and first/second/early/standard/passing-down keys; matches inspected; team-game and advanced-stats fields listed.",
+ "verdict": "contradicted",
+ "confidence": "high",
+ "summary": "Retained data cannot support a direct early-down test. Across 852 retained data files there is no play- or drive-level down or distance and no first-, second-, standard- or passing-down split. The only down-related fields are season first-down totals (season_stats, 2014-2024) and the team-game third-down counts (third, third_conv) already used by Q-020; the season advanced-stats files hold success rate, PPA, explosiveness, havoc, field position and points per opportunity only, without standard/passing-down splits. The v8 pipeline reads down and distance from a private play snapshot but keeps only aggregates. A direct early-down havoc test needs an owner data decision.",
+ "claims": [
+  {
+   "text": "No retained repository data file holds play-level or drive-level down and distance, or first-, second-, standard- or passing-down splits, for any season.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-23",
+    "note": "state of retained repository data (journal main plus production overlay at 17dd0c40) on 2026-12-23; 2025-named files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0408Z-Q-020-S1/down_inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "files_with_down_or_distance_keys: only season firstDowns totals and an unrelated distance_km field"
+    }
+   ]
+  },
+  {
+   "text": "Down-related fields that do exist are season first-down totals for and against (data/knowledge/acquired/season_stats-YYYY.json, 2014-2024) and team-game third-down attempts and conversions (research/v8/team-games, off.third and off.third_conv); the season advanced-stats offense block holds explosiveness, fieldPosition, havoc, plays, pointsPerOpportunity, ppa and successRate only.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-23",
+    "note": "state of retained repository data (journal main plus production overlay at 17dd0c40) on 2026-12-23; 2025-named files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0408Z-Q-020-S1/down_inventory.json",
+     "label": "D",
+     "stance": "for",
+     "note": "hits; team_game_off_fields_2024_sample"
+    },
+    {
+     "ref": "data/knowledge/acquired/advanced_stats-2024.json",
+     "label": "D",
+     "stance": "for",
+     "note": "offense keys inspected"
+    }
+   ]
+  },
+  {
+   "text": "Inference: a direct early-down havoc test needs per-game early-down counts (plays and successes on first and second down) added to the retained team-game rows or a retained play-level extract, which is an owner data decision.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2014",
+    "end": "2026",
+    "as_of": "2026-12-23",
+    "note": "state of retained repository data (journal main plus production overlay at 17dd0c40) on 2026-12-23; 2025-named files listed, not opened"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261223T0408Z-Q-020-S1/down_inventory.json",
+     "label": "U",
+     "stance": "for",
+     "note": "gap recorded"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Exhaustive scan with hashed output [D]."
+ ],
+ "evidence_against": [
+  "Key-pattern scanning could miss an unusually named field [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261223T0408Z-Q-020-S1/down_inventory.json",
+   "sha256": "f5ab8bee00dcc8e7097f24db59edca0386ff44f294b3d2a39825251b7d83c9fe",
+   "role": "output of down_inventory.py"
+  },
+  {
+   "path": "data/knowledge/acquired/advanced_stats-2024.json",
+   "sha256": "f86bf38049ba3e90f9c760b3a6fb8a65262cbc48402daeb23bc1d5fa20331904",
+   "role": "input (inspected)"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input (field list)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261223T0408Z-Q-020-S1/down_inventory.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Early-down counts per team-game for 2016-2024 and 2026 (owner data decision) [U]."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": null,
+ "started_at": "2026-12-23T04:08:53+00:00",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "finished_at": "2026-12-23T04:10:23+00:00",
+ "status": "researcher_finding"
+}

@@ -536,11 +536,11 @@
    "feasibility": 2,
    "urgency": 1,
    "id": "C-20261216T0812Z-Q-020-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261216T0812Z-Q-020",
    "depth": 1,
-   "claimed_at": "2026-12-23T04:09:42Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261223T0408Z-Q-020-S1"
   },
   {
    "pillar": "personnel",

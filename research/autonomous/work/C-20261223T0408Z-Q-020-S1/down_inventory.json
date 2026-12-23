@@ -1,0 +1,120 @@
+{
+ "note": "inventory only; 2025-named files not opened",
+ "files_opened": 852,
+ "files_2025_not_opened": 18,
+ "files_with_down_or_distance_keys": {
+  "data/knowledge/acquired/season_stats-2014.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "72ff5107755829de844e6b463fac5f8b092463db9e2596cbc94df4869823e78c"
+  },
+  "data/knowledge/acquired/season_stats-2015.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "6fd7a909c4603c36520069d07a8a4e282d484b63b7835c094205e986231fcc0b"
+  },
+  "data/knowledge/acquired/season_stats-2016.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "c4ebcef775f26eab2f9240f611cc60e9ef2ac4035e038c6d1ecdeb3d6ac7e66f"
+  },
+  "data/knowledge/acquired/season_stats-2017.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "c71cd6cfcae790090ead8a55d0694c8cdcda75e1bb3f9a523f405c1855779ec1"
+  },
+  "data/knowledge/acquired/season_stats-2018.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "1bfd54141c77aa9de9677ad50acbb42d7ed214e65bb0ff67e77b585098faa574"
+  },
+  "data/knowledge/acquired/season_stats-2019.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "9db343e17b6de4ac29dd4f6b5a61112a7f63f93bada5f70b6c1baa200b438125"
+  },
+  "data/knowledge/acquired/season_stats-2020.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "6ef6ac3134671fe90198874a504f1fdc6aadecef0d39ae458edd42fcc373a0ae"
+  },
+  "data/knowledge/acquired/season_stats-2021.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "45ac00db481595ae5e4a158973a8dd729d386ac1a6015400bd15b76dffa40f67"
+  },
+  "data/knowledge/acquired/season_stats-2022.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "fdaa838f8355d5e2efe4eaf88b12834fc560882692f1cba82b0f16c0ec9a7700"
+  },
+  "data/knowledge/acquired/season_stats-2023.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "e552f2c5743d7bcb575d538a0e931bcabd572c8bda6cb77fcf9424af2d755e15"
+  },
+  "data/knowledge/acquired/season_stats-2024.json": {
+   "keys": [
+    "firstDowns",
+    "firstDownsOpponent"
+   ],
+   "sha256": "b38e6c0458b5fca3e2bd08ba6b2717a09ebfe0cb27e77b39227787011ae0d6a4"
+  },
+  "research/v10/matchup/cfp-first-round-environment.json": {
+   "keys": [
+    "distance_km"
+   ],
+   "sha256": "363b084814e5981b4a388232286525f2378d9bc69e5be08288ccb81a41eb6d7f"
+  }
+ },
+ "team_game_off_fields_2024_sample": [
+  "db",
+  "db_expl",
+  "db_succ",
+  "db_yds",
+  "drive_plays",
+  "drive_pts",
+  "drive_secs",
+  "drives",
+  "expl",
+  "late_plays",
+  "late_succ",
+  "plays",
+  "ppa",
+  "ppa_n",
+  "rush",
+  "rush_expl",
+  "rush_stuff",
+  "rush_succ",
+  "rush_yds",
+  "rz_pts",
+  "rz_td",
+  "rz_trips",
+  "sacks",
+  "succ",
+  "third",
+  "third_conv",
+  "turnovers",
+  "yards"
+ ]
+}
