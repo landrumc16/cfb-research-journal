@@ -1,0 +1,16 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran replay.py (python3 -I, repo root): replay.json byte-identical (sha256 9f33bcd8...a614, matching the record); git status clean afterwards. Brier 0.1794 vs 0.1845, dB -0.0052 (CI -0.0162 to +0.0063) and the 2026 secondary reproduce.",
+  "Preregistration (e82c8795, 16:10:42Z) was committed before the filing commit (2208a556, 16:12:32Z). The script asserts season != 2025 and uses only regular-season FBS-vs-FBS games; 2015 enters only through the 2016 prior. Every season covers weeks 1-14 (review.json weeks_by_season).",
+  "No named school, game or person is asserted; claims are statistical inferences on retained data labelled D, plus one unknown.",
+  "Contrary check, difficulty adjustment (work/review-C-20261223T1608Z-Q-025-S1/review.py, review.json sha256 c0616010...c0d9): same-season hindsight ratings (fit on the whole regular season) score Brier 0.1344 in weeks 1-4 vs 0.1467 in weeks 5-14, so early games are easier. The replay's excess over hindsight is 0.0450 early vs 0.0379 late, difference +0.0072 (CI -0.0020 to +0.0161): after adjusting for difficulty the point estimate is that early probabilities are worse, though the interval still includes zero. In 2026 without a prior the excess difference is +0.0682 (CI +0.0374 to +0.0943), clearly worse early.",
+  "The record's data list hashes only the output; the inputs (games-2015.json and research/v8/team-games 2016-2024, 2026) are hashed in review.json input_sha256."
+ ],
+ "notes": "Qualified. The numbers reproduce and the inconclusive verdict follows the preregistered rule. But the summary's reading that early-season probabilities were 'not detectably worse' rests on raw Brier, and early games are easier. Against a hindsight benchmark the early-season gap reverses to slightly worse (CI includes zero) with the prior, and clearly worse without one (2026). The hindsight benchmark is fitted in-sample and is only a difficulty yardstick, not a model to beat.",
+ "corrections": [
+  "Add to evidence_against: adjusting for game difficulty with same-season hindsight ratings, weeks 1-4 excess Brier exceeded weeks 5-14 by +0.0072 (CI -0.0020 to +0.0161) in 2016-2024 and by +0.0682 (CI +0.0374 to +0.0943) in 2026 without a prior [D, review.json].",
+  "Summary reading: 'not detectably worse' holds for raw Brier only; on a difficulty-adjusted basis the direction is the opposite, still not detectable with a prior.",
+  "Data provenance: input hashes for games-2015.json and research/v8/team-games/{2016..2024,2026}.json.gz are recorded in review.json."
+ ]
+}
