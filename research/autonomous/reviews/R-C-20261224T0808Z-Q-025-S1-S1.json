@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran difficulty.py (python3 -I, repo root): difficulty.json byte-identical (sha256 f9dc2c78...8697, matching the record); git status clean afterwards. It reuses replay.py (sha256 ccc76710...7083) functions only; 2025 is asserted out in games(); 2026 not used.",
+  "Preregistration (b8e40cb6, 08:11:11Z) committed before the filing commit (318b0a60, 08:12:16Z); the primary rule and strata match it. Overlay inputs checked against production main d2655446 before this review (git ls-tree hashes; two unrelated stale files refreshed).",
+  "No named school, game or person is asserted; claims are statistical inferences on retained data labelled D, plus one unknown.",
+  "Contrary check, outcome-free strata (work/review-C-20261224T0808Z-Q-025-S1-S1/review.py, review.json sha256 72ca3019...f48d): with leave-one-game-out hindsight margins (the game's own result removed from the stratifying fit), competitive games (<14) give dB +0.0023 (CI -0.0118 to +0.0159) and mismatches (21+) +0.0248 (CI +0.0061 to +0.0432); 23.5% of early vs 14.3% of late games are mismatches. Same conclusions as the finding. Calibration slopes on the competitive subset are 0.79 and 0.80, confirming the finding's 0.59/0.50 were selection artefacts, as its evidence_against says.",
+  "Ex-ante strata: games with |preseason prior gap| < 14 give dB +0.0134 (CI +0.0021 to +0.0249), i.e. early weeks somewhat worse; there is no sign of a hidden early advantage under any stratification.",
+  "Mechanism check for the summary's 'not yet sharp enough': in hindsight mismatches the replay's mean |predicted margin| was 17.9 early vs 22.3 late, while mean |hindsight margin| was 29.3 vs 27.5, so early predictions were indeed less extreme for similarly lopsided games."
+ ],
+ "notes": "Upheld. The numbers reproduce, the inconclusive verdict follows the preregistered rule, and the conclusion (the raw early-season edge is a schedule effect; early-season mismatches are called less confidently) survives strata that do not use the game's own result. Under an ex-ante stratification by preseason prior gap, early-season Brier is slightly worse, which reinforces rather than contradicts the finding.",
+ "corrections": [],
+ "cycle_id": "C-20261224T0808Z-Q-025-S1-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-24T20:11:03.382960+00:00"
+}

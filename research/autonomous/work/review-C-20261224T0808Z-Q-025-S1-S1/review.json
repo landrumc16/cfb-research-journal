@@ -1,0 +1,61 @@
+{
+ "n": 6315,
+ "loo_hindsight_abs_lt_14": {
+  "n_early": 978,
+  "n_late": 3065,
+  "brier_early": 0.2307,
+  "brier_late": 0.2284,
+  "dB": 0.0023,
+  "ci95_dB": [
+   -0.0118,
+   0.0159
+  ],
+  "slope_early": 0.793,
+  "slope_late": 0.801
+ },
+ "loo_hindsight_abs_ge_21": {
+  "n_early": 390,
+  "n_late": 667,
+  "brier_early": 0.0711,
+  "brier_late": 0.0463,
+  "dB": 0.0248,
+  "ci95_dB": [
+   0.0061,
+   0.0432
+  ]
+ },
+ "prior_gap_abs_lt_14": {
+  "n_early": 1356,
+  "n_late": 4110,
+  "brier_early": 0.2078,
+  "brier_late": 0.1944,
+  "dB": 0.0134,
+  "ci95_dB": [
+   0.0021,
+   0.0249
+  ],
+  "slope_early": 1.043,
+  "slope_late": 1.018
+ },
+ "prior_gap_abs_ge_21": {
+  "n_early": 79,
+  "n_late": 95,
+  "brier_early": 0.0258,
+  "brier_late": 0.0573,
+  "dB": -0.0315,
+  "ci95_dB": [
+   -0.078,
+   0.014
+  ]
+ },
+ "share_loo_abs_ge_21": {
+  "early": 0.235,
+  "late": 0.143
+ },
+ "mechanism_mean_abs_pred_margin_in_hindsight_21plus": {
+  "early": 17.94,
+  "late": 22.32,
+  "mean_abs_hindsight_early": 29.33,
+  "mean_abs_hindsight_late": 27.5
+ }
+}
