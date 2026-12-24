@@ -1,0 +1,238 @@
+{
+ "cycle_id": "C-20261224T1225Z-Q-032",
+ "item_id": "Q-032",
+ "question": "Do field-goal points over expectation (by distance bin) and net return-touchdown points per game persist from one regular season to the next for FBS teams, 2016-2024 (2025 excluded, regular season only)? Preregister a year-to-year correlation and a shrinkage factor for each.",
+ "pillar": "teams",
+ "relevance": "Says whether special-teams edges seen in one season should carry into next-season matchup evaluation or be treated as noise.",
+ "existing_knowledge": [
+  "C-20261224T0008Z-Q-023-S1 (desk A; qualified by desk B review 2026-12-24): within 2026, FG points over expectation and net return-TD points added about 0.024 of R-squared to season margin beyond efficiency and turnovers; the review's replication over 2016-2024 gave about 0.014.",
+  "C-20261216T1610Z-Q-023: no special-teams measure was usable before owner decision D4 regenerated regular-season-only counts (production 8dfb7b21, 2026-12-23).",
+  "No prior cycle measured year-to-year persistence of special-teams results."
+ ],
+ "expected_value": "Tells matchup evaluation how much of a team's prior-season kicking and return results to carry forward.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Pooled correlations with team-clustered CIs and the preregistered classification for both measures; secondaries (a)-(d) reported.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS regular seasons 2016-2024, consecutive-season pairs 2016-17 to 2023-24; regular-season-only special-teams counts (owner decision D4); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+ },
+ "hypothesis": "H: both measures persist. Each is persistent if the 95% CI of the year-to-year r has lower bound above 0, negligible if its upper bound is below 0.20; supported if both persistent, contradicted if both negligible, mixed if one of each, inconclusive otherwise.",
+ "method": "persistence.py builds per-team regular-season FG POE (3 x made minus attempts x that season's league make rate, four distance bins) and net return-TD points (7 x kick and punt return TDs minus those allowed and blocked-FG TDs allowed), each per game, from the D4 regular-season-only counts and FBS regular-season team-game counts; Pearson r over 1,035 consecutive-season team pairs, team-clustered bootstrap 2,000 reps, seed 20261224. The cycle ID carries 1225Z; the claim and preregistration were made at 12:11-12:12Z and pushed before any persistence statistic was computed.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Both special-teams measures carried over from one season to the next, but only weakly. Over 1,035 team pairs (2016-2024), the year-to-year correlation was 0.13 for field-goal points over expectation per game (CI 0.069 to 0.193) and 0.147 for net return-TD points per game (CI 0.081 to 0.213), against 0.468 for offensive success rate. The fitted carry-over was about 13-14% of the previous season's value, so most of a season's special-teams edge should be treated as noise for the next season.",
+ "claims": [
+  {
+   "text": "Across 1,035 FBS team pairs of consecutive regular seasons (2016-17 to 2023-24), field-goal points over expectation per game correlated r = 0.13 with the next season (CI 0.069 to 0.193; fitted slope 0.129), and net return-TD points per game r = 0.147 (CI 0.081 to 0.213; slope 0.14); both meet the preregistered 'persistent' rule, so the verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024, consecutive-season pairs 2016-17 to 2023-24; regular-season-only special-teams counts (owner decision D4); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Both are far weaker than offensive success rate on the same pairs (r = 0.468, CI 0.398 to 0.529); a team one point per game above expectation in field goals projects about 0.13 points above the next season.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024, consecutive-season pairs 2016-17 to 2023-24; regular-season-only special-teams counts (owner decision D4); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.b_off_success_rate_benchmark, primary slopes"
+    }
+   ]
+  },
+  {
+   "text": "The result holds without pairs touching 2020 (FG POE r 0.17, return TD r 0.139) and for FG POE per attempt (r 0.143); per pair, FG POE r ranged from -0.004 (2019-20) to 0.245 (2018-19).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024, consecutive-season pairs 2016-17 to 2023-24; regular-season-only special-teams counts (owner decision D4); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.c, secondary.d, per_pair_r"
+    }
+   ]
+  },
+  {
+   "text": "Whether field-goal persistence reflects the same kicker returning is unknown; kicker identity and continuity are not retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024, consecutive-season pairs 2016-17 to 2023-24; regular-season-only special-teams counts (owner decision D4); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a: not retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Both correlation intervals exclude zero in the pooled sample and in the sensitivity checks [D]."
+ ],
+ "evidence_against": [
+  "Both upper bounds (0.193, 0.213) are close to the 0.20 'negligible' line: the persistence is real but small [D].",
+  "Two pairs show essentially none (FG POE 2019-20, return TD 2021-22) [D].",
+  "Return-TD persistence could partly reflect a stable roster share of fast players or of opponent quality rather than special-teams play as such [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.json",
+   "sha256": "96052532be89dd3ac780e08c8d8f11eef1018c610914e1d712278d3ab028a651",
+   "role": "output of persistence.py (input hashes inside)"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2016.json",
+   "sha256": "2b665e45e87208066f54b6401ecb1f42cad5aa1cc40ff7f877e2bd76426d8044",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2017.json",
+   "sha256": "0847f257bf42fb6c0fe9d594189cf2e9225feda3f536d463f1aa5d6e8b6dd160",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2018.json",
+   "sha256": "5283ffe7a0a542bd162927bf2b936abe6e12463eadfa0bb8f9adfb8e774e5039",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2019.json",
+   "sha256": "a4364cfd083e068e466fd580a9770337fd843eb949bfa2c36ea98d76fd0c2d48",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2020.json",
+   "sha256": "0daadf16f1b049135b34e2cecb9f7201e5e50e474f88d6938db38bb9dfbc0a51",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2021.json",
+   "sha256": "2932a82ba4bc7fc133658c595e380e36924ae16d3c30f81b951c1bee9fbe2db9",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2022.json",
+   "sha256": "76a6d4de799f75fa4b5c64e0d3c39e30706088c2dbfcad4c1629149ea16b1bee",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2023.json",
+   "sha256": "71c5d05f4e80fb49f3999bfbff2cd0b236c270cc0c1c52a4b1b769189071da13",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2024.json",
+   "sha256": "a9ee62fd4fcadf994df40875862fe7d1cbb1d941a75eebd104cc8b7f1eeda8af",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Kicker continuity and its effect on field-goal persistence (not retained).",
+  "Field position remains unretained."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Field-goal and return-touchdown edges carried over only weakly to the next season, 2016-2024",
+  "summary": "From 2016 to 2024, teams that kicked field goals better than expected, or scored more return touchdowns than they allowed, kept only about a seventh of that edge the next season, far less than offense carries over. A strong special-teams year is mostly not a guide to the next one.",
+  "categories": [
+   "matchup",
+   "trajectory"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-24T12:11:52Z",
+ "finished_at": "2026-12-24T12:12:48Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

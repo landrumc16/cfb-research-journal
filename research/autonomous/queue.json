@@ -813,7 +813,7 @@
   },
   {
    "id": "Q-032",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B review of C-20261224T0008Z-Q-023-S1 (2026-12-24): regular-season-only special-teams counts now exist for 2016-2024 (owner decision D4).",
    "pillar": "teams",
@@ -822,8 +822,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-24T12:11:52Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261224T1225Z-Q-032"
   },
   {
    "id": "Q-033",
