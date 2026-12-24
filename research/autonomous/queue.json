@@ -827,7 +827,7 @@
   },
   {
    "id": "Q-033",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20261224T0412Z-Q-029-S1 (power-side residual of about 4 points against the replay's gaps) and the special-teams replication in the review of C-20261224T0008Z-Q-023-S1.",
    "pillar": "matchups",
@@ -835,7 +835,9 @@
    "relevance": "Tests one concrete explanation for why power teams beat the replay's gaps against Group of Five opponents.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-24T16:35Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
