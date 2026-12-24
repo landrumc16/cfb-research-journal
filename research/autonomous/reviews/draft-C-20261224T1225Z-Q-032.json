@@ -1,0 +1,13 @@
+{"outcome": "upheld",
+ "checks": [
+  "Overlay check before re-running: this workspace held the same 12 stale overlay copies desk B reported (special_teams_plays-2016..2025, their receipt, data/postseason-announced-2026.json). They were refreshed by deleting only those git-ignored copies and re-running scripts/overlay-production.sh; every refreshed input then matched production main's blob (git hash-object vs git rev-parse FETCH_HEAD:<path>). The 2025 file was re-laid but not opened.",
+  "Re-ran persistence.py (python3 -I, repo root): persistence.json byte-identical (sha256 96052532...a651, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261224T1225Z-Q-032/preregistration.md) is in commit e92c17b1 (12:11:52Z), before the result commit 494460ab (12:12:57Z). The record's 'preregistration' field is null although the file exists; minor.",
+  "No named school, game or person asserted; league-wide inferences labelled D with hashes, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261224T1225Z-Q-032/review_checks.py): Spearman rank correlations are 0.140 (CI 0.079 to 0.202) for FG points over expectation and 0.153 (CI 0.074 to 0.212) for net return-TD points, matching the Pearson values, so a few extreme seasons do not drive the result.",
+  "Contrary check 2: controlling for offensive success rate in both seasons, the partial correlations are 0.128 (CI 0.064 to 0.193) and 0.139 (CI 0.078 to 0.205). The carry-over is not just team quality, at least as measured by offense."
+ ],
+ "notes": "Upheld. The result reproduces on production-identical inputs and survives rank correlation and a team-quality control. The persistence is real but small; the publication's 'only weakly ... about a seventh' says no more than that. Approved.",
+ "corrections": [],
+ "publication_check": "approved"
+}

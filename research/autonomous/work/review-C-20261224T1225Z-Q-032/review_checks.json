@@ -1,0 +1,27 @@
+{
+ "n_pairs": 1035,
+ "fg_poe": {
+  "spearman": 0.14,
+  "ci95_spearman": [
+   0.079,
+   0.202
+  ],
+  "partial_r_given_off_sr_both_seasons": 0.128,
+  "ci95_partial": [
+   0.064,
+   0.193
+  ]
+ },
+ "ret_td": {
+  "spearman": 0.153,
+  "ci95_spearman": [
+   0.074,
+   0.212
+  ],
+  "partial_r_given_off_sr_both_seasons": 0.139,
+  "ci95_partial": [
+   0.078,
+   0.205
+  ]
+ }
+}
