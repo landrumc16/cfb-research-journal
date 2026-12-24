@@ -1,0 +1,55 @@
+{
+ "label": "post-hoc, not preregistered",
+ "gap_band_10_90_of_power_side": [
+  6.9,
+  39.0
+ ],
+ "same_conference_favourite_in_band": {
+  "n": 2002,
+  "mean_res": -0.04,
+  "ci95": [
+   -0.72,
+   0.65
+  ]
+ },
+ "power_vs_g5_power_side_in_band": {
+  "n": 91,
+  "mean_res": 3.17,
+  "ci95": [
+   -0.03,
+   6.39
+  ]
+ },
+ "by_gap_band": {
+  "0-7": {
+   "same_conf_n": 1528,
+   "same_conf_fav_res": 0.0,
+   "power_vs_g5_n": 12,
+   "power_side_res": 15.14
+  },
+  "7-14": {
+   "same_conf_n": 1044,
+   "same_conf_fav_res": -0.26,
+   "power_vs_g5_n": 28,
+   "power_side_res": 2.97
+  },
+  "14-21": {
+   "same_conf_n": 603,
+   "same_conf_fav_res": 0.86,
+   "power_vs_g5_n": 27,
+   "power_side_res": 0.76
+  },
+  "21-28": {
+   "same_conf_n": 245,
+   "same_conf_fav_res": -0.32,
+   "power_vs_g5_n": 23,
+   "power_side_res": 6.59
+  },
+  "28-99": {
+   "same_conf_n": 108,
+   "same_conf_fav_res": -2.28,
+   "power_vs_g5_n": 25,
+   "power_side_res": 1.29
+  }
+ }
+}

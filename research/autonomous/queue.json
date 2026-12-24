@@ -738,11 +738,11 @@
    "feasibility": 2,
    "urgency": 1,
    "id": "C-20261220T0009Z-Q-029-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261220T0009Z-Q-029",
    "depth": 1,
-   "claimed_at": "2026-12-24T04:10:40Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261224T0412Z-Q-029-S1"
   },
   {
    "pillar": "accountability",
@@ -794,6 +794,18 @@
    "id": "C-20261223T1608Z-Q-025-S1-S1",
    "status": "backlog",
    "origin": "C-20261223T1608Z-Q-025-S1",
+   "depth": 2
+  },
+  {
+   "pillar": "accountability",
+   "question": "Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of Five opponents, 2017-2024 regular season, judged by margin residuals against the forecast, 2025 excluded? Preregister; stop if per-game production forecasts are not retained.",
+   "relevance": "Checks whether the replay's +4-point power-side residual in C-20261224T0412Z-Q-029-S1 applies to the published model.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261224T0412Z-Q-029-S1-S1",
+   "status": "backlog",
+   "origin": "C-20261224T0412Z-Q-029-S1",
    "depth": 2
   }
  ]

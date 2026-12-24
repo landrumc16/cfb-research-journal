@@ -1,0 +1,116 @@
+{
+ "n_rows": 3954,
+ "drops": {
+  "not_regular_fbs_fbs": 313
+ },
+ "margin_matches_record": 3954,
+ "calibration": {
+  "a": -0.411,
+  "b": 0.975,
+  "resid_sd": 16.04
+ },
+ "primary_weeks_4_6": {
+  "n_games": 32,
+  "M": 3.68,
+  "ci95": [
+   -1.21,
+   8.18
+  ],
+  "power_win_rate": 0.938,
+  "mean_power_side_gap": 16.6
+ },
+ "preregistered_verdict": "inconclusive",
+ "secondary": {
+  "a_weeks_4_14": {
+   "n_games": 129,
+   "M": 4.08,
+   "ci95": [
+    1.37,
+    6.5
+   ],
+   "power_win_rate": 0.868,
+   "mean_power_side_gap": 17.53
+  },
+  "c_weeks_4_6_without_2020": {
+   "n_games": 32,
+   "M": 3.68,
+   "ci95": [
+    -1.21,
+    8.18
+   ],
+   "power_win_rate": 0.938,
+   "mean_power_side_gap": 16.6
+  },
+  "b_conference_means_weeks_4_14": {
+   "ACC": {
+    "n": 93,
+    "mean_res": -1.54
+   },
+   "American Athletic": {
+    "n": 41,
+    "mean_res": -2.97
+   },
+   "Big 12": {
+    "n": 3,
+    "mean_res": -5.84
+   },
+   "Big Ten": {
+    "n": 13,
+    "mean_res": 3.9
+   },
+   "Conference USA": {
+    "n": 64,
+    "mean_res": 0.68
+   },
+   "FBS Independents": {
+    "n": 208,
+    "mean_res": 0.44
+   },
+   "Mid-American": {
+    "n": 27,
+    "mean_res": -2.98
+   },
+   "Mountain West": {
+    "n": 63,
+    "mean_res": 0.93
+   },
+   "Pac-12": {
+    "n": 30,
+    "mean_res": -6.0
+   },
+   "SEC": {
+    "n": 94,
+    "mean_res": 3.79
+   },
+   "Sun Belt": {
+    "n": 54,
+    "mean_res": -1.07
+   }
+  },
+  "b_corr_with_Q029_descriptive": {
+   "conferences": [
+    "ACC",
+    "American Athletic",
+    "Big 12",
+    "Big Ten",
+    "Conference USA",
+    "Mid-American",
+    "Mountain West",
+    "Pac-12",
+    "SEC",
+    "Sun Belt"
+   ],
+   "r": 0.045
+  },
+  "primary_games_by_season": {
+   "2017": 5,
+   "2018": 7,
+   "2019": 4,
+   "2020": 0,
+   "2021": 5,
+   "2022": 2,
+   "2023": 6,
+   "2024": 3
+  }
+ }
+}

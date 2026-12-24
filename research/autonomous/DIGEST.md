@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-24 04:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-24 04:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261224T0412Z-Q-029-S1 | teams | Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season  | inconclusive | researcher_finding |
 | C-20261224T0008Z-Q-023-S1 | competition | Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), h | inconclusive | researcher_finding |
 | C-20261223T2012Z-Q-002-S2-S1 | coaching | Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive declin | inconclusive | independently_reviewed |
 | C-20261223T1608Z-Q-025-S1 | accountability | As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built f | inconclusive | reviewed_with_qualifications |
@@ -63,6 +64,7 @@ Generated 2026-12-24 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261224T0412Z-Q-029-S1** (inconclusive, researcher_finding): On the replay's own pregame gaps, power-conference teams did better than the gap against Group of Five opponents in weeks 4-6 by 3.68 points per game (32 games, CI -1.21 to 8.18), so the preregistered rule gives inconclusive. Over weeks 4-14 (129 games) the edge was 4.08 (CI 1.37 to 6.5), and same-conference favourites at matching gaps showed none, so gap size does not explain it. Q-029's conference-by-conference ordering did not reappear (correlation 0.045), so those large conference gaps were probably mostly the reconstruction.
 - **C-20261224T0008Z-Q-023-S1** (inconclusive, researcher_finding): Using the first regular-season-only special-teams counts (2026, 138 FBS teams), field-goal kicking and return touchdowns added a small amount of explained season margin beyond offense, defense and turnovers: R-squared rose from 0.854 to 0.877 (gain 0.024, CI 0.0096 to 0.048). The interval's lower end sits just below the preset 0.01 bar, so the rule gives inconclusive. Both terms mattered in the expected direction: each field-goal point over expectation per game went with 2.2 points of margin (CI 1.2 to 3.2) and each net return-TD point with 1.2 (CI 0.3 to 2.2). Field position could not be included, punting average added nothing, and this is one season only.
 - **C-20261223T2012Z-Q-002-S2-S1** (inconclusive, independently_reviewed): Off-season changes after a top-third offense (36) fell 17.8 percentile points beyond expectation in year one (CI -26.78 to -7.39); the other 80 fell 6.7 (CI -13.08 to 0.12). The difference, -11.1 (CI -23.23 to 1.36), includes zero, so the preregistered rule gives inconclusive. Against top-third teams that kept their coach, the gap was -19.03 (CI -28.22 to -8.65). Top third is only a proxy for a coach hired away.
 - **C-20261223T1608Z-Q-025-S1** (inconclusive, reviewed_with_qualifications): In an independent rating replay (not the production model), early-season win probabilities were not detectably worse than later ones when a preseason prior from the previous season was used. Over 2016-2024, weeks 1-4 had a Brier score of 0.179 (1,663 games) and weeks 5-14 0.185 (4,652); the difference, -0.005 (CI -0.016 to +0.006), includes zero, so the preregistered rule gives inconclusive. Early weeks had more lopsided games (mean absolute margin 18.6 vs 16.2 points), which makes them easier to call, and the replay's early probabilities were slightly too cautious (calibration slope 1.15, CI 1.03 to 1.31). Without a prior (2026, since 2025 is reserved), weeks 1-4 scored 0.227 against 0.212 later, with a calibration slope of 0.32 (CI -0.26 to 1.32): unreliable early probabilities. The result concerns this replay only.
@@ -74,11 +76,10 @@ Generated 2026-12-24 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261222T1609Z-Q-003-S2** (suspended, independently_reviewed): The comparison cannot be made with retained data. The foundation's recruiting blocks for all 1,452 team-seasons hold only class totals (players, blue-chip share, mean stars, mean publisher grade); no position or defensive split exists. The underlying player-level 247-derived class files (2015-2026) are recorded in research/v6/sources.json at a GitHub-hosted mirror but are not in the checkout. Fetching them would bring person-level records from a host outside the approved register, which needs owner approval, so the item is suspended and an escalation filed.
 - **C-20261222T1208Z-Q-003-S1** (inconclusive, independently_reviewed): New head coaches' first-year run-defense dip looks largely temporary, but the evidence cannot confirm it. Among 83 new coaches who stayed at least two seasons (2019-2023 starts), run-defense quality in year 1 was 12.1 percentile points below what the prior level and recruited talent predicted (CI -18.1 to -6.3); two seasons after the last pre-change year it was 1.3 points below (CI -8.0 to +5.9). The point estimate is that about 90% of the cost was recovered, but the interval (31% to 161%) leaves the preregistered rule inconclusive. Whether the cost is larger after a strong inherited defense is not determined (-2.5, CI -14.0 to +10.9). Pass defense showed a smaller dip (-5.5) with less recovery (-3.1 in year 2).
 - **C-20261222T0810Z-Q-019** (inconclusive, independently_reviewed): A coordinator change does not explain Iowa's 2024 run-heavy season or its 2026 return to balance: Michigan State's official flip card for the Oct. 19, 2024 game lists Iowa's offensive coordinator as Tim Lester, the same coordinator verified for 2026. The card lists several Iowa quarterbacks but marks no starter, so 2024 quarterback continuity remains unverified. Descriptively, 2024's run share (94th percentile) came with weak passing efficiency (10th percentile) and above-average rushing (68th), while 2026's balance (47th) came with strong passing (82nd) and similar rushing (66th). That fits a mix that leaned on the working unit, but the cause (quarterback play, personnel, game plans) is not identified.
-- **C-20261222T0408Z-Q-012-S1** (inconclusive, reviewed_with_qualifications): When underdogs won with the big-play edge but not the efficiency edge, that edge came mostly from explosive runs, as it did for favorites. The dropback share of the explosive edge was 0.36 (CI 0.26 to 0.46) in 259 underdog wins and 0.29 (CI 0.21 to 0.36) in 364 favorite wins; the difference of +0.07 (CI -0.05 to +0.20) leaves the preregistered rule inconclusive. Part of the rushing lean is definitional: the data counts a run of 10 yards as explosive but a pass only at 20, so explosive runs are more common by construction.
 
 ## Research allocation
 
-accountability: 10, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 7, teams: 9
+accountability: 10, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 7, teams: 10
 
 ## Corrections and quarantine
 
@@ -86,8 +87,6 @@ accountability: 10, coaching: 10, competition: 5, economics: 1, history: 1, matc
 
 ## Unresolved questions
 
-- Whether recovery reflects the staff or selection on staying two seasons [U].
-- Defensive-only four-class blue-chip share per team-season (team-level aggregate, no names) for 2015-2024 classes; with it, the preregistered step 2 can run unchanged.
 - Drive start position for 2016-2026 regular seasons (owner data request open since 2026-12-16) [U].
 - Part 3 box-score markers and half-time leads for all four games, once official box data are readable or retained.
 - Classification of each miss (understood, misunderstood, not foreseeable) needs those markers.
@@ -101,12 +100,14 @@ accountability: 10, coaching: 10, competition: 5, economics: 1, history: 1, matc
 - Whether coordinator and player departures accompany strong-offense coaching losses.
 - Field position's contribution (not retained).
 - Replication on 2016-2024 once regular-season-only special-teams counts exist for those seasons.
+- Whether the production model's gaps carry the same power-versus-Group-of-Five residual.
+- Why the edge concentrates in small-gap games (12 games).
 
 ## Queue (top 8)
 
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
-- C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
 - C-20261223T1608Z-Q-025-S1-S1 [accountability, backlog]: In the C-20261223T1608Z-Q-025-S1 replay, does the early-season advantage of a preseason prior survive a difficulty adjus
+- C-20261224T0412Z-Q-029-S1-S1 [accountability, backlog]: Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of
 
 ## Escalations for the owner
 

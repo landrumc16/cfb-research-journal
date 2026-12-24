@@ -1,0 +1,232 @@
+{
+ "cycle_id": "C-20261224T0412Z-Q-029-S1",
+ "item_id": "C-20261220T0009Z-Q-029-S1",
+ "question": "Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conference games (weeks 4-6, where gaps exist) show the same conference pattern as C-20261220T0009Z-Q-029's descriptive residuals (power conferences beating their gap, Group of Five falling short)? Preregister; 2017-2024 only, 2025 excluded.",
+ "pillar": "teams",
+ "relevance": "Separates a real conference bias in the replay from an artefact of reconstructing ratings from thinly linked late-season gaps.",
+ "existing_knowledge": [
+  "C-20261220T0009Z-Q-029 (desk A, qualified on review): no reliable exposure effect; descriptive next-season conference residuals against reconstructed ratings ranged from Big 12 +10.8 to Mid-American -11.4, with a warning that the reconstruction is thinly linked across conferences.",
+  "No prior cycle tested residuals on the replay's own pregame gaps by conference."
+ ],
+ "expected_value": "Tells matchup evaluation whether the incumbent method's gaps understate power-conference teams against Group of Five opponents, which matters for every non-conference forecast.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 records dropped on read (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Primary M with bootstrap CI and preregistered rule applied (suspended if fewer than 30 primary games); secondaries (a)-(c) reported.",
+ "period": {
+  "start": "2017",
+  "end": "2024",
+  "note": "regular-season FBS vs FBS games 2017-2024 with v8 replay pregame gaps (weeks 4-14); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) not used"
+ },
+ "hypothesis": "H: in power-vs-Group-of-Five cross-conference games in weeks 4-6, the power side's mean residual M against the calibrated replay gap is positive. Supported if the 95% CI of M is entirely above 0; contradicted if entirely below 0; inconclusive otherwise; suspended below 30 games.",
+ "method": "replay_gaps.py matches 3,954 gap records (2017-2024) to regular-season FBS-vs-FBS games in research/v8/team-games (all margins agree with the records), calibrates home margin = a + b*gap by OLS on all of them (a -0.41, b 0.975, residual SD 16.0), and averages the residual from the power side in power-vs-Group-of-Five games (home_power/away_power flags; conferences from team_conf). Game-level bootstrap, 2,000 reps, seed 20261224, refitting the calibration each rep. Post-hoc (not preregistered): posthoc_nonlinearity.py compares same-conference favourites at matching gap sizes. Note: the preregistration header says 04:13Z; the claim and the preregistration were written at about 04:10-04:11Z and pushed before any residual was computed.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "On the replay's own pregame gaps, power-conference teams did better than the gap against Group of Five opponents in weeks 4-6 by 3.68 points per game (32 games, CI -1.21 to 8.18), so the preregistered rule gives inconclusive. Over weeks 4-14 (129 games) the edge was 4.08 (CI 1.37 to 6.5), and same-conference favourites at matching gaps showed none, so gap size does not explain it. Q-029's conference-by-conference ordering did not reappear (correlation 0.045), so those large conference gaps were probably mostly the reconstruction.",
+ "claims": [
+  {
+   "text": "In 32 power-vs-Group-of-Five cross-conference games in weeks 4-6 of 2017-2024 with replay gaps, the power side's mean margin residual against the calibrated gap was 3.68 points (CI -1.21 to 8.18); the preregistered verdict is inconclusive. No such game had a gap in 2020.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2017-2024 with v8 replay pregame gaps (weeks 4-14); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/replay_gaps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_weeks_4_6, preregistered_verdict, primary_games_by_season"
+    }
+   ]
+  },
+  {
+   "text": "Over weeks 4-14 (129 power-vs-Group-of-Five games) the power side's mean residual was 4.08 (CI 1.37 to 6.5), a preregistered descriptive secondary.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2017-2024 with v8 replay pregame gaps (weeks 4-14); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/replay_gaps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.a_weeks_4_14"
+    }
+   ]
+  },
+  {
+   "text": "Post-hoc: same-conference favourites with gaps in the same range (6.9-39.0 points) had a mean residual of -0.04 (n 2002, CI -0.72 to 0.65), against 3.17 for power favourites over Group of Five teams (n 91, CI -0.03 to 6.39); the edge is not a gap-size effect.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2017-2024 with v8 replay pregame gaps (weeks 4-14); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/posthoc_nonlinearity.json",
+     "label": "D",
+     "stance": "for",
+     "note": "post-hoc, not preregistered"
+    }
+   ]
+  },
+  {
+   "text": "Conference mean residuals on the replay's own gaps (weeks 4-14 cross-conference) correlated 0.045 with Q-029's reconstruction-based residuals across 10 conferences; Big 12 was +10.8 there and -5.8 here (3 games), Mid-American -11.4 there and -3.0 here.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2017-2024 with v8 replay pregame gaps (weeks 4-14); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/replay_gaps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.b_conference_means_weeks_4_14, b_corr_with_Q029_descriptive"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model shares the replay's power-versus-Group-of-Five residual is unknown; production pregame gaps by game are not examined here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2017-2024 with v8 replay pregame gaps (weeks 4-14); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/replay_gaps.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a: not examined"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Power-side residuals are positive in the primary window and in weeks 4-14, where the interval excludes zero [D].",
+  "Same-conference favourites at matching gaps show no such residual (post-hoc) [D]."
+ ],
+ "evidence_against": [
+  "The primary interval includes zero (-1.21) on only 32 games [D].",
+  "The weeks 4-14 edge leans on 12 games with small gaps (0-7 points) whose power-side residual was +15.1; in the 14-21 band it was +0.8 (post-hoc) [D].",
+  "The bootstrap resamples games independently, not by team or season, so intervals may be too narrow [I].",
+  "Big 12 and Big Ten had only 3 and 13 cross-conference games with gaps, so conference-level comparisons are very noisy [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/replay_gaps.json",
+   "sha256": "1488158c8a5cb8a3cb4ed7c86cc9b7abac2aad94b860be93ac5fe4ff45b01403",
+   "role": "output of replay_gaps.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T0412Z-Q-029-S1/posthoc_nonlinearity.json",
+   "sha256": "63217e6900629f8dee35d46552fc6f58fca8d4bae270aa7c3589dc775555b2eb",
+   "role": "output of posthoc_nonlinearity.py (post-hoc)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261220T0009Z-Q-029/conference_exposure.json",
+   "sha256": "8a1829b4c34182c9d83f0d85ec843b1ba0a078f1855f58e69a5278355e9b1bb2",
+   "role": "origin descriptive residuals (comparison only)"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261224T0412Z-Q-029-S1/replay_gaps.py",
+  "research/autonomous/work/C-20261224T0412Z-Q-029-S1/posthoc_nonlinearity.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the production model's gaps carry the same power-versus-Group-of-Five residual.",
+  "Why the edge concentrates in small-gap games (12 games)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of Five opponents, 2017-2024 regular season, judged by margin residuals against the forecast, 2025 excluded? Preregister; stop if per-game production forecasts are not retained.",
+   "relevance": "Checks whether the replay's +4-point power-side residual in C-20261224T0412Z-Q-029-S1 applies to the published model.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 1,
+ "publication": {
+  "headline": "Power-conference teams beat a replay model's pregame gap vs Group of Five foes by about 4 points, 2017-2024",
+  "summary": "From 2017 to 2024, power-conference teams beat the replay model's pregame gap against Group of Five opponents by about 4 points a game in weeks 4-14, though the preset early-season test (weeks 4-6, 32 games) did not clear the preset bar. Earlier conference-by-conference gaps did not hold up. Whether the published model shares this is not known.",
+  "categories": [
+   "matchup",
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-24T04:10:40Z",
+ "finished_at": "2026-12-24T04:12:12Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}
