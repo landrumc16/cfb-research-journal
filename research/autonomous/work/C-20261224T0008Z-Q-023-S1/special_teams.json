@@ -1,0 +1,55 @@
+{
+ "teams": 138,
+ "games_missing_opponent_row": 0,
+ "league_fg_rate_by_bin": {
+  "under_30": 0.93,
+  "30_39": 0.846,
+  "40_49": 0.661,
+  "50_plus": 0.497
+ },
+ "sd": {
+  "off_sr": 0.041,
+  "def_sr": 0.039,
+  "to": 0.488,
+  "fg_poe": 0.505,
+  "ret_td": 0.815,
+  "y": 9.67
+ },
+ "R2_M0": 0.8536,
+ "R2_M1": 0.8773,
+ "dR2": 0.0237,
+ "ci95_dR2": [
+  0.0096,
+  0.0477
+ ],
+ "preregistered_verdict": "inconclusive",
+ "M1_coefficients": {
+  "intercept": 4.333,
+  "off_sr": 121.247,
+  "def_sr": -129.476,
+  "to": 4.502,
+  "fg_poe": 2.225,
+  "ret_td": 1.161
+ },
+ "ci95_fg_poe_coef": [
+  1.2029,
+  3.1878
+ ],
+ "ci95_ret_td_coef": [
+  0.3132,
+  2.1657
+ ],
+ "standardized_M1": {
+  "off_sr": 0.52,
+  "def_sr": -0.519,
+  "to": 0.227,
+  "fg_poe": 0.116,
+  "ret_td": 0.098
+ },
+ "secondary_punting": {
+  "teams": 138,
+  "R2_M1": 0.8773,
+  "R2_M2": 0.8773,
+  "punt_avg_coef": 0.03
+ }
+}

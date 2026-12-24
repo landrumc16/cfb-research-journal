@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-24 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-24 00:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261224T0008Z-Q-023-S1 | competition | Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), h | inconclusive | researcher_finding |
 | C-20261223T2012Z-Q-002-S2-S1 | coaching | Among off-season head-coach changes (single coach listed for the prior season), is the year-1 offensive declin | inconclusive | independently_reviewed |
 | C-20261223T1608Z-Q-025-S1 | accountability | As a labelled proxy until a model replay exists: in an independent season-to-date margin-rating replay built f | inconclusive | researcher_finding |
 | C-20261223T1208Z-Q-005-S1 | schemes | Under a continuing head coach, are sharp season-to-season tempo swings concentrated in seasons with a new offe | suspended | independently_reviewed |
@@ -62,6 +63,7 @@ Generated 2026-12-24 00:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261224T0008Z-Q-023-S1** (inconclusive, researcher_finding): Using the first regular-season-only special-teams counts (2026, 138 FBS teams), field-goal kicking and return touchdowns added a small amount of explained season margin beyond offense, defense and turnovers: R-squared rose from 0.854 to 0.877 (gain 0.024, CI 0.0096 to 0.048). The interval's lower end sits just below the preset 0.01 bar, so the rule gives inconclusive. Both terms mattered in the expected direction: each field-goal point over expectation per game went with 2.2 points of margin (CI 1.2 to 3.2) and each net return-TD point with 1.2 (CI 0.3 to 2.2). Field position could not be included, punting average added nothing, and this is one season only.
 - **C-20261223T2012Z-Q-002-S2-S1** (inconclusive, independently_reviewed): Off-season changes after a top-third offense (36) fell 17.8 percentile points beyond expectation in year one (CI -26.78 to -7.39); the other 80 fell 6.7 (CI -13.08 to 0.12). The difference, -11.1 (CI -23.23 to 1.36), includes zero, so the preregistered rule gives inconclusive. Against top-third teams that kept their coach, the gap was -19.03 (CI -28.22 to -8.65). Top third is only a proxy for a coach hired away.
 - **C-20261223T1608Z-Q-025-S1** (inconclusive, researcher_finding): In an independent rating replay (not the production model), early-season win probabilities were not detectably worse than later ones when a preseason prior from the previous season was used. Over 2016-2024, weeks 1-4 had a Brier score of 0.179 (1,663 games) and weeks 5-14 0.185 (4,652); the difference, -0.005 (CI -0.016 to +0.006), includes zero, so the preregistered rule gives inconclusive. Early weeks had more lopsided games (mean absolute margin 18.6 vs 16.2 points), which makes them easier to call, and the replay's early probabilities were slightly too cautious (calibration slope 1.15, CI 1.03 to 1.31). Without a prior (2026, since 2025 is reserved), weeks 1-4 scored 0.227 against 0.212 later, with a calibration slope of 0.32 (CI -0.26 to 1.32): unreliable early probabilities. The result concerns this replay only.
 - **C-20261223T1208Z-Q-005-S1** (suspended, independently_reviewed): The test cannot be run with retained data or within a cycle's source limits. Only 12 coordinator records are retained, nearly all for 2025-2026 (one 2022 record). Under Q-005's definitions there are 514 continuing-coach team-season transitions in 2016-2024 regular seasons, 143 of them sharp tempo swings (25 percentile points or more), so at least 286 verified offensive-coordinator facts would be needed for the swings alone, plus a comparison set of non-sharp seasons. At 10 official documents per cycle, with the institution directory covering 8 schools, gathering them would take dozens of cycles of document reading. Suspended pending an owner decision on a coordinator-history source.
@@ -73,11 +75,10 @@ Generated 2026-12-24 00:11 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261222T1208Z-Q-003-S1** (inconclusive, independently_reviewed): New head coaches' first-year run-defense dip looks largely temporary, but the evidence cannot confirm it. Among 83 new coaches who stayed at least two seasons (2019-2023 starts), run-defense quality in year 1 was 12.1 percentile points below what the prior level and recruited talent predicted (CI -18.1 to -6.3); two seasons after the last pre-change year it was 1.3 points below (CI -8.0 to +5.9). The point estimate is that about 90% of the cost was recovered, but the interval (31% to 161%) leaves the preregistered rule inconclusive. Whether the cost is larger after a strong inherited defense is not determined (-2.5, CI -14.0 to +10.9). Pass defense showed a smaller dip (-5.5) with less recovery (-3.1 in year 2).
 - **C-20261222T0810Z-Q-019** (inconclusive, independently_reviewed): A coordinator change does not explain Iowa's 2024 run-heavy season or its 2026 return to balance: Michigan State's official flip card for the Oct. 19, 2024 game lists Iowa's offensive coordinator as Tim Lester, the same coordinator verified for 2026. The card lists several Iowa quarterbacks but marks no starter, so 2024 quarterback continuity remains unverified. Descriptively, 2024's run share (94th percentile) came with weak passing efficiency (10th percentile) and above-average rushing (68th), while 2026's balance (47th) came with strong passing (82nd) and similar rushing (66th). That fits a mix that leaned on the working unit, but the cause (quarterback play, personnel, game plans) is not identified.
 - **C-20261222T0408Z-Q-012-S1** (inconclusive, reviewed_with_qualifications): When underdogs won with the big-play edge but not the efficiency edge, that edge came mostly from explosive runs, as it did for favorites. The dropback share of the explosive edge was 0.36 (CI 0.26 to 0.46) in 259 underdog wins and 0.29 (CI 0.21 to 0.36) in 364 favorite wins; the difference of +0.07 (CI -0.05 to +0.20) leaves the preregistered rule inconclusive. Part of the rushing lean is definitional: the data counts a run of 10 yards as explosive but a pass only at 20, so explosive runs are more common by construction.
-- **C-20261222T0011Z-Q-013-S1** (contradicted, independently_reviewed): Even at the extremes, the most pass-heavy offenses did not lose extra efficiency against the most sack-prone defenses. With top-decile cells (about 93-95 offense-games each), the difference-in-differences was +0.020 success rate (CI -0.006 to +0.045), the opposite of the hypothesised loss, and a loss of 0.015 or more is ruled out, so the preregistered rule gives contradicted. Descriptively, those offenses did better than expected on dropbacks (+0.040, CI +0.004 to +0.076) and took fewer sacks than expected (-0.032 per dropback, CI -0.054 to -0.010) against top pass rushes. Later-season games pointed the same way (+0.030). Cells are small, and no scheme explanation is tested.
 
 ## Research allocation
 
-accountability: 10, coaching: 10, competition: 4, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 7, teams: 9
+accountability: 10, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 6, personnel: 5, schemes: 7, teams: 9
 
 ## Corrections and quarantine
 
@@ -85,8 +86,6 @@ accountability: 10, coaching: 10, competition: 4, economics: 1, history: 1, matc
 
 ## Unresolved questions
 
-- Iowa's 2024 starting quarterback(s) and their availability by game.
-- What improved Iowa's passing efficiency from 2024 to 2026.
 - Whether recovery reflects the staff or selection on staying two seasons [U].
 - Defensive-only four-class blue-chip share per team-season (team-level aggregate, no names) for 2015-2024 classes; with it, the preregistered step 2 can run unchanged.
 - Drive start position for 2016-2026 regular seasons (owner data request open since 2026-12-16) [U].
@@ -100,12 +99,13 @@ accountability: 10, coaching: 10, competition: 4, economics: 1, history: 1, matc
 - Why 2026 weeks 5-14 were harder to call than 2016-2024's in this replay.
 - Departure reasons for off-season changes (hired away, fired after the season, retired) are not retained.
 - Whether coordinator and player departures accompany strong-offense coaching losses.
+- Field position's contribution (not retained).
+- Replication on 2016-2024 once regular-season-only special-teams counts exist for those seasons.
 
 ## Queue (top 8)
 
-- C-20261216T1610Z-Q-023-S1 [competition, backlog]: Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of
-- C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- C-20261220T0009Z-Q-029-S1 [teams, backlog]: Using the v8 incumbent-method replay's pregame gaps directly (no rating reconstruction), do early next-season cross-conf
 - C-20261223T1608Z-Q-025-S1-S1 [accountability, backlog]: In the C-20261223T1608Z-Q-025-S1 replay, does the early-season advantage of a preseason prior survive a difficulty adjus
 
 ## Escalations for the owner

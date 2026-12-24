@@ -1,0 +1,175 @@
+{
+ "cycle_id": "C-20261224T0008Z-Q-023-S1",
+ "item_id": "C-20261216T1610Z-Q-023-S1",
+ "question": "Once regular-season-only special-teams data is provided by the owner (escalation of C-20261216T1610Z-Q-023), how much of game or season margin do field position, field-goal efficiency by distance and return touchdowns explain beyond offensive and defensive efficiency? Do not start before that data exists.",
+ "pillar": "competition",
+ "relevance": "Completes Q-023's suspended margin question without touching reserved postseason games.",
+ "existing_knowledge": [
+  "C-20261216T1610Z-Q-023 (suspended, reviewed): no clean regular-season special-teams measure was retained; escalation 2026-12-16.",
+  "C-20261222T2008Z-Q-018-S2 (reviewed): drive or game starting field position is not retained, so field position cannot enter.",
+  "data/knowledge/acquired/special_teams_plays-2026.json (added to the production overlay 2026-12-23): team-season counts, scope 'regular-season games only (no bowl or CFP games)'; 2016-2024 files of the same kind include postseason plays."
+ ],
+ "expected_value": "First estimate of how much kicking and return scoring move season margin once offense, defense and turnovers are known.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games/2026.json.gz, data/knowledge/acquired/special_teams_plays-2026.json (production overlay); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data (2016-2024 special-teams files not used)"
+ },
+ "completion_criteria": "Preregistered 2026 models fitted and the decision rule applied; multi-season and field-position parts recorded as open.",
+ "period": {
+  "start": "2026",
+  "end": "2026",
+  "note": "2026 FBS regular season (weeks 1-14), the only retained regular-season-only special-teams file; 2016-2024 files include postseason (R-POST) and 2025 is reserved; neither used"
+ },
+ "preregistration": "research/autonomous/work/C-20261224T0008Z-Q-023-S1/preregistration.md",
+ "hypothesis": "H: field-goal points over expectation and net return-TD points add a meaningful share of season margin per game beyond offensive and defensive success rate and turnover margin. Supported if the 95% CI of dR2 lies entirely above 0.01; contradicted if entirely below 0.01; inconclusive otherwise.",
+ "method": "special_teams.py aggregates 2026 regular-season team-games for 138 FBS teams (margin per game, offensive success rate, defensive success rate allowed from opponents' rows, turnover margin per game), builds FG points over expectation from league make rates by distance bin and net return-TD points from the special-teams counts, and compares OLS M0 (efficiency + turnovers) with M1 (+ special teams); team bootstrap, 2,000 reps, seed 20261224.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "Using the first regular-season-only special-teams counts (2026, 138 FBS teams), field-goal kicking and return touchdowns added a small amount of explained season margin beyond offense, defense and turnovers: R-squared rose from 0.854 to 0.877 (gain 0.024, CI 0.0096 to 0.048). The interval's lower end sits just below the preset 0.01 bar, so the rule gives inconclusive. Both terms mattered in the expected direction: each field-goal point over expectation per game went with 2.2 points of margin (CI 1.2 to 3.2) and each net return-TD point with 1.2 (CI 0.3 to 2.2). Field position could not be included, punting average added nothing, and this is one season only.",
+ "claims": [
+  {
+   "text": "In 2026 FBS regular-season data (138 teams), adding field-goal points over expectation and net return-TD points to offensive and defensive success rate and turnover margin raised R-squared of margin per game from 0.8536 to 0.8773 (gain 0.0237, CI 0.0096 to 0.0477), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season (weeks 1-14), the only retained regular-season-only special-teams file; 2016-2024 files include postseason (R-POST) and 2025 is reserved; neither used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0008Z-Q-023-S1/special_teams.json",
+     "label": "D",
+     "stance": "for",
+     "note": "R2_M0, R2_M1, dR2, ci95_dR2, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Each field-goal point over expectation per game was associated with 2.23 points of margin per game (CI 1.20 to 3.19) and each net return-TD point per game with 1.16 (CI 0.31 to 2.17), holding efficiency and turnovers fixed.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season (weeks 1-14), the only retained regular-season-only special-teams file; 2016-2024 files include postseason (R-POST) and 2025 is reserved; neither used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0008Z-Q-023-S1/special_teams.json",
+     "label": "D",
+     "stance": "for",
+     "note": "M1_coefficients, ci95_fg_poe_coef, ci95_ret_td_coef"
+    }
+   ]
+  },
+  {
+   "text": "2026 league field-goal make rates by distance were 0.930 under 30 yards, 0.846 from 30-39, 0.661 from 40-49 and 0.497 from 50 or more.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season (weeks 1-14), the only retained regular-season-only special-teams file; 2016-2024 files include postseason (R-POST) and 2025 is reserved; neither used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0008Z-Q-023-S1/special_teams.json",
+     "label": "D",
+     "stance": "for",
+     "note": "league_fg_rate_by_bin"
+    }
+   ]
+  },
+  {
+   "text": "Gross punting average added nothing measurable (R-squared unchanged at 0.8773).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season (weeks 1-14), the only retained regular-season-only special-teams file; 2016-2024 files include postseason (R-POST) and 2025 is reserved; neither used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0008Z-Q-023-S1/special_teams.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_punting"
+    }
+   ]
+  },
+  {
+   "text": "How much field position explains, and whether the 2026 pattern holds in other seasons, is unknown: field position is not retained and earlier special-teams files include postseason games.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season (weeks 1-14), the only retained regular-season-only special-teams file; 2016-2024 files include postseason (R-POST) and 2025 is reserved; neither used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/cycles/C-20261222T2008Z-Q-018-S2.json",
+     "label": "U",
+     "stance": "for",
+     "note": "field position not retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Both special-teams coefficients are positive with intervals excluding zero, and the R-squared gain's interval is almost entirely above 0.01 [D]."
+ ],
+ "evidence_against": [
+  "The field-goal coefficient (2.2) is about twice the points-accounting value of 1, so FG efficiency may partly stand for something else (for example kicker range changing fourth-down decisions, or field position) [I].",
+  "One season and 138 teams; a single season's return touchdowns are rare and noisy [I].",
+  "Margin includes games against FCS opponents, and the special-teams counts may too; efficiency measures are not opponent-adjusted [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261224T0008Z-Q-023-S1/special_teams.json",
+   "sha256": "b7060b061643fe2bce3f6ee3bd3d82999a2f0c79751ece56807e89244f93ff9c",
+   "role": "output of special_teams.py"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2026.json",
+   "sha256": "d610c812ffd377f50536880fc935a9129f14b2c544a9a78d7bc200c6d27a4e27",
+   "role": "input (production overlay, read-only)"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay, read-only)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261224T0008Z-Q-023-S1/special_teams.py"
+ ],
+ "usage": {
+  "minutes": 30,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Field position's contribution (not retained).",
+  "Replication on 2016-2024 once regular-season-only special-teams counts exist for those seasons."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Field goals and return touchdowns added a little to 2026 margins beyond offense and defense; not confirmed",
+  "summary": "In the 2026 regular season, teams' field-goal accuracy against distance-based expectations and their return touchdowns explained a small extra share of scoring margin after offense, defense and turnovers, but the gain fell just short of the preset bar. This is one season, and field position could not be measured.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-24T00:08:41+00:00",
+ "finished_at": "2026-12-24T00:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

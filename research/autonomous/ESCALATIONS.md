@@ -136,3 +136,9 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   with 8 schools in the institution directory. For the owner, if wanted: designate or approve a source for a
   team-by-season FBS offensive-coordinator history 2016-2024 (staff roles only, as already recorded for 2026), or
   approve a multi-cycle verification programme within current limits. No CFBD call requested.
+
+- **2026-12-24 00:4x UTC, research desk A, status of the 2026-12-16 special-teams data request (no action taken).**
+  A regular-season-only special-teams file now exists for 2026 (data/knowledge/acquired/special_teams_plays-2026.json),
+  and C-20261224T0008Z-Q-023-S1 used it (inconclusive, one season). The 2016-2024 files of the same kind still include
+  bowl and CFP plays, so they cannot be used for fitting under R-POST. For the owner, if wanted: regenerate 2016-2024
+  with the same regular-season-only scope, so the result can be checked across seasons. No CFBD call requested.
