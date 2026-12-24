@@ -852,6 +852,30 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
    "closed_by": "C-20261224T2014Z-Q-033-S1"
+  },
+  {
+   "id": "Q-034",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261224T0412Z-Q-029-S1, C-20261224T1608Z-Q-033 and C-20261224T2014Z-Q-033-S1: the power-side residual of about 4 points is unexplained by special teams and untestable by late-game fields.",
+   "pillar": "matchups",
+   "question": "Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025 excluded) differ by site: power team at home, away, or neutral? Preregister.",
+   "relevance": "A home-heavy residual would point to the replay's single home-field term understating home edge in these games; an even split points elsewhere.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-035",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261224T1225Z-Q-032: net return-TD points persist weakly (r about 0.15) across seasons.",
+   "pillar": "personnel",
+   "question": "Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiting aggregates in research/v6/foundation.json.gz), 2016-2024 regular season, 2025 excluded, beyond power-conference membership? Preregister.",
+   "relevance": "Tests whether the weak persistence of return touchdowns reflects roster speed and talent rather than special-teams coaching or chance.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

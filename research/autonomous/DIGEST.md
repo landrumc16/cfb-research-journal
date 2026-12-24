@@ -1,6 +1,6 @@
 # Autonomous research digest
 
-Generated 2026-12-24 20:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-24 20:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
@@ -109,6 +109,8 @@ accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matc
 
 ## Queue (top 8)
 
+- Q-035 [personnel, backlog]: Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiting aggrega
+- Q-034 [matchups, backlog]: Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261224T0412Z-Q-029-S1-S1 [accountability, backlog]: Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of
 
