@@ -1,0 +1,236 @@
+{
+ "cycle_id": "C-20261224T2014Z-Q-033-S1",
+ "item_id": "C-20261224T1608Z-Q-033-S1",
+ "question": "Is the replay's power-side residual against Group of Five opponents (about 4 points, weeks 4-14, 2017-2024) concentrated in the second half of games (late-game scoring or depth), judged by the team-game late_plays and late_succ fields relative to each team's own season rates? Preregister; regular season only, 2025 excluded.",
+ "pillar": "matchups",
+ "relevance": "Tests depth or fourth-quarter strength as an explanation after special teams was ruled out.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 (desk B; qualified on review): power-side residual of about 4 points against the replay's gaps in weeks 4-14.",
+  "C-20261224T1608Z-Q-033 (desk A): special teams explain about 0.4 of those points (contradicted); 82 power vs Group of Five games, residual 4.15.",
+  "Production definition: late_plays / late_succ count only 4th-quarter or overtime plays within 8 points; quarter or half scores are not retained."
+ ],
+ "expected_value": "Would say whether power teams' edge over the replay's gap comes from late-game strength in close games.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "C with season-block CI and the preregistered rule applied; suspended if fewer than 30 games have late_plays >= 5 for both offenses.",
+ "period": {
+  "start": "2017",
+  "end": "2024",
+  "note": "regular-season power vs Group of Five cross-conference FBS games, weeks 4-14, 2017-2024, with v8 replay gaps; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+ },
+ "hypothesis": "H: the power edge is concentrated late: C = mean(D_late - D_all) > 0, where D_late and D_all are power-minus-Group-of-Five excesses of late and overall success rate over each team's leave-this-game-out season rates. Supported if C's 95% CI is above 0, contradicted if below 0, inconclusive otherwise; suspended below 30 qualifying games.",
+ "method": "late.py imports C-20261224T1608Z-Q-033/st_gap.py's rows, calibration and selection (82 games) without its output step, computes per-team-game late and overall success-rate excesses against leave-this-game-out season totals (FBS-vs-FBS regular-season games), and keeps games where both offenses had at least 5 late plays; season-block bootstrap 2,000 reps, seed 20261224.",
+ "verdict": "suspended",
+ "confidence": "low",
+ "summary": "Retained data cannot answer this. Only 13 of the 82 power vs Group of Five games (weeks 4-14, 2017-2024) were close enough late for both offenses to log 5 or more plays in the late, within-8-points window, below the preset 30, so the investigation is suspended. On those few games the late-versus-overall difference was -0.0111 in success rate (CI -0.0789 to 0.0195). Testing depth in lopsided games would need quarter or half scoring, which is not retained.",
+ "claims": [
+  {
+   "text": "Of 82 power vs Group of Five cross-conference games with replay gaps (weeks 4-14, 2017-2024), 13 had at least 5 late (4th quarter or overtime, within 8 points) plays for both offenses and 18 had at least 1; the preregistered minimum of 30 was not met, so the verdict is suspended.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season power vs Group of Five cross-conference FBS games, weeks 4-14, 2017-2024, with v8 replay gaps; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T2014Z-Q-033-S1/late.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_late_plays_ge_5.n_close_late, secondary_d_late_plays_ge_1.n_close_late, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "On the 13 qualifying games, power-minus-Group-of-Five late success-rate excess minus overall excess was -0.0111 (CI -0.0789 to 0.0195); descriptive only.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season power vs Group of Five cross-conference FBS games, weeks 4-14, 2017-2024, with v8 replay gaps; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T2014Z-Q-033-S1/late.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_late_plays_ge_5.C"
+    }
+   ]
+  },
+  {
+   "text": "The replay residual was -3.8277 points in close-late games and 5.6499 in the rest; because closeness late is defined by how the game went, this split is outcome-selected and says nothing about where in the game the edge arises.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season power vs Group of Five cross-conference FBS games, weeks 4-14, 2017-2024, with v8 replay gaps; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T2014Z-Q-033-S1/late.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_late_plays_ge_5.res_close, res_other"
+    }
+   ]
+  },
+  {
+   "text": "Whether the power-side edge comes from late-game depth in games that were not close is unknown; quarter or half scores and non-close late plays are not retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season power vs Group of Five cross-conference FBS games, weeks 4-14, 2017-2024, with v8 replay gaps; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T2014Z-Q-033-S1/late.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a: not retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "The late window exists only in games close in the 4th quarter, which are mostly games where the power favourite underperformed, so the measure cannot see depth in typical power vs Group of Five games [I].",
+  "Overall success-rate excess was 0.1251 for the power side across all 82 games, which mainly reflects facing weaker opponents than in the teams' own season mix, not a residual against the gap [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261224T2014Z-Q-033-S1/late.json",
+   "sha256": "670b8290a1a532488140c33dbde341801bce3495d2dce35a8257345d4d34c392",
+   "role": "output of late.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.py",
+   "sha256": "2b961af478023c81e95e84c008eecefbfdcf9ee3900035e6a0f593ccb9762486",
+   "role": "selection code imported"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2016.json",
+   "sha256": "2b665e45e87208066f54b6401ecb1f42cad5aa1cc40ff7f877e2bd76426d8044",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2017.json",
+   "sha256": "0847f257bf42fb6c0fe9d594189cf2e9225feda3f536d463f1aa5d6e8b6dd160",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2018.json",
+   "sha256": "5283ffe7a0a542bd162927bf2b936abe6e12463eadfa0bb8f9adfb8e774e5039",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2019.json",
+   "sha256": "a4364cfd083e068e466fd580a9770337fd843eb949bfa2c36ea98d76fd0c2d48",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2020.json",
+   "sha256": "0daadf16f1b049135b34e2cecb9f7201e5e50e474f88d6938db38bb9dfbc0a51",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2021.json",
+   "sha256": "2932a82ba4bc7fc133658c595e380e36924ae16d3c30f81b951c1bee9fbe2db9",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2022.json",
+   "sha256": "76a6d4de799f75fa4b5c64e0d3c39e30706088c2dbfcad4c1629149ea16b1bee",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2023.json",
+   "sha256": "71c5d05f4e80fb49f3999bfbff2cd0b236c270cc0c1c52a4b1b769189071da13",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2024.json",
+   "sha256": "a9ee62fd4fcadf994df40875862fe7d1cbb1d941a75eebd104cc8b7f1eeda8af",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261224T2014Z-Q-033-S1/late.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Per-team-game quarter or half scoring (or non-close late plays) would be needed to test depth; not retained.",
+  "Where in the game the roughly 4-point power-side residual arises."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": null,
+ "started_at": "2026-12-24T20:11:38Z",
+ "finished_at": "2026-12-24T20:12:42Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

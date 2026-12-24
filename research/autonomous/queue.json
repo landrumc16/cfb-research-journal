@@ -847,11 +847,11 @@
    "feasibility": 2,
    "urgency": 1,
    "id": "C-20261224T1608Z-Q-033-S1",
-   "status": "backlog",
+   "status": "suspended",
    "origin": "C-20261224T1608Z-Q-033",
    "depth": 1,
-   "claimed_at": "2026-12-24T20:11:38Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261224T2014Z-Q-033-S1"
   }
  ]
 }
