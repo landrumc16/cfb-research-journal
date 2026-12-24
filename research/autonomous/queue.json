@@ -793,11 +793,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261223T1608Z-Q-025-S1-S1",
-   "status": "claimed",
+   "status": "closed",
    "origin": "C-20261223T1608Z-Q-025-S1",
    "depth": 2,
-   "claimed_at": "2026-12-24T08:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261224T0808Z-Q-025-S1-S1"
   },
   {
    "pillar": "accountability",

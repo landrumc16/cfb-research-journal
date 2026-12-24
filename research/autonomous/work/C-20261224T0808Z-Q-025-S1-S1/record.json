@@ -1,0 +1,158 @@
+{
+ "cycle_id": "C-20261224T0808Z-Q-025-S1-S1",
+ "item_id": "C-20261223T1608Z-Q-025-S1-S1",
+ "question": "In the C-20261223T1608Z-Q-025-S1 replay, does the early-season advantage of a preseason prior survive a difficulty adjustment (Brier skill against a margin-only baseline, or restricting to games with |predicted margin| under 14), 2016-2024, regular season, 2025 excluded? Preregister.",
+ "pillar": "accountability",
+ "relevance": "Separates the prior's value from the easier early-season schedule.",
+ "existing_knowledge": [
+  "C-20261223T1608Z-Q-025-S1 (reviewed, qualified): raw Brier weeks 1-4 0.179 vs weeks 5-14 0.185 with a prior (dB -0.0052, CI -0.016 to +0.006).",
+  "Review of Q-025-S1 (desk B): against a same-season hindsight benchmark, early excess Brier exceeded late by +0.0072 (CI -0.0020 to +0.0161); this cycle uses the other route the question names (restriction to competitive games) rather than repeating that benchmark."
+ ],
+ "expected_value": "Says whether the replay's early-season probabilities are as good as later ones once both are judged on games of similar difficulty.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024, data/knowledge/acquired/games-2015.json; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; postseason excluded"
+ },
+ "completion_criteria": "Preregistered restriction and bands computed and the decision rule applied.",
+ "period": {
+  "start": "2015",
+  "end": "2024",
+  "note": "regular-season FBS vs FBS games 2016-2024 (2015 only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/preregistration.md",
+ "hypothesis": "H: the early-season advantage survives restriction to competitive games. With hindsight |margin| < 14: supported if dB = Brier(1-4) - Brier(5-14) has a 95% CI entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "difficulty.py reuses replay.py's functions (not its output) to regenerate the 6,315 replay probabilities, adds a hindsight margin from a full-season ridge fit used only to define difficulty strata, and compares weeks 1-4 with 5-14 within strata; (season, week) block bootstrap, 2,000 reps, seed 20261224.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "In the independent replay (not the production model), the small early-season edge in raw Brier score does not survive a difficulty adjustment. On games that were competitive in hindsight (hindsight margin under 14 points; 966 early, 3,066 later), weeks 1-4 and weeks 5-14 scored the same (0.2454 vs 0.2456; difference -0.0002, CI -0.0145 to +0.0138), so the preregistered rule gives inconclusive. The raw edge came from schedule: 24% of early games were hindsight mismatches of 21 points or more, against 15% later. Within mismatches the early weeks were clearly worse (difference +0.029 to +0.035, intervals above zero), because early ratings were not yet sharp enough to call them as confidently.",
+ "claims": [
+  {
+   "text": "On replay games with hindsight margin under 14 points (2016-2024), weeks 1-4 Brier was 0.2454 (966 games) and weeks 5-14 0.2456 (3,066); difference -0.0002 (CI -0.0145 to +0.0138), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2016-2024 (2015 only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/difficulty.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_hindsight_abs_lt_14, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Hindsight mismatches of 21 points or more made up 24.2% of weeks 1-4 games and 14.9% of weeks 5-14 games.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2016-2024 (2015 only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/difficulty.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.band_shares"
+    }
+   ]
+  },
+  {
+   "text": "Within hindsight bands of 14-21 and 21 or more points, weeks 1-4 Brier exceeded weeks 5-14 by 0.035 (CI 0.0175 to 0.0535) and 0.029 (CI 0.0158 to 0.0439); within 0-7 and 7-14 the differences were -0.009 and +0.012 with intervals including zero.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2016-2024 (2015 only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/difficulty.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.bands_hindsight_abs_margin"
+    }
+   ]
+  },
+  {
+   "text": "Restricting instead by the replay's own predicted margin under 14 points gives the same picture: difference -0.0008 (CI -0.0124 to +0.0114).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2015",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2016-2024 (2015 only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/difficulty.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.replay_own_abs_pred_lt_14"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model shows the same pattern is unknown; this is a different, simpler model.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2015",
+    "end": "2024",
+    "note": "regular-season FBS vs FBS games 2016-2024 (2015 only for the 2016 prior); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; independent replay, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/cycles/C-20261217T0010Z-Q-025.json",
+     "label": "U",
+     "stance": "for",
+     "note": "no production weeks 1-4 replay retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Within competitive games the early and late Brier scores are equal [D]."
+ ],
+ "evidence_against": [
+  "Hindsight strata use the season's results, so games are grouped partly by how they turned out; calibration slopes within the competitive subset (0.59 early, 0.50 late) are depressed by that selection and are not read as overconfidence [I].",
+  "The replay's fixed settings (0.6 regression, weight 3, sigma 16) were not tuned; a sharper early model might change the mismatch result [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/difficulty.json",
+   "sha256": "f9dc2c78d06c81491136bef4aca819c9085cc149177819825863f9d0b40e8697",
+   "role": "output of difficulty.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "functions reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261224T0808Z-Q-025-S1-S1/difficulty.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Production model's weeks 1-4 accuracy (owner replay request of 2026-12-17)."
+ ],
+ "secondary_questions": [],
+ "depth": 2,
+ "started_at": "2026-12-24T08:08:38+00:00",
+ "finished_at": "2026-12-24T08:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
