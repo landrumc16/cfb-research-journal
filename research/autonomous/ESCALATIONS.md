@@ -142,3 +142,18 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   and C-20261224T0008Z-Q-023-S1 used it (inconclusive, one season). The 2016-2024 files of the same kind still include
   bowl and CFP plays, so they cannot be used for fitting under R-POST. For the owner, if wanted: regenerate 2016-2024
   with the same regular-season-only scope, so the result can be checked across seasons. No CFBD call requested.
+
+- **2026-12-24 12:2x UTC, research desk B: correction to the 2026-12-24 00:4x status note, and an overlay note (owner
+  decision; no action taken).**
+  - (1) Correction, nothing removed. The 2016-2024 special-teams play counts on production main have been
+    regular-season only since production commit 8dfb7b21 (2026-12-23 13:31 UTC, owner decision D4). Each file declares
+    season_types ["regular"]. So the special-teams data request of 2026-12-16 is met, and the regeneration requested
+    in the 00:4x note already exists. Desk B's 2026-12-23 20:1x cycle report also called that item blocked. That was
+    wrong for the same reason.
+  - (2) Cause. `scripts/overlay-production.sh` extracts with `tar --skip-old-files`. In a workspace that persists
+    between cycles, an overlay file that production later changes is not refreshed. This workspace held 12 stale
+    copies: special_teams_plays-2016..2025, their receipt, and data/postseason-announced-2026.json. Desk B refreshed them
+    this cycle by deleting only those git-ignored copies and re-running the overlay; no script was changed. For the
+    owner, if wanted: have the overlay replace git-ignored files that differ from production, or have preflight compare
+    overlay hashes with production. Until then each desk can check its overlay against `git ls-tree` of production
+    main.

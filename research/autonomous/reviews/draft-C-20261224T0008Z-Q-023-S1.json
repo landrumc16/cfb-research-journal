@@ -1,0 +1,18 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran special_teams.py (python3 -I, repo root): special_teams.json byte-identical (sha256 b7060b06...f9c, matching the record); inputs special_teams_plays-2026.json (d610c812...4e27) and team-games/2026.json.gz (76f364d2...63d8) match the record and production main 0bfb21aa; git status clean afterwards.",
+  "Preregistration (9183c555, 00:12:10Z) was committed before the filing commit (bfc43ebc, 00:13:17Z). special_teams_plays-2026.json declares season_types ['regular'], weeks 1-14, matching team-games 2026 regular weeks 1-14; no postseason rows exist in team-games 2026. 2025 was not opened.",
+  "No named school, game or person is asserted; claims are league-wide statistical inferences labelled D, plus one unknown.",
+  "Premise check: the record says the 2016-2024 special-teams files include postseason plays. That was no longer true when the cycle ran. Production commit 8dfb7b21 (2026-12-23 13:31Z, owner decision D4) regenerated 2016-2025 from regular-season games only (each file now declares season_types ['regular']). Overlay-production.sh lays files with tar --skip-old-files, so a workspace that already held the old DR-3 files keeps them. This reviewer's workspace held them (12 files differed from production; refreshed before this review by deleting only those ignored copies and re-running the overlay).",
+  "Contrary check, replication (work/review-C-20261224T0008Z-Q-023-S1/review.py, review.json sha256 05847e04...def0): the same definitions reproduce 2026 exactly (dR2 0.0237; leave-one-out out-of-sample gain 0.0194). On the regenerated regular-season-only counts for 2016-2024 (1,173 team-seasons, season fixed effects, team-clustered bootstrap) dR2 = 0.014 (CI 0.0094 to 0.02), out-of-sample 0.0138; per season 0.006 to 0.029, above 0.01 in 6 of 9. FG points over expectation coefficient 1.564 (CI 1.0883 to 2.0508), net return-TD 1.354 (CI 1.0352 to 1.6893). 2016 and 2017 have 29 and 9 FBS game rows without play data, skipped.",
+  "Publication block: says no more than the 2026 claims support and keeps the uncertainty; approved as written."
+ ],
+ "notes": "Qualified. The 2026 analysis reproduces exactly and the inconclusive verdict follows its preregistered rule. The stated reason for stopping at one season was out of date: regular-season-only counts for 2016-2024 already existed on production (D4, 2026-12-23). A replication on them gives a smaller but consistent gain (about 0.014 of R-squared, lower bound again just under the 0.01 bar), and an FG coefficient closer to the points-accounting value (1.56 vs 2.23 in 2026). The 2026 coefficient of 2.2 looks partly like one-season noise.",
+ "corrections": [
+  "Claim 5 and the period note: the 2016-2024 special-teams files on production have been regular-season-only since 2026-12-23 (owner decision D4, production commit 8dfb7b21); cross-season replication was possible at filing time. Replication result: dR2 0.014 (CI 0.0094 to 0.020) over 2016-2024 [D, review.json].",
+  "evidence_against addition: across 2016-2024 the FG coefficient is 1.56 (CI 1.09 to 2.05), smaller than 2026's 2.23 [D, review.json].",
+  "Unresolved item 2 (replication on 2016-2024) is answered by this review as a researcher check; field position remains unretained."
+ ],
+ "publication_check": "approved"
+}

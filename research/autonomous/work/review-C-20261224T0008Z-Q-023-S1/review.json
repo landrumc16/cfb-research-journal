@@ -1,0 +1,173 @@
+{
+ "2026": {
+  "n": 138,
+  "R2_M0": 0.8536,
+  "R2_M1": 0.8773,
+  "dR2": 0.0237,
+  "ci95_dR2": [
+   0.0097,
+   0.0476
+  ],
+  "loo_dR2": 0.0194,
+  "fg_poe_coef": 2.225,
+  "ci95_fg_poe": [
+   1.215,
+   3.1945
+  ],
+  "ret_td_coef": 1.161,
+  "ci95_ret_td": [
+   0.2844,
+   2.2283
+  ],
+  "teams_missing_st": [
+   0,
+   0
+  ]
+ },
+ "reproduces_finding_2026": true,
+ "per_season_2016_2024": {
+  "2016": {
+   "n": 128,
+   "teams_missing_st": [
+    0,
+    29
+   ],
+   "dR2": 0.0288,
+   "loo_dR2": 0.0245,
+   "fg_poe_coef": 2.21,
+   "ret_td_coef": 1.58
+  },
+  "2017": {
+   "n": 130,
+   "teams_missing_st": [
+    0,
+    9
+   ],
+   "dR2": 0.0139,
+   "loo_dR2": 0.0106,
+   "fg_poe_coef": 1.14,
+   "ret_td_coef": 1.68
+  },
+  "2018": {
+   "n": 130,
+   "teams_missing_st": [
+    0,
+    5
+   ],
+   "dR2": 0.0062,
+   "loo_dR2": 0.0026,
+   "fg_poe_coef": 1.74,
+   "ret_td_coef": 0.76
+  },
+  "2019": {
+   "n": 130,
+   "teams_missing_st": [
+    0,
+    2
+   ],
+   "dR2": 0.0061,
+   "loo_dR2": 0.0037,
+   "fg_poe_coef": 0.68,
+   "ret_td_coef": 1.09
+  },
+  "2020": {
+   "n": 127,
+   "teams_missing_st": [
+    0,
+    0
+   ],
+   "dR2": 0.0191,
+   "loo_dR2": 0.0146,
+   "fg_poe_coef": 1.25,
+   "ret_td_coef": 1.38
+  },
+  "2021": {
+   "n": 130,
+   "teams_missing_st": [
+    0,
+    0
+   ],
+   "dR2": 0.0103,
+   "loo_dR2": 0.0047,
+   "fg_poe_coef": 2.09,
+   "ret_td_coef": 0.73
+  },
+  "2022": {
+   "n": 131,
+   "teams_missing_st": [
+    0,
+    0
+   ],
+   "dR2": 0.0204,
+   "loo_dR2": 0.017,
+   "fg_poe_coef": 1.02,
+   "ret_td_coef": 1.95
+  },
+  "2023": {
+   "n": 133,
+   "teams_missing_st": [
+    0,
+    0
+   ],
+   "dR2": 0.0234,
+   "loo_dR2": 0.0189,
+   "fg_poe_coef": 2.52,
+   "ret_td_coef": 1.65
+  },
+  "2024": {
+   "n": 134,
+   "teams_missing_st": [
+    0,
+    0
+   ],
+   "dR2": 0.0063,
+   "loo_dR2": 0.0027,
+   "fg_poe_coef": 1.47,
+   "ret_td_coef": 0.63
+  }
+ },
+ "pooled_2016_2024_season_fe_team_clustered": {
+  "n": 1173,
+  "R2_M0": 0.8516,
+  "R2_M1": 0.8657,
+  "dR2": 0.014,
+  "ci95_dR2": [
+   0.0094,
+   0.02
+  ],
+  "loo_dR2": 0.0138,
+  "fg_poe_coef": 1.564,
+  "ci95_fg_poe": [
+   1.0883,
+   2.0508
+  ],
+  "ret_td_coef": 1.354,
+  "ci95_ret_td": [
+   1.0352,
+   1.6893
+  ]
+ },
+ "share_seasons_dR2_above_0_01": 0.667,
+ "input_sha256": {
+  "data/knowledge/acquired/special_teams_plays-2016.json": "2b665e45e87208066f54b6401ecb1f42cad5aa1cc40ff7f877e2bd76426d8044",
+  "data/knowledge/acquired/special_teams_plays-2017.json": "0847f257bf42fb6c0fe9d594189cf2e9225feda3f536d463f1aa5d6e8b6dd160",
+  "data/knowledge/acquired/special_teams_plays-2018.json": "5283ffe7a0a542bd162927bf2b936abe6e12463eadfa0bb8f9adfb8e774e5039",
+  "data/knowledge/acquired/special_teams_plays-2019.json": "a4364cfd083e068e466fd580a9770337fd843eb949bfa2c36ea98d76fd0c2d48",
+  "data/knowledge/acquired/special_teams_plays-2020.json": "0daadf16f1b049135b34e2cecb9f7201e5e50e474f88d6938db38bb9dfbc0a51",
+  "data/knowledge/acquired/special_teams_plays-2021.json": "2932a82ba4bc7fc133658c595e380e36924ae16d3c30f81b951c1bee9fbe2db9",
+  "data/knowledge/acquired/special_teams_plays-2022.json": "76a6d4de799f75fa4b5c64e0d3c39e30706088c2dbfcad4c1629149ea16b1bee",
+  "data/knowledge/acquired/special_teams_plays-2023.json": "71c5d05f4e80fb49f3999bfbff2cd0b236c270cc0c1c52a4b1b769189071da13",
+  "data/knowledge/acquired/special_teams_plays-2024.json": "a9ee62fd4fcadf994df40875862fe7d1cbb1d941a75eebd104cc8b7f1eeda8af",
+  "data/knowledge/acquired/special_teams_plays-2026.json": "d610c812ffd377f50536880fc935a9129f14b2c544a9a78d7bc200c6d27a4e27",
+  "research/v8/team-games/2016.json.gz": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+  "research/v8/team-games/2017.json.gz": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+  "research/v8/team-games/2018.json.gz": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+  "research/v8/team-games/2019.json.gz": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+  "research/v8/team-games/2020.json.gz": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+  "research/v8/team-games/2021.json.gz": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+  "research/v8/team-games/2022.json.gz": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+  "research/v8/team-games/2023.json.gz": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+  "research/v8/team-games/2024.json.gz": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+  "research/v8/team-games/2026.json.gz": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8"
+ }
+}
