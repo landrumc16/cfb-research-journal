@@ -1,0 +1,78 @@
+{
+ "part1_team_season_means": {
+  "group_of_five": {
+   "team_seasons": 542,
+   "mean_st_per_game": -0.039
+  },
+  "other_nonpower": {
+   "team_seasons": 36,
+   "mean_st_per_game": -0.341
+  },
+  "power": {
+   "team_seasons": 527,
+   "mean_st_per_game": 0.137
+  },
+  "unflagged": {
+   "team_seasons": 68,
+   "mean_st_per_game": 0.103
+  }
+ },
+ "part1_power_minus_g5": 0.176,
+ "part2_primary_g5_weeks_4_14": {
+  "n_games": 82,
+  "A_mean_st_diff": 0.422,
+  "M_mean_residual": 4.147,
+  "M_adjusted_intercept": 4.792,
+  "slope_resid_on_st": -1.528,
+  "n_prev": 78,
+  "M_adjusted_prev_season_st": 4.317,
+  "mean_prev_st_diff": 0.286,
+  "ci95": {
+   "A_mean_st_diff": [
+    0.18,
+    0.65
+   ],
+   "M_mean_residual": [
+    0.0,
+    7.85
+   ],
+   "M_adjusted_intercept": [
+    0.17,
+    9.33
+   ],
+   "M_adjusted_prev_season_st": [
+    -0.64,
+    8.74
+   ]
+  }
+ },
+ "preregistered_verdict": "contradicted",
+ "secondary_all_nonpower": {
+  "n_games": 129,
+  "A_mean_st_diff": 0.519,
+  "M_mean_residual": 4.08,
+  "M_adjusted_intercept": 4.829,
+  "slope_resid_on_st": -1.441,
+  "n_prev": 119,
+  "M_adjusted_prev_season_st": 4.232,
+  "mean_prev_st_diff": 0.318,
+  "ci95": {
+   "A_mean_st_diff": [
+    0.38,
+    0.65
+   ],
+   "M_mean_residual": [
+    2.37,
+    5.71
+   ],
+   "M_adjusted_intercept": [
+    2.35,
+    7.39
+   ],
+   "M_adjusted_prev_season_st": [
+    2.33,
+    6.06
+   ]
+  }
+ }
+}

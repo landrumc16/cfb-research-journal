@@ -1,0 +1,190 @@
+{
+ "cycle_id": "C-20261224T1608Z-Q-033",
+ "item_id": "Q-033",
+ "question": "How large is the per-game special-teams contribution (field-goal points over expectation plus net return-TD points) of power-conference teams compared with Group of Five teams, 2016-2024 regular season (2025 excluded), and could it account for a meaningful part of the roughly 4-point power-side residual against the v8 replay's pregame gaps?",
+ "pillar": "matchups",
+ "relevance": "Tests one concrete explanation for why power teams beat the replay's gaps against Group of Five opponents.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 (reviewed, qualified): power side beat the replay's calibrated gap by 4.08 points in weeks 4-14 against non-power opponents (129 games); 4.47 against Group of Five conference teams only (review).",
+  "C-20261224T0008Z-Q-023-S1 and its review: FG points over expectation and net return-TD points add about 0.014-0.024 of R-squared to season margin.",
+  "C-20261224T1225Z-Q-032 (reviewed, upheld): both measures persist only weakly (r about 0.13-0.15)."
+ ],
+ "expected_value": "Rules special teams in or out as the source of the replay's power-conference residual.",
+ "permitted_sources": [
+  "retained repository data only: data/knowledge/acquired/special_teams_plays-2016..2024 (D4, refreshed from production this cycle), research/v8/team-games 2016-2024, research/v8/challenger-features.json.gz; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered Part 1 and Part 2 computed and the decision rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS regular seasons 2016-2024 (games with replay gaps 2017-2024, weeks 4-14); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; special-teams counts are the D4 regular-season-only files"
+ },
+ "preregistration": "research/autonomous/work/C-20261224T1608Z-Q-033/preregistration.md",
+ "hypothesis": "H: special teams account for at least 1 point of the residual. A = mean (power team's same-season ST per game - opponent's) over power-vs-Group-of-Five weeks 4-14 games; supported if A's 95% CI lies entirely above 1.0, contradicted if entirely below 1.0, inconclusive otherwise.",
+ "method": "st_gap.py reuses Q-032's season() for per-team ST per game, matches replay gap records to regular-season FBS games and calibrates margin on gap by OLS as in Q-029-S1, selects power vs Group of Five (AAC, C-USA, MAC, MW, Sun Belt) cross-conference games in weeks 4-14, and averages the power-side ST difference; season-block bootstrap (whole seasons resampled, calibration refitted), 2,000 reps, seed 20261224. Reproduction check: the all-non-power residual equals Q-029-S1's 4.08 with the review's season-block CI 2.37 to 5.71.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Special teams do not explain why power-conference teams beat the replay model's pregame gap against Group of Five opponents. In 82 such games (weeks 4-14, 2017-2024) the power side's season special-teams edge (field goals against expectation plus net return touchdowns) averaged 0.42 points per game (CI 0.18 to 0.65), against a residual of 4.15 points; the preregistered 1-point bar is cleared on the wrong side, so the verdict is contradicted. Adjusting the residual for that edge leaves 4.79 points, and with the previous season's special teams 4.32. Across all 2016-2024 team-seasons, power teams averaged 0.18 points per game more special-teams value than Group of Five teams.",
+ "claims": [
+  {
+   "text": "In 82 power-vs-Group-of-Five cross-conference games in weeks 4-14 of 2017-2024 with replay gaps, the power team's same-season special-teams value (FG points over expectation plus net return-TD points per game) exceeded its opponent's by 0.42 points per game (season-block CI 0.18 to 0.65), so the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024 (games with replay gaps 2017-2024, weeks 4-14); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; special-teams counts are the D4 regular-season-only files"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "part2_primary_g5_weeks_4_14.A_mean_st_diff, ci95, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The power side's mean residual against the calibrated gap in those games was 4.15 points (CI 0.00 to 7.85); regressed on the special-teams difference, the residual at zero difference was 4.79 (CI 0.17 to 9.33), and 4.32 using the previous season's special teams (78 games).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024 (games with replay gaps 2017-2024, weeks 4-14); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; special-teams counts are the D4 regular-season-only files"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "part2_primary_g5_weeks_4_14 M_mean_residual, M_adjusted_intercept, M_adjusted_prev_season_st"
+    }
+   ]
+  },
+  {
+   "text": "Across 2016-2024 regular seasons, power-conference team-seasons averaged +0.137 special-teams points per game and Group of Five team-seasons -0.039, a difference of 0.18 points per game.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024 (games with replay gaps 2017-2024, weeks 4-14); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; special-teams counts are the D4 regular-season-only files"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "part1_team_season_means, part1_power_minus_g5"
+    }
+   ]
+  },
+  {
+   "text": "Against all non-power opponents (129 games, independents included) the special-teams difference was 0.52 (CI 0.38 to 0.65) against a residual of 4.08 (CI 2.37 to 5.71), reproducing C-20261224T0412Z-Q-029-S1.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024 (games with replay gaps 2017-2024, weeks 4-14); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; special-teams counts are the D4 regular-season-only files"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_all_nonpower"
+    }
+   ]
+  },
+  {
+   "text": "What does explain the power side's residual is unknown; special teams as measured here (field position excluded) is ruled out as a main source.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular seasons 2016-2024 (games with replay gaps 2017-2024, weeks 4-14); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; special-teams counts are the D4 regular-season-only files"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher inference from the contradicted verdict; field position not retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The special-teams difference is about a tenth of the residual, and adjusting for it does not shrink the residual [D]."
+ ],
+ "evidence_against": [
+  "Field position (punting and coverage beyond gross punt yards) is not retained and could carry special-teams value this measure misses [I].",
+  "Same-season special-teams values include the game itself, so A is an accounting estimate, not a pregame predictor; this biases A upward if anything [I].",
+  "82 games, and the residual's own season-block interval reaches 0.00 [D].",
+  "68 team-seasons (mostly 2016, which has no replay records) carry no power flag and are reported separately in Part 1 [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.json",
+   "sha256": "fbef47e07dccb5cd15dbd29114871063f44c16cc06e40f68433acd96bcc1b227",
+   "role": "output of st_gap.py"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2024.json",
+   "sha256": "a9ee62fd4fcadf994df40875862fe7d1cbb1d941a75eebd104cc8b7f1eeda8af",
+   "role": "input (production overlay, refreshed; 2016-2023 files likewise match production main)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.py",
+   "sha256": "0703dc18762066fe7df0da1975798a57c380cdc554275a84b6e6eba1e00d1534",
+   "role": "season() reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.py"
+ ],
+ "usage": {
+  "minutes": 35,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The source of the replay's power-side residual against Group of Five opponents."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "matchups",
+   "question": "Is the replay's power-side residual against Group of Five opponents (about 4 points, weeks 4-14, 2017-2024) concentrated in the second half of games (late-game scoring or depth), judged by the team-game late_plays and late_succ fields relative to each team's own season rates? Preregister; regular season only, 2025 excluded.",
+   "relevance": "Tests depth or fourth-quarter strength as an explanation after special teams was ruled out.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Special teams did not explain power teams beating a replay model's gap vs Group of Five foes, 2017-2024",
+  "summary": "From 2017 to 2024, power-conference teams beat a replay model's pregame gap against Group of Five opponents by about 4 points a game, but their edge in field goals and return touchdowns was only about 0.4 points a game. Special teams as measured here, without field position, account for little of it; the main cause is still open.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-24T16:08:38+00:00",
+ "finished_at": "2026-12-24T16:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
