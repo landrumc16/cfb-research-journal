@@ -1,0 +1,29 @@
+{
+ "nonpower_side_conferences_weeks_4_14": {
+  "FBS Independents": 46,
+  "Conference USA": 30,
+  "Sun Belt": 21,
+  "American Athletic": 13,
+  "Mid-American": 11,
+  "Mountain West": 7,
+  "Pac-12": 1
+ },
+ "season_block_ci95": {
+  "weeks_4_14": [
+   2.37,
+   5.71
+  ],
+  "weeks_4_6": [
+   -0.29,
+   9.34
+  ]
+ },
+ "weeks_4_14_without_independents": {
+  "n": 83,
+  "M": 4.47,
+  "season_block_ci95": [
+   0.25,
+   8.15
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran replay_gaps.py and posthoc_nonlinearity.py (python3 -I, repo root): replay_gaps.json (1488158c...1403) and posthoc_nonlinearity.json (63217e69...b2eb) byte-identical to the record; git status clean afterwards.",
+  "Preregistration (work/C-20261224T0412Z-Q-029-S1/preregistration.md) is in commit bf6800c1 (04:10:40Z), before the result commit b329b6ff (04:12:26Z). The record's 'preregistration' field is null although the file exists; minor.",
+  "No named school, game or person asserted as fact; conference-level inferences labelled D with hashes.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261224T0412Z-Q-029-S1/review_checks.py): the non-power side of the 129 weeks 4-14 'power vs Group of Five' games is FBS Independents in 46, Conference USA 30, Sun Belt 21, American Athletic 13, Mid-American 11, Mountain West 7 and Pac-12 1 (2024). The selection is power vs non-power (home_power != away_power), not power vs Group of Five: about a third of the opponents are independents.",
+  "Contrary check 2: excluding independents from the non-power side, the weeks 4-14 power-side residual is 4.47 points (83 games; season-block bootstrap CI 0.25 to 8.15). The pattern holds for Group of Five opponents proper, with a wider interval.",
+  "Contrary check 3: a season-block bootstrap (whole seasons resampled, calibration refitted) gives CI 2.37 to 5.71 for weeks 4-14 and -0.29 to 9.34 for weeks 4-6; the finding's game-level intervals are not too narrow on this check, and the primary verdict stays inconclusive."
+ ],
+ "notes": "Qualified. Results reproduce and the inconclusive primary verdict follows the preregistered rule. The descriptive edge survives season-block resampling and the removal of independents. But the comparison group is mislabelled: 'Group of Five' includes 46 games against FBS independents (and one against a 2024 Pac-12 team). Claims and publication should say non-power opponents, or report the Group of Five subset separately. Publication revised accordingly.",
+ "corrections": [
+  "Claims 1-3 and summary: 'power-vs-Group-of-Five' games are power vs non-power FBS games (home_power != away_power); 46 of 129 weeks 4-14 games are against FBS independents. Against Group of Five conference teams only, the weeks 4-14 residual is +4.47 (83 games, season-block CI 0.25 to 8.15) [D, review_checks.json].",
+  "Add: season-block bootstrap CIs, weeks 4-14 2.37 to 5.71, weeks 4-6 -0.29 to 9.34 [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Power-conference teams beat a replay model's pregame gap vs non-power foes by about 4 points, 2017-2024",
+  "summary": "From 2017 to 2024, power-conference teams beat a replay model's pregame gap against Group of Five and independent opponents by about 4 points a game in weeks 4-14, though the preset early-season test (weeks 4-6, 32 games) did not clear its bar. Earlier conference-by-conference gaps did not hold up. Whether the published model shares this is not known.",
+  "categories": [
+   "matchup",
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "cycle_id": "C-20261224T0412Z-Q-029-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-24T08:10:37.784806+00:00"
+}
