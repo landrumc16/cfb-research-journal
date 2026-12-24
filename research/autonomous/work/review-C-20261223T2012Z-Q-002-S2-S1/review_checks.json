@@ -1,0 +1,31 @@
+{
+ "decile_matched": {
+  "n_top": 36,
+  "n_rest": 80,
+  "top_excess_change": -19.33,
+  "rest_excess_change": -5.85,
+  "D_top_minus_rest": -13.48,
+  "ci95": [
+   -25.44,
+   -1.6
+  ]
+ },
+ "leave_one_season_out_D": {
+  "2017": -13.72,
+  "2018": -12.74,
+  "2019": -8.06,
+  "2020": -7.36,
+  "2021": -13.71,
+  "2022": -10.7,
+  "2023": -11.45,
+  "2024": -11.58
+ },
+ "drop_three_largest_top_drops": {
+  "dropped_raw_changes": [
+   -80,
+   -78,
+   -76
+  ],
+  "D": -7.46
+ }
+}

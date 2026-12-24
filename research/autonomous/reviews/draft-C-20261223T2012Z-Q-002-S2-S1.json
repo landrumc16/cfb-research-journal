@@ -1,0 +1,13 @@
+{"outcome": "upheld",
+ "checks": [
+  "Re-ran hiredaway.py (python3 -I, repo root): hiredaway.json byte-identical (sha256 eb981117...2ba3, matching the record); git status clean afterwards. D = -11.1 (CI -23.23 to +1.36) and the 36/80 split reproduce.",
+  "Preregistration (work/C-20261223T2012Z-Q-002-S2-S1/preregistration.md) committed in fc7a7bda (20:13:05Z) before the result commit 798a9016 (20:15:17Z). The record's 'preregistration' field is null although the file exists; a minor omission, not an error in the analysis.",
+  "No named school, game or person asserted; claims are league-wide inferences labelled D with hashes, plus one unresolved hypothesis.",
+  "Contrary check 1, non-linear regression to the mean (research/autonomous/work/review-C-20261223T2012Z-Q-002-S2-S1/review_checks.py): each off-season change compared with continuing-coach teams in the same prior-percentile decile. Top-third changes fell 19.3 points more than matched continuing teams, the rest 5.9; D = -13.48 (CI -25.44 to -1.60). The gap does not shrink when mean reversion is matched decile by decile instead of linearly.",
+  "Contrary check 2, leave-one-target-season-out: D ranges -7.36 (without 2020) to -13.72 (without 2017); negative in every case.",
+  "Contrary check 3, influence: dropping the three largest top-third drops (raw -80, -78, -76 percentile points) reduces D to -7.46. The size of the gap depends on a few collapses, as the finding's evidence_against anticipated."
+ ],
+ "notes": "Upheld. The inconclusive verdict follows the preregistered rule; the direction is stable across seasons and under a decile-matched mean-reversion check (whose interval excludes zero), but the size depends heavily on three very large drops among only 36 cases. The publication says 'fell further ... not confirmed' and that the hiring-away reason is unknown, which the evidence supports; approved.",
+ "corrections": [],
+ "publication_check": "approved"
+}
