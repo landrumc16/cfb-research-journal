@@ -810,6 +810,32 @@
    "status": "backlog",
    "origin": "C-20261224T0412Z-Q-029-S1",
    "depth": 2
+  },
+  {
+   "id": "Q-032",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B review of C-20261224T0008Z-Q-023-S1 (2026-12-24): regular-season-only special-teams counts now exist for 2016-2024 (owner decision D4).",
+   "pillar": "teams",
+   "question": "Do field-goal points over expectation (by distance bin) and net return-touchdown points per game persist from one regular season to the next for FBS teams, 2016-2024 (2025 excluded, regular season only)? Preregister a year-to-year correlation and a shrinkage factor for each.",
+   "relevance": "Says whether special-teams edges seen in one season should carry into next-season matchup evaluation or be treated as noise.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2,
+   "claimed_at": "2026-12-24T12:11:52Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+  },
+  {
+   "id": "Q-033",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261224T0412Z-Q-029-S1 (power-side residual of about 4 points against the replay's gaps) and the special-teams replication in the review of C-20261224T0008Z-Q-023-S1.",
+   "pillar": "matchups",
+   "question": "How large is the per-game special-teams contribution (field-goal points over expectation plus net return-TD points) of power-conference teams compared with Group of Five teams, 2016-2024 regular season (2025 excluded), and could it account for a meaningful part of the roughly 4-point power-side residual against the v8 replay's pregame gaps?",
+   "relevance": "Tests one concrete explanation for why power teams beat the replay's gaps against Group of Five opponents.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }
