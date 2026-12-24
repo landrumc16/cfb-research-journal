@@ -754,7 +754,8 @@
    "id": "C-20261220T1609Z-Q-031-S1",
    "status": "backlog",
    "origin": "C-20261220T1609Z-Q-031",
-   "depth": 1
+   "depth": 1,
+   "note": "2026-12-24 desk A: skipped by select order because its own gate (bowl season complete; CFP title game Jan. 25, 2027) is not met."
   },
   {
    "pillar": "accountability",
@@ -792,9 +793,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261223T1608Z-Q-025-S1-S1",
-   "status": "backlog",
+   "status": "claimed",
    "origin": "C-20261223T1608Z-Q-025-S1",
-   "depth": 2
+   "depth": 2,
+   "claimed_at": "2026-12-24T08:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "pillar": "accountability",
