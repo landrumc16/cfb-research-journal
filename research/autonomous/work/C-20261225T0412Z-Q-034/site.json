@@ -1,0 +1,76 @@
+{
+ "n_rows": 3954,
+ "n_neutral_rows": 105,
+ "primary_g5": {
+  "n": {
+   "home": 73,
+   "away": 4,
+   "neutral": 5
+  },
+  "M": {
+   "home": 4.02,
+   "away": 6.25,
+   "neutral": 4.36
+  },
+  "D_home_minus_away": -2.24,
+  "ci95": {
+   "home": [
+    -0.38,
+    8.84
+   ],
+   "neutral": [
+    -11.87,
+    13.93
+   ],
+   "away": [
+    -20.92,
+    30.96
+   ],
+   "D_home_minus_away": [
+    -26.68,
+    26.52
+   ]
+  }
+ },
+ "preregistered_verdict": "suspended",
+ "secondary_all_nonpower": {
+  "n": {
+   "home": 111,
+   "away": 13,
+   "neutral": 5
+  },
+  "M": {
+   "home": 4.0,
+   "away": 4.7,
+   "neutral": 4.36
+  },
+  "D_home_minus_away": -0.7,
+  "ci95": {
+   "home": [
+    2.11,
+    6.01
+   ],
+   "away": [
+    -4.72,
+    10.61
+   ],
+   "neutral": [
+    -11.87,
+    13.93
+   ],
+   "D_home_minus_away": [
+    -7.45,
+    8.69
+   ]
+  }
+ },
+ "secondary_c_home_indicator_all_games": {
+  "a": -1.23,
+  "b_gap": 0.974,
+  "c_home": 0.84,
+  "ci95_c": [
+   -2.01,
+   2.98
+  ]
+ }
+}

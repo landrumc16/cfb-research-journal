@@ -1,0 +1,246 @@
+{
+ "cycle_id": "C-20261225T0412Z-Q-034",
+ "item_id": "Q-034",
+ "question": "Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025 excluded) differ by site: power team at home, away, or neutral? Preregister.",
+ "pillar": "matchups",
+ "relevance": "A home-heavy residual would point to the replay's single home-field term understating home edge in these games; an even split points elsewhere.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 (qualified): power-side residual of about 4 points against the replay's gaps, weeks 4-14.",
+  "C-20261224T1608Z-Q-033 (upheld by desk B review 2026-12-25): special teams explain about 0.4-0.6 of those points.",
+  "C-20261224T2014Z-Q-033-S1 (upheld): late-game fields cannot test depth (13 qualifying games)."
+ ],
+ "expected_value": "Rules in or out a home-field explanation for power teams beating the replay's gap.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "D with season-block CI and the preregistered rule applied; suspended if fewer than 10 power-away games.",
+ "period": {
+  "start": "2017",
+  "end": "2024",
+  "note": "regular-season FBS games 2017-2024 with v8 replay gaps (power vs non-power cross-conference, weeks 4-14, for the split); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+ },
+ "hypothesis": "H: the residual is larger with the power team at home. D = M_home - M_away; supported if D's 95% CI is above 0, contradicted if below 0, inconclusive otherwise; suspended if fewer than 10 power-away games.",
+ "method": "site.py imports C-20261224T1608Z-Q-033/st_gap.py's rows, calibration (home margin = a + b x gap) and power vs Group of Five selection without its output step, attaches the team-games site, and averages the power-side residual by site; season-block bootstrap 2,000 reps, seed 20261225. Secondary (c) refits margin on gap plus a true-home indicator over all 3,954 matched gap records.",
+ "verdict": "suspended",
+ "confidence": "low",
+ "summary": "Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.",
+ "claims": [
+  {
+   "text": "In 82 power vs Group of Five cross-conference games with replay gaps (weeks 4-14, 2017-2024) the power team was at home 73 times, away 4 and neutral 5; with fewer than 10 away games the preregistered verdict is suspended.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS games 2017-2024 with v8 replay gaps (power vs non-power cross-conference, weeks 4-14, for the split); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0412Z-Q-034/site.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_g5.n, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Against all non-power opponents the power-side residual was 4.0 points at home (CI 2.11 to 6.01, 111 games) and 4.7 away (CI -4.72 to 10.61, 13 games); descriptive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS games 2017-2024 with v8 replay gaps (power vs non-power cross-conference, weeks 4-14, for the split); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0412Z-Q-034/site.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_all_nonpower"
+    }
+   ]
+  },
+  {
+   "text": "Across all 3,954 matched gap records, adding a true-home indicator to the calibration gave 0.84 points (season-block CI -2.01 to 2.98), so there is no sign that the replay's gaps understate home edge in general.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS games 2017-2024 with v8 replay gaps (power vs non-power cross-conference, weeks 4-14, for the split); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0412Z-Q-034/site.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_c_home_indicator_all_games"
+    }
+   ]
+  },
+  {
+   "text": "Why power teams beat the replay's gap against non-power opponents remains unknown after special teams, late-game play and site were examined.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "regular-season FBS games 2017-2024 with v8 replay gaps (power vs non-power cross-conference, weeks 4-14, for the split); 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0412Z-Q-034/site.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "Group of Five teams rarely host power teams in these weeks, so the site split is structurally unbalanced and cannot isolate home edge [D].",
+  "The home-indicator interval (-2.0 to +3.0) is wide enough to allow a modest home-edge error [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261225T0412Z-Q-034/site.json",
+   "sha256": "6c064c6f326ba6119dfe5fa81b41c1a38248e6ffa2f76b45e1d7ddd302278086",
+   "role": "output of site.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.py",
+   "sha256": "2b961af478023c81e95e84c008eecefbfdcf9ee3900035e6a0f593ccb9762486",
+   "role": "selection and calibration code imported"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2016.json",
+   "sha256": "2b665e45e87208066f54b6401ecb1f42cad5aa1cc40ff7f877e2bd76426d8044",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2017.json",
+   "sha256": "0847f257bf42fb6c0fe9d594189cf2e9225feda3f536d463f1aa5d6e8b6dd160",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2018.json",
+   "sha256": "5283ffe7a0a542bd162927bf2b936abe6e12463eadfa0bb8f9adfb8e774e5039",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2019.json",
+   "sha256": "a4364cfd083e068e466fd580a9770337fd843eb949bfa2c36ea98d76fd0c2d48",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2020.json",
+   "sha256": "0daadf16f1b049135b34e2cecb9f7201e5e50e474f88d6938db38bb9dfbc0a51",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2021.json",
+   "sha256": "2932a82ba4bc7fc133658c595e380e36924ae16d3c30f81b951c1bee9fbe2db9",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2022.json",
+   "sha256": "76a6d4de799f75fa4b5c64e0d3c39e30706088c2dbfcad4c1629149ea16b1bee",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2023.json",
+   "sha256": "71c5d05f4e80fb49f3999bfbff2cd0b236c270cc0c1c52a4b1b769189071da13",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2024.json",
+   "sha256": "a9ee62fd4fcadf994df40875862fe7d1cbb1d941a75eebd104cc8b7f1eeda8af",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261225T0412Z-Q-034/site.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The source of the power-side residual (special teams, late-game play and site examined without explaining it).",
+  "Whether the published model shares it (C-20261224T0412Z-Q-029-S1-S1 in the queue)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "matchups",
+   "question": "Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025 excluded) related to the talent gap between the teams (retained team recruiting aggregates in research/v6/foundation.json.gz), i.e. does the replay's season-to-date gap under-weight roster talent? Preregister.",
+   "relevance": "Tests roster talent, the main remaining explanation after special teams, late-game play and site.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": null,
+ "started_at": "2026-12-25T04:09:36Z",
+ "finished_at": "2026-12-25T04:10:38Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

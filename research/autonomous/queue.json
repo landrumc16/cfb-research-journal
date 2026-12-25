@@ -855,7 +855,7 @@
   },
   {
    "id": "Q-034",
-   "status": "backlog",
+   "status": "suspended",
    "depth": 0,
    "origin": "C-20261224T0412Z-Q-029-S1, C-20261224T1608Z-Q-033 and C-20261224T2014Z-Q-033-S1: the power-side residual of about 4 points is unexplained by special teams and untestable by late-game fields.",
    "pillar": "matchups",
@@ -864,8 +864,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-25T04:09:36Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261225T0412Z-Q-034"
   },
   {
    "id": "Q-035",
@@ -880,6 +880,18 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261225T0008Z-Q-035"
+  },
+  {
+   "pillar": "matchups",
+   "question": "Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025 excluded) related to the talent gap between the teams (retained team recruiting aggregates in research/v6/foundation.json.gz), i.e. does the replay's season-to-date gap under-weight roster talent? Preregister.",
+   "relevance": "Tests roster talent, the main remaining explanation after special teams, late-game play and site.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261225T0412Z-Q-034-S1",
+   "status": "backlog",
+   "origin": "C-20261225T0412Z-Q-034",
+   "depth": 1
   }
  ]
 }
