@@ -1,0 +1,185 @@
+{
+ "cycle_id": "C-20261225T1608Z-Q-037",
+ "item_id": "Q-037",
+ "question": "Did the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, regular season) change between 2017-2020 and 2022-2024, the seasons before and after the July 2021 NCAA name-image-likeness policy and the one-time transfer rule? 2021 is a boundary season, reported separately; 2025 excluded. Preregister.",
+ "pillar": "competition",
+ "relevance": "Says whether the power-conference edge over the replay's gaps is a stable feature or something that shifted with the 2021 change in player movement and compensation rules.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 (qualified): power-side residual about 4 points against non-power opponents, weeks 4-14, 2017-2024.",
+  "C-20261224T1608Z-Q-033 (upheld), C-20261225T0412Z-Q-034 (upheld): special teams and home field do not explain it; C-20261225T0808Z-Q-034-S1 (awaiting review): a talent term explains about a third.",
+  "The 2021 policy changes named in the question are context from the queue item; this cycle neither verified nor relied on them."
+ ],
+ "expected_value": "Shows whether the residual should be treated as a constant correction or as era-dependent.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/challenger-features.json.gz, research/v8/team-games (overlay checked against production main this cycle); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered period comparison computed and the decision rule applied.",
+ "period": {
+  "start": "2017",
+  "end": "2024",
+  "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; periods 2017-2020 and 2022-2024, 2021 separate; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261225T1608Z-Q-037/preregistration.md",
+ "hypothesis": "H: the residual changed. D = M(2022-2024) - M(2017-2020); supported if D's 95% CI excludes 0; contradicted if the CI lies within -2 to +2 points; inconclusive otherwise.",
+ "method": "periods.py reuses Q-033's rows, calibration (all 2017-2024) and power vs non-power selection, averages the power-side residual by period, and bootstraps games within each period (2,000 reps, seed 20261225); secondaries: 2021 alone, Group of Five opponents only, calibration refitted per period, season-block bootstrap, per-season means.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "The power-conference edge over the replay model's gap did not detectably change after 2021. Power teams beat the gap against non-power opponents by 4.53 points a game in 2017-2020 (61 games) and 4.40 in 2022-2024 (49 games); the difference, -0.13 (CI -5.96 to +5.76), is too uncertain either to show a change or to rule out one of a few points, so the preregistered rule gives inconclusive. The 2021 boundary season showed 1.79 (19 games). Against Group of Five conference teams only, the edge was 6.09 before and 2.18 after (difference -3.91, CI -10.83 to +3.58), while refitting the calibration within each period gives 3.74 and 5.15. The direction depends on these choices.",
+ "claims": [
+  {
+   "text": "In power vs non-power cross-conference games in weeks 4-14 with replay gaps, the power side's mean residual was 4.53 points in 2017-2020 (61 games) and 4.40 in 2022-2024 (49 games); difference -0.13 (CI -5.96 to +5.76), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; periods 2017-2020 and 2022-2024, 2021 separate; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1608Z-Q-037/periods.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "In 2021 the residual was 1.79 points (19 games).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; periods 2017-2020 and 2022-2024, 2021 separate; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1608Z-Q-037/periods.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.M_2021"
+    }
+   ]
+  },
+  {
+   "text": "Against Group of Five conference teams only, the residual was 6.09 (45 games) in 2017-2020 and 2.18 (30 games) in 2022-2024, difference -3.91 (CI -10.83 to +3.58); with the calibration refitted within each period, the all-non-power residual was 3.74 and 5.15 (difference +1.41).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; periods 2017-2020 and 2022-2024, 2021 separate; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1608Z-Q-037/periods.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.group_of_five_only, secondary.calibration_refit_within_period"
+    }
+   ]
+  },
+  {
+   "text": "Season-by-season residuals ranged from 0.44 (2020, 4 games) to 6.54 (2018, 22 games); a season-block bootstrap gives a difference interval of -2.54 to +3.57.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; periods 2017-2020 and 2022-2024, 2021 separate; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1608Z-Q-037/periods.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.M_by_season, secondary.season_block_ci95_D"
+    }
+   ]
+  },
+  {
+   "text": "Whether the 2021 changes in player compensation and transfer rules affected power vs non-power results relative to the replay is unknown; this analysis does not identify policy effects.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; periods 2017-2020 and 2022-2024, 2021 separate; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1608Z-Q-037/periods.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive period comparison only; policy facts not verified this cycle"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The residual is present at similar size in both periods [D]."
+ ],
+ "evidence_against": [
+  "Only 49-61 games per period; the interval allows a change of several points either way [D].",
+  "The Group of Five-only comparison and the per-period calibration point in opposite directions, so the answer depends on analysis choices [D].",
+  "A before/after comparison cannot attribute any change to the 2021 rules; conference realignment and schedule changes overlap in time [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261225T1608Z-Q-037/periods.json",
+   "sha256": "9d5d9d67b049c84477add26bc3ac6b72266598ffb22b39b1180be88de1a10bb5",
+   "role": "output of periods.py"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.py",
+   "sha256": "2b961af478023c81e95e84c008eecefbfdcf9ee3900035e6a0f593ccb9762486",
+   "role": "rows, calibration and selection reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261225T1608Z-Q-037/periods.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the residual differs by era once more seasons (2026 onward, with archived forecasts) accumulate."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "matchups",
+   "question": "Using research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz (2026 quarter scores), is the power side's margin against non-power opponents in 2026 regular-season cross-conference games concentrated in the second half? Descriptive; preregister; 2025 excluded; stop below 15 games.",
+   "relevance": "Partly reopens the late-game question suspended in C-20261224T2014Z-Q-033-S1 with the one season that has quarter scores.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Power-conference teams' edge over a replay model's gap looked similar before and after 2021; not confirmed",
+  "summary": "Power-conference teams beat a replay model's pregame gap against weaker conferences by about 4.5 points a game in both 2017-2020 and 2022-2024, but with about 50-60 games per period the comparison cannot rule out a change of several points either way. Whether the 2021 rule changes mattered is open.",
+  "categories": [
+   "matchup",
+   "evolution"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-25T16:08:47+00:00",
+ "finished_at": "2026-12-25T16:55:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

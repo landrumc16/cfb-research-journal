@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-25 16:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 16:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261225T1608Z-Q-037 | competition | Did the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, regular season) change be | inconclusive | researcher_finding |
 | C-20261225T1220Z-Q-029-S1-S1 | accountability | Do the production model's archived pregame forecasts (where retained) understate power-conference teams agains | suspended | independently_reviewed |
 | C-20261225T0808Z-Q-034-S1 | matchups | Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season,  | supported | researcher_finding |
 | C-20261225T0412Z-Q-034 | matchups | Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular se | suspended | independently_reviewed |
@@ -72,6 +73,7 @@ Generated 2026-12-25 16:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261225T1608Z-Q-037** (inconclusive, researcher_finding): The power-conference edge over the replay model's gap did not detectably change after 2021. Power teams beat the gap against non-power opponents by 4.53 points a game in 2017-2020 (61 games) and 4.40 in 2022-2024 (49 games); the difference, -0.13 (CI -5.96 to +5.76), is too uncertain either to show a change or to rule out one of a few points, so the preregistered rule gives inconclusive. The 2021 boundary season showed 1.79 (19 games). Against Group of Five conference teams only, the edge was 6.09 before and 2.18 after (difference -3.91, CI -10.83 to +3.58), while refitting the calibration within each period gives 3.74 and 5.15. The direction depends on these choices.
 - **C-20261225T1220Z-Q-029-S1-S1** (suspended, independently_reviewed): The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.
 - **C-20261225T0808Z-Q-034-S1** (supported, researcher_finding): The replay model's pregame gaps under-weighted roster talent slightly. Over 2,599 FBS games in weeks 4-14 of 2019-2024, each 10-percentage-point advantage in four-class blue-chip share went with 0.44 points of margin beyond the gap (season-block CI 0.09 to 0.76), so the preregistered rule gives supported. In the 72 power vs non-power games of those seasons, where power teams averaged a 24-point blue-chip advantage, the talent term accounts for about 1.1 of the 3.7-point residual. Within conference games the coefficient was smaller and not distinguishable from zero (0.27, CI -0.19 to 0.64). This concerns the replay, not the production model.
 - **C-20261225T0412Z-Q-034** (suspended, independently_reviewed): Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.
@@ -83,11 +85,10 @@ Generated 2026-12-25 16:11 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261224T0412Z-Q-029-S1** (inconclusive, reviewed_with_qualifications): On the replay's own pregame gaps, power-conference teams did better than the gap against Group of Five opponents in weeks 4-6 by 3.68 points per game (32 games, CI -1.21 to 8.18), so the preregistered rule gives inconclusive. Over weeks 4-14 (129 games) the edge was 4.08 (CI 1.37 to 6.5), and same-conference favourites at matching gaps showed none, so gap size does not explain it. Q-029's conference-by-conference ordering did not reappear (correlation 0.045), so those large conference gaps were probably mostly the reconstruction.
 - **C-20261224T0008Z-Q-023-S1** (inconclusive, reviewed_with_qualifications): Using the first regular-season-only special-teams counts (2026, 138 FBS teams), field-goal kicking and return touchdowns added a small amount of explained season margin beyond offense, defense and turnovers: R-squared rose from 0.854 to 0.877 (gain 0.024, CI 0.0096 to 0.048). The interval's lower end sits just below the preset 0.01 bar, so the rule gives inconclusive. Both terms mattered in the expected direction: each field-goal point over expectation per game went with 2.2 points of margin (CI 1.2 to 3.2) and each net return-TD point with 1.2 (CI 0.3 to 2.2). Field position could not be included, punting average added nothing, and this is one season only.
 - **C-20261223T2012Z-Q-002-S2-S1** (inconclusive, independently_reviewed): Off-season changes after a top-third offense (36) fell 17.8 percentile points beyond expectation in year one (CI -26.78 to -7.39); the other 80 fell 6.7 (CI -13.08 to 0.12). The difference, -11.1 (CI -23.23 to 1.36), includes zero, so the preregistered rule gives inconclusive. Against top-third teams that kept their coach, the gap was -19.03 (CI -28.22 to -8.65). Top third is only a proxy for a coach hired away.
-- **C-20261223T1608Z-Q-025-S1** (inconclusive, reviewed_with_qualifications): In an independent rating replay (not the production model), early-season win probabilities were not detectably worse than later ones when a preseason prior from the previous season was used. Over 2016-2024, weeks 1-4 had a Brier score of 0.179 (1,663 games) and weeks 5-14 0.185 (4,652); the difference, -0.005 (CI -0.016 to +0.006), includes zero, so the preregistered rule gives inconclusive. Early weeks had more lopsided games (mean absolute margin 18.6 vs 16.2 points), which makes them easier to call, and the replay's early probabilities were slightly too cautious (calibration slope 1.15, CI 1.03 to 1.31). Without a prior (2026, since 2025 is reserved), weeks 1-4 scored 0.227 against 0.212 later, with a calibration slope of 0.32 (CI -0.26 to 1.32): unreliable early probabilities. The result concerns this replay only.
 
 ## Research allocation
 
-accountability: 12, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 10, personnel: 6, schemes: 7, teams: 11
+accountability: 12, coaching: 10, competition: 6, economics: 1, history: 1, matchups: 10, personnel: 6, schemes: 7, teams: 11
 
 ## Corrections and quarantine
 
@@ -95,7 +96,6 @@ accountability: 12, coaching: 10, competition: 5, economics: 1, history: 1, matc
 
 ## Unresolved questions
 
-- Replication on 2016-2024 once regular-season-only special-teams counts exist for those seasons.
 - Whether the production model's gaps carry the same power-versus-Group-of-Five residual.
 - Why the edge concentrates in small-gap games (12 games).
 - Production model's weeks 1-4 accuracy (owner replay request of 2026-12-17).
@@ -110,12 +110,13 @@ accountability: 12, coaching: 10, competition: 5, economics: 1, history: 1, matc
 - Whether the production model under-weights talent the same way (per-game production forecasts not retained).
 - The published model's game-level behaviour against Group of Five opponents before 2026.
 - 2026 weeks 1-8 forecasts are not in the archive.
+- Whether the residual differs by era once more seasons (2026 onward, with archived forecasts) accumulate.
 
 ## Queue (top 8)
 
-- Q-037 [competition, backlog]: Did the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, regular season) change between 2017
 - Q-036 [accountability, backlog]: Fit on 2017-2020 regular-season FBS games: does adding the four-class blue-chip share difference to the v8 replay gap re
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- C-20261225T1608Z-Q-037-S1 [matchups, backlog]: Using research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz (2026 quarter scores), is the power side's margin ag
 
 ## Escalations for the owner
 

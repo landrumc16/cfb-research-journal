@@ -911,7 +911,7 @@
   },
   {
    "id": "Q-037",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261224T0412Z-Q-029-S1 power-side residual and its unexplained cause.",
    "pillar": "competition",
@@ -920,8 +920,20 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-25T16:40Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261225T1608Z-Q-037"
+  },
+  {
+   "pillar": "matchups",
+   "question": "Using research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz (2026 quarter scores), is the power side's margin against non-power opponents in 2026 regular-season cross-conference games concentrated in the second half? Descriptive; preregister; 2025 excluded; stop below 15 games.",
+   "relevance": "Partly reopens the late-game question suspended in C-20261224T2014Z-Q-033-S1 with the one season that has quarter scores.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261225T1608Z-Q-037-S1",
+   "status": "backlog",
+   "origin": "C-20261225T1608Z-Q-037",
+   "depth": 1
   }
  ]
 }
