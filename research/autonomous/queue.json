@@ -889,9 +889,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261225T0412Z-Q-034-S1",
-   "status": "backlog",
+   "status": "claimed",
    "origin": "C-20261225T0412Z-Q-034",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-25T08:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
