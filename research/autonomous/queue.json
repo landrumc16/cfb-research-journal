@@ -911,7 +911,7 @@
   },
   {
    "id": "Q-037",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20261224T0412Z-Q-029-S1 power-side residual and its unexplained cause.",
    "pillar": "competition",
@@ -919,7 +919,9 @@
    "relevance": "Tests whether the power edge over the replay is stable or grew in the transfer and NIL era, which matters for weighting older seasons.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-25T16:40Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
