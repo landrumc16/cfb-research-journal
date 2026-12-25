@@ -1,0 +1,471 @@
+[
+ {
+  "path": "data/poll-2026-snapshot.json",
+  "bytes": 5296,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "ap_published_at",
+   "ap_publisher",
+   "ap_retrieved_at",
+   "ap_source",
+   "ap_top25",
+   "ap_verification",
+   "cfp_published_at",
+   "cfp_publisher",
+   "cfp_selections_status",
+   "cfp_source",
+   "cfp_top25",
+   "cfp_verification"
+  ]
+ },
+ {
+  "path": "data/pregame-2026-history.json",
+  "bytes": 536521,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "401856738",
+   "401856739",
+   "401856740",
+   "401856741",
+   "401856742",
+   "401856743",
+   "401856744",
+   "401856745",
+   "401856746",
+   "401856747",
+   "401856748",
+   "401856749"
+  ]
+ },
+ {
+  "path": "research/archive/legacy-spreadsheet/workbook-snapshot-2026-11-29.json.gz",
+  "bytes": 1370027,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "named_ranges",
+   "redaction",
+   "sheets"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2016.json",
+  "bytes": 6639,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2017.json",
+  "bytes": 6637,
+  "mentions_2017_2024": [
+   "2017"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2018.json",
+  "bytes": 6645,
+  "mentions_2017_2024": [
+   "2018"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2019.json",
+  "bytes": 6654,
+  "mentions_2017_2024": [
+   "2019"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2020.json",
+  "bytes": 6654,
+  "mentions_2017_2024": [
+   "2020"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2021.json",
+  "bytes": 6652,
+  "mentions_2017_2024": [
+   "2021"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2022.json",
+  "bytes": 6661,
+  "mentions_2017_2024": [
+   "2022"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2023.json",
+  "bytes": 6668,
+  "mentions_2017_2024": [
+   "2023"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/polls/poll-snapshots-2024.json",
+  "bytes": 6661,
+  "mentions_2017_2024": [
+   "2024"
+  ],
+  "top_keys": [
+   "season",
+   "snapshots",
+   "source_sha256",
+   "source_url",
+   "source_weeks"
+  ]
+ },
+ {
+  "path": "research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz",
+  "bytes": 88612
+ },
+ {
+  "path": "research/archive/verified/pregame-evaluation-outcomes.json",
+  "bytes": 14122,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "prediction_accuracy",
+   "retrieved_at",
+   "schedule"
+  ]
+ },
+ {
+  "path": "research/archive/verified/pregame-outcome-matches.json",
+  "bytes": 14110,
+  "mentions_2017_2024": [],
+  "top_keys": "list[65]"
+ },
+ {
+  "path": "research/archive/verified/pregame-publication-receipt.json",
+  "bytes": 656,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "commit",
+   "conclusion",
+   "ledger_git_blob_sha",
+   "ledger_sha256",
+   "schema_version",
+   "server_created_at",
+   "verification",
+   "workflow_head_sha",
+   "workflow_run_id",
+   "workflow_url"
+  ]
+ },
+ {
+  "path": "research/archive/verified/published-pregame-2026-11-05.json.gz",
+  "bytes": 33287,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "401856738",
+   "401856739",
+   "401856740",
+   "401856741",
+   "401856742",
+   "401856743",
+   "401856744",
+   "401856745",
+   "401856746",
+   "401856747",
+   "401856748",
+   "401856749"
+  ]
+ },
+ {
+  "path": "research/archive/verified/verified-pregame-rows.json",
+  "bytes": 20719,
+  "mentions_2017_2024": [],
+  "top_keys": "list[65]"
+ },
+ {
+  "path": "research/v10/identity/cfp-identity-timelines.json",
+  "bytes": 75479,
+  "mentions_2017_2024": [
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "top_keys": [
+   "break_alignment",
+   "evidence",
+   "kind",
+   "teams"
+  ]
+ },
+ {
+  "path": "research/v10/identity/cfp_identity_timelines.py",
+  "bytes": 7946
+ },
+ {
+  "path": "research/v10/reconstruction/2025-pilot/pregame-assessments.json",
+  "bytes": 148802,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/2025-pilot/pregame-assessments.md",
+  "bytes": 7149
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2017.json.gz",
+  "bytes": 145397,
+  "mentions_2017_2024": [
+   "2017"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2018.json.gz",
+  "bytes": 144759,
+  "mentions_2017_2024": [
+   "2018"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2019.json.gz",
+  "bytes": 146002,
+  "mentions_2017_2024": [
+   "2019"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2020.json.gz",
+  "bytes": 72601,
+  "mentions_2017_2024": [
+   "2020"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2022.json.gz",
+  "bytes": 140467,
+  "mentions_2017_2024": [
+   "2022"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2023.json.gz",
+  "bytes": 143621,
+  "mentions_2017_2024": [
+   "2023"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-2024.json.gz",
+  "bytes": 149490,
+  "mentions_2017_2024": [
+   "2024"
+  ],
+  "top_keys": [
+   "assessments",
+   "assessments_sha256",
+   "kind",
+   "model",
+   "not_archived_forecasts",
+   "sample",
+   "season",
+   "selection"
+  ]
+ },
+ {
+  "path": "research/v10/reconstruction/expanded/pregame-manifest.json",
+  "bytes": 1043,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2022",
+   "2023",
+   "2024"
+  ]
+ },
+ {
+  "path": "research/v6/experimental-pregame-2026-11-14.json",
+  "bytes": 62304,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "input_hashes",
+   "issued_at",
+   "model_status",
+   "predictions",
+   "publication_status",
+   "schema_version"
+  ]
+ },
+ {
+  "path": "research/v6/incumbent-baseline.json",
+  "bytes": 1175,
+  "mentions_2017_2024": [],
+  "top_keys": [
+   "authentic_forecasts",
+   "files",
+   "historical_incumbent_replay",
+   "policy",
+   "production_baseline_commit",
+   "production_engine",
+   "schema_version"
+  ]
+ },
+ {
+  "path": "research/v6/prediction-research.json",
+  "bytes": 52671,
+  "mentions_2017_2024": [
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "top_keys": [
+   "archived_cohort_replay",
+   "archived_cohort_replay_label",
+   "authentic_incumbent",
+   "authentic_publication",
+   "authentic_scope",
+   "chronological_research",
+   "feature_policy",
+   "folds",
+   "input_hashes",
+   "limitations",
+   "model_status",
+   "promotion"
+  ]
+ },
+ {
+  "path": "research/v6/research-paired-predictions.json.gz",
+  "bytes": 69884,
+  "mentions_2017_2024": [
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "top_keys": "list[3059]"
+ }
+]

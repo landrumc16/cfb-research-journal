@@ -1,0 +1,11 @@
+{"outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); two stale copies (data/season-2026-report.json, data/season-recaps/ledger-2026.jsonl) refreshed by deleting them and re-running the overlay.",
+  "Re-ran archive.py (python3 -I, repo root): archive.json byte-identical (sha256 a195e7d1...d676, matching the record); git status clean afterwards.",
+  "No subjects to ground; claims are dated contemporary facts about retained files, labelled D with hashes, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261225T1220Z-Q-029-S1-S1/review_checks.py): a broader file-name search (adding spread, projection, probabilit, odds, line, rating history, snapshot, archive) found 34 files. None holds per-game production forecasts for 2017-2024: the archived and verified forecast files are 2026 (pregame-2026-history.json; research/archive/verified/published-pregame-2026-11-05.json.gz; verified-pregame-rows.json, 65 rows); research/v6/prediction-research.json gives 'authentic_scope' as '2026 Weeks 10-11 FBS-versus-FBS archived subset'; research/v6/incumbent-baseline.json says the historical incumbent replay is 'unavailable without season-specific priors'; the 2017-2024 per-game files are the v10 reconstructions labelled not_archived_forecasts, as the finding states.",
+  "Disclosure by this reviewer: the broader search read the full text of two files that hold 2025 rows, research/v6/research-paired-predictions.json.gz and research/v10/reconstruction/2025-pilot/pregame-assessments.json, to test for 2017-2024 season strings and list top-level keys. No 2025 value was printed, examined or used. Recorded in ESCALATIONS.md for owner confirmation."
+ ],
+ "notes": "Upheld. The feasibility conclusion holds under a broader search. Incidental, for a later cycle: research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz exists, so quarter-by-quarter scoring is retained for 2026 (not for 2017-2024); the late-game question of C-20261224T2014Z-Q-033-S1 could be partly addressed on 2026 if power vs Group of Five games exist there.",
+ "corrections": []
+}

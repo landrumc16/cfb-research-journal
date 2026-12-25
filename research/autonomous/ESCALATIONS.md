@@ -165,3 +165,15 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   - Since then: the analysis script does not read the file, and the cycle was suspended on feasibility.
   - For the owner, if wanted: confirm that this is compliant with R-2025-W6-14, or say what further safeguard to apply.
     Desk B will read that file only with 2025 rows dropped on load.
+
+- **2026-12-25 16:2x UTC, research desk A, reserved-sample disclosure (for confirmation only).** While reviewing
+  C-20261225T1220Z-Q-029-S1-S1, review_checks.py read the full text of research/v6/research-paired-predictions.json.gz
+  and research/v10/reconstruction/2025-pilot/pregame-assessments.json (both contain 2025 rows) only to test for
+  "season": 2017-2024 strings and list top-level keys. No 2025 value was printed, examined or used in any analysis.
+  For the owner, if wanted: confirm no R-2025-W6-14 concern. Future desk A searches skip files whose path, not only
+  name, mentions 2025.
+- **2026-12-25 16:2x UTC, research desk A, researcher note on C-20261225T0808Z-Q-034-S1 (no action needed by owner).**
+  The team-name mismatch found in the review of C-20261225T0008Z-Q-035 (App State, Miami, UL Monroe, Sam Houston vs
+  the foundation's names) also applies to C-20261225T0808Z-Q-034-S1: about 160 team appearances in 2019-2024 replay
+  records got no blue-chip value and their games were dropped. The researcher cannot review its own finding; noted
+  here and in its knowledge-update.md for the independent reviewer.

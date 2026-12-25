@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-25 12:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 16:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261225T1220Z-Q-029-S1-S1 | accountability | Do the production model's archived pregame forecasts (where retained) understate power-conference teams agains | suspended | researcher_finding |
+| C-20261225T1220Z-Q-029-S1-S1 | accountability | Do the production model's archived pregame forecasts (where retained) understate power-conference teams agains | suspended | independently_reviewed |
 | C-20261225T0808Z-Q-034-S1 | matchups | Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season,  | supported | researcher_finding |
 | C-20261225T0412Z-Q-034 | matchups | Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular se | suspended | independently_reviewed |
 | C-20261225T0008Z-Q-035 | personnel | Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiti | inconclusive | reviewed_with_qualifications |
@@ -72,7 +72,7 @@ Generated 2026-12-25 12:13 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261225T1220Z-Q-029-S1-S1** (suspended, researcher_finding): The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.
+- **C-20261225T1220Z-Q-029-S1-S1** (suspended, independently_reviewed): The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.
 - **C-20261225T0808Z-Q-034-S1** (supported, researcher_finding): The replay model's pregame gaps under-weighted roster talent slightly. Over 2,599 FBS games in weeks 4-14 of 2019-2024, each 10-percentage-point advantage in four-class blue-chip share went with 0.44 points of margin beyond the gap (season-block CI 0.09 to 0.76), so the preregistered rule gives supported. In the 72 power vs non-power games of those seasons, where power teams averaged a 24-point blue-chip advantage, the talent term accounts for about 1.1 of the 3.7-point residual. Within conference games the coefficient was smaller and not distinguishable from zero (0.27, CI -0.19 to 0.64). This concerns the replay, not the production model.
 - **C-20261225T0412Z-Q-034** (suspended, independently_reviewed): Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.
 - **C-20261225T0008Z-Q-035** (inconclusive, reviewed_with_qualifications): Recruiting talent was not clearly linked to a team's net return-touchdown scoring once power-conference membership is accounted for. Over 748 FBS team-seasons (2019-2024), one standard deviation more four-class blue-chip share (about 18 percentage points) went with 0.068 more net return-TD points per game (CI -0.027 to +0.162), so the preregistered rule gives inconclusive. Split apart, talent was unrelated to return touchdowns scored (-0.002, CI -0.081 to +0.076) but went with fewer allowed (-0.070, CI -0.104 to -0.034). Either way the amounts are a small fraction of a point per game.
