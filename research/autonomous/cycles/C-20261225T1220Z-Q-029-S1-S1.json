@@ -1,0 +1,142 @@
+{
+ "cycle_id": "C-20261225T1220Z-Q-029-S1-S1",
+ "item_id": "C-20261224T0412Z-Q-029-S1-S1",
+ "question": "Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of Five opponents, 2017-2024 regular season, judged by margin residuals against the forecast, 2025 excluded? Preregister; stop if per-game production forecasts are not retained.",
+ "pillar": "accountability",
+ "relevance": "Checks whether the replay's +4-point power-side residual in C-20261224T0412Z-Q-029-S1 applies to the published model.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 (qualified): power-side residual of about 4 points against the v8 replay's pregame gaps, weeks 4-14, 2017-2024.",
+  "C-20261224T1608Z-Q-033, -Q-033-S1 and C-20261225T0412Z-Q-034: special teams, late-game play and site do not explain it."
+ ],
+ "expected_value": "Would tell the owner whether the published model shares the replay's power-side residual.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not used (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Inventory of retained per-game forecasts; partial 2026 check if at least 30 power vs Group of Five games have archived forecasts, otherwise suspended.",
+ "period": {
+  "start": "2017",
+  "end": "2026",
+  "as_of": "2026-12-25",
+  "note": "state of retained repository data (journal main plus production overlay a96d618f) on 2026-12-25; 2025 files not opened (research-paired-predictions parsed once during inventory, see method)"
+ },
+ "hypothesis": "Feasibility first: per-game production forecasts for 2017-2024 must be retained. Partial: in 2026 archived forecasts, power-side mean residual > 0 (supported if CI above 0, contradicted if below, inconclusive otherwise), computed only with at least 30 games.",
+ "method": "archive.py lists every file under data/ and research/ (outside research/autonomous) whose name mentions forecast, predict, pregame or backtest, matches the 2026 forecast archive (data/pregame-2026-history.json) to regular-season FBS-vs-FBS games in team-games 2026, and counts power vs Group of Five cross-conference games. Disclosure: during the inventory, research/v6/research-paired-predictions.json.gz (2022-2025 rows) was parsed once with its 2025 rows in memory; only a per-season row count and one 2022 record were printed, no 2025 value was examined or used, and archive.py does not read the file. Recorded in ESCALATIONS.md for owner confirmation.",
+ "verdict": "suspended",
+ "confidence": "moderate",
+ "summary": "The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.",
+ "claims": [
+  {
+   "text": "No per-game production (published) forecasts for 2017-2024 are retained under data/ or research/ as of 2026-12-25; the per-game files for those seasons (research/v10/reconstruction/expanded/pregame-2017..2024, no 2021) are reconstructions made in 2026 and flagged not_archived_forecasts, with margins from the v8 replay gap (-0.484 + 1.018 x gap, fit 2016-2021).",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2017",
+    "end": "2026",
+    "as_of": "2026-12-25",
+    "note": "state of retained repository data (journal main plus production overlay a96d618f) on 2026-12-25; 2025 files not opened (research-paired-predictions parsed once during inventory, see method)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1220Z-Q-029-S1-S1/archive.json",
+     "label": "D",
+     "stance": "for",
+     "note": "inventory_files; v10 manifest and model fields"
+    }
+   ]
+  },
+  {
+   "text": "The 2026 forecast archive holds 976 forecasts for weeks 9-15; 253 match regular-season FBS-vs-FBS games and 0 are power vs Group of Five cross-conference games.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2017",
+    "end": "2026",
+    "as_of": "2026-12-25",
+    "note": "state of retained repository data (journal main plus production overlay a96d618f) on 2026-12-25; 2025 files not opened (research-paired-predictions parsed once during inventory, see method)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1220Z-Q-029-S1-S1/archive.json",
+     "label": "D",
+     "stance": "for",
+     "note": "archive_2026_*, power_vs_g5_games"
+    }
+   ]
+  },
+  {
+   "text": "Whether the published model shares the replay's power-side residual is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2026",
+    "as_of": "2026-12-25",
+    "note": "state of retained repository data (journal main plus production overlay a96d618f) on 2026-12-25; 2025 files not opened (research-paired-predictions parsed once during inventory, see method)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T1220Z-Q-029-S1-S1/archive.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a: no retained forecasts"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "The v10 reconstructions could test a reconstructed version, but they use the same gap as Q-029-S1 and would not be independent of it [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261225T1220Z-Q-029-S1-S1/archive.json",
+   "sha256": "a195e7d125348b6434b87441552ba9a0c6e2a981a5e53cc0ed5b8fc16488d676",
+   "role": "output of archive.py"
+  },
+  {
+   "path": "data/pregame-2026-history.json",
+   "sha256": "bc9f0201bcdf85303cd430010ceaa032ab31f6564f678895f380410d181a476b",
+   "role": "input"
+  },
+  {
+   "path": "research/v10/reconstruction/expanded/pregame-manifest.json",
+   "sha256": "517222ad37f11d10863ad4e5b3513e1a195e5629670c06fb3853f7646970a7c7",
+   "role": "inspected (labels only)"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input (power flags)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261225T1220Z-Q-029-S1-S1/archive.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The published model's game-level behaviour against Group of Five opponents before 2026.",
+  "2026 weeks 1-8 forecasts are not in the archive."
+ ],
+ "secondary_questions": [],
+ "depth": 2,
+ "publication": null,
+ "started_at": "2026-12-25T12:11:44Z",
+ "finished_at": "2026-12-25T12:12:39Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

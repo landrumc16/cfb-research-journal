@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-25 12:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 12:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261225T1220Z-Q-029-S1-S1 | accountability | Do the production model's archived pregame forecasts (where retained) understate power-conference teams agains | suspended | researcher_finding |
 | C-20261225T0808Z-Q-034-S1 | matchups | Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season,  | supported | researcher_finding |
 | C-20261225T0412Z-Q-034 | matchups | Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular se | suspended | independently_reviewed |
 | C-20261225T0008Z-Q-035 | personnel | Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiti | inconclusive | reviewed_with_qualifications |
@@ -71,6 +72,7 @@ Generated 2026-12-25 12:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261225T1220Z-Q-029-S1-S1** (suspended, researcher_finding): The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.
 - **C-20261225T0808Z-Q-034-S1** (supported, researcher_finding): The replay model's pregame gaps under-weighted roster talent slightly. Over 2,599 FBS games in weeks 4-14 of 2019-2024, each 10-percentage-point advantage in four-class blue-chip share went with 0.44 points of margin beyond the gap (season-block CI 0.09 to 0.76), so the preregistered rule gives supported. In the 72 power vs non-power games of those seasons, where power teams averaged a 24-point blue-chip advantage, the talent term accounts for about 1.1 of the 3.7-point residual. Within conference games the coefficient was smaller and not distinguishable from zero (0.27, CI -0.19 to 0.64). This concerns the replay, not the production model.
 - **C-20261225T0412Z-Q-034** (suspended, independently_reviewed): Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.
 - **C-20261225T0008Z-Q-035** (inconclusive, reviewed_with_qualifications): Recruiting talent was not clearly linked to a team's net return-touchdown scoring once power-conference membership is accounted for. Over 748 FBS team-seasons (2019-2024), one standard deviation more four-class blue-chip share (about 18 percentage points) went with 0.068 more net return-TD points per game (CI -0.027 to +0.162), so the preregistered rule gives inconclusive. Split apart, talent was unrelated to return touchdowns scored (-0.002, CI -0.081 to +0.076) but went with fewer allowed (-0.070, CI -0.104 to -0.034). Either way the amounts are a small fraction of a point per game.
@@ -82,11 +84,10 @@ Generated 2026-12-25 12:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261224T0008Z-Q-023-S1** (inconclusive, reviewed_with_qualifications): Using the first regular-season-only special-teams counts (2026, 138 FBS teams), field-goal kicking and return touchdowns added a small amount of explained season margin beyond offense, defense and turnovers: R-squared rose from 0.854 to 0.877 (gain 0.024, CI 0.0096 to 0.048). The interval's lower end sits just below the preset 0.01 bar, so the rule gives inconclusive. Both terms mattered in the expected direction: each field-goal point over expectation per game went with 2.2 points of margin (CI 1.2 to 3.2) and each net return-TD point with 1.2 (CI 0.3 to 2.2). Field position could not be included, punting average added nothing, and this is one season only.
 - **C-20261223T2012Z-Q-002-S2-S1** (inconclusive, independently_reviewed): Off-season changes after a top-third offense (36) fell 17.8 percentile points beyond expectation in year one (CI -26.78 to -7.39); the other 80 fell 6.7 (CI -13.08 to 0.12). The difference, -11.1 (CI -23.23 to 1.36), includes zero, so the preregistered rule gives inconclusive. Against top-third teams that kept their coach, the gap was -19.03 (CI -28.22 to -8.65). Top third is only a proxy for a coach hired away.
 - **C-20261223T1608Z-Q-025-S1** (inconclusive, reviewed_with_qualifications): In an independent rating replay (not the production model), early-season win probabilities were not detectably worse than later ones when a preseason prior from the previous season was used. Over 2016-2024, weeks 1-4 had a Brier score of 0.179 (1,663 games) and weeks 5-14 0.185 (4,652); the difference, -0.005 (CI -0.016 to +0.006), includes zero, so the preregistered rule gives inconclusive. Early weeks had more lopsided games (mean absolute margin 18.6 vs 16.2 points), which makes them easier to call, and the replay's early probabilities were slightly too cautious (calibration slope 1.15, CI 1.03 to 1.31). Without a prior (2026, since 2025 is reserved), weeks 1-4 scored 0.227 against 0.212 later, with a calibration slope of 0.32 (CI -0.26 to 1.32): unreliable early probabilities. The result concerns this replay only.
-- **C-20261223T1208Z-Q-005-S1** (suspended, independently_reviewed): The test cannot be run with retained data or within a cycle's source limits. Only 12 coordinator records are retained, nearly all for 2025-2026 (one 2022 record). Under Q-005's definitions there are 514 continuing-coach team-season transitions in 2016-2024 regular seasons, 143 of them sharp tempo swings (25 percentile points or more), so at least 286 verified offensive-coordinator facts would be needed for the swings alone, plus a comparison set of non-sharp seasons. At 10 official documents per cycle, with the institution directory covering 8 schools, gathering them would take dozens of cycles of document reading. Suspended pending an owner decision on a coordinator-history source.
 
 ## Research allocation
 
-accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 10, personnel: 6, schemes: 7, teams: 11
+accountability: 12, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 10, personnel: 6, schemes: 7, teams: 11
 
 ## Corrections and quarantine
 
@@ -94,8 +95,6 @@ accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matc
 
 ## Unresolved questions
 
-- Whether coordinator and player departures accompany strong-offense coaching losses.
-- Field position's contribution (not retained).
 - Replication on 2016-2024 once regular-season-only special-teams counts exist for those seasons.
 - Whether the production model's gaps carry the same power-versus-Group-of-Five residual.
 - Why the edge concentrates in small-gap games (12 games).
@@ -109,11 +108,12 @@ accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matc
 - The source of the power-side residual (special teams, late-game play and site examined without explaining it).
 - Whether the published model shares it (C-20261224T0412Z-Q-029-S1-S1 in the queue).
 - Whether the production model under-weights talent the same way (per-game production forecasts not retained).
+- The published model's game-level behaviour against Group of Five opponents before 2026.
+- 2026 weeks 1-8 forecasts are not in the archive.
 
 ## Queue (top 8)
 
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
-- C-20261224T0412Z-Q-029-S1-S1 [accountability, backlog]: Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of
 
 ## Escalations for the owner
 

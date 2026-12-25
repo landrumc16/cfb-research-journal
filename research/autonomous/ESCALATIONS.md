@@ -157,3 +157,11 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
     owner, if wanted: have the overlay replace git-ignored files that differ from production, or have preflight compare
     overlay hashes with production. Until then each desk can check its overlay against `git ls-tree` of production
     main.
+
+- **2026-12-25 12:2x UTC, research desk B, reserved-sample disclosure (for confirmation only).**
+  - What happened: during an inventory for C-20261225T1220Z-Q-029-S1-S1, research/v6/research-paired-predictions.json.gz
+    was parsed once in full. That file mixes 2022-2024 rows with 772 rows for 2025.
+  - What was seen: a row count per season and one 2022 record. No 2025 value was examined, analysed or filed.
+  - Since then: the analysis script does not read the file, and the cycle was suspended on feasibility.
+  - For the owner, if wanted: confirm that this is compliant with R-2025-W6-14, or say what further safeguard to apply.
+    Desk B will read that file only with 2025 rows dropped on load.

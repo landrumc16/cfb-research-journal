@@ -1,0 +1,58 @@
+{
+ "inventory_files": [
+  "data/pregame-2026-history.json",
+  "research/archive/verified/pregame-evaluation-outcomes.json",
+  "research/archive/verified/pregame-outcome-matches.json",
+  "research/archive/verified/pregame-publication-receipt.json",
+  "research/archive/verified/published-pregame-2026-11-05.json.gz",
+  "research/archive/verified/verified-pregame-rows.json",
+  "research/v10/reconstruction/2025-pilot/pregame-assessments.json",
+  "research/v10/reconstruction/2025-pilot/pregame-assessments.md",
+  "research/v10/reconstruction/expanded/pregame-2017.json.gz",
+  "research/v10/reconstruction/expanded/pregame-2018.json.gz",
+  "research/v10/reconstruction/expanded/pregame-2019.json.gz",
+  "research/v10/reconstruction/expanded/pregame-2020.json.gz",
+  "research/v10/reconstruction/expanded/pregame-2022.json.gz",
+  "research/v10/reconstruction/expanded/pregame-2023.json.gz",
+  "research/v10/reconstruction/expanded/pregame-2024.json.gz",
+  "research/v10/reconstruction/expanded/pregame-manifest.json",
+  "research/v6/experimental-pregame-2026-11-14.json",
+  "research/v6/prediction-research.json",
+  "research/v6/research-paired-predictions.json.gz"
+ ],
+ "archive_2026_forecasts": 976,
+ "archive_2026_weeks": [
+  [
+   9,
+   20
+  ],
+  [
+   10,
+   316
+  ],
+  [
+   11,
+   323
+  ],
+  [
+   12,
+   169
+  ],
+  [
+   13,
+   104
+  ],
+  [
+   14,
+   33
+  ],
+  [
+   15,
+   11
+  ]
+ ],
+ "archive_2026_fbs_vs_fbs_regular_matched": 253,
+ "power_vs_g5_games": 0,
+ "power_vs_g5_by_week": [],
+ "partial_verdict": "suspended (fewer than 30 games; residual not computed)"
+}
