@@ -867,7 +867,7 @@
   },
   {
    "id": "Q-035",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20261224T1225Z-Q-032: net return-TD points persist weakly (r about 0.15) across seasons.",
    "pillar": "personnel",
@@ -875,7 +875,9 @@
    "relevance": "Tests whether the weak persistence of return touchdowns reflects roster speed and talent rather than special-teams coaching or chance.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-25T00:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
