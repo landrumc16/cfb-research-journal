@@ -1,0 +1,10 @@
+{
+ "selected_games": 82,
+ "late_counts": {
+  "both_late_plays_ge_1": 18,
+  "both_late_plays_ge_3": 16,
+  "both_late_plays_ge_5": 13
+ },
+ "team_game_quarter_like_keys": [],
+ "feature_quarter_like_keys": []
+}

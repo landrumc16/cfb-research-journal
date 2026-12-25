@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files compared by blob hash); one stale copy (data/season-2026-report.json, not an input here) was refreshed by deleting it and re-running the overlay.",
+  "Re-ran late.py (python3 -I, repo root): late.json byte-identical (sha256 670b8290...c392, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261224T2014Z-Q-033-S1/preregistration.md) is in commit 7826692a (20:11:38Z), before the result commit bba48030 (20:12:51Z); the 30-game suspension threshold was set in advance.",
+  "No named school, game or person asserted; inferences labelled D with hashes, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261224T2014Z-Q-033-S1/review_checks.py): independently recounted from the same 82 games, both offenses had at least 1, 3 and 5 late plays in 18, 16 and 13 games. Even the loosest threshold stays well below 30, so the suspension does not depend on the 5-play choice.",
+  "Contrary check 2: no quarter, half, period or line-score field exists in the v8 team-game rows (2016-2024, 2026) or in the challenger-feature records, confirming that where in a game the margin arose cannot be measured with retained data."
+ ],
+ "notes": "Upheld. The suspension follows the preregistered rule and is robust to the late-play threshold; the outcome-selection caveat on the close-late residual split is correctly stated. The gap (quarter or half scoring) is genuine.",
+ "corrections": [],
+ "cycle_id": "C-20261224T2014Z-Q-033-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-25T00:10:40.889063+00:00"
+}

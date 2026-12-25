@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-24 20:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261224T2014Z-Q-033-S1 | matchups | Is the replay's power-side residual against Group of Five opponents (about 4 points, weeks 4-14, 2017-2024) co | suspended | researcher_finding |
+| C-20261224T2014Z-Q-033-S1 | matchups | Is the replay's power-side residual against Group of Five opponents (about 4 points, weeks 4-14, 2017-2024) co | suspended | independently_reviewed |
 | C-20261224T1608Z-Q-033 | matchups | How large is the per-game special-teams contribution (field-goal points over expectation plus net return-TD po | contradicted | researcher_finding |
 | C-20261224T1225Z-Q-032 | teams | Do field-goal points over expectation (by distance bin) and net return-touchdown points per game persist from  | supported | independently_reviewed |
 | C-20261224T0808Z-Q-025-S1-S1 | accountability | In the C-20261223T1608Z-Q-025-S1 replay, does the early-season advantage of a preseason prior survive a diffic | inconclusive | independently_reviewed |
@@ -68,7 +68,7 @@ Generated 2026-12-24 20:13 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261224T2014Z-Q-033-S1** (suspended, researcher_finding): Retained data cannot answer this. Only 13 of the 82 power vs Group of Five games (weeks 4-14, 2017-2024) were close enough late for both offenses to log 5 or more plays in the late, within-8-points window, below the preset 30, so the investigation is suspended. On those few games the late-versus-overall difference was -0.0111 in success rate (CI -0.0789 to 0.0195). Testing depth in lopsided games would need quarter or half scoring, which is not retained.
+- **C-20261224T2014Z-Q-033-S1** (suspended, independently_reviewed): Retained data cannot answer this. Only 13 of the 82 power vs Group of Five games (weeks 4-14, 2017-2024) were close enough late for both offenses to log 5 or more plays in the late, within-8-points window, below the preset 30, so the investigation is suspended. On those few games the late-versus-overall difference was -0.0111 in success rate (CI -0.0789 to 0.0195). Testing depth in lopsided games would need quarter or half scoring, which is not retained.
 - **C-20261224T1608Z-Q-033** (contradicted, researcher_finding): Special teams do not explain why power-conference teams beat the replay model's pregame gap against Group of Five opponents. In 82 such games (weeks 4-14, 2017-2024) the power side's season special-teams edge (field goals against expectation plus net return touchdowns) averaged 0.42 points per game (CI 0.18 to 0.65), against a residual of 4.15 points; the preregistered 1-point bar is cleared on the wrong side, so the verdict is contradicted. Adjusting the residual for that edge leaves 4.79 points, and with the previous season's special teams 4.32. Across all 2016-2024 team-seasons, power teams averaged 0.18 points per game more special-teams value than Group of Five teams.
 - **C-20261224T1225Z-Q-032** (supported, independently_reviewed): Both special-teams measures carried over from one season to the next, but only weakly. Over 1,035 team pairs (2016-2024), the year-to-year correlation was 0.13 for field-goal points over expectation per game (CI 0.069 to 0.193) and 0.147 for net return-TD points per game (CI 0.081 to 0.213), against 0.468 for offensive success rate. The fitted carry-over was about 13-14% of the previous season's value, so most of a season's special-teams edge should be treated as noise for the next season.
 - **C-20261224T0808Z-Q-025-S1-S1** (inconclusive, independently_reviewed): In the independent replay (not the production model), the small early-season edge in raw Brier score does not survive a difficulty adjustment. On games that were competitive in hindsight (hindsight margin under 14 points; 966 early, 3,066 later), weeks 1-4 and weeks 5-14 scored the same (0.2454 vs 0.2456; difference -0.0002, CI -0.0145 to +0.0138), so the preregistered rule gives inconclusive. The raw edge came from schedule: 24% of early games were hindsight mismatches of 21 points or more, against 15% later. Within mismatches the early weeks were clearly worse (difference +0.029 to +0.035, intervals above zero), because early ratings were not yet sharp enough to call them as confidently.
