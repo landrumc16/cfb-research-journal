@@ -896,6 +896,30 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261225T0808Z-Q-034-S1"
+  },
+  {
+   "id": "Q-036",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261225T0808Z-Q-034-S1 (replay gaps under-weight talent) and C-20261225T1220Z-Q-029-S1-S1 (no production forecasts to test instead).",
+   "pillar": "accountability",
+   "question": "Fit on 2017-2020 regular-season FBS games: does adding the four-class blue-chip share difference to the v8 replay gap reduce out-of-sample margin error (mean absolute error and Brier on win probability) on 2022-2024 regular-season games, weeks 4-14? 2021 held out as a gap year, 2025 excluded. Preregister.",
+   "relevance": "Turns the talent under-weighting finding into a tested, out-of-sample statement about forecast quality, kept separate from the protected production engine.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-037",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261224T0412Z-Q-029-S1 power-side residual and its unexplained cause.",
+   "pillar": "competition",
+   "question": "Did the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, regular season) change between 2017-2020 and 2022-2024, the seasons before and after the July 2021 NCAA name-image-likeness policy and the one-time transfer rule? 2021 is a boundary season, reported separately; 2025 excluded. Preregister.",
+   "relevance": "Tests whether the power edge over the replay is stable or grew in the transfer and NIL era, which matters for weighting older seasons.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Autonomous research digest
 
-Generated 2026-12-25 12:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 12:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
@@ -113,6 +113,8 @@ accountability: 12, coaching: 10, competition: 5, economics: 1, history: 1, matc
 
 ## Queue (top 8)
 
+- Q-037 [competition, backlog]: Did the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, regular season) change between 2017
+- Q-036 [accountability, backlog]: Fit on 2017-2020 regular-season FBS games: does adding the four-class blue-chip share difference to the v8 replay gap re
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
