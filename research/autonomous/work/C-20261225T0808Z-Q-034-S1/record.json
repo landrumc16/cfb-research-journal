@@ -1,0 +1,182 @@
+{
+ "cycle_id": "C-20261225T0808Z-Q-034-S1",
+ "item_id": "C-20261225T0412Z-Q-034-S1",
+ "question": "Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025 excluded) related to the talent gap between the teams (retained team recruiting aggregates in research/v6/foundation.json.gz), i.e. does the replay's season-to-date gap under-weight roster talent? Preregister.",
+ "pillar": "matchups",
+ "relevance": "Tests whether the replay's season-to-date gaps miss roster talent, the leading remaining explanation for the power-side residual.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 (qualified): power side beat the replay's gap by about 4 points against non-power opponents in weeks 4-14.",
+  "C-20261224T1608Z-Q-033 (upheld): special teams explain about 0.4 of it. C-20261224T2014Z-Q-033-S1 (upheld, suspended): late-game test infeasible. C-20261225T0412Z-Q-034 (upheld, suspended): too few road games; home field not implicated.",
+  "No prior cycle relates the replay residual to recruiting talent (cycles/ searched 'talent gap', 'blue-chip' on 2026-12-25)."
+ ],
+ "expected_value": "Would tell the owner whether a talent term could correct the replay's (and possibly the model's) gaps in mismatched non-conference games.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/challenger-features.json.gz, research/v8/team-games, research/v6/foundation.json.gz (overlay checked against production main this cycle); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered regression fitted and the decision rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS regular-season games with v8 replay gaps, weeks 4-14 of 2019-2024 (calibration on 2017-2024; recruiting classes 2016-2024); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/preregistration.md",
+ "hypothesis": "H: the replay's calibrated gap under-weights talent, so residuals rise with the home-minus-away four-class blue-chip gap. Supported if the coefficient per 10 percentage points has a 95% CI entirely above 0; contradicted if entirely below 0; inconclusive otherwise.",
+ "method": "talent_gap.py reuses Q-033's matched rows and calibration (home margin = a + b x gap, 2017-2024), adds each team's four-class blue-chip share from the foundation, and regresses residuals on the talent gap over 2,599 weeks 4-14 games in 2019-2024; season-block bootstrap (calibration refitted), 2,000 reps, seed 20261225.",
+ "verdict": "supported",
+ "confidence": "low",
+ "summary": "The replay model's pregame gaps under-weighted roster talent slightly. Over 2,599 FBS games in weeks 4-14 of 2019-2024, each 10-percentage-point advantage in four-class blue-chip share went with 0.44 points of margin beyond the gap (season-block CI 0.09 to 0.76), so the preregistered rule gives supported. In the 72 power vs non-power games of those seasons, where power teams averaged a 24-point blue-chip advantage, the talent term accounts for about 1.1 of the 3.7-point residual. Within conference games the coefficient was smaller and not distinguishable from zero (0.27, CI -0.19 to 0.64). This concerns the replay, not the production model.",
+ "claims": [
+  {
+   "text": "Across 2,599 FBS regular-season games in weeks 4-14 of 2019-2024, the residual of margin against the calibrated v8 replay gap rose 0.442 points per 10 percentage points of home-minus-away four-class blue-chip share (season-block CI 0.086 to 0.759), so the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14 of 2019-2024 (calibration on 2017-2024; recruiting classes 2016-2024); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "coef_per_10pp, ci95.coef_per_10pp, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Within same-conference games (2,385) the coefficient was 0.268 per 10 points (CI -0.185 to 0.635).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14 of 2019-2024 (calibration on 2017-2024; recruiting classes 2016-2024); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "coef_same_conf_per_10pp"
+    }
+   ]
+  },
+  {
+   "text": "In the 72 power vs non-power cross-conference games of 2019-2024, power teams averaged a 24.3-point blue-chip advantage (CI 21.1 to 26.8); their residual of 3.69 points (CI 1.34 to 5.48) fell to 2.62 (CI -0.10 to 4.75) after subtracting the fitted talent term.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14 of 2019-2024 (calibration on 2017-2024; recruiting classes 2016-2024); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "M_power_nonpower, M_power_nonpower_talent_adjusted, mean_talent_gap_power_nonpower"
+    }
+   ]
+  },
+  {
+   "text": "Against Group of Five conference teams only (41 games in 2019-2024) the residual was 2.14 (CI -2.32 to 7.66) and 0.99 after the talent adjustment.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14 of 2019-2024 (calibration on 2017-2024; recruiting classes 2016-2024); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "M_power_g5, M_power_g5_talent_adjusted"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model's pregame forecasts under-weight talent in the same way is unknown; the replay is a different model.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14 of 2019-2024 (calibration on 2017-2024; recruiting classes 2016-2024); 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/cycles/C-20261217T0010Z-Q-025.json",
+     "label": "U",
+     "stance": "for",
+     "note": "production per-game forecasts for 2017-2024 not retained"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The talent coefficient is positive across all games and its season-block interval excludes zero [D].",
+  "The talent adjustment shrinks the power-side residual by about 30% [D]."
+ ],
+ "evidence_against": [
+  "Only six seasons enter the season-block bootstrap, so the interval may be too narrow [I].",
+  "Within conference games the coefficient is not distinguishable from zero, so much of the evidence comes from cross-conference mismatches [D].",
+  "Blue-chip share may stand for other program resources (depth, staff, schedule strength) rather than talent itself [I].",
+  "The 2019-2024 power-vs-Group-of-Five residual (2.14) is smaller than the 2017-2024 figure (4.15), so the shorter window changes the baseline being explained [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.json",
+   "sha256": "b08664858bdb0afeee165cc4e45b2521a553d88cd8ae45bd229f29faf303a243",
+   "role": "output of talent_gap.py"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.py",
+   "sha256": "2b961af478023c81e95e84c008eecefbfdcf9ee3900035e6a0f593ccb9762486",
+   "role": "rows and calibration reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.py"
+ ],
+ "usage": {
+  "minutes": 30,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the production model under-weights talent the same way (per-game production forecasts not retained)."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "A replay model's pregame gaps slightly under-weighted roster talent, 2019-2024",
+  "summary": "From 2019 to 2024, teams with more blue-chip recruits than their opponent beat a replay model's pregame gap by a little, about 0.4 points per 10-point talent edge. That explains roughly a third of why power-conference teams outperformed the gap against weaker conferences. It is not known whether the site's published model shares this.",
+  "categories": [
+   "matchup",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-25T08:08:43+00:00",
+ "finished_at": "2026-12-25T08:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

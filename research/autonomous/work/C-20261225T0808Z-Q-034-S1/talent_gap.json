@@ -1,0 +1,49 @@
+{
+ "n_games": 2599,
+ "coef_per_10pp": 0.442,
+ "coef_same_conf_per_10pp": 0.268,
+ "n_same_conf": 2385,
+ "n_power_nonpower": 72,
+ "M_power_nonpower": 3.689,
+ "M_power_nonpower_talent_adjusted": 2.616,
+ "mean_talent_gap_power_nonpower": 24.287,
+ "n_power_g5": 41,
+ "M_power_g5": 2.144,
+ "M_power_g5_talent_adjusted": 0.993,
+ "mean_talent_gap_power_g5": 26.042,
+ "ci95": {
+  "coef_per_10pp": [
+   0.086,
+   0.759
+  ],
+  "coef_same_conf_per_10pp": [
+   -0.185,
+   0.635
+  ],
+  "M_power_nonpower": [
+   1.337,
+   5.482
+  ],
+  "M_power_nonpower_talent_adjusted": [
+   -0.101,
+   4.748
+  ],
+  "mean_talent_gap_power_nonpower": [
+   21.091,
+   26.76
+  ],
+  "M_power_g5": [
+   -2.319,
+   7.663
+  ],
+  "M_power_g5_talent_adjusted": [
+   -3.736,
+   6.704
+  ],
+  "mean_talent_gap_power_g5": [
+   20.583,
+   31.77
+  ]
+ },
+ "preregistered_verdict": "supported"
+}
