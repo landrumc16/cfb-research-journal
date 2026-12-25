@@ -1,0 +1,69 @@
+{
+ "original_n_games": 2599,
+ "corrected": {
+  "n_games": 2724,
+  "coef_per_10pp": 0.389,
+  "coef_same_conf_per_10pp": 0.237,
+  "n_same_conf": 2502,
+  "n_power_nonpower": 77,
+  "M_power_nonpower": 3.03,
+  "M_power_nonpower_talent_adjusted": 2.057,
+  "mean_talent_gap_power_nonpower": 25.051,
+  "n_power_g5": 46,
+  "M_power_g5": 1.209,
+  "M_power_g5_talent_adjusted": 0.155,
+  "mean_talent_gap_power_g5": 27.13,
+  "ci95_season_block": {
+   "coef_per_10pp": [
+    0.071,
+    0.665
+   ],
+   "coef_same_conf_per_10pp": [
+    -0.154,
+    0.557
+   ],
+   "M_power_nonpower": [
+    0.273,
+    5.383
+   ],
+   "M_power_nonpower_talent_adjusted": [
+    -1.145,
+    4.715
+   ],
+   "mean_talent_gap_power_nonpower": [
+    21.774,
+    27.821
+   ],
+   "M_power_g5": [
+    -2.926,
+    6.682
+   ],
+   "M_power_g5_talent_adjusted": [
+    -4.289,
+    5.8
+   ],
+   "mean_talent_gap_power_g5": [
+    21.521,
+    32.84
+   ]
+  }
+ },
+ "corrected_team_clustered_ci95_coef_per_10pp": [
+  0.093,
+  0.717
+ ],
+ "leave_one_season_out_coef_per_10pp": {
+  "2019": 0.314,
+  "2020": 0.388,
+  "2021": 0.507,
+  "2022": 0.355,
+  "2023": 0.301,
+  "2024": 0.436
+ },
+ "aliases": {
+  "App State": "Appalachian State",
+  "Miami": "Miami (FL)",
+  "UL Monroe": "ULM",
+  "Sam Houston": "Sam Houston State"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran talent_gap.py (python3 -I, repo root): talent_gap.json byte-identical (sha256 b0866485...a243, matching the record); git status clean afterwards. Overlay checked against production main fbeb2c30 by git ls-tree hashes first (three unrelated stale files refreshed).",
+  "Preregistration (c8939a5c, 08:10:35Z) committed before the filing commit (7db8e3ca, 08:11:43Z); the rule matches.",
+  "No named school, game or person is asserted; claims are statistical inferences labelled D.",
+  "Join correction (work/review-C-20261225T0808Z-Q-034-S1/review.py, review.json sha256 83166f4d...a983), as flagged by desk A in ESCALATIONS.md 2026-12-25 16:2x: with App State, Miami, UL Monroe and Sam Houston mapped to the foundation's names, 2724 games enter instead of 2599. Primary coefficient 0.389 per 10 points (season-block CI 0.071 to 0.665): still supported.",
+  "Contrary checks: team-clustered bootstrap CI 0.093 to 0.717 (the six-block interval is not too narrow); leave-one-season-out 0.30 to 0.51. Within conference 0.237 (CI -0.154 to 0.557).",
+  "Power vs non-power (77 games): residual 3.03 (CI 0.273 to 5.383) falls to 2.057 after the talent term, about a third, as the publication says. Power vs Group of Five alone (46 games): 1.209 (CI -2.926 to 6.682).",
+  "Publication block: 'about 0.4 points per 10-point talent edge' and 'roughly a third' remain accurate after the correction; approved."
+ ],
+ "notes": "Qualified. The verdict survives the corrected team-name join and a team-clustered interval, with a slightly smaller coefficient (0.39 vs 0.44). The power vs non-power figures in claim 3 change with the corrected join; the share explained by talent stays about a third.",
+ "corrections": [
+  "Claim 1: with the corrected join, 2724 games, coefficient 0.389 per 10 points (season-block CI 0.071 to 0.665; team-clustered 0.093 to 0.717) [D, review.json].",
+  "Claim 2: within conference 0.237 (CI -0.154 to 0.557, 2502 games) [D].",
+  "Claim 3: 77 power vs non-power games, mean blue-chip advantage 25.051, residual 3.03 falling to 2.057 after the talent term [D]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20261225T0808Z-Q-034-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-25T20:09:54.827369+00:00"
+}
