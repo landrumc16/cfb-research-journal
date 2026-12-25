@@ -1,0 +1,15 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); one stale copy (data/postseason-announced-2026.json, not an input) refreshed by deleting it and re-running the overlay.",
+  "Re-ran site.py (python3 -I, repo root): site.json byte-identical (sha256 6c064c6f...8086, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261225T0412Z-Q-034/preregistration.md) is in commit 60b18e55 (04:09:36Z), before the result commit 0f533b1d (04:10:38Z); the 10-away-game suspension threshold was set in advance.",
+  "No named school, game or person asserted; inferences labelled D with hashes, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261225T0412Z-Q-034/review_checks.py): with the same calibration, the home team's mean residual in weeks 4-14 cross-conference non-neutral games was +4.02 for power hosts against Group of Five visitors (73 games, season-block CI -0.10 to 8.86), but -0.59 for power hosts against power visitors (70, CI -3.84 to 3.38) and -0.24 for Group of Five hosts against Group of Five visitors (23, CI -7.46 to 5.90). Power teams at home show no residual against other power teams, so the edge is tied to the opponent type, not to home field, consistent with the finding's reading."
+ ],
+ "notes": "Upheld. The suspension follows the preregistered rule (4 power-away games), and the descriptive secondaries plus this reviewer's host-type comparison agree that home field does not explain the residual.",
+ "corrections": [],
+ "cycle_id": "C-20261225T0412Z-Q-034",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-25T08:10:18.003247+00:00"
+}

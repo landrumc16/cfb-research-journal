@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-25 04:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 08:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261225T0412Z-Q-034 | matchups | Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular se | suspended | researcher_finding |
+| C-20261225T0412Z-Q-034 | matchups | Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular se | suspended | independently_reviewed |
 | C-20261225T0008Z-Q-035 | personnel | Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiti | inconclusive | researcher_finding |
 | C-20261224T2014Z-Q-033-S1 | matchups | Is the replay's power-side residual against Group of Five opponents (about 4 points, weeks 4-14, 2017-2024) co | suspended | independently_reviewed |
 | C-20261224T1608Z-Q-033 | matchups | How large is the per-game special-teams contribution (field-goal points over expectation plus net return-TD po | contradicted | independently_reviewed |
@@ -70,7 +70,7 @@ Generated 2026-12-25 04:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261225T0412Z-Q-034** (suspended, researcher_finding): Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.
+- **C-20261225T0412Z-Q-034** (suspended, independently_reviewed): Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.
 - **C-20261225T0008Z-Q-035** (inconclusive, researcher_finding): Recruiting talent was not clearly linked to a team's net return-touchdown scoring once power-conference membership is accounted for. Over 748 FBS team-seasons (2019-2024), one standard deviation more four-class blue-chip share (about 18 percentage points) went with 0.068 more net return-TD points per game (CI -0.027 to +0.162), so the preregistered rule gives inconclusive. Split apart, talent was unrelated to return touchdowns scored (-0.002, CI -0.081 to +0.076) but went with fewer allowed (-0.070, CI -0.104 to -0.034). Either way the amounts are a small fraction of a point per game.
 - **C-20261224T2014Z-Q-033-S1** (suspended, independently_reviewed): Retained data cannot answer this. Only 13 of the 82 power vs Group of Five games (weeks 4-14, 2017-2024) were close enough late for both offenses to log 5 or more plays in the late, within-8-points window, below the preset 30, so the investigation is suspended. On those few games the late-versus-overall difference was -0.0111 in success rate (CI -0.0789 to 0.0195). Testing depth in lopsided games would need quarter or half scoring, which is not retained.
 - **C-20261224T1608Z-Q-033** (contradicted, independently_reviewed): Special teams do not explain why power-conference teams beat the replay model's pregame gap against Group of Five opponents. In 82 such games (weeks 4-14, 2017-2024) the power side's season special-teams edge (field goals against expectation plus net return touchdowns) averaged 0.42 points per game (CI 0.18 to 0.65), against a residual of 4.15 points; the preregistered 1-point bar is cleared on the wrong side, so the verdict is contradicted. Adjusting the residual for that edge leaves 4.79 points, and with the previous season's special teams 4.32. Across all 2016-2024 team-seasons, power teams averaged 0.18 points per game more special-teams value than Group of Five teams.
