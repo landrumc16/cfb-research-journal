@@ -1,0 +1,431 @@
+{
+ "n_rows": 748,
+ "dropped": [
+  {
+   "team": "App State",
+   "s": 2019,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  },
+  {
+   "team": "Coastal Carolina",
+   "s": 2019,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2016
+   ]
+  },
+  {
+   "team": "Liberty",
+   "s": 2019,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2016
+   ]
+  },
+  {
+   "team": "Miami",
+   "s": 2019,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  },
+  {
+   "team": "UAB",
+   "s": 2019,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2016
+   ]
+  },
+  {
+   "team": "UL Monroe",
+   "s": 2019,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  },
+  {
+   "team": "App State",
+   "s": 2020,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2017,
+    2018,
+    2019,
+    2020
+   ]
+  },
+  {
+   "team": "Miami",
+   "s": 2020,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2017,
+    2018,
+    2019,
+    2020
+   ]
+  },
+  {
+   "team": "UL Monroe",
+   "s": 2020,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2017,
+    2018,
+    2019,
+    2020
+   ]
+  },
+  {
+   "team": "App State",
+   "s": 2021,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  },
+  {
+   "team": "Miami",
+   "s": 2021,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  },
+  {
+   "team": "Old Dominion",
+   "s": 2021,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020
+   ]
+  },
+  {
+   "team": "UConn",
+   "s": 2021,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020
+   ]
+  },
+  {
+   "team": "UL Monroe",
+   "s": 2021,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  },
+  {
+   "team": "App State",
+   "s": 2022,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  },
+  {
+   "team": "James Madison",
+   "s": 2022,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2019,
+    2020,
+    2021
+   ]
+  },
+  {
+   "team": "Miami",
+   "s": 2022,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  },
+  {
+   "team": "Old Dominion",
+   "s": 2022,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020
+   ]
+  },
+  {
+   "team": "UConn",
+   "s": 2022,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020
+   ]
+  },
+  {
+   "team": "UL Monroe",
+   "s": 2022,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  },
+  {
+   "team": "App State",
+   "s": 2023,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "team": "Jacksonville State",
+   "s": 2023,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020,
+    2021,
+    2022
+   ]
+  },
+  {
+   "team": "James Madison",
+   "s": 2023,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020,
+    2021
+   ]
+  },
+  {
+   "team": "Miami",
+   "s": 2023,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "team": "Old Dominion",
+   "s": 2023,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020
+   ]
+  },
+  {
+   "team": "Sam Houston",
+   "s": 2023,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "team": "UConn",
+   "s": 2023,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2020
+   ]
+  },
+  {
+   "team": "UL Monroe",
+   "s": 2023,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "team": "App State",
+   "s": 2024,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  {
+   "team": "Jacksonville State",
+   "s": 2024,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "team": "James Madison",
+   "s": 2024,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2021
+   ]
+  },
+  {
+   "team": "Kennesaw State",
+   "s": 2024,
+   "name_in_foundation": true,
+   "classes_missing": [
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "team": "Miami",
+   "s": 2024,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  {
+   "team": "Sam Houston",
+   "s": 2024,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  {
+   "team": "UL Monroe",
+   "s": 2024,
+   "name_in_foundation": false,
+   "classes_missing": [
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  }
+ ],
+ "n_dropped_name_mismatch": 20,
+ "ret_against_team_fe": {
+  "coef_per_sd": 0.0154,
+  "ci95": [
+   -0.1239,
+   0.1489
+  ]
+ },
+ "ret_against_without_2020": {
+  "coef_per_sd": -0.0538,
+  "ci95": [
+   -0.0907,
+   -0.015
+  ]
+ },
+ "three_outcomes": {
+  "ret_td": {
+   "coef": 0.0681,
+   "ci95": [
+    -0.0273,
+    0.1585
+   ],
+   "boot_two_sided_p": 0.166,
+   "holm_adjusted_p": 0.332
+  },
+  "ret_for": {
+   "coef": -0.0022,
+   "ci95": [
+    -0.0807,
+    0.076
+   ],
+   "boot_two_sided_p": 0.904,
+   "holm_adjusted_p": 0.904
+  },
+  "ret_against": {
+   "coef": -0.0704,
+   "ci95": [
+    -0.1033,
+    -0.0344
+   ],
+   "boot_two_sided_p": 0.0,
+   "holm_adjusted_p": 0.0
+  }
+ },
+ "corrected_join": {
+  "n_rows": 766,
+  "drops": {
+   "no_blue4": 17,
+   "no_power_flag": 2
+  },
+  "aliases": {
+   "App State": "Appalachian State",
+   "Miami": "Miami (FL)",
+   "UL Monroe": "ULM",
+   "Sam Houston": "Sam Houston State"
+  },
+  "ret_td": {
+   "coef_per_sd": 0.062,
+   "ci95": [
+    -0.0354,
+    0.1515
+   ]
+  },
+  "ret_for": {
+   "coef_per_sd": -0.0057,
+   "ci95": [
+    -0.0863,
+    0.0733
+   ]
+  },
+  "ret_against": {
+   "coef_per_sd": -0.0677,
+   "ci95": [
+    -0.1029,
+    -0.0333
+   ]
+  }
+ }
+}

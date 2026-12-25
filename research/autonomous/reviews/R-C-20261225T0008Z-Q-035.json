@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran talent.py (python3 -I, repo root): talent.json byte-identical (sha256 f4bc46a1...dc31, matching the record); git status clean afterwards. Overlay checked against production main a96d618f by git ls-tree hashes first (one unrelated stale file refreshed); special-teams inputs are the D4 regular-season-only files.",
+  "Preregistration (4c7d3336, 00:10:59Z) committed before the filing commit (f6c2f036, 00:12:01Z); rule matches.",
+  "No named school, game or person is asserted as fact; claims are statistical inferences labelled D.",
+  "Join check (work/review-C-20261225T0008Z-Q-035/review.py, review.json sha256 02dda89e...256f): 20 of the 35 'no_blue4' drops are team-name mismatches, not missing recruiting data: the special-teams files say App State, Miami, UL Monroe and Sam Houston where the foundation says Appalachian State, Miami (FL), ULM and Sam Houston State. With those mapped, 766 team-seasons enter (17 genuine drops) and the results barely move: net 0.062 (CI -0.0354 to 0.1515), scored -0.0057 (CI -0.0863 to 0.0733), allowed -0.0677 (CI -0.1029 to -0.0333).",
+  "Contrary checks on the 'allowed' secondary: it survives a Holm correction across the three return outcomes (adjusted bootstrap p < 0.001) and dropping 2020 (-0.0538, CI -0.0907 to -0.015), but with team fixed effects (within-team changes in talent) it vanishes: 0.0154 (CI -0.1239 to 0.1489). The association is between programs, not something that moves with a team's own talent changes.",
+  "Publication block: the headline leads with a descriptive secondary and reads as if talent itself reduces return touchdowns allowed; revised to lead with the primary (unclear) and describe the allowed result as a between-program difference."
+ ],
+ "notes": "Qualified. Numbers reproduce and the inconclusive verdict follows the rule. Two corrections: a team-name join silently dropped 20 team-seasons (including six Miami seasons), though fixing it changes nothing material; and the 'fewer allowed' association is a between-program pattern that disappears within teams, so it should not be read as talent improving coverage.",
+ "corrections": [
+  "Data: 20 team-seasons (App State, Miami, UL Monroe, Sam Houston) were dropped by a name mismatch with research/v6/foundation.json.gz; with names mapped, n = 766 and the estimates are within 0.01 of the filed ones [D, review.json corrected_join].",
+  "Claim 2 qualification: the return-TDs-allowed association (-0.0677 per SD) is between programs; with team fixed effects it is 0.0154 (CI -0.1239 to 0.1489) [D, review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Recruiting talent showed no clear link to net return-touchdown scoring, 2019-2024",
+  "summary": "From 2019 to 2024, teams with more blue-chip recruits did not clearly score more net return touchdowns once conference level was accounted for. Higher-talent programs did allow slightly fewer return touchdowns, but that difference did not follow changes in a team's own talent, and the amounts are well under a point per game.",
+  "categories": [
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "cycle_id": "C-20261225T0008Z-Q-035",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-25T12:10:36.808036+00:00"
+}
