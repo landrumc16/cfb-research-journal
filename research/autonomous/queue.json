@@ -867,7 +867,7 @@
   },
   {
    "id": "Q-035",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261224T1225Z-Q-032: net return-TD points persist weakly (r about 0.15) across seasons.",
    "pillar": "personnel",
@@ -876,8 +876,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-25T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261225T0008Z-Q-035"
   }
  ]
 }

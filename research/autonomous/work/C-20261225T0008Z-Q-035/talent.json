@@ -1,0 +1,53 @@
+{
+ "team_seasons": 748,
+ "teams": 127,
+ "drops": {
+  "no_blue4": 35,
+  "no_power_flag": 2
+ },
+ "blue4_mean_pct": 12.45,
+ "blue4_sd_pct": 18.09,
+ "mean_ret_td_by_power": {
+  "0": 0.016,
+  "1": 0.075
+ },
+ "primary_ret_td": {
+  "coef_per_sd": 0.0681,
+  "ci95": [
+   -0.0273,
+   0.1615
+  ]
+ },
+ "preregistered_verdict": "inconclusive",
+ "secondary": {
+  "ret_for": {
+   "coef_per_sd": -0.0022,
+   "ci95": [
+    -0.0805,
+    0.0755
+   ]
+  },
+  "ret_against": {
+   "coef_per_sd": -0.0704,
+   "ci95": [
+    -0.1037,
+    -0.0344
+   ]
+  },
+  "fg_poe_comparison": {
+   "coef_per_sd": 0.0472,
+   "ci95": [
+    -0.0052,
+    0.089
+   ]
+  },
+  "ret_td_without_power": {
+   "coef_per_sd": 0.062,
+   "ci95": [
+    -0.0104,
+    0.1336
+   ]
+  },
+  "corr_blue4_power": 0.591
+ }
+}

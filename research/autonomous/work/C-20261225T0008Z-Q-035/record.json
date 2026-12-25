@@ -1,0 +1,179 @@
+{
+ "cycle_id": "C-20261225T0008Z-Q-035",
+ "item_id": "Q-035",
+ "question": "Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiting aggregates in research/v6/foundation.json.gz), 2016-2024 regular season, 2025 excluded, beyond power-conference membership? Preregister.",
+ "pillar": "personnel",
+ "relevance": "Tells matchup analysis whether return-game scoring follows roster talent, which bears on how to project it and on the power-side residual.",
+ "existing_knowledge": [
+  "C-20261224T1225Z-Q-032 (reviewed, upheld): net return-TD points persist weakly from season to season (r 0.147).",
+  "C-20261224T1608Z-Q-033 (awaiting review): power teams averaged 0.18 special-teams points per game more than Group of Five teams; special teams explain little of the replay residual.",
+  "No prior cycle relates special teams to recruiting (cycles/ searched 'return' and 'blue-chip' on 2026-12-25)."
+ ],
+ "expected_value": "Shows whether talent predicts return-game scoring or only the prevention of it.",
+ "permitted_sources": [
+  "retained repository data only: data/knowledge/acquired/special_teams_plays-2019..2024 (overlay checked against production main), research/v8/team-games, research/v6/foundation.json.gz, research/v8/challenger-features.json.gz; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered model fitted and the decision rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "target FBS regular seasons 2019-2024 (recruiting classes 2016-2024); D4 regular-season-only special-teams counts; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261225T0008Z-Q-035/preregistration.md",
+ "hypothesis": "H: four-class blue-chip share is associated with net return-TD points per game beyond power membership and season. Supported if the per-SD coefficient's 95% CI lies entirely above 0; contradicted if entirely below 0; inconclusive otherwise.",
+ "method": "talent.py reuses Q-032's season() for return-TD and FG measures, builds four-class blue-chip share from the foundation, takes power flags from the v8 challenger features, and fits OLS with season fixed effects on 748 FBS team-seasons (2019-2024, 127 teams); team-clustered bootstrap, 2,000 reps, seed 20261225.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Recruiting talent was not clearly linked to a team's net return-touchdown scoring once power-conference membership is accounted for. Over 748 FBS team-seasons (2019-2024), one standard deviation more four-class blue-chip share (about 18 percentage points) went with 0.068 more net return-TD points per game (CI -0.027 to +0.162), so the preregistered rule gives inconclusive. Split apart, talent was unrelated to return touchdowns scored (-0.002, CI -0.081 to +0.076) but went with fewer allowed (-0.070, CI -0.104 to -0.034). Either way the amounts are a small fraction of a point per game.",
+ "claims": [
+  {
+   "text": "In 748 FBS team-seasons (2019-2024), with power membership and season fixed, one SD of four-class blue-chip share (18.1 percentage points) was associated with +0.068 net return-TD points per game (team-clustered CI -0.027 to +0.162), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target FBS regular seasons 2019-2024 (recruiting classes 2016-2024); D4 regular-season-only special-teams counts; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0008Z-Q-035/talent.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_ret_td, preregistered_verdict, blue4_sd_pct"
+    }
+   ]
+  },
+  {
+   "text": "Separately, talent was not associated with return-TD points scored (-0.002 per SD, CI -0.081 to +0.076) but was associated with fewer return-TD points allowed (-0.070 per SD, CI -0.104 to -0.034).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target FBS regular seasons 2019-2024 (recruiting classes 2016-2024); D4 regular-season-only special-teams counts; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0008Z-Q-035/talent.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.ret_for, secondary.ret_against"
+    }
+   ]
+  },
+  {
+   "text": "Power-conference team-seasons averaged +0.075 net return-TD points per game and others +0.016; blue-chip share and power membership correlated 0.59.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target FBS regular seasons 2019-2024 (recruiting classes 2016-2024); D4 regular-season-only special-teams counts; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0008Z-Q-035/talent.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_ret_td_by_power, secondary.corr_blue4_power"
+    }
+   ]
+  },
+  {
+   "text": "For comparison, FG points over expectation went with +0.047 per SD of talent (CI -0.005 to +0.089).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target FBS regular seasons 2019-2024 (recruiting classes 2016-2024); D4 regular-season-only special-teams counts; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0008Z-Q-035/talent.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.fg_poe_comparison"
+    }
+   ]
+  },
+  {
+   "text": "Why talent relates to preventing return touchdowns but not scoring them is unknown; coverage-unit composition is not retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "target FBS regular seasons 2019-2024 (recruiting classes 2016-2024); D4 regular-season-only special-teams counts; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T0008Z-Q-035/talent.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher inference"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The net coefficient is positive and the allowed component is clearly negative with talent [D]."
+ ],
+ "evidence_against": [
+  "The net interval includes zero; return touchdowns are rare, so team-season rates are noisy (persistence about 0.15) [D].",
+  "Blue-chip share is strongly correlated with power membership (0.59), which limits how much the two can be separated [D].",
+  "The scored/allowed split was a preregistered descriptive secondary, not the deciding test; the allowed result is one of several secondaries [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261225T0008Z-Q-035/talent.json",
+   "sha256": "f4bc46a1f1d406db93171b656e764234821a34c479916860a0213c5f2e43dc31",
+   "role": "output of talent.py"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.py",
+   "sha256": "0703dc18762066fe7df0da1975798a57c380cdc554275a84b6e6eba1e00d1534",
+   "role": "season() reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261225T0008Z-Q-035/talent.py"
+ ],
+ "usage": {
+  "minutes": 30,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the link between talent and fewer return touchdowns allowed replicates in another period (2026 alone is too small)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "More recruiting talent went with fewer return touchdowns allowed, but not clearly with more scored, 2019-2024",
+  "summary": "From 2019 to 2024, teams with more blue-chip recruits allowed slightly fewer kick and punt return touchdowns, but did not score more of them, and the net effect on return scoring was not clear once conference level is accounted for. The amounts involved are small, well under a point per game.",
+  "categories": [
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-25T00:08:43+00:00",
+ "finished_at": "2026-12-25T00:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

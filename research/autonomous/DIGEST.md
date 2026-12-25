@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-25 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-25 00:12 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261225T0008Z-Q-035 | personnel | Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiti | inconclusive | researcher_finding |
 | C-20261224T2014Z-Q-033-S1 | matchups | Is the replay's power-side residual against Group of Five opponents (about 4 points, weeks 4-14, 2017-2024) co | suspended | independently_reviewed |
 | C-20261224T1608Z-Q-033 | matchups | How large is the per-game special-teams contribution (field-goal points over expectation plus net return-TD po | contradicted | researcher_finding |
 | C-20261224T1225Z-Q-032 | teams | Do field-goal points over expectation (by distance bin) and net return-touchdown points per game persist from  | supported | independently_reviewed |
@@ -68,6 +69,7 @@ Generated 2026-12-25 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261225T0008Z-Q-035** (inconclusive, researcher_finding): Recruiting talent was not clearly linked to a team's net return-touchdown scoring once power-conference membership is accounted for. Over 748 FBS team-seasons (2019-2024), one standard deviation more four-class blue-chip share (about 18 percentage points) went with 0.068 more net return-TD points per game (CI -0.027 to +0.162), so the preregistered rule gives inconclusive. Split apart, talent was unrelated to return touchdowns scored (-0.002, CI -0.081 to +0.076) but went with fewer allowed (-0.070, CI -0.104 to -0.034). Either way the amounts are a small fraction of a point per game.
 - **C-20261224T2014Z-Q-033-S1** (suspended, independently_reviewed): Retained data cannot answer this. Only 13 of the 82 power vs Group of Five games (weeks 4-14, 2017-2024) were close enough late for both offenses to log 5 or more plays in the late, within-8-points window, below the preset 30, so the investigation is suspended. On those few games the late-versus-overall difference was -0.0111 in success rate (CI -0.0789 to 0.0195). Testing depth in lopsided games would need quarter or half scoring, which is not retained.
 - **C-20261224T1608Z-Q-033** (contradicted, researcher_finding): Special teams do not explain why power-conference teams beat the replay model's pregame gap against Group of Five opponents. In 82 such games (weeks 4-14, 2017-2024) the power side's season special-teams edge (field goals against expectation plus net return touchdowns) averaged 0.42 points per game (CI 0.18 to 0.65), against a residual of 4.15 points; the preregistered 1-point bar is cleared on the wrong side, so the verdict is contradicted. Adjusting the residual for that edge leaves 4.79 points, and with the previous season's special teams 4.32. Across all 2016-2024 team-seasons, power teams averaged 0.18 points per game more special-teams value than Group of Five teams.
 - **C-20261224T1225Z-Q-032** (supported, independently_reviewed): Both special-teams measures carried over from one season to the next, but only weakly. Over 1,035 team pairs (2016-2024), the year-to-year correlation was 0.13 for field-goal points over expectation per game (CI 0.069 to 0.193) and 0.147 for net return-TD points per game (CI 0.081 to 0.213), against 0.468 for offensive success rate. The fitted carry-over was about 13-14% of the previous season's value, so most of a season's special-teams edge should be treated as noise for the next season.
@@ -79,11 +81,10 @@ Generated 2026-12-25 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261223T1208Z-Q-005-S1** (suspended, independently_reviewed): The test cannot be run with retained data or within a cycle's source limits. Only 12 coordinator records are retained, nearly all for 2025-2026 (one 2022 record). Under Q-005's definitions there are 514 continuing-coach team-season transitions in 2016-2024 regular seasons, 143 of them sharp tempo swings (25 percentile points or more), so at least 286 verified offensive-coordinator facts would be needed for the swings alone, plus a comparison set of non-sharp seasons. At 10 official documents per cycle, with the institution directory covering 8 schools, gathering them would take dozens of cycles of document reading. Suspended pending an owner decision on a coordinator-history source.
 - **C-20261223T0808Z-Q-002-S2** (inconclusive, reviewed_with_qualifications): The evidence leans the other way from the question but does not settle it. After a prior season with two or more listed head coaches (80 changes), offenses fell 2.4 percentile points beyond expectation in the new coach's first year (CI -8.0 to +3.5); after an off-season change with a single prior coach (116), they fell 10.3 (CI -15.5 to -4.6). The difference, +7.9 (CI -0.15 to +15.9), just includes zero, so the preregistered rule gives inconclusive. All three preregistered sensitivity checks on points per drive point the same way (difference +8.3 with returning production, +10.0 without 2020-21 targets, both excluding zero); on passing success the gap is smaller (+3.0, CI -5.2 to +10.9). The proxy cannot separate mid-season firings from interims who coached only a bowl, and it cannot say why off-season changes were followed by bigger drops.
 - **C-20261223T0408Z-Q-020-S1** (contradicted, independently_reviewed): Retained data cannot support a direct early-down test. Across 852 retained data files there is no play- or drive-level down or distance and no first-, second-, standard- or passing-down split. The only down-related fields are season first-down totals (season_stats, 2014-2024) and the team-game third-down counts (third, third_conv) already used by Q-020; the season advanced-stats files hold success rate, PPA, explosiveness, havoc, field position and points per opportunity only, without standard/passing-down splits. The v8 pipeline reads down and distance from a private play snapshot but keeps only aggregates. A direct early-down havoc test needs an owner data decision.
-- **C-20261223T0008Z-Q-006-S1** (supported, independently_reviewed): Official NCAA.com pages give the first-round results: BYU 31, Indiana 21; Iowa 25, Tennessee 24; Texas 44, Boise State 18; Miami 35, Texas Tech 33 (2OT). The preserved forecasts picked 3 of 4 winners, all four margins fell inside the +/-21 range (mean absolute error 7.1 points), and the Brier score was 0.212, so the preregistered rule gives supported. The support is thin: four games, a wide range, and a Brier score only modestly better than a coin flip's 0.25, driven up by Iowa's win over a 72% Tennessee favourite. The largest margin miss was BYU's 10-point win against a 0.5-point forecast. Iowa-Tennessee produced 49 points against the archive's noted 36.5 market total. Box-score markers (sacks, third downs, explosive plays, success rates, half-time leads) remain unknown: no official box page could be read and no box data are retained.
 
 ## Research allocation
 
-accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 8, personnel: 5, schemes: 7, teams: 11
+accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matchups: 8, personnel: 6, schemes: 7, teams: 11
 
 ## Corrections and quarantine
 
@@ -91,7 +92,6 @@ accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matc
 
 ## Unresolved questions
 
-- A team-by-season FBS offensive-coordinator history for 2016-2024 from an official or approved source [U].
 - The production model's weeks 1-4 accuracy (needs the owner's model replay, escalated 2026-12-17).
 - Why 2026 weeks 5-14 were harder to call than 2016-2024's in this replay.
 - Departure reasons for off-season changes (hired away, fired after the season, retired) are not retained.
@@ -106,10 +106,10 @@ accountability: 11, coaching: 10, competition: 5, economics: 1, history: 1, matc
 - The source of the replay's power-side residual against Group of Five opponents.
 - Per-team-game quarter or half scoring (or non-close late plays) would be needed to test depth; not retained.
 - Where in the game the roughly 4-point power-side residual arises.
+- Whether the link between talent and fewer return touchdowns allowed replicates in another period (2026 alone is too small).
 
 ## Queue (top 8)
 
-- Q-035 [personnel, backlog]: Is a team's net return-touchdown points per game associated with its recruiting talent (retained team recruiting aggrega
 - Q-034 [matchups, backlog]: Does the power-side residual against Group of Five opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season, 2025
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261224T0412Z-Q-029-S1-S1 [accountability, backlog]: Do the production model's archived pregame forecasts (where retained) understate power-conference teams against Group of
