@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran st_gap.py (python3 -I, repo root): st_gap.json byte-identical (sha256 fbef47e0...b227, matching the record); git status clean afterwards. Overlay checked against production main a47a535a by git ls-tree hashes before the run (one unrelated stale file, data/season-2026-report.json, refreshed); special_teams_plays files are the D4 regular-season-only versions.",
+  "Preregistration (4754e88d, 16:11:17Z) committed before the filing commit (f4695f29, 16:12:35Z); the decision rule (A's CI against 1.0) matches it.",
+  "No named school, game or person is asserted; claims are statistical inferences labelled D.",
+  "Contrary check (work/review-C-20261224T1608Z-Q-033/review.py, review.json sha256 4faeaf0b...b194): weighting the two components by their pooled 2016-2024 margin coefficients (FG POE 1.564, net return TD 1.354; desk B review of C-20261224T0008Z-Q-023-S1) gives a margin-equivalent difference of 0.62 (season-block CI 0.29 to 0.94), still entirely below 1.0. Components: FG POE 0.23 (CI 0.04 to 0.36), return TD 0.19 (CI 0.09 to 0.36). Leave-one-season-out A ranges 0.37 to 0.52.",
+  "Publication block says no more than the claims: it names the measure's limit (no field position) and leaves the cause open. Approved."
+ ],
+ "notes": "Upheld. The result reproduces exactly and holds when special-teams points are converted to estimated margin points. One limitation worth keeping in view: the special-teams values are season averages across all opponents, not game-specific, so a larger special-teams edge specifically against Group of Five opponents cannot be ruled out with retained data.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261224T1608Z-Q-033",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-25T04:09:20.594508+00:00"
+}
