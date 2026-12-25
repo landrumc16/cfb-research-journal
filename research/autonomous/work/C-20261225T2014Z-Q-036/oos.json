@@ -1,0 +1,84 @@
+{
+ "primary_train_2019_2020": {
+  "train_seasons": [
+   2019,
+   2020
+  ],
+  "n_train": 721,
+  "n_test": 1495,
+  "M0": {
+   "a": -0.401,
+   "b_gap": 1.008,
+   "resid_sd": 16.35
+  },
+  "M1": {
+   "a": -0.232,
+   "b_gap": 0.945,
+   "c_T_per_10pp": 0.73,
+   "resid_sd": 16.29
+  },
+  "MAE0": 12.479,
+  "MAE1": 12.427,
+  "dMAE": -0.0518,
+  "ci95_dMAE": [
+   -0.1006,
+   -0.0021
+  ],
+  "Brier0": 0.188,
+  "Brier1": 0.1879,
+  "dBrier": -0.0001,
+  "ci95_dBrier": [
+   -0.0008,
+   0.0006
+  ],
+  "power_nonpower_test": {
+   "n": 44,
+   "dMAE": -0.326
+  }
+ },
+ "preregistered_verdict": "supported",
+ "secondary_train_2019_2021": {
+  "train_seasons": [
+   2019,
+   2020,
+   2021
+  ],
+  "n_train": 1229,
+  "n_test": 1495,
+  "M0": {
+   "a": -0.797,
+   "b_gap": 0.996,
+   "resid_sd": 16.3
+  },
+  "M1": {
+   "a": -0.698,
+   "b_gap": 0.96,
+   "c_T_per_10pp": 0.429,
+   "resid_sd": 16.29
+  },
+  "MAE0": 12.475,
+  "MAE1": 12.438,
+  "dMAE": -0.0371,
+  "ci95_dMAE": [
+   -0.0639,
+   -0.0093
+  ],
+  "Brier0": 0.1882,
+  "Brier1": 0.1881,
+  "dBrier": -0.0002,
+  "ci95_dBrier": [
+   -0.0006,
+   0.0003
+  ],
+  "power_nonpower_test": {
+   "n": 44,
+   "dMAE": -0.205
+  }
+ },
+ "aliases": {
+  "App State": "Appalachian State",
+  "Miami": "Miami (FL)",
+  "UL Monroe": "ULM",
+  "Sam Houston": "Sam Houston State"
+ }
+}

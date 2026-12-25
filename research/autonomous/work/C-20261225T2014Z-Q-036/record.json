@@ -1,0 +1,233 @@
+{
+ "cycle_id": "C-20261225T2014Z-Q-036",
+ "item_id": "Q-036",
+ "question": "Fit on 2017-2020 regular-season FBS games: does adding the four-class blue-chip share difference to the v8 replay gap reduce out-of-sample margin error (mean absolute error and Brier on win probability) on 2022-2024 regular-season games, weeks 4-14? 2021 held out as a gap year, 2025 excluded. Preregister.",
+ "pillar": "accountability",
+ "relevance": "Turns the talent under-weighting finding into a tested, out-of-sample statement about forecast quality, kept separate from the protected production engine.",
+ "existing_knowledge": [
+  "C-20261225T0808Z-Q-034-S1 (desk A; qualified by desk B review 2026-12-25): in-sample, residuals against the replay gap rise about 0.39 points per 10 points of blue-chip advantage (corrected join, 2,724 games).",
+  "C-20261225T0008Z-Q-035 review: team-name join corrections (App State, Miami, UL Monroe, Sam Houston)."
+ ],
+ "expected_value": "Says whether a talent term is worth testing for the ranking and forecast work, with an honest out-of-sample size.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "dMAE on 2022-2024 test games with block-bootstrap CI and the preregistered rule applied; Brier and 2019-2021 training reported.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; training 2019-2020 (secondary 2019-2021), test 2022-2024; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+ },
+ "hypothesis": "H: adding the talent gap lowers out-of-sample MAE. Supported if the 95% CI of dMAE = MAE(gap + talent) - MAE(gap) on 2022-2024 test games is entirely below 0; contradicted if entirely above 0; inconclusive otherwise. Preregistered deviation: the talent measure exists only from 2019, so training uses 2019-2020 (secondary 2019-2021), not 2017-2020.",
+ "method": "oos.py imports C-20261225T0808Z-Q-034-S1/talent_gap.py's rows and talent function (not its output step), corrects the team-name join, fits M0 (margin on gap) and M1 (margin on gap and blue-chip gap) by OLS on training weeks 4-14, and compares absolute errors and Brier scores (p = Phi(prediction / training residual SD)) on 2022-2024 weeks 4-14; (season, week) block bootstrap of test games, 2,000 reps, seed 20261225, training fit held fixed.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Adding the blue-chip gap to the replay model's pregame gap improved out-of-sample margin predictions, but only by a hair. Trained on 2019-2020 and tested on 1495 games of 2022-2024, mean absolute error fell from 12.479 to 12.427 points (difference -0.0518, CI -0.1006 to -0.0021), so the preregistered rule gives supported; trained on 2019-2021 the gain was -0.0371 (CI -0.0639 to -0.0093). Win-probability Brier scores did not change measurably (-0.0001, CI -0.0008 to 0.0006).",
+ "claims": [
+  {
+   "text": "On 1495 regular-season FBS games in weeks 4-14 of 2022-2024, a margin model fitted on 2019-2020 with the replay gap and the four-class blue-chip gap had mean absolute error 12.427 against 12.479 for the gap alone (difference -0.0518, block-bootstrap CI -0.1006 to -0.0021); the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; training 2019-2020 (secondary 2019-2021), test 2022-2024; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_train_2019_2020, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Trained on 2019-2021 instead, the difference was -0.0371 (CI -0.0639 to -0.0093); the fitted talent coefficient was 0.73 (2019-2020) and 0.429 (2019-2021) points per 10 percentage points.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; training 2019-2020 (secondary 2019-2021), test 2022-2024; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_train_2019_2021, M1.c_T_per_10pp"
+    }
+   ]
+  },
+  {
+   "text": "Win-probability Brier score was unchanged (0.188 vs 0.1879; difference -0.0001, CI -0.0008 to 0.0006).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; training 2019-2020 (secondary 2019-2021), test 2022-2024; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.dBrier"
+    }
+   ]
+  },
+  {
+   "text": "In the 44 power vs non-power cross-conference test games, the absolute-error reduction was larger (-0.326 points), descriptive only.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; training 2019-2020 (secondary 2019-2021), test 2022-2024; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary.power_nonpower_test"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model would gain from a talent term is unknown; this concerns the replay gap only.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14; training 2019-2020 (secondary 2019-2021), test 2022-2024; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The MAE gain holds with both training windows and the interval excludes zero in each [D]."
+ ],
+ "evidence_against": [
+  "The gain is about 0.4% of mean absolute error and the upper CI bound (-0.0021) is close to zero [D].",
+  "Brier score shows no improvement, so the gain does not reach win probabilities [D].",
+  "Training windows are short (721 and 1,229 games) and include the irregular 2020 season [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.json",
+   "sha256": "dd8f4b242d71324845514b1606d79ceada39d08ca5329e655f2e83fc3bad29bb",
+   "role": "output of oos.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261225T0808Z-Q-034-S1/talent_gap.py",
+   "sha256": "73f8f17a1df3737070956dc2905e4e35cc89269f217b6f6e884514d3b9f0f192",
+   "role": "rows and talent function imported"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261225T2014Z-Q-036/oos.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether a talent term helps the production model, which is protected and not tested here.",
+  "Whether a talent term helps more early in the season (weeks 1-3 have no replay gaps)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "In the same out-of-sample setup (replay gap plus blue-chip gap, trained on 2019-2021, tested on 2022-2024 regular season, 2025 excluded), does the talent term reduce margin error more in weeks 4-6 than in weeks 7-14? Preregister.",
+   "relevance": "Talent should matter most when season-to-date evidence is thin; tests where a talent term would be worth adding.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Adding recruiting talent to a replay model's gaps improved margin forecasts only slightly, 2022-2024",
+  "summary": "Trained on 2019-2020 and tested on 2022-2024 games, adding the teams' blue-chip recruiting gap to a replay model's pregame gap cut the average margin error by about 0.05 points, a real but very small gain, and did not improve win probabilities. This concerns a replay model, not the site's published forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-25T20:10:16Z",
+ "finished_at": "2026-12-25T20:11:37Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

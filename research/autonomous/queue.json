@@ -899,7 +899,7 @@
   },
   {
    "id": "Q-036",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261225T0808Z-Q-034-S1 (replay gaps under-weight talent) and C-20261225T1220Z-Q-029-S1-S1 (no production forecasts to test instead).",
    "pillar": "accountability",
@@ -908,8 +908,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-25T20:10:16Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261225T2014Z-Q-036"
   },
   {
    "id": "Q-037",
@@ -935,6 +935,18 @@
    "id": "C-20261225T1608Z-Q-037-S1",
    "status": "backlog",
    "origin": "C-20261225T1608Z-Q-037",
+   "depth": 1
+  },
+  {
+   "pillar": "accountability",
+   "question": "In the same out-of-sample setup (replay gap plus blue-chip gap, trained on 2019-2021, tested on 2022-2024 regular season, 2025 excluded), does the talent term reduce margin error more in weeks 4-6 than in weeks 7-14? Preregister.",
+   "relevance": "Talent should matter most when season-to-date evidence is thin; tests where a talent term would be worth adding.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261225T2014Z-Q-036-S1",
+   "status": "backlog",
+   "origin": "C-20261225T2014Z-Q-036",
    "depth": 1
   }
  ]
