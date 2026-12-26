@@ -1,0 +1,17 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); three stale copies (data/postseason-announced-2026.json, data/season-2026-report.json, data/season-recaps/ledger-2026.jsonl; none an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran rest.py (python3 -I, repo root): rest.json byte-identical (sha256 0f77674c...2f60, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261226T1212Z-Q-038/preregistration.md) is in commit d83997bf (12:09:37Z), before the result commit 0fcd8837 (12:10:44Z).",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261226T1212Z-Q-038/review_checks.py): without 2020 (irregular schedules and cancellations), the coefficient is 1.106 per 7 days (season-block CI 0.21 to 1.924) and the bye-vs-normal residual 1.251 (CI 0.481 to 2.144); counting only ordinary byes of 13-15 days, 0.875 (CI 0.141 to 1.677) and 1.084 (CI 0.332 to 1.978). The result does not rest on 2020 or on long gaps.",
+  "Contrary check 2: by season the coefficient was +1.70, -1.20, -0.25, -0.12, +1.12, +2.85, +2.25, +1.47 (2017-2024) and the bye mean +1.03, -0.41, +0.24, +0.79, +0.46, +3.45, +3.33, +1.53. The pooled effect is driven mostly by 2022-2024; 2018-2020 show none."
+ ],
+ "notes": "Upheld. The supported verdict reproduces and survives dropping 2020 and restricting to ordinary byes. The effect is uneven across seasons (absent in 2018-2020, largest in 2022-2023), which the confidence label 'moderate' accommodates. The publication says about a point, names the open question of why, and limits itself to the replay; approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261226T1212Z-Q-038",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-26T16:10:30.899825+00:00"
+}

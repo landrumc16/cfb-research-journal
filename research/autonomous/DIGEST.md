@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-26 12:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-26 16:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261226T1212Z-Q-038 | matchups | Is the margin residual against the v8 replay's calibrated gap related to the rest-day difference between the t | supported | researcher_finding |
+| C-20261226T1212Z-Q-038 | matchups | Is the margin residual against the v8 replay's calibrated gap related to the rest-day difference between the t | supported | independently_reviewed |
 | C-20261226T0808Z-Q-039 | personnel | Does the difference in returning production (retained percentPPA, extreme values clipped as in C-20261221T0408 | inconclusive | researcher_finding |
 | C-20261226T0414Z-Q-036-S1 | accountability | In the same out-of-sample setup (replay gap plus blue-chip gap, trained on 2019-2021, tested on 2022-2024 regu | supported | reviewed_with_qualifications |
 | C-20261226T0008Z-Q-037-S1 | matchups | Using research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz (2026 quarter scores), is the power side's | inconclusive | independently_reviewed |
@@ -78,7 +78,7 @@ Generated 2026-12-26 12:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261226T1212Z-Q-038** (supported, researcher_finding): The replay model's pregame gaps under-rated teams with more rest. Over 3873 FBS games in weeks 4-14 of 2017-2024, each 7 days of rest advantage went with 0.875 points of margin beyond the gap (season-block CI 0.101 to 1.702), so the preregistered rule gives supported. When one team came off a bye and the other had a normal week (687 games), the rested team beat the gap by 1.206 points (CI 0.467 to 2.107). Short weeks were too rare (13 games) to say anything.
+- **C-20261226T1212Z-Q-038** (supported, independently_reviewed): The replay model's pregame gaps under-rated teams with more rest. Over 3873 FBS games in weeks 4-14 of 2017-2024, each 7 days of rest advantage went with 0.875 points of margin beyond the gap (season-block CI 0.101 to 1.702), so the preregistered rule gives supported. When one team came off a bye and the other had a normal week (687 games), the rested team beat the gap by 1.206 points (CI 0.467 to 2.107). Short weeks were too rare (13 games) to say anything.
 - **C-20261226T0808Z-Q-039** (inconclusive, researcher_finding): Returning production did not improve the replay model's early-season margin forecasts. Trained on weeks 4-6 of 2019-2021 (176 games) and tested on weeks 4-6 of 2022-2024 (281 games), adding the teams' returning-production difference changed mean absolute error by +0.07 points, slightly worse (joint-bootstrap CI -0.09 to +0.52), so the preregistered rule gives inconclusive. Training on weeks 4-14 (+0.09) or adding it on top of the talent term (+0.06) gave the same picture, and win-probability Brier scores did not change. In training, more returning production did go with a better margin (0.55 points per 10 percentage points), but that did not carry over to new seasons.
 - **C-20261226T0414Z-Q-036-S1** (supported, reviewed_with_qualifications): The talent term's small out-of-sample gain is concentrated early in the season. In weeks 4-6 of 2022-2024 (281 games) adding the blue-chip gap cut mean absolute margin error by 0.098 points (CI 0.043 to 0.151), against 0.023 in weeks 7-14 (1214 games, CI -0.0529 to 0.005 as a change); the difference, -0.0751 (CI -0.1367 to -0.0135), meets the preregistered rule, so the verdict is supported. Brier scores show the same pattern. The amounts remain well under a tenth of a point.
 - **C-20261226T0008Z-Q-037-S1** (inconclusive, independently_reviewed): In 2026, power-conference teams did not build their wins over non-power FBS opponents mainly after halftime; if anything the reverse. In 74 cross-conference games they led by 14.45 points on average at the half and added 10.68 in the second half; the difference, -3.77 (CI -7.62 to +0.0003), just fails to exclude zero, so the preregistered rule gives inconclusive. The fourth quarter was the smallest (4.23 points), consistent with leaders easing off, though substitution is not observed. Most of these games were in weeks 1-3 (61 of 74); only 13 fell in weeks 4-14. This concerns raw margin, not the residual against a pregame gap.

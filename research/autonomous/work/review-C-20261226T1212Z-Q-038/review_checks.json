@@ -1,0 +1,80 @@
+{
+ "by_season": {
+  "2017": {
+   "games": 517,
+   "coef_per_7": 1.7,
+   "bye_n": 83,
+   "bye_mean": 1.03
+  },
+  "2018": {
+   "games": 514,
+   "coef_per_7": -1.2,
+   "bye_n": 68,
+   "bye_mean": -0.41
+  },
+  "2019": {
+   "games": 506,
+   "coef_per_7": -0.25,
+   "bye_n": 122,
+   "bye_mean": 0.24
+  },
+  "2020": {
+   "games": 236,
+   "coef_per_7": -0.12,
+   "bye_n": 67,
+   "bye_mean": 0.79
+  },
+  "2021": {
+   "games": 522,
+   "coef_per_7": 1.12,
+   "bye_n": 85,
+   "bye_mean": 0.46
+  },
+  "2022": {
+   "games": 520,
+   "coef_per_7": 2.85,
+   "bye_n": 64,
+   "bye_mean": 3.45
+  },
+  "2023": {
+   "games": 536,
+   "coef_per_7": 2.25,
+   "bye_n": 70,
+   "bye_mean": 3.33
+  },
+  "2024": {
+   "games": 522,
+   "coef_per_7": 1.47,
+   "bye_n": 128,
+   "bye_mean": 1.53
+  }
+ },
+ "pooled_without_2020": {
+  "games": 3637,
+  "coef_per_7": 1.106,
+  "ci95_coef": [
+   0.21,
+   1.924
+  ],
+  "bye_n": 620,
+  "bye_mean": 1.251,
+  "ci95_bye": [
+   0.481,
+   2.144
+  ]
+ },
+ "bye_13_15_days_only_all_seasons": {
+  "games": 3873,
+  "coef_per_7": 0.875,
+  "ci95_coef": [
+   0.141,
+   1.677
+  ],
+  "bye_n": 641,
+  "bye_mean": 1.084,
+  "ci95_bye": [
+   0.332,
+   1.978
+  ]
+ }
+}
