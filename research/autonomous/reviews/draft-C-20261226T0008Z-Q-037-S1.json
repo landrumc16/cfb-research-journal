@@ -1,0 +1,23 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran halves.py (python3 -I, repo root): halves.json byte-identical (sha256 342613da...f93, matching the record); git status clean afterwards; 5 games dropped for no linescore, 1 game with overtime (excluded from both halves as preregistered). Overlay checked against production main ccc9dd75 by git ls-tree hashes first (one unrelated stale file refreshed).",
+  "Preregistration (ba31479d, 00:10:32Z) committed before the filing commit (c41d9d96, 00:11:42Z); rule matches. Each game enters once, from the power team's row.",
+  "No named school, game or person is asserted as fact; claims are statistical inferences on retained data labelled D.",
+  "Contrary check, benchmark (work/review-C-20261226T0008Z-Q-037-S1/review.py, review.json sha256 b7e27e4f...b916): in 104 2026 same-conference games where one team's leave-this-game-out season scoring margin was at least 14 points per game better, that favourite's second-half margin minus first-half margin was -1.31 (CI -4.13 to 1.68). A smaller second half is partly generic to lopsided games; the power vs non-power value (-3.77) is larger but the intervals overlap.",
+  "By the same unadjusted strength measure the power side's mean edge was only 3.56 points per game (season margins are not schedule-adjusted), and the first-half lean appears both where that edge was 14 or more (-6.73, 15 games) and below 14 (-3.02, 59 games).",
+  "Publication block: 'weaker FBS conferences' is inexact because non-power opponents include FBS independents; revised to 'non-power FBS opponents'. Otherwise it says no more than the claims."
+ ],
+ "notes": "Upheld. The result reproduces exactly; the interval's upper end is +0.0003 as the record notes. The benchmark suggests some of the first-half lean is the ordinary pattern of strong favourites in lopsided games, which the finding already hints at ('leaders easing off'); it does not change the inconclusive verdict.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Power teams built most of their 2026 wins over non-power FBS opponents before halftime; not confirmed",
+  "summary": "In 74 games in 2026, power-conference teams led non-power FBS opponents by about 14 points at halftime and added about 11 more after it, with the fourth quarter the smallest. The first-half lean just missed the preset bar, and most of these games came in the first three weeks.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ }
+}

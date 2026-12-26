@@ -1,0 +1,35 @@
+{
+ "benchmark_same_conf_favourite_gap_ge_14": {
+  "n": 104,
+  "mean_D": -1.31,
+  "ci95": [
+   -4.13,
+   1.68
+  ]
+ },
+ "power_nonpower_all": {
+  "n": 74,
+  "mean_D": -3.77,
+  "ci95": [
+   -7.62,
+   0.0
+  ]
+ },
+ "power_nonpower_gap_ge_14": {
+  "n": 15,
+  "mean_D": -6.73,
+  "ci95": [
+   -16.53,
+   3.2
+  ]
+ },
+ "power_nonpower_gap_lt_14": {
+  "n": 59,
+  "mean_D": -3.02,
+  "ci95": [
+   -7.07,
+   1.19
+  ]
+ },
+ "mean_strength_gap_power_nonpower": 3.56
+}

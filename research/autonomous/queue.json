@@ -963,7 +963,9 @@
    "relevance": "Rest and short weeks are standard matchup context; this checks whether the replay misses them.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-26T12:09:37Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-039",
