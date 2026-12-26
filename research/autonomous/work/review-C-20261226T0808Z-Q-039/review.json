@@ -1,0 +1,27 @@
+{
+ "unclipped": {
+  "n_train": 176,
+  "n_test": 281,
+  "dMAE": 0.0187,
+  "joint_ci95_dMAE": [
+   -0.0639,
+   0.4182
+  ],
+  "dBrier": -0.0004,
+  "coef_per_10pp": 0.298
+ },
+ "percentile_rank": {
+  "n_train": 176,
+  "n_test": 281,
+  "dMAE": 0.0606,
+  "joint_ci95_dMAE": [
+   -0.0701,
+   0.5323
+  ],
+  "dBrier": 0.0001,
+  "coef_per_10pp": 0.306
+ },
+ "extreme_values": {
+  "n_team_seasons_outside_0_1": 14
+ }
+}

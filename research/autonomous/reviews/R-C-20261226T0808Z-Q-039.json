@@ -1,0 +1,26 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran returning.py (python3 -I, repo root): returning.json byte-identical (sha256 3a5e8ed2...dcced, matching the record); no games dropped; git status clean afterwards. Overlay checked against production main 8398c0a2 by git ls-tree hashes first (three unrelated stale files refreshed).",
+  "Preregistration (22e436c0, 08:10:39Z) committed before the filing commit (75c79384, 08:11:41Z); rule and joint bootstrap match it. Team names in returning-2019..2024 cover every FBS team in team-games 2019-2024 except Kennesaw State (not in any primary game), so no name-join loss.",
+  "No named school, game or person is asserted; claims are statistical inferences labelled D.",
+  "Contrary check, alternative codings (work/review-C-20261226T0808Z-Q-039/review.py, review.json sha256 140a59b5...120e): unclipped percentPPA gives dMAE 0.0187 (joint CI -0.0639 to 0.4182); within-season percentile rank gives 0.0606 (CI -0.0701 to 0.5323). Same conclusion: no detectable out-of-sample gain. 14 team-seasons in 2019-2024 have percentPPA outside [0, 1].",
+  "Publication block: 'By week 4 the model's gap seems to already carry that information' states an untested explanation (labelled [I] in evidence_against) as likely; revised to present it as one possibility."
+ ],
+ "notes": "Upheld. The result reproduces exactly and does not depend on the clipping choice. The publication sentence on why was softened to match its inference label.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Returning production did not improve a replay model's early-season margin forecasts, 2022-2024",
+  "summary": "Tested on weeks 4-6 of 2022-2024, adding the difference in teams' returning offensive production to a replay model's pregame gap did not make margin forecasts better, and if anything slightly worse, though a small gain cannot be ruled out. One possibility, not tested, is that by week 4 the gap already reflects it. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "cycle_id": "C-20261226T0808Z-Q-039",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-26T20:09:28.925352+00:00"
+}
