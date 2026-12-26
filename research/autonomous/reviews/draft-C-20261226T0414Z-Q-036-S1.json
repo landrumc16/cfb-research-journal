@@ -1,0 +1,24 @@
+{"outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); one stale copy (data/postseason-announced-2026.json, not an input) refreshed by deleting it and re-running the overlay.",
+  "Re-ran weeks.py (python3 -I, repo root): weeks.json byte-identical (sha256 fdc43be7...413b, matching the record); git status clean afterwards. The alias-corrected join from oos.py is used.",
+  "Preregistration (work/C-20261226T0414Z-Q-036-S1/preregistration.md) is in commit f6b9127b (04:09:34Z), before the result commit a577c01d (04:10:27Z).",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261226T0414Z-Q-036-S1/review_checks.py): with a joint bootstrap that resamples (season, week) blocks of both the 2019-2021 training games and the 2022-2024 test games and refits both models each rep, Delta = -0.075 has CI -0.1795 to +0.0061, which includes zero. The weeks 4-6 gain alone still excludes zero (-0.0981, CI -0.2023 to -0.0044); weeks 7-14 does not (-0.023, CI -0.0681 to +0.0073). The finding's interval held the training fit fixed and so omitted the uncertainty in the talent coefficient.",
+  "Contrary check 2: Delta by test season was -0.124 (2022), -0.060 (2023) and -0.003 (2024), shrinking toward zero; the early-season advantage is not stable across seasons."
+ ],
+ "notes": "Qualified. The result reproduces and the preregistered rule was applied as written, but its interval treats the fitted talent coefficient as known. Including fit uncertainty, the early-versus-late difference is not distinguishable from zero, and it fades by 2024. What does hold is that the talent term helped in weeks 4-6. The summary's closing sentence ('well under a tenth of a point') also conflicts with the 0.098 early gain it reports. Publication revised.",
+ "corrections": [
+  "Claim 1: with training-fit uncertainty included (joint block bootstrap), Delta = -0.075 has CI -0.1795 to +0.0061; the early-versus-late difference is not confirmed, though the weeks 4-6 gain (CI -0.2023 to -0.0044) is [D, review_checks.json].",
+  "Add to evidence_against: Delta by test season -0.124, -0.060, -0.003 (2022-2024) [D, review_checks.json].",
+  "Summary: the early gain is about a tenth of a point (0.098), not 'well under a tenth'."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Recruiting talent helped a replay model's forecasts a little in weeks 4-6, 2022-2024",
+  "summary": "Tested on 2022-2024 games, adding teams' blue-chip recruiting gap to a replay model's pregame gap improved margin forecasts in weeks 4-6 by about a tenth of a point on average. Whether it helps more early than later in the season is not confirmed once uncertainty in the fitted model is counted, and the early gain shrank by 2024. This concerns a replay model, not the site's forecasts.",
+  "categories": ["accountability", "personnel"],
+  "teams": [],
+  "season": 2024
+ }
+}
