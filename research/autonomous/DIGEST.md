@@ -119,6 +119,7 @@ accountability: 14, coaching: 10, competition: 6, economics: 1, history: 1, matc
 
 ## Queue (top 8)
 
+- Q-040 [history, backlog]: How did the 2026 FBS regular season's league-wide scoring environment (points per game, plays per game, points per drive
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261226T1212Z-Q-038-S1 [accountability, backlog]: Out of sample (fit on 2017-2020, test on 2022-2024 regular season, weeks 4-14, 2025 excluded), does adding a bye indicat
 

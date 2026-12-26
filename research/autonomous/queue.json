@@ -992,6 +992,18 @@
    "status": "backlog",
    "origin": "C-20261226T1212Z-Q-038",
    "depth": 1
+  },
+  {
+   "id": "Q-040",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-26: 2026 regular season is complete in retained data; no cycle has compared its league-wide scoring environment with earlier seasons.",
+   "pillar": "history",
+   "question": "How did the 2026 FBS regular season's league-wide scoring environment (points per game, plays per game, points per drive, explosive-play rate) compare with each regular season 2016-2024, using research/v8/team-games, 2025 excluded? Preregister which differences count as notable (outside the 2016-2024 range).",
+   "relevance": "A changed scoring environment affects how 2026 ratings and margins should be read against history.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
   }
  ]
 }
