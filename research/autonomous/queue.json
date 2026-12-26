@@ -967,7 +967,7 @@
   },
   {
    "id": "Q-039",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-26, following C-20261225T2014Z-Q-036 (talent adds little out of sample in weeks 4-14).",
    "pillar": "personnel",
@@ -975,7 +975,9 @@
    "relevance": "Returning production is a common preseason input; tests whether it helps where season-to-date evidence is thinnest.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-26T08:35Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
