@@ -1,0 +1,284 @@
+{
+ "by_season": {
+  "2016": {
+   "points_per_game": 29.08,
+   "plays_per_game": 64.8187,
+   "points_per_drive": 2.003,
+   "explosive_rate": 0.1253
+  },
+  "2017": {
+   "points_per_game": 27.9035,
+   "plays_per_game": 63.6776,
+   "points_per_drive": 1.9683,
+   "explosive_rate": 0.1233
+  },
+  "2018": {
+   "points_per_game": 28.3574,
+   "plays_per_game": 63.6306,
+   "points_per_drive": 2.0147,
+   "explosive_rate": 0.1249
+  },
+  "2019": {
+   "points_per_game": 27.9074,
+   "plays_per_game": 62.4379,
+   "points_per_drive": 2.0284,
+   "explosive_rate": 0.1255
+  },
+  "2020": {
+   "points_per_game": 28.751,
+   "plays_per_game": 63.7795,
+   "points_per_drive": 2.1016,
+   "explosive_rate": 0.1269
+  },
+  "2021": {
+   "points_per_game": 27.4727,
+   "plays_per_game": 61.9392,
+   "points_per_drive": 2.1124,
+   "explosive_rate": 0.1248
+  },
+  "2022": {
+   "points_per_game": 27.1689,
+   "plays_per_game": 62.2391,
+   "points_per_drive": 2.1069,
+   "explosive_rate": 0.1209
+  },
+  "2023": {
+   "points_per_game": 26.702,
+   "plays_per_game": 60.9587,
+   "points_per_drive": 2.0366,
+   "explosive_rate": 0.1214
+  },
+  "2024": {
+   "points_per_game": 26.7939,
+   "plays_per_game": 60.6128,
+   "points_per_drive": 2.0905,
+   "explosive_rate": 0.1219
+  },
+  "2026": {
+   "points_per_game": 25.9968,
+   "plays_per_game": 60.9328,
+   "points_per_drive": 2.1128,
+   "explosive_rate": 0.1156
+  }
+ },
+ "coverage": {
+  "2016": {
+   "team_games": 1438,
+   "no_play_data": 26,
+   "no_drive_data": 26,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2017": {
+   "team_games": 1472,
+   "no_play_data": 8,
+   "no_drive_data": 8,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2018": {
+   "team_games": 1466,
+   "no_play_data": 4,
+   "no_drive_data": 4,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2019": {
+   "team_games": 1468,
+   "no_play_data": 2,
+   "no_drive_data": 2,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2020": {
+   "team_games": 1016,
+   "no_play_data": 0,
+   "no_drive_data": 0,
+   "weeks": [
+    1,
+    16
+   ]
+  },
+  "2021": {
+   "team_games": 1464,
+   "no_play_data": 0,
+   "no_drive_data": 0,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2022": {
+   "team_games": 1468,
+   "no_play_data": 0,
+   "no_drive_data": 0,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2023": {
+   "team_games": 1500,
+   "no_play_data": 0,
+   "no_drive_data": 0,
+   "weeks": [
+    1,
+    15
+   ]
+  },
+  "2024": {
+   "team_games": 1504,
+   "no_play_data": 1,
+   "no_drive_data": 1,
+   "weeks": [
+    1,
+    16
+   ]
+  },
+  "2026": {
+   "team_games": 1548,
+   "no_play_data": 0,
+   "no_drive_data": 0,
+   "weeks": [
+    1,
+    14
+   ]
+  }
+ },
+ "metrics": {
+  "points_per_game": {
+   "value_2026": 25.9968,
+   "ci95_2026": [
+    25.4393,
+    26.5833
+   ],
+   "range_2016_2024": [
+    26.702,
+    29.08
+   ],
+   "notable": true,
+   "rank_high_to_low_of_10": 10,
+   "range_without_2020": [
+    26.702,
+    29.08
+   ],
+   "notable_without_2020": true
+  },
+  "plays_per_game": {
+   "value_2026": 60.9328,
+   "ci95_2026": [
+    60.1954,
+    61.617
+   ],
+   "range_2016_2024": [
+    60.6128,
+    64.8187
+   ],
+   "notable": false,
+   "rank_high_to_low_of_10": 9,
+   "range_without_2020": [
+    60.6128,
+    64.8187
+   ],
+   "notable_without_2020": false
+  },
+  "points_per_drive": {
+   "value_2026": 2.1128,
+   "ci95_2026": [
+    2.0609,
+    2.1642
+   ],
+   "range_2016_2024": [
+    1.9683,
+    2.1124
+   ],
+   "notable": true,
+   "rank_high_to_low_of_10": 1,
+   "range_without_2020": [
+    1.9683,
+    2.1124
+   ],
+   "notable_without_2020": true
+  },
+  "explosive_rate": {
+   "value_2026": 0.1156,
+   "ci95_2026": [
+    0.1134,
+    0.1179
+   ],
+   "range_2016_2024": [
+    0.1209,
+    0.1269
+   ],
+   "notable": true,
+   "rank_high_to_low_of_10": 10,
+   "range_without_2020": [
+    0.1209,
+    0.1255
+   ],
+   "notable_without_2020": true
+  }
+ },
+ "posthoc_descriptives": {
+  "2016": {
+   "rush_explosive_share": 0.1514,
+   "dropback_explosive_share": 0.1007,
+   "drives_per_game": 13.125
+  },
+  "2017": {
+   "rush_explosive_share": 0.1476,
+   "dropback_explosive_share": 0.1006,
+   "drives_per_game": 12.916
+  },
+  "2018": {
+   "rush_explosive_share": 0.1497,
+   "dropback_explosive_share": 0.1014,
+   "drives_per_game": 12.832
+  },
+  "2019": {
+   "rush_explosive_share": 0.1492,
+   "dropback_explosive_share": 0.1041,
+   "drives_per_game": 12.646
+  },
+  "2020": {
+   "rush_explosive_share": 0.1501,
+   "dropback_explosive_share": 0.1064,
+   "drives_per_game": 12.508
+  },
+  "2021": {
+   "rush_explosive_share": 0.1463,
+   "dropback_explosive_share": 0.1051,
+   "drives_per_game": 12.209
+  },
+  "2022": {
+   "rush_explosive_share": 0.1433,
+   "dropback_explosive_share": 0.1016,
+   "drives_per_game": 12.199
+  },
+  "2023": {
+   "rush_explosive_share": 0.1448,
+   "dropback_explosive_share": 0.1012,
+   "drives_per_game": 12.029
+  },
+  "2024": {
+   "rush_explosive_share": 0.1452,
+   "dropback_explosive_share": 0.1016,
+   "drives_per_game": 11.86
+  },
+  "2026": {
+   "rush_explosive_share": 0.1325,
+   "dropback_explosive_share": 0.1013,
+   "drives_per_game": 11.658
+  }
+ },
+ "n_notable": 3,
+ "preregistered_verdict": "supported"
+}

@@ -1,0 +1,202 @@
+{
+ "cycle_id": "C-20261226T1608Z-Q-040",
+ "item_id": "Q-040",
+ "question": "How did the 2026 FBS regular season's league-wide scoring environment (points per game, plays per game, points per drive, explosive-play rate) compare with each regular season 2016-2024, using research/v8/team-games, 2025 excluded? Preregister which differences count as notable (outside the 2016-2024 range).",
+ "pillar": "history",
+ "relevance": "Gives matchup and forecast analysis the scoring context of 2026 against recent seasons.",
+ "existing_knowledge": [
+  "research/v8/sources-receipt.json: all seasons derived on 2026-12-06 from the same source with the same definitions (explosive: rush 10+, pass 20+ yards; garbage-time rule).",
+  "ESCALATIONS.md 2026-12-21: drive_plays has a known defect; drives and drive_pts are unaffected.",
+  "No prior cycle compares league-wide scoring across seasons (cycles/ searched 'scoring environment', 'points per game' on 2026-12-26)."
+ ],
+ "expected_value": "Says whether 2026 numbers should be read against a different league baseline than earlier seasons.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026, research/v8/sources-receipt.json (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered metrics computed for each season and the notability rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261226T1608Z-Q-040/preregistration.md",
+ "hypothesis": "H: 2026 had a notably different scoring environment. A metric is notable if the 2026 value lies outside the 2016-2024 range; supported if at least 2 of 4 are notable, mixed if exactly 1, contradicted if none.",
+ "method": "environment.py computes, per regular season, points per FBS-vs-FBS team-game, offensive plays per team-game, points per drive (drive_pts over drives) and explosive-play rate (explosive plays over plays), compares 2026 with the 2016-2024 range, and bootstraps 2026 games (2,000 reps, seed 20261226) for its intervals. After the preregistered metrics were computed, post-hoc descriptives (rushing and dropback explosive shares, drives per game) were added to the same script and output; they do not enter the verdict.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "The 2026 FBS regular season was the lowest-scoring and least explosive of the ten retained seasons, though points per drive were slightly the highest. Teams scored 26.0 points per game against FBS opponents (2016-2024 range 26.7 to 29.1), and 11.6% of plays were explosive (range 12.1% to 12.7%); points per drive, 2.113, edged just past the previous high of 2.112 (2021), within its own uncertainty. Plays per game (60.9) stayed inside the range. Three of four metrics fell outside the 2016-2024 range, so the preregistered rule gives supported. With points per drive at a high and points per game at a low, 2026 teams had fewer possessions, continuing a decline in drives per game since 2016; post hoc, the drop in explosive plays came from runs, not passes.",
+ "claims": [
+  {
+   "text": "In 2026 FBS vs FBS regular-season games, teams averaged 26.00 points per game (bootstrap CI 25.44 to 26.58), below every season 2016-2024 (range 26.70 in 2023 to 29.08 in 2016).",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+     "label": "D",
+     "stance": "for",
+     "note": "metrics.points_per_game, by_season"
+    }
+   ]
+  },
+  {
+   "text": "The 2026 explosive-play rate was 0.1156 (CI 0.1134 to 0.1179), below the 2016-2024 range of 0.1209 to 0.1269. Post hoc: the rushing explosive share was 0.1325 in 2026 against 0.1433 to 0.1514 in 2016-2024, while the dropback explosive share (0.1013) was within its 2016-2024 range (0.1006 to 0.1064).",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+     "label": "D",
+     "stance": "for",
+     "note": "metrics.explosive_rate; posthoc_descriptives (added after the preregistered metrics were seen)"
+    }
+   ]
+  },
+  {
+   "text": "2026 points per drive were 2.1128 (CI 2.0609 to 2.1642), just above the 2016-2024 maximum of 2.1124 (2021); plays per game, 60.93, were inside the 2016-2024 range (60.61 to 64.82).",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+     "label": "D",
+     "stance": "for",
+     "note": "metrics.points_per_drive, metrics.plays_per_game"
+    }
+   ]
+  },
+  {
+   "text": "Post hoc: drives per team-game fell every season from 13.13 (2016) to 11.86 (2024) and were 11.66 in 2026, so 2026 continues a steady decline rather than breaking from it.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+     "label": "D",
+     "stance": "for",
+     "note": "posthoc_descriptives.drives_per_game"
+    }
+   ]
+  },
+  {
+   "text": "Three of the four preregistered metrics were outside the 2016-2024 range, so the preregistered verdict is supported; excluding 2020 from the reference range does not change any classification.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+     "label": "D",
+     "stance": "for",
+     "note": "n_notable, preregistered_verdict, metrics.*.notable_without_2020"
+    }
+   ]
+  },
+  {
+   "text": "Why 2026 scoring and explosive plays fell (rules, clock, personnel, scheduling or chance) is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (2026 weeks 1-14, data derived 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive comparison only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "All seasons come from one derivation (2026-12-06) with identical definitions, so differences are not definitional [D]."
+ ],
+ "evidence_against": [
+  "The points-per-drive 'notable' classification rests on a margin of 0.0004 against the 2021 value, well inside 2026's own interval; read it as tied for the high [D].",
+  "2026 covers weeks 1-14 as derived on 2026-12-06, while earlier seasons include week 15-16 regular-season games (conference championships and late rivalry games) [D].",
+  "League-wide means mix composition changes (new FBS members, realignment) with any change in play [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261226T1608Z-Q-040/environment.json",
+   "sha256": "541b98fec6e8e4ae65d20321ce339b6660dc33a739148b2dd4c40c32d07436fb",
+   "role": "output of environment.py"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  },
+  {
+   "path": "research/v8/sources-receipt.json",
+   "sha256": "f848e100771479c7acd28f749021c9b19217ff8dc7687ebb442be5874adc6832",
+   "role": "provenance and definitions"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261226T1608Z-Q-040/environment.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Causes of the 2026 drop in scoring and rushing explosives."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "history",
+   "question": "Was the 2026 drop in FBS rushing explosive rate (0.1325 vs 0.1452 in 2024) broad across conferences or concentrated in a few, and did drives per game fall league-wide or only in some conferences, 2016-2024 vs 2026 regular season, 2025 excluded? Descriptive; preregister.",
+   "relevance": "Locates the 2026 scoring change before any causal question is asked.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "2026 was the lowest-scoring, least explosive FBS regular season in retained data since 2016 (2025 unexamined)",
+  "summary": "Against FBS opponents, teams scored about 26 points a game in the 2026 regular season, below every season from 2016 to 2024 (2025 was not examined), and fewer plays went for big gains, mainly because of fewer long runs. Points per drive were about as high as ever: the drop came from fewer possessions, part of a decline since 2016. Why is not yet known.",
+  "categories": [
+   "history",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-26T16:08:37+00:00",
+ "finished_at": "2026-12-26T16:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

@@ -995,7 +995,7 @@
   },
   {
    "id": "Q-040",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-26: 2026 regular season is complete in retained data; no cycle has compared its league-wide scoring environment with earlier seasons.",
    "pillar": "history",
@@ -1004,8 +1004,20 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-26T16:35Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261226T1608Z-Q-040"
+  },
+  {
+   "pillar": "history",
+   "question": "Was the 2026 drop in FBS rushing explosive rate (0.1325 vs 0.1452 in 2024) broad across conferences or concentrated in a few, and did drives per game fall league-wide or only in some conferences, 2016-2024 vs 2026 regular season, 2025 excluded? Descriptive; preregister.",
+   "relevance": "Locates the 2026 scoring change before any causal question is asked.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261226T1608Z-Q-040-S1",
+   "status": "backlog",
+   "origin": "C-20261226T1608Z-Q-040",
+   "depth": 1
   }
  ]
 }
