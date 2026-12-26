@@ -995,7 +995,7 @@
   },
   {
    "id": "Q-040",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-26: 2026 regular season is complete in retained data; no cycle has compared its league-wide scoring environment with earlier seasons.",
    "pillar": "history",
@@ -1003,7 +1003,9 @@
    "relevance": "A changed scoring environment affects how 2026 ratings and margins should be read against history.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-26T16:35Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
