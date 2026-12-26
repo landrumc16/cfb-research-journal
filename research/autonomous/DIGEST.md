@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-25 20:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-26 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261225T2014Z-Q-036 | accountability | Fit on 2017-2020 regular-season FBS games: does adding the four-class blue-chip share difference to the v8 rep | supported | researcher_finding |
+| C-20261225T2014Z-Q-036 | accountability | Fit on 2017-2020 regular-season FBS games: does adding the four-class blue-chip share difference to the v8 rep | supported | independently_reviewed |
 | C-20261225T1608Z-Q-037 | competition | Did the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, regular season) change be | inconclusive | researcher_finding |
 | C-20261225T1220Z-Q-029-S1-S1 | accountability | Do the production model's archived pregame forecasts (where retained) understate power-conference teams agains | suspended | independently_reviewed |
 | C-20261225T0808Z-Q-034-S1 | matchups | Is the power-side residual against non-power opponents (v8 replay gaps, weeks 4-14, 2017-2024 regular season,  | supported | reviewed_with_qualifications |
@@ -74,7 +74,7 @@ Generated 2026-12-25 20:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261225T2014Z-Q-036** (supported, researcher_finding): Adding the blue-chip gap to the replay model's pregame gap improved out-of-sample margin predictions, but only by a hair. Trained on 2019-2020 and tested on 1495 games of 2022-2024, mean absolute error fell from 12.479 to 12.427 points (difference -0.0518, CI -0.1006 to -0.0021), so the preregistered rule gives supported; trained on 2019-2021 the gain was -0.0371 (CI -0.0639 to -0.0093). Win-probability Brier scores did not change measurably (-0.0001, CI -0.0008 to 0.0006).
+- **C-20261225T2014Z-Q-036** (supported, independently_reviewed): Adding the blue-chip gap to the replay model's pregame gap improved out-of-sample margin predictions, but only by a hair. Trained on 2019-2020 and tested on 1495 games of 2022-2024, mean absolute error fell from 12.479 to 12.427 points (difference -0.0518, CI -0.1006 to -0.0021), so the preregistered rule gives supported; trained on 2019-2021 the gain was -0.0371 (CI -0.0639 to -0.0093). Win-probability Brier scores did not change measurably (-0.0001, CI -0.0008 to 0.0006).
 - **C-20261225T1608Z-Q-037** (inconclusive, researcher_finding): The power-conference edge over the replay model's gap did not detectably change after 2021. Power teams beat the gap against non-power opponents by 4.53 points a game in 2017-2020 (61 games) and 4.40 in 2022-2024 (49 games); the difference, -0.13 (CI -5.96 to +5.76), is too uncertain either to show a change or to rule out one of a few points, so the preregistered rule gives inconclusive. The 2021 boundary season showed 1.79 (19 games). Against Group of Five conference teams only, the edge was 6.09 before and 2.18 after (difference -3.91, CI -10.83 to +3.58), while refitting the calibration within each period gives 3.74 and 5.15. The direction depends on these choices.
 - **C-20261225T1220Z-Q-029-S1-S1** (suspended, independently_reviewed): The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.
 - **C-20261225T0808Z-Q-034-S1** (supported, reviewed_with_qualifications): The replay model's pregame gaps under-weighted roster talent slightly. Over 2,599 FBS games in weeks 4-14 of 2019-2024, each 10-percentage-point advantage in four-class blue-chip share went with 0.44 points of margin beyond the gap (season-block CI 0.09 to 0.76), so the preregistered rule gives supported. In the 72 power vs non-power games of those seasons, where power teams averaged a 24-point blue-chip advantage, the talent term accounts for about 1.1 of the 3.7-point residual. Within conference games the coefficient was smaller and not distinguishable from zero (0.27, CI -0.19 to 0.64). This concerns the replay, not the production model.

@@ -1,0 +1,17 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); two stale copies (data/postseason-announced-2026.json, data/season-2026-report.json; neither an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran oos.py (python3 -I, repo root): oos.json byte-identical (sha256 dd8f4b24...29bb, matching the record); git status clean afterwards. The team-name alias fix is applied before the talent join.",
+  "Preregistration (work/C-20261225T2014Z-Q-036/preregistration.md) is in commit 863783a2 (20:10:16Z), before the result commit 65d35973 (20:11:50Z); it states the training-window deviation (talent only from 2019) in advance.",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261225T2014Z-Q-036/review_checks.py): a joint bootstrap that resamples (season, week) blocks of both the 2019-2020 training games and the 2022-2024 test games and refits each rep gives dMAE CI -0.1125 to -0.0022 (finding: -0.1006 to -0.0021 with the fit held fixed) and a talent coefficient of 0.73 per 10 points (CI 0.23 to 1.20). The verdict survives fit uncertainty.",
+  "Contrary check 2: on squared error the change is -0.0502 RMSE points (joint CI -0.1060 to -0.0013), so the gain is not specific to absolute error. By test season, dMAE was -0.085 (2022), -0.098 (2023) and +0.028 (2024); the gain did not appear in 2024."
+ ],
+ "notes": "Upheld. The small out-of-sample gain survives a joint bootstrap including fit uncertainty and a squared-error loss. It is not uniform: 2024 shows a slight loss. The publication's 'real but very small gain, did not improve win probabilities' matches the evidence; approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261225T2014Z-Q-036",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-26T00:10:06.348470+00:00"
+}
