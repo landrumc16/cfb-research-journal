@@ -1,0 +1,158 @@
+{
+ "cycle_id": "C-20261226T0808Z-Q-039",
+ "item_id": "Q-039",
+ "question": "Does the difference in returning production (retained percentPPA, extreme values clipped as in C-20261221T0408Z-Q-002-S1) add out-of-sample value to the v8 replay gap in weeks 4-6 of 2022-2024 regular seasons, trained on 2019-2021, 2025 excluded? Preregister.",
+ "pillar": "personnel",
+ "relevance": "Tests whether roster continuity, like talent, carries early-season information the replay's gap misses.",
+ "existing_knowledge": [
+  "C-20261225T2014Z-Q-036 (upheld): a blue-chip talent term cut out-of-sample MAE by about 0.05 points (2022-2024).",
+  "C-20261226T0414Z-Q-036-S1 (qualified): the talent gain appears in weeks 4-6 (about 0.1 point); early-versus-late difference not confirmed with fit uncertainty.",
+  "C-20261214T0414Z-Q-002 and C-20261221T0408Z-Q-002-S1 (reviewed): returning production relates to offensive change after coaching changes; percentPPA has extreme values."
+ ],
+ "expected_value": "Says whether returning production should enter early-season gaps alongside or instead of talent.",
+ "permitted_sources": [
+  "retained repository data only: data/knowledge/acquired/returning-2019..2024.json, research/v8/challenger-features.json.gz, research/v8/team-games, research/v6/foundation.json.gz (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered out-of-sample comparison computed with the joint bootstrap and the decision rule applied.",
+ "period": {
+  "start": "2019",
+  "end": "2024",
+  "note": "FBS regular-season games with v8 replay gaps; train 2019-2021, test 2022-2024, weeks 4-6; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261226T0808Z-Q-039/preregistration.md",
+ "hypothesis": "H: returning production adds value. dMAE = MAE(gap + R) - MAE(gap) on 2022-2024 weeks 4-6 test games; supported if the joint-bootstrap 95% CI lies entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "returning.py reuses oos.py's rows (alias-corrected), adds R = 100 x (home - away) clipped percentPPA, fits OLS on 2019-2021 weeks 4-6 and evaluates on 2022-2024 weeks 4-6; joint bootstrap over (season, week) blocks of training and test games with refitting, 2,000 reps, seed 20261226. The sample is the oos.py set, which requires both teams' blue-chip values.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Returning production did not improve the replay model's early-season margin forecasts. Trained on weeks 4-6 of 2019-2021 (176 games) and tested on weeks 4-6 of 2022-2024 (281 games), adding the teams' returning-production difference changed mean absolute error by +0.07 points, slightly worse (joint-bootstrap CI -0.09 to +0.52), so the preregistered rule gives inconclusive. Training on weeks 4-14 (+0.09) or adding it on top of the talent term (+0.06) gave the same picture, and win-probability Brier scores did not change. In training, more returning production did go with a better margin (0.55 points per 10 percentage points), but that did not carry over to new seasons.",
+ "claims": [
+  {
+   "text": "On 281 weeks 4-6 games of 2022-2024, a margin model trained on weeks 4-6 of 2019-2021 with the replay gap plus the clipped returning-production difference had mean absolute error 0.0698 points higher than the gap alone (joint-bootstrap CI -0.0893 to +0.5199), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; train 2019-2021, test 2022-2024, weeks 4-6; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0808Z-Q-039/returning.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_train_w4_6, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The fitted returning-production coefficient was 0.553 points of margin per 10 percentage points (training, weeks 4-6).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; train 2019-2021, test 2022-2024, weeks 4-6; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0808Z-Q-039/returning.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_train_w4_6.coef_added_per_10pp"
+    }
+   ]
+  },
+  {
+   "text": "Training on weeks 4-14 gave dMAE +0.0867 (joint CI -0.0696 to +0.332); added on top of the blue-chip gap, +0.0553 (joint CI -0.1133 to +0.463); Brier changes were within +/-0.0001.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; train 2019-2021, test 2022-2024, weeks 4-6; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0808Z-Q-039/returning.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary"
+    }
+   ]
+  },
+  {
+   "text": "Whether returning production helps in weeks 1-3, where the replay has no gaps, or in the production model, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2019",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; train 2019-2021, test 2022-2024, weeks 4-6; 2025 (R-2025-W6-14) never opened; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0808Z-Q-039/returning.json",
+     "label": "U",
+     "stance": "for",
+     "note": "weeks 1-3 have no replay gaps"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "No version of the comparison shows a gain; all point estimates are small losses [D]."
+ ],
+ "evidence_against": [
+  "Training sets are small (176 games for weeks 4-6), so the fitted coefficient is noisy; the wide joint interval allows a small gain [D].",
+  "By week 4 the replay's gap already reflects three weeks of results, which may absorb most of what returning production predicts [I].",
+  "percentPPA covers offense only and was clipped to [0, 1]; a defensive measure is not retained [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261226T0808Z-Q-039/returning.json",
+   "sha256": "3a5e8ed2683292829a496cea45b49b878bf2f8413a6bab6721a1b491914cdced",
+   "role": "output of returning.py"
+  },
+  {
+   "path": "data/knowledge/acquired/returning-2024.json",
+   "sha256": "9931ce654932d60b9f674c9f9e54633097a63c5f0b69cd4b0e412b10c82aee78",
+   "role": "input (2019-2023 files likewise; production overlay)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.py",
+   "sha256": "a8494d257947a473629ef3cb61721cc0f1a1312fe1821c13d060cbe3b86338ab",
+   "role": "rows and model functions reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261226T0808Z-Q-039/returning.py"
+ ],
+ "usage": {
+  "minutes": 30,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Value of returning production before week 4, where the replay has no gaps."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Returning production did not improve a replay model's early-season margin forecasts, 2022-2024",
+  "summary": "Tested on weeks 4-6 of 2022-2024, adding the difference in teams' returning offensive production to a replay model's pregame gap did not make margin forecasts better, and if anything slightly worse, though a small gain cannot be ruled out. By week 4 the model's gap seems to already carry that information. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-26T08:08:41+00:00",
+ "finished_at": "2026-12-26T08:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

@@ -1,0 +1,66 @@
+{
+ "drops": {},
+ "primary_train_w4_6": {
+  "n_train": 176,
+  "n_test": 281,
+  "MAE_base": 11.876,
+  "dMAE": 0.0698,
+  "dBrier": -0.0,
+  "coef_added_per_10pp": 0.553,
+  "fixed_fit_ci95_dMAE": [
+   -0.0887,
+   0.2629
+  ],
+  "joint_ci95_dMAE": [
+   -0.0893,
+   0.5199
+  ],
+  "joint_ci95_dBrier": [
+   -0.0042,
+   0.0062
+  ]
+ },
+ "preregistered_verdict": "inconclusive",
+ "secondary": {
+  "train_weeks_4_14": {
+   "n_train": 1229,
+   "n_test": 281,
+   "MAE_base": 11.897,
+   "dMAE": 0.0867,
+   "dBrier": 0.0001,
+   "coef_added_per_10pp": 0.576,
+   "fixed_fit_ci95_dMAE": [
+    -0.0794,
+    0.288
+   ],
+   "joint_ci95_dMAE": [
+    -0.0696,
+    0.332
+   ],
+   "joint_ci95_dBrier": [
+    -0.0036,
+    0.0041
+   ]
+  },
+  "M2_gap_T_plus_R_vs_gap_T": {
+   "n_train": 176,
+   "n_test": 281,
+   "MAE_base": 11.623,
+   "dMAE": 0.0553,
+   "dBrier": -0.0,
+   "coef_added_per_10pp": 0.581,
+   "fixed_fit_ci95_dMAE": [
+    -0.1282,
+    0.2883
+   ],
+   "joint_ci95_dMAE": [
+    -0.1133,
+    0.463
+   ],
+   "joint_ci95_dBrier": [
+    -0.0042,
+    0.0051
+   ]
+  }
+ }
+}
