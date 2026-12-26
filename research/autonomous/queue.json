@@ -1020,6 +1020,18 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
    "closed_by": "C-20261226T2014Z-Q-040-S1"
+  },
+  {
+   "id": "Q-041",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261226T1608Z-Q-040 and C-20261226T2014Z-Q-040-S1: drives per game fell in every conference in 2026.",
+   "pillar": "schemes",
+   "question": "Was the 2026 fall in FBS drives per game accompanied by longer drives (plays per drive) or slower play (seconds per drive play), compared with 2016-2024 regular seasons, using drive_plays, drive_secs and drives from research/v8/team-games (garbage-time caveat noted), 2025 excluded? Report as statistical tendencies, not scheme claims. Preregister.",
+   "relevance": "Separates tempo from drive length as the source of fewer possessions, which affects how margins and totals should be read for 2026.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
   }
  ]
 }

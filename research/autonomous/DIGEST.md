@@ -1,6 +1,6 @@
 # Autonomous research digest
 
-Generated 2026-12-26 20:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-26 20:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
@@ -121,6 +121,7 @@ accountability: 14, coaching: 10, competition: 6, economics: 1, history: 3, matc
 
 ## Queue (top 8)
 
+- Q-041 [schemes, backlog]: Was the 2026 fall in FBS drives per game accompanied by longer drives (plays per drive) or slower play (seconds per driv
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261226T1212Z-Q-038-S1 [accountability, backlog]: Out of sample (fit on 2017-2020, test on 2022-2024 regular season, weeks 4-14, 2025 excluded), does adding a bye indicat
 
