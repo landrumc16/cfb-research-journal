@@ -1,0 +1,59 @@
+{
+ "drops": {
+  "no_linescore": 5
+ },
+ "primary_all_weeks": {
+  "n": 74,
+  "mean_H1": 14.45,
+  "mean_H2": 10.68,
+  "D_H2_minus_H1": -3.77,
+  "ci95_D": [
+   -7.62,
+   0.0
+  ],
+  "share_won_second_half": 0.838,
+  "mean_by_quarter": [
+   7.07,
+   7.38,
+   6.45,
+   4.23
+  ],
+  "mean_final_margin": 25.14
+ },
+ "preregistered_verdict": "inconclusive",
+ "secondary": {
+  "weeks_4_14": {
+   "n": 13,
+   "note": "below 15 games"
+  },
+  "group_of_five_opponents": {
+   "n": 59,
+   "mean_H1": 15.17,
+   "mean_H2": 11.51,
+   "D_H2_minus_H1": -3.66,
+   "ci95_D": [
+    -8.09,
+    0.73
+   ],
+   "share_won_second_half": 0.847,
+   "mean_by_quarter": [
+    8.0,
+    7.17,
+    7.03,
+    4.47
+   ],
+   "mean_final_margin": 26.68
+  },
+  "games_with_overtime": 1,
+  "weeks_present": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ]
+ }
+}

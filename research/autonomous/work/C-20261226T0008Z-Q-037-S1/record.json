@@ -1,0 +1,174 @@
+{
+ "cycle_id": "C-20261226T0008Z-Q-037-S1",
+ "item_id": "C-20261225T1608Z-Q-037-S1",
+ "question": "Using research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz (2026 quarter scores), is the power side's margin against non-power opponents in 2026 regular-season cross-conference games concentrated in the second half? Descriptive; preregister; 2025 excluded; stop below 15 games.",
+ "pillar": "matchups",
+ "relevance": "Partly reopens the late-game question suspended in C-20261224T2014Z-Q-033-S1 with the one season that has quarter scores.",
+ "existing_knowledge": [
+  "C-20261224T2014Z-Q-033-S1 (upheld, suspended): no quarter or half scores retained for 2017-2024; late-play windows covered only 13 games.",
+  "Review of C-20261225T1220Z-Q-029-S1-S1 (desk A): the 2026 NCAA linescore file exists in research/archive/verified/ncaa/.",
+  "C-20261224T0412Z-Q-029-S1 (qualified): power-side residual about 4 points against non-power opponents against the replay gap, 2017-2024."
+ ],
+ "expected_value": "Says whether power teams' wins over weaker conferences are built late (depth) or early, for 2026 at least.",
+ "permitted_sources": [
+  "retained repository data only: research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz, research/v8/team-games/2026.json.gz; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered half comparison computed and the decision rule applied; suspended below 15 games.",
+ "period": {
+  "start": "2026",
+  "end": "2026",
+  "note": "2026 FBS regular season, power (SEC, Big Ten, Big 12, ACC) vs non-power cross-conference games (Notre Dame excluded); quarter scores from the retained NCAA linescore file; 2025 never opened; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/preregistration.md",
+ "hypothesis": "H: the power side's margin is concentrated in the second half. D = mean(H2 - H1) of power-side half margins (overtime excluded); supported if the 95% CI is entirely above 0; contradicted if entirely below 0; inconclusive otherwise; suspended below 15 games.",
+ "method": "halves.py joins 2026 quarter scores to regular-season FBS team-games by ESPN game id, matching each side by final points and checking quarter sums against finals, then averages power-side first- and second-half margins over 74 games; game bootstrap, 2,000 reps, seed 20261226. Coding fix before any result was read: overtime periods are labelled '1OT', '2OT' and so on and are now parsed as periods 5 and up. Raw scoring margin is used; no 2026 replay gaps exist.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "In 2026, power-conference teams did not build their wins over non-power FBS opponents mainly after halftime; if anything the reverse. In 74 cross-conference games they led by 14.45 points on average at the half and added 10.68 in the second half; the difference, -3.77 (CI -7.62 to +0.0003), just fails to exclude zero, so the preregistered rule gives inconclusive. The fourth quarter was the smallest (4.23 points), consistent with leaders easing off, though substitution is not observed. Most of these games were in weeks 1-3 (61 of 74); only 13 fell in weeks 4-14. This concerns raw margin, not the residual against a pregame gap.",
+ "claims": [
+  {
+   "text": "In 74 regular-season 2026 games between power-conference (SEC, Big Ten, Big 12, ACC) and non-power FBS teams, the power side's mean first-half margin was 14.45 points and second-half margin 10.68; the difference was -3.77 (bootstrap CI -7.62 to +0.0003), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season, power (SEC, Big Ten, Big 12, ACC) vs non-power cross-conference games (Notre Dame excluded); quarter scores from the retained NCAA linescore file; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_all_weeks, preregistered_verdict; upper CI bound unrounded +0.0003"
+    }
+   ]
+  },
+  {
+   "text": "By quarter the power side's mean margin was 7.07, 7.38, 6.45 and 4.23 points, and it won the second half in 83.8% of the games.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season, power (SEC, Big Ten, Big 12, ACC) vs non-power cross-conference games (Notre Dame excluded); quarter scores from the retained NCAA linescore file; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_all_weeks.mean_by_quarter, share_won_second_half"
+    }
+   ]
+  },
+  {
+   "text": "Against Group of Five conference opponents only (59 games) the difference was -3.66 (CI -8.09 to +0.73).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season, power (SEC, Big Ten, Big 12, ACC) vs non-power cross-conference games (Notre Dame excluded); quarter scores from the retained NCAA linescore file; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.group_of_five_opponents"
+    }
+   ]
+  },
+  {
+   "text": "Only 13 of the 74 games fell in weeks 4-14 (games occurred in weeks 1-6, 9 and 10), too few for the preregistered weeks 4-14 subset.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season, power (SEC, Big Ten, Big 12, ACC) vs non-power cross-conference games (Notre Dame excluded); quarter scores from the retained NCAA linescore file; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.weeks_4_14, secondary.weeks_present"
+    }
+   ]
+  },
+  {
+   "text": "Whether the smaller fourth-quarter margin reflects substitution of starters is unknown; playing time is not retained.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "note": "2026 FBS regular season, power (SEC, Big Ten, Big 12, ACC) vs non-power cross-conference games (Notre Dame excluded); quarter scores from the retained NCAA linescore file; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher inference"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "First-half margins exceed second-half margins in the full set and the Group of Five subset [D]."
+ ],
+ "evidence_against": [
+  "The interval reaches zero (+0.0003) [D].",
+  "Mostly early-season games (weeks 1-3), while the replay residual was measured in weeks 4-14 [D].",
+  "Raw margin, not a residual against a pregame gap, so this does not locate the replay residual itself [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.json",
+   "sha256": "342613da2097c8136e6802f05963fc46ac424b5e7c114a322738ac6223599f93",
+   "role": "output of halves.py"
+  },
+  {
+   "path": "research/archive/verified/ncaa/ncaa_mfb_linescore_2026.csv.gz",
+   "sha256": "518c5ac704d00cf849b42b76e3795bc27b96cf0a7481ee64e413188cfc8568b1",
+   "role": "input (production overlay)"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261226T0008Z-Q-037-S1/halves.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Half-by-half residuals against a pregame gap need quarter scores for seasons with replay gaps (2017-2024), not retained."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Power teams built most of their 2026 wins over weaker FBS conferences before halftime; not confirmed",
+  "summary": "In 74 games in 2026, power-conference teams led non-power FBS opponents by about 14 points at halftime and added about 11 more after it, with the fourth quarter the smallest. The first-half lean just missed the preset bar, and most of these games came in the first three weeks.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-26T00:08:37+00:00",
+ "finished_at": "2026-12-26T00:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
