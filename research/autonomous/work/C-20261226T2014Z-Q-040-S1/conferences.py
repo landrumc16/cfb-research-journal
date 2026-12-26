@@ -41,4 +41,4 @@ out = {'primary_rush_explosive': {'conferences': n, 'share_below_own_mean': S, '
                      'b_within_team_2024_to_2026': {'teams': len(both), 'fell': fell, 'share_fell': round(fell / len(both), 3), 'sign_test_p': round(min(1.0, p), 5)},
                      'independents_rush_explosive_by_season': {s: round(v, 4) for s, v in indep.items()},
                      'league_rush_explosive_by_season': {s: round(rate(sum(agg[s].values())), 4) for s in SEASONS}}}
-(HERE / 'conferences.json').write_text(json.dumps(out, indent=1) + '\n'); print(json.dumps(out, indent=1))
+(HERE / 'conferences.json').write_text(json.dumps(out, indent=1, default=float) + '\n'); print(json.dumps(out, indent=1, default=float))

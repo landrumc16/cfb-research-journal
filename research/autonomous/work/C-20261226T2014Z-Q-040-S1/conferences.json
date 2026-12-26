@@ -1,0 +1,249 @@
+{
+ "primary_rush_explosive": {
+  "conferences": 10,
+  "share_below_own_mean": 0.9,
+  "n_below_own_min": 6.0,
+  "table": {
+   "ACC": {
+    "teams_2026": 17,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.151,
+    "min": 0.1398,
+    "max": 0.1709,
+    "2026": 0.1361,
+    "below_mean": 1.0,
+    "below_min": 1.0
+   },
+   "American Athletic": {
+    "teams_2026": 14,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1477,
+    "min": 0.1348,
+    "max": 0.1646,
+    "2026": 0.1356,
+    "below_mean": 1.0,
+    "below_min": 0.0
+   },
+   "Big 12": {
+    "teams_2026": 16,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1542,
+    "min": 0.1419,
+    "max": 0.1702,
+    "2026": 0.1423,
+    "below_mean": 1.0,
+    "below_min": 0.0
+   },
+   "Big Ten": {
+    "teams_2026": 18,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1352,
+    "min": 0.121,
+    "max": 0.1492,
+    "2026": 0.1187,
+    "below_mean": 1.0,
+    "below_min": 1.0
+   },
+   "Conference USA": {
+    "teams_2026": 10,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1443,
+    "min": 0.1319,
+    "max": 0.1562,
+    "2026": 0.136,
+    "below_mean": 1.0,
+    "below_min": 0.0
+   },
+   "Mid-American": {
+    "teams_2026": 13,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1433,
+    "min": 0.13,
+    "max": 0.1552,
+    "2026": 0.1299,
+    "below_mean": 1.0,
+    "below_min": 1.0
+   },
+   "Mountain West": {
+    "teams_2026": 10,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1407,
+    "min": 0.1298,
+    "max": 0.1538,
+    "2026": 0.142,
+    "below_mean": 0.0,
+    "below_min": 0.0
+   },
+   "Pac-12": {
+    "teams_2026": 8,
+    "seasons_hist": 8,
+    "mean_2016_2024": 0.1551,
+    "min": 0.1359,
+    "max": 0.1721,
+    "2026": 0.1276,
+    "below_mean": 1.0,
+    "below_min": 1.0
+   },
+   "SEC": {
+    "teams_2026": 16,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1551,
+    "min": 0.14,
+    "max": 0.1626,
+    "2026": 0.1292,
+    "below_mean": 1.0,
+    "below_min": 1.0
+   },
+   "Sun Belt": {
+    "teams_2026": 14,
+    "seasons_hist": 9,
+    "mean_2016_2024": 0.1505,
+    "min": 0.1353,
+    "max": 0.1674,
+    "2026": 0.1285,
+    "below_mean": 1.0,
+    "below_min": 1.0
+   }
+  }
+ },
+ "preregistered_verdict": "supported",
+ "secondary": {
+  "a_drives_per_game": {
+   "conferences": 10,
+   "share_below_own_mean": 1.0,
+   "n_below_own_min": 6.0,
+   "table": {
+    "ACC": {
+     "teams_2026": 17,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.8579,
+     "min": 12.1053,
+     "max": 13.4065,
+     "2026": 11.672,
+     "below_mean": 1.0,
+     "below_min": 1.0
+    },
+    "American Athletic": {
+     "teams_2026": 14,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.8723,
+     "min": 12.1532,
+     "max": 13.5152,
+     "2026": 11.6903,
+     "below_mean": 1.0,
+     "below_min": 1.0
+    },
+    "Big 12": {
+     "teams_2026": 16,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.657,
+     "min": 11.6903,
+     "max": 13.7054,
+     "2026": 12.264,
+     "below_mean": 1.0,
+     "below_min": 0.0
+    },
+    "Big Ten": {
+     "teams_2026": 18,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.454,
+     "min": 11.2195,
+     "max": 13.1173,
+     "2026": 11.2961,
+     "below_mean": 1.0,
+     "below_min": 0.0
+    },
+    "Conference USA": {
+     "teams_2026": 10,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.4514,
+     "min": 12.216,
+     "max": 13.1071,
+     "2026": 11.5536,
+     "below_mean": 1.0,
+     "below_min": 1.0
+    },
+    "Mid-American": {
+     "teams_2026": 13,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.5274,
+     "min": 11.7239,
+     "max": 13.5373,
+     "2026": 11.3636,
+     "below_mean": 1.0,
+     "below_min": 1.0
+    },
+    "Mountain West": {
+     "teams_2026": 10,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.2548,
+     "min": 11.4627,
+     "max": 12.8897,
+     "2026": 11.4087,
+     "below_mean": 1.0,
+     "below_min": 1.0
+    },
+    "Pac-12": {
+     "teams_2026": 8,
+     "seasons_hist": 8,
+     "mean_2016_2024": 12.2251,
+     "min": 11.5294,
+     "max": 13.2963,
+     "2026": 11.5824,
+     "below_mean": 1.0,
+     "below_min": 0.0
+    },
+    "SEC": {
+     "teams_2026": 16,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.234,
+     "min": 11.6923,
+     "max": 13.0387,
+     "2026": 11.6611,
+     "below_mean": 1.0,
+     "below_min": 1.0
+    },
+    "Sun Belt": {
+     "teams_2026": 14,
+     "seasons_hist": 9,
+     "mean_2016_2024": 12.5104,
+     "min": 11.7885,
+     "max": 13.2344,
+     "2026": 12.0769,
+     "below_mean": 1.0,
+     "below_min": 0.0
+    }
+   }
+  },
+  "b_within_team_2024_to_2026": {
+   "teams": 134,
+   "fell": 83.0,
+   "share_fell": 0.619,
+   "sign_test_p": 0.00718
+  },
+  "independents_rush_explosive_by_season": {
+   "2016": 0.1412,
+   "2017": 0.1633,
+   "2018": 0.1282,
+   "2019": 0.1391,
+   "2020": 0.1641,
+   "2021": 0.159,
+   "2022": 0.1429,
+   "2023": 0.155,
+   "2024": 0.15,
+   "2026": 0.1372
+  },
+  "league_rush_explosive_by_season": {
+   "2016": 0.1514,
+   "2017": 0.1476,
+   "2018": 0.1497,
+   "2019": 0.1492,
+   "2020": 0.1501,
+   "2021": 0.1463,
+   "2022": 0.1433,
+   "2023": 0.1448,
+   "2024": 0.1452,
+   "2026": 0.1325
+  }
+ }
+}

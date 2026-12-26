@@ -1,0 +1,214 @@
+{
+ "cycle_id": "C-20261226T2014Z-Q-040-S1",
+ "item_id": "C-20261226T1608Z-Q-040-S1",
+ "question": "Was the 2026 drop in FBS rushing explosive rate (0.1325 vs 0.1452 in 2024) broad across conferences or concentrated in a few, and did drives per game fall league-wide or only in some conferences, 2016-2024 vs 2026 regular season, 2025 excluded? Descriptive; preregister.",
+ "pillar": "history",
+ "relevance": "Tells whether the 2026 environment change is league-wide, which affects how 2026 ratings and margins should be compared with history.",
+ "existing_knowledge": [
+  "C-20261226T1608Z-Q-040 (desk A): 2026 was the lowest-scoring and least explosive of the ten retained regular seasons; post hoc, the explosive drop came from runs, and drives per game continued a decline since 2016."
+ ],
+ "expected_value": "Distinguishes a league-wide environment shift from a few conferences' change, for comparing 2026 with earlier seasons.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Share of conferences below their own 2016-2024 mean computed and the preregistered rule applied; drives per game and the within-team comparison reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS regular seasons 2016-2024 and 2026, FBS-vs-FBS team-games; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: the drop is broad. S = share of conferences (8+ FBS teams in 2026, independents excluded) whose 2026 rushing explosive rate is below their own 2016-2024 mean; supported if S >= 0.75, contradicted if S <= 0.50, inconclusive otherwise.",
+ "method": "conferences.py aggregates off.rush_expl / off.rush and drives per team-game by team_conf and season over regular-season FBS-vs-FBS rows, compares each conference's 2026 value with its own 2016-2024 mean, minimum and maximum (seasons with 8+ teams), and compares each team's 2026 and 2024 rates with a sign test. One coding fix (JSON serialisation of a numpy integer) was made after the first run failed and before any output was read.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "The 2026 drop in explosive running was broad. In 9 of 10 FBS conferences the 2026 rate of 10-plus-yard runs was below the conference's own 2016-2024 average, and in 6 it was below its lowest season; only the Mountain West (0.142) was above its average (0.1407). Drives per game were below the historical average in all 10 conferences and below the previous low in 6. Among 134 teams, 83 ran for explosive plays less often than in 2024 (sign test p = 0.00718). League-wide the rate was 0.1325 against 0.1452 in 2024.",
+ "claims": [
+  {
+   "text": "In 2026, 9 of 10 FBS conferences with 8 or more teams had a regular-season rushing explosive rate (runs of 10+ yards per rush, garbage time excluded) below their own 2016-2024 mean, and 6 were below their own 2016-2024 minimum; S = 0.9, so the preregistered verdict is supported (broad).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026, FBS-vs-FBS team-games; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_rush_explosive, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The Mountain West was the exception: 0.142 in 2026 against a 2016-2024 mean of 0.1407.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026, FBS-vs-FBS team-games; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_rush_explosive.table.Mountain West"
+    }
+   ]
+  },
+  {
+   "text": "Drives per team-game in 2026 were below each conference's own 2016-2024 mean in all 10 conferences and below its 2016-2024 minimum in 6.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026, FBS-vs-FBS team-games; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.a_drives_per_game"
+    }
+   ]
+  },
+  {
+   "text": "Of 134 FBS teams present in both 2024 and 2026, 83 (0.619) had a lower rushing explosive rate in 2026 (two-sided sign test p = 0.00718).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026, FBS-vs-FBS team-games; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.b_within_team_2024_to_2026"
+    }
+   ]
+  },
+  {
+   "text": "Why explosive running and possessions fell in 2026 (rules, scheme, clock or personnel) is unknown; no rule or scheme fact is retained or verified here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026, FBS-vs-FBS team-games; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Nine of ten conferences, all ten for drives, and a significant majority of teams moved the same way [D]."
+ ],
+ "evidence_against": [
+  "Conference membership changed across 2016-2026; the 2026 Pac-12 (8 teams) shares few members with its 2016-2023 form, so its own-history comparison is weak [I].",
+  "Rush counts exclude garbage time by production definition, and garbage-time frequency could itself differ by season [I].",
+  "One season; 2025 is reserved, so the step from 2024 to 2026 skips a season [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.json",
+   "sha256": "ac0b776a74d8e094b3a16cb63bbd30f22781f79d0a7894a8da35f41314e5a34c",
+   "role": "output of conferences.py"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261226T2014Z-Q-040-S1/conferences.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Causes of the 2026 decline in explosive runs and drives per game.",
+  "Whether 2025 (reserved) already showed the shift."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "The 2026 drop in long runs and possessions showed up in nearly every FBS conference",
+  "summary": "In 2026, nine of ten FBS conferences had fewer 10-plus-yard runs per carry than their 2016-2024 average, six below their lowest season, and every conference had fewer drives per game than its average. Most teams ran for long gains less often than in 2024. The Mountain West was the one exception on long runs. Why it happened is not known.",
+  "categories": [
+   "evolution",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-26T20:09:42Z",
+ "finished_at": "2026-12-26T20:10:46Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}
