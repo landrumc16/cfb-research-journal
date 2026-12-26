@@ -955,7 +955,7 @@
   },
   {
    "id": "Q-038",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-26: replay-residual explanations so far cover special teams, late-game play, site, period and talent; rest is untested.",
    "pillar": "matchups",
@@ -964,8 +964,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-26T12:09:37Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261226T1212Z-Q-038"
   },
   {
    "id": "Q-039",
@@ -980,6 +980,18 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261226T0808Z-Q-039"
+  },
+  {
+   "pillar": "accountability",
+   "question": "Out of sample (fit on 2017-2020, test on 2022-2024 regular season, weeks 4-14, 2025 excluded), does adding a bye indicator or the capped rest difference to the v8 replay gap reduce margin error? Preregister.",
+   "relevance": "Tests whether the in-sample rest effect from C-20261226T1212Z-Q-038 is worth adding to forecasts.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261226T1212Z-Q-038-S1",
+   "status": "backlog",
+   "origin": "C-20261226T1212Z-Q-038",
+   "depth": 1
   }
  ]
 }

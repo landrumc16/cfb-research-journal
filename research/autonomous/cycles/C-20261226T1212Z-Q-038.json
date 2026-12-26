@@ -1,0 +1,256 @@
+{
+ "cycle_id": "C-20261226T1212Z-Q-038",
+ "item_id": "Q-038",
+ "question": "Is the margin residual against the v8 replay's calibrated gap related to the rest-day difference between the teams (days since each team's previous game, from research/v8/team-games dates), 2017-2024 regular season, weeks 4-14, 2025 excluded? Preregister; treat short weeks (under 6 days) and byes (13 or more days) as named categories.",
+ "pillar": "matchups",
+ "relevance": "Rest and short weeks are standard matchup context; this checks whether the replay misses them.",
+ "existing_knowledge": [
+  "C-20261224T0412Z-Q-029-S1 and follow-ups: the replay gap's residuals were examined for conference, special teams, late-game play, site, period and talent; rest was untested.",
+  "C-20261225T0412Z-Q-034: the replay's gaps carry home edge adequately (extra home term +0.84, CI -2.0 to +3.0)."
+ ],
+ "expected_value": "Says whether a rest adjustment belongs in matchup evaluation on top of season-to-date ratings.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Rest coefficient with season-block CI and the preregistered rule applied; bye and short-week contrasts and category counts reported.",
+ "period": {
+  "start": "2017",
+  "end": "2024",
+  "note": "FBS regular-season games with v8 replay gaps, weeks 4-14, 2017-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+ },
+ "hypothesis": "H: the gap misses rest, so the home-side residual rises with home rest minus away rest (capped at +/-14 days). Supported if the per-7-day coefficient's 95% CI is entirely above 0, contradicted if entirely below 0, inconclusive otherwise.",
+ "method": "rest.py imports C-20261224T1608Z-Q-033/st_gap.py's matched rows and calibration (home margin = a + b x gap) without its output step, computes each team's days since its previous regular-season game (FCS opponents included) from team-games dates, and regresses the home-side residual on the capped rest difference over weeks 4-14 games; season-block bootstrap 2,000 reps, seed 20261226, calibration refitted.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "The replay model's pregame gaps under-rated teams with more rest. Over 3873 FBS games in weeks 4-14 of 2017-2024, each 7 days of rest advantage went with 0.875 points of margin beyond the gap (season-block CI 0.101 to 1.702), so the preregistered rule gives supported. When one team came off a bye and the other had a normal week (687 games), the rested team beat the gap by 1.206 points (CI 0.467 to 2.107). Short weeks were too rare (13 games) to say anything.",
+ "claims": [
+  {
+   "text": "Across 3873 regular-season FBS games in weeks 4-14 of 2017-2024 with replay gaps and rest values, the home-side residual against the calibrated gap rose 0.875 points per 7 days of home-minus-away rest (capped at 14; season-block CI 0.101 to 1.702); the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14, 2017-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1212Z-Q-038/rest.json",
+     "label": "D",
+     "stance": "for",
+     "note": "coef_per_7_days, ci95, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "In 687 games where one team had 13 or more days of rest and the other 6-12, the rested side's mean residual was 1.206 points (CI 0.467 to 2.107).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14, 2017-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1212Z-Q-038/rest.json",
+     "label": "D",
+     "stance": "for",
+     "note": "bye_vs_normal_rested_side"
+    }
+   ]
+  },
+  {
+   "text": "Short weeks (under 6 days) against normal rest occurred in only 13 games (mean 3.366, CI -2.939 to 8.596); 2,953 games had both teams on normal rest.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14, 2017-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1212Z-Q-038/rest.json",
+     "label": "D",
+     "stance": "for",
+     "note": "short_vs_normal_short_side, category_pairs"
+    }
+   ]
+  },
+  {
+   "text": "Whether the bye effect reflects rest itself, extra preparation, or scheduling (teams choosing byes before key games) is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2017",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps, weeks 4-14, 2017-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T1212Z-Q-038/rest.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Both the continuous rest coefficient and the bye contrast exclude zero under season-block resampling [D]."
+ ],
+ "evidence_against": [
+  "The effect is modest (about 1 point) relative to a residual SD of about 16 [D].",
+  "Season-to-date ratings may already partly reflect earlier byes, and bye placement is not random [I].",
+  "Only eight seasons enter the season-block bootstrap [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261226T1212Z-Q-038/rest.json",
+   "sha256": "0f77674c577a89e696b20b12e9d652141c9bffbe42f33d8c83f33f3a85392f60",
+   "role": "output of rest.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1608Z-Q-033/st_gap.py",
+   "sha256": "2b961af478023c81e95e84c008eecefbfdcf9ee3900035e6a0f593ccb9762486",
+   "role": "rows and calibration imported"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2016.json",
+   "sha256": "2b665e45e87208066f54b6401ecb1f42cad5aa1cc40ff7f877e2bd76426d8044",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2017.json",
+   "sha256": "0847f257bf42fb6c0fe9d594189cf2e9225feda3f536d463f1aa5d6e8b6dd160",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2018.json",
+   "sha256": "5283ffe7a0a542bd162927bf2b936abe6e12463eadfa0bb8f9adfb8e774e5039",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2019.json",
+   "sha256": "a4364cfd083e068e466fd580a9770337fd843eb949bfa2c36ea98d76fd0c2d48",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2020.json",
+   "sha256": "0daadf16f1b049135b34e2cecb9f7201e5e50e474f88d6938db38bb9dfbc0a51",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2021.json",
+   "sha256": "2932a82ba4bc7fc133658c595e380e36924ae16d3c30f81b951c1bee9fbe2db9",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2022.json",
+   "sha256": "76a6d4de799f75fa4b5c64e0d3c39e30706088c2dbfcad4c1629149ea16b1bee",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2023.json",
+   "sha256": "71c5d05f4e80fb49f3999bfbff2cd0b236c270cc0c1c52a4b1b769189071da13",
+   "role": "input"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2024.json",
+   "sha256": "a9ee62fd4fcadf994df40875862fe7d1cbb1d941a75eebd104cc8b7f1eeda8af",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261226T1212Z-Q-038/rest.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the production model accounts for byes.",
+  "Short-week effects (too few games)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Out of sample (fit on 2017-2020, test on 2022-2024 regular season, weeks 4-14, 2025 excluded), does adding a bye indicator or the capped rest difference to the v8 replay gap reduce margin error? Preregister.",
+   "relevance": "Tests whether the in-sample rest effect from C-20261226T1212Z-Q-038 is worth adding to forecasts.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Teams coming off a bye beat a replay model's pregame gap by about a point, 2017-2024",
+  "summary": "From 2017 to 2024, teams with more rest than their opponent did slightly better than a replay model's pregame gap expected: about 0.9 points per extra week of rest, and about 1.2 points for a team off a bye facing one on normal rest. Why is open: rest, extra preparation and bye scheduling are not separated. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-26T12:09:37Z",
+ "finished_at": "2026-12-26T12:10:31Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

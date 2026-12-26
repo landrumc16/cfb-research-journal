@@ -1,0 +1,32 @@
+{
+ "n": 3873,
+ "coef_per_7_days": 0.875,
+ "bye_vs_normal_rested_side": 1.206,
+ "n_bye_vs_normal": 687,
+ "short_vs_normal_short_side": 3.366,
+ "n_short_vs_normal": 13,
+ "ci95": {
+  "coef_per_7_days": [
+   0.101,
+   1.702
+  ],
+  "bye_vs_normal_rested_side": [
+   0.467,
+   2.107
+  ],
+  "short_vs_normal_short_side": [
+   -2.939,
+   8.596
+  ]
+ },
+ "category_pairs": {
+  "bye+bye": 156,
+  "bye+normal": 687,
+  "bye+short": 1,
+  "normal+normal": 2953,
+  "normal+short": 13,
+  "short+short": 63
+ },
+ "preregistered_verdict": "supported",
+ "rest_days_missing_in_weeks_4_14": 0
+}
