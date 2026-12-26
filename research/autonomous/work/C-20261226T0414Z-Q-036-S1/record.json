@@ -1,0 +1,190 @@
+{
+ "cycle_id": "C-20261226T0414Z-Q-036-S1",
+ "item_id": "C-20261225T2014Z-Q-036-S1",
+ "question": "In the same out-of-sample setup (replay gap plus blue-chip gap, trained on 2019-2021, tested on 2022-2024 regular season, 2025 excluded), does the talent term reduce margin error more in weeks 4-6 than in weeks 7-14? Preregister.",
+ "pillar": "accountability",
+ "relevance": "Talent should matter most when season-to-date evidence is thin; tests where a talent term would be worth adding.",
+ "existing_knowledge": [
+  "C-20261225T2014Z-Q-036 (desk B; upheld by desk A review): the talent term lowers 2022-2024 out-of-sample MAE by about 0.04-0.05 points over weeks 4-14 and does not change Brier.",
+  "C-20261225T0808Z-Q-034-S1 (qualified): in-sample talent under-weighting of about 0.39 points per 10 percentage points."
+ ],
+ "expected_value": "Locates where a talent term is worth adding: early-season forecasts, where the replay has least current-season evidence.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Delta with block-bootstrap CI and the preregistered rule applied; per-group dMAE and Brier reported.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS regular-season games with v8 replay gaps; training 2019-2021 weeks 4-14, test 2022-2024 weeks 4-6 vs 7-14; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+ },
+ "hypothesis": "H: the talent term helps more early. Delta = dMAE(weeks 4-6) - dMAE(weeks 7-14), dMAE = MAE(gap + talent) - MAE(gap) on 2022-2024 test games; supported if Delta's 95% CI is entirely below 0, contradicted if entirely above 0, inconclusive otherwise.",
+ "method": "weeks.py imports C-20261225T2014Z-Q-036/oos.py's rows (corrected name join) and model functions without its output step, fits M0 (gap) and M1 (gap + blue-chip gap) by OLS on 2019-2021 weeks 4-14, and compares absolute errors and Brier scores on 2022-2024 test games split into weeks 4-6 and 7-14; (season, week) block bootstrap within each group, 2,000 reps, seed 20261226, training fit fixed.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "The talent term's small out-of-sample gain is concentrated early in the season. In weeks 4-6 of 2022-2024 (281 games) adding the blue-chip gap cut mean absolute margin error by 0.098 points (CI 0.043 to 0.151), against 0.023 in weeks 7-14 (1214 games, CI -0.0529 to 0.005 as a change); the difference, -0.0751 (CI -0.1367 to -0.0135), meets the preregistered rule, so the verdict is supported. Brier scores show the same pattern. The amounts remain well under a tenth of a point.",
+ "claims": [
+  {
+   "text": "Trained on 2019-2021 and tested on 2022-2024 regular seasons, adding the four-class blue-chip gap to the replay gap changed mean absolute margin error by -0.0981 in weeks 4-6 (281 games; CI -0.1506 to -0.0435) and -0.023 in weeks 7-14 (1214 games; CI -0.0529 to 0.005); the difference -0.0751 (CI -0.1367 to -0.0135) gives the preregistered verdict supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; training 2019-2021 weeks 4-14, test 2022-2024 weeks 4-6 vs 7-14; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0414Z-Q-036-S1/weeks.json",
+     "label": "D",
+     "stance": "for",
+     "note": "point, ci95, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Brier score changed by -0.0008 in weeks 4-6 (CI -0.0013 to -0.0005) and -0.0 in weeks 7-14 (CI -0.0005 to 0.0005).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; training 2019-2021 weeks 4-14, test 2022-2024 weeks 4-6 vs 7-14; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0414Z-Q-036-S1/weeks.json",
+     "label": "D",
+     "stance": "for",
+     "note": "point.dBrier_*, ci95.dBrier_*"
+    }
+   ]
+  },
+  {
+   "text": "Whether a talent term would help more in weeks 1-3, where the replay has no gaps, or in the production model, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS regular-season games with v8 replay gaps; training 2019-2021 weeks 4-14, test 2022-2024 weeks 4-6 vs 7-14; recruiting classes 2016-2024; 2025 (R-2025-W6-14) never opened; postseason (R-POST) not used; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261226T0414Z-Q-036-S1/weeks.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Both MAE and Brier improve in weeks 4-6 with intervals excluding zero, and neither does in weeks 7-14 [D]."
+ ],
+ "evidence_against": [
+  "The gains are small in absolute terms (about 0.1 points of MAE early) [D].",
+  "Only 281 test games in weeks 4-6 across three seasons [D].",
+  "The talent coefficient is fitted on all of weeks 4-14; a week-specific coefficient might help early weeks more and was not tested [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261226T0414Z-Q-036-S1/weeks.json",
+   "sha256": "fdc43be7665edc82a76753d45802a9fa05f368850906b1ed649ebe76aebd413b",
+   "role": "output of weeks.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261225T2014Z-Q-036/oos.py",
+   "sha256": "a8494d257947a473629ef3cb61721cc0f1a1312fe1821c13d060cbe3b86338ab",
+   "role": "rows and model functions imported"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261226T0414Z-Q-036-S1/weeks.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Weeks 1-3 (no replay gaps).",
+  "Whether a week-specific talent weight would do better."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Recruiting talent helped a replay model's margin forecasts most in weeks 4-6, 2022-2024, by small amounts",
+  "summary": "Tested on 2022-2024 games, adding teams' blue-chip recruiting gap to a replay model's pregame gap improved margin forecasts in weeks 4-6 by about a tenth of a point on average, and barely at all later in the season. Talent matters most when there is little current-season evidence, but the gain is small. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-26T04:09:34Z",
+ "finished_at": "2026-12-26T04:10:17Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}
