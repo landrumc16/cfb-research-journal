@@ -1,0 +1,24 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran periods.py (python3 -I, repo root): periods.json byte-identical (sha256 9d5d9d67...0bb5, matching the record); git status clean afterwards. Overlay matched production main 254126bb by git ls-tree hashes (no stale files).",
+  "Preregistration (5d20e725, 16:11:32Z) committed before the filing commit (f1711ca3, 16:12:27Z); rule matches. Game counts 61 + 19 + 49 = 129 match C-20261224T0412Z-Q-029-S1's weeks 4-14 power vs non-power total.",
+  "No named school, game or person is asserted; no policy fact is filed (the 2021 rules are context only, as preregistered).",
+  "Contrary checks (work/review-C-20261225T1608Z-Q-037/review.py, review.json sha256 c97d4d73...e1e6): without the 4-game 2020 season the early mean is 4.82 and D = -0.42 (CI -6.76 to 5.75); a regression on a post-2021 indicator with a Group of Five opponent covariate gives -0.11 (CI -5.95 to 5.98). Same conclusion: no detectable change, wide intervals.",
+  "Opponent mix: non-power opponents were Group of Five 45 and independents 16 in 2017-2020, and Group of Five 30, independents 18 and one Pac-12 team (2024) in 2022-2024. Per-season residuals range 0.44 (2020, 4 games) to 6.54 (2018).",
+  "Publication block: 'against weaker conferences' is inaccurate because about a third of the non-power opponents were FBS independents; revised to 'non-power opponents'. Otherwise it says no more than the claims."
+ ],
+ "notes": "Upheld. The result reproduces and survives removal of 2020 and adjustment for opponent mix. The finding's own caution that the Group of Five-only and per-period-calibration variants point in opposite directions is accurate. Publication wording corrected for opponent type.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Power-conference teams' edge over a replay model's gap looked similar before and after 2021; not confirmed",
+  "summary": "Power-conference teams beat a replay model's pregame gap against non-power opponents by about 4.5 points a game in both 2017-2020 and 2022-2024, but with about 50-60 games per period the comparison cannot rule out a change of several points either way. Whether the 2021 rule changes mattered is open.",
+  "categories": [
+   "matchup",
+   "evolution"
+  ],
+  "teams": [],
+  "season": 2024
+ }
+}

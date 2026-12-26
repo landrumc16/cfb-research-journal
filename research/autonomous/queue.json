@@ -949,7 +949,33 @@
    "id": "C-20261225T2014Z-Q-036-S1",
    "status": "backlog",
    "origin": "C-20261225T2014Z-Q-036",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-26T04:09:34Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+  },
+  {
+   "id": "Q-038",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-26: replay-residual explanations so far cover special teams, late-game play, site, period and talent; rest is untested.",
+   "pillar": "matchups",
+   "question": "Is the margin residual against the v8 replay's calibrated gap related to the rest-day difference between the teams (days since each team's previous game, from research/v8/team-games dates), 2017-2024 regular season, weeks 4-14, 2025 excluded? Preregister; treat short weeks (under 6 days) and byes (13 or more days) as named categories.",
+   "relevance": "Rest and short weeks are standard matchup context; this checks whether the replay misses them.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-039",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-26, following C-20261225T2014Z-Q-036 (talent adds little out of sample in weeks 4-14).",
+   "pillar": "personnel",
+   "question": "Does the difference in returning production (retained percentPPA, extreme values clipped as in C-20261221T0408Z-Q-002-S1) add out-of-sample value to the v8 replay gap in weeks 4-6 of 2022-2024 regular seasons, trained on 2019-2021, 2025 excluded? Preregister.",
+   "relevance": "Returning production is a common preseason input; tests whether it helps where season-to-date evidence is thinnest.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

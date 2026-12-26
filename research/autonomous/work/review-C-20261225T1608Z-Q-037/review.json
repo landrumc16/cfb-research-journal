@@ -1,0 +1,32 @@
+{
+ "without_2020": {
+  "n_2017_2019": 57,
+  "M_2017_2019": 4.82,
+  "M_2022_2024": 4.4,
+  "D": -0.42,
+  "ci95_D": [
+   -6.76,
+   5.75
+  ]
+ },
+ "opponent_mix": {
+  "0": {
+   "Group of Five": 45,
+   "FBS Independents": 16
+  },
+  "1": {
+   "Group of Five": 30,
+   "FBS Independents": 18,
+   "Pac-12": 1
+  }
+ },
+ "regression_post_with_g5_covariate": {
+  "n": 110,
+  "post_coef": -0.11,
+  "ci95": [
+   -5.95,
+   5.98
+  ],
+  "g5_coef": 0.15
+ }
+}
