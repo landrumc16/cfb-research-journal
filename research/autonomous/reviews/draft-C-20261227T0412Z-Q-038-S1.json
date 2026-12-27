@@ -1,0 +1,12 @@
+{"outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); one stale copy (data/postseason-announced-2026.json, not an input) refreshed by deleting it and re-running the overlay.",
+  "Re-ran oos_rest.py (python3 -I, repo root): oos_rest.json byte-identical (sha256 cd552403...83ce3, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261227T0412Z-Q-038-S1/preregistration.md) is in commit feca061d (04:09:52Z), before the result commit babc93b6 (04:11:01Z); the joint bootstrap was preregistered as the deciding interval.",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261227T0412Z-Q-038-S1/review_checks.py), alternative splits with the same rows and model, joint bootstrap: training on 2017-2019 (2020 excluded) gives dMAE -0.0045 (CI -0.0345 to +0.0477, coefficient 0.19 per 7 days); training on 2017-2021 gives -0.006 (CI -0.0323 to +0.032, 0.24 per 7 days); the reverse split, training on 2022-2024 (2.03 per 7 days) and testing on 2017-2019, gives +0.0329 (CI -0.0136 to +0.0989). No split shows an out-of-sample gain, and the rest coefficient differs roughly tenfold between the early and late periods."
+ ],
+ "notes": "Upheld. The inconclusive verdict holds under every alternative split; the rest effect is period-specific (small in 2017-2021, about 2 points per week of rest in 2022-2024), which explains why it does not transfer in either direction. The publication's 'seems to come mostly from later seasons, so whether it will hold is open' fits; approved.",
+ "corrections": [],
+ "publication_check": "approved"
+}
