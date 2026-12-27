@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-27 20:13 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-27 20:16 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261227T2012Z-Q-043-S1-S1 | competition | Does the 2026 non-conference home edge (FBS-vs-FBS regular season) shrink when ratings are fitted without shri | inconclusive | researcher_finding |
 | C-20261227T1608Z-Q-042 | accountability | In the archived 2026 production forecasts (weeks 9-15, regular-season FBS-vs-FBS games), did teams coming off  | suspended | researcher_finding |
 | C-20261227T1212Z-Q-043-S1 | competition | Is the rise in the fitted FBS home edge from 2021 to 2026 present within conference games only (where home-and | inconclusive | reviewed_with_qualifications |
 | C-20261227T0808Z-Q-043 | competition | How large was FBS home-field advantage in each regular season 2016-2024 and 2026, estimated by a per-season ri | inconclusive | reviewed_with_qualifications |
@@ -85,6 +86,7 @@ Generated 2026-12-27 20:13 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261227T2012Z-Q-043-S1-S1** (inconclusive, researcher_finding): Restricting to non-conference games between teams of similar strength did not make 2026's unusual home edge go away. In 88 such 2026 games, home teams beat their leave-this-game-out ratings by 6.96 points (CI 3.68 to 10.2), above every 2016-2024 season (1.91 to 4.88) but with an interval that overlaps them, so the preregistered rule gives inconclusive. With almost no rating shrinkage the 2026 value was 5.6 (CI 2.3 to 8.99), again the highest except for the 22-game 2020 season. A pure mismatch artefact looks unlikely, but a real 2026 rise is not shown.
 - **C-20261227T1608Z-Q-042** (suspended, researcher_finding): Too few games to judge. Of 976 archived 2026 forecasts, 269 match regular-season FBS-vs-FBS games (weeks 10-14), and only 23 pit a team coming off a bye against one on normal rest, below the preset minimum of 30, so the comparison was not computed and the item is suspended. The archive starts at week 9, after most byes have been taken. Descriptively, home teams in games where both sides had normal rest finished 0.81 points below the forecast on average (238 games). The question can be revisited once more archived forecasts accumulate in 2027.
 - **C-20261227T1212Z-Q-043-S1** (inconclusive, reviewed_with_qualifications): The recent rise in FBS home-field edge is not clearly present within conference games. Estimated separately, the home edge in conference games went 1.65, 1.92, 2.61, 3.1 and 2.78 points from 2021 to 2026, a slope of 0.257 a season (CI -0.038 to 0.569), so the preregistered rule gives inconclusive; its 2021-2026 average was only 0.21 above 2016-2020 (CI -0.643 to 0.992). The 2026 jump comes from non-conference games, where the fitted home edge was 7.21 (CI 5.395 to 9.852) against 2.1 to 4.9 in earlier seasons; there, stronger teams usually host, so home edge and team strength are hard to separate.
 - **C-20261227T0808Z-Q-043** (inconclusive, reviewed_with_qualifications): Home-field advantage in 2026 FBS games was the largest of the ten retained seasons by point estimate but not clearly outside the usual range. A per-season rating fit gives the 2026 home team a 3.66-point edge (CI 2.68 to 4.80) against 1.15 to 3.43 in 2016-2024 (average 2.57); the interval overlaps the range, so the preregistered rule gives inconclusive. The 2020 season had the smallest edge (1.15, CI -0.14 to 2.41); without it the earlier range is 2.08 to 3.43. The estimates have risen since 2021 (2.08, 2.26, 2.90, 3.43, 3.66).
@@ -96,11 +98,10 @@ Generated 2026-12-27 20:13 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261226T0808Z-Q-039** (inconclusive, independently_reviewed): Returning production did not improve the replay model's early-season margin forecasts. Trained on weeks 4-6 of 2019-2021 (176 games) and tested on weeks 4-6 of 2022-2024 (281 games), adding the teams' returning-production difference changed mean absolute error by +0.07 points, slightly worse (joint-bootstrap CI -0.09 to +0.52), so the preregistered rule gives inconclusive. Training on weeks 4-14 (+0.09) or adding it on top of the talent term (+0.06) gave the same picture, and win-probability Brier scores did not change. In training, more returning production did go with a better margin (0.55 points per 10 percentage points), but that did not carry over to new seasons.
 - **C-20261226T0414Z-Q-036-S1** (supported, reviewed_with_qualifications): The talent term's small out-of-sample gain is concentrated early in the season. In weeks 4-6 of 2022-2024 (281 games) adding the blue-chip gap cut mean absolute margin error by 0.098 points (CI 0.043 to 0.151), against 0.023 in weeks 7-14 (1214 games, CI -0.0529 to 0.005 as a change); the difference, -0.0751 (CI -0.1367 to -0.0135), meets the preregistered rule, so the verdict is supported. Brier scores show the same pattern. The amounts remain well under a tenth of a point.
 - **C-20261226T0008Z-Q-037-S1** (inconclusive, independently_reviewed): In 2026, power-conference teams did not build their wins over non-power FBS opponents mainly after halftime; if anything the reverse. In 74 cross-conference games they led by 14.45 points on average at the half and added 10.68 in the second half; the difference, -3.77 (CI -7.62 to +0.0003), just fails to exclude zero, so the preregistered rule gives inconclusive. The fourth quarter was the smallest (4.23 points), consistent with leaders easing off, though substitution is not observed. Most of these games were in weeks 1-3 (61 of 74); only 13 fell in weeks 4-14. This concerns raw margin, not the residual against a pregame gap.
-- **C-20261225T2014Z-Q-036** (supported, independently_reviewed): Adding the blue-chip gap to the replay model's pregame gap improved out-of-sample margin predictions, but only by a hair. Trained on 2019-2020 and tested on 1495 games of 2022-2024, mean absolute error fell from 12.479 to 12.427 points (difference -0.0518, CI -0.1006 to -0.0021), so the preregistered rule gives supported; trained on 2019-2021 the gain was -0.0371 (CI -0.0639 to -0.0093). Win-probability Brier scores did not change measurably (-0.0001, CI -0.0008 to 0.0006).
 
 ## Research allocation
 
-accountability: 16, coaching: 10, competition: 8, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 11
+accountability: 16, coaching: 10, competition: 9, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 11
 
 ## Corrections and quarantine
 
@@ -108,8 +109,6 @@ accountability: 16, coaching: 10, competition: 8, economics: 1, history: 3, matc
 
 ## Unresolved questions
 
-- Weeks 1-3 (no replay gaps).
-- Whether a week-specific talent weight would do better.
 - Value of returning production before week 4, where the replay has no gaps.
 - Whether the production model accounts for byes.
 - Short-week effects (too few games).
@@ -123,10 +122,13 @@ accountability: 16, coaching: 10, competition: 8, economics: 1, history: 3, matc
 - Source of the 2026 non-conference home edge (scheduling vs advantage).
 - Whether the conference-game edge is rising slowly.
 - Bye-side forecast residual, once 30 or more bye-vs-normal archived forecasts exist (2027 season).
+- Cause of the high 2026 non-conference home edge.
+- Whether it persists in later seasons.
 
 ## Queue (top 8)
 
-- C-20261227T1212Z-Q-043-S1-S1 [competition, backlog]: Does the 2026 non-conference home edge (FBS-vs-FBS regular season) shrink when ratings are fitted without shrinkage, or 
+- Q-045 [teams, backlog]: Which share of 2026 FBS teams' scoring margin per game is accounted for by field-goal points over expectation and net re
+- Q-044 [accountability, backlog]: How predictable were 2026 FBS-vs-FBS regular-season results from season-to-date information compared with 2016-2024: in 
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner

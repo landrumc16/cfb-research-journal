@@ -1087,11 +1087,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261227T1212Z-Q-043-S1-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20261227T1212Z-Q-043-S1",
    "depth": 2,
-   "claimed_at": "2026-12-27T20:14:27Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261227T2012Z-Q-043-S1-S1"
   },
   {
    "id": "Q-044",

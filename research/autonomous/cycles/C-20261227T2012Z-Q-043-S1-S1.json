@@ -1,0 +1,207 @@
+{
+ "cycle_id": "C-20261227T2012Z-Q-043-S1-S1",
+ "item_id": "C-20261227T1212Z-Q-043-S1-S1",
+ "question": "Does the 2026 non-conference home edge (FBS-vs-FBS regular season) shrink when ratings are fitted without shrinkage, or when only non-conference games between teams of similar season strength (rating difference under 10 points) are used, compared with 2016-2024, 2025 excluded? Preregister.",
+ "pillar": "competition",
+ "relevance": "Tests whether the 2026 non-conference home edge in C-20261227T1212Z-Q-043-S1 is a fitting artefact of mismatched games.",
+ "existing_knowledge": [
+  "C-20261227T1212Z-Q-043-S1 (desk B; qualified by desk A): conference-game home edge 1.65-3.10 in 2021-2026 with no clear trend; non-conference 7.21 in 2026 at rating penalty 1.0.",
+  "Desk A's review of that cycle (penalty sensitivity, cited as Part 1 of this question): at penalty 0.01 the 2026 non-conference edge is 4.29, still the highest season (2016-2024: -1.07 to 3.0)."
+ ],
+ "expected_value": "Says whether 2026 home teams really did unusually well in non-conference games, or whether the figure is produced by mismatched scheduling.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "2026 similar-strength home edge with bootstrap CI compared with 2016-2024 and the preregistered rule applied; penalty-0.01 variant reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season non-conference games at true home sites, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: the 2026 non-conference figure is largely a mismatch artefact. Supported if the 2026 similar-strength estimate lies within the 2016-2024 range and below 7.21; contradicted if its 95% CI lies entirely above the 2016-2024 maximum; inconclusive otherwise.",
+ "method": "similar.py imports games() and the conference tagging via C-20261227T1212Z-Q-043-S1/conf_hfa.py (not its output), refits that cycle's split-home ridge without each non-conference home-site game, keeps games whose leave-this-game-out rating difference is under 10 points, and averages margin minus rating difference per season; bootstrap over selected games, 2,000 reps, seed 20261227; penalty 1.0 primary, 0.01 secondary.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "Restricting to non-conference games between teams of similar strength did not make 2026's unusual home edge go away. In 88 such 2026 games, home teams beat their leave-this-game-out ratings by 6.96 points (CI 3.68 to 10.2), above every 2016-2024 season (1.91 to 4.88) but with an interval that overlaps them, so the preregistered rule gives inconclusive. With almost no rating shrinkage the 2026 value was 5.6 (CI 2.3 to 8.99), again the highest except for the 22-game 2020 season. A pure mismatch artefact looks unlikely, but a real 2026 rise is not shown.",
+ "claims": [
+  {
+   "text": "Among 88 2026 FBS-vs-FBS regular-season non-conference games at true home sites with a leave-this-game-out rating difference under 10 points (rating penalty 1.0), the home side's margin beyond the rating difference averaged 6.96 points (bootstrap CI 3.68 to 10.2), against 1.91 to 4.88 in 2016-2024 (mean 3.03); the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season non-conference games at true home sites, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T2012Z-Q-043-S1-S1/similar.json",
+     "label": "D",
+     "stance": "for",
+     "note": "penalty_1.0, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "At rating penalty 0.01 the 2026 value was 5.6 (66 games, CI 2.3 to 8.99) against -1.49 to 5.08 in 2016-2024, whose maximum is 2020 (22 games).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season non-conference games at true home sites, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T2012Z-Q-043-S1-S1/similar.json",
+     "label": "D",
+     "stance": "for",
+     "note": "penalty_0.01"
+    }
+   ]
+  },
+  {
+   "text": "Desk A's review of C-20261227T1212Z-Q-043-S1 found the full non-conference 2026 home edge at 4.29 with near-zero shrinkage against 7.21 at penalty 1.0, so shrinkage inflates the full-sample figure; this cycle adds that the high 2026 value persists among similar-strength games.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season non-conference games at true home sites, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T2012Z-Q-043-S1-S1/similar.json",
+     "label": "D",
+     "stance": "for",
+     "note": "cited review, not recomputed"
+    }
+   ]
+  },
+  {
+   "text": "Why 2026 home teams did comparatively well in non-conference games (travel, scheduling, attendance or chance) is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season non-conference games at true home sites, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T2012Z-Q-043-S1-S1/similar.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Under both penalties, 2026 is the highest or second-highest season among similar-strength games [D]."
+ ],
+ "evidence_against": [
+  "Intervals for single seasons are about 6-7 points wide; 2024 (4.88, CI 1.28 to 8.42) overlaps 2026 [D].",
+  "Similar strength is judged by season ratings that include later games, which is not a pregame measure [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261227T2012Z-Q-043-S1-S1/similar.json",
+   "sha256": "510884e03ca20ff69901f5d8ce6ca24091c854e3cc33bcab8e71fad213ff5829",
+   "role": "output of similar.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.py",
+   "sha256": "33d35bdbe6dff9238094bc9f662a281e8d599bb5ab0c5bb389741039c68b077f",
+   "role": "games and conference tagging imported"
+  },
+  {
+   "path": "research/autonomous/reviews/R-C-20261227T1212Z-Q-043-S1.json",
+   "sha256": "4057e861cc2c63b73ef0b57d123e596d80f5ff305cf54ded985a6035f9b0fa99",
+   "role": "cited penalty-sensitivity result"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261227T2012Z-Q-043-S1-S1/similar.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Cause of the high 2026 non-conference home edge.",
+  "Whether it persists in later seasons."
+ ],
+ "secondary_questions": [],
+ "depth": 2,
+ "publication": {
+  "headline": "2026 FBS home teams did unusually well in evenly matched non-conference games; not confirmed",
+  "summary": "Looking only at 2026 non-conference games between teams of similar strength, home teams beat expectations by about 7 points, more than in any season from 2016 to 2024 (about 2 to 5), though the uncertainty overlaps. So the high 2026 figure is not just stronger teams hosting weaker ones, but a real change is not shown. The cause is unknown.",
+  "categories": [
+   "matchup",
+   "evolution"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-27T20:14:27Z",
+ "finished_at": "2026-12-27T20:16:12Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}
