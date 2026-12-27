@@ -1051,7 +1051,7 @@
   },
   {
    "id": "Q-043",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-27; C-20261225T0412Z-Q-034 found no extra home edge beyond the replay gaps, but no cycle has tracked home-field size over time.",
    "pillar": "competition",
@@ -1060,8 +1060,20 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-27T08:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261227T0808Z-Q-043"
+  },
+  {
+   "pillar": "competition",
+   "question": "Is the rise in the fitted FBS home edge from 2021 to 2026 present within conference games only (where home-and-home scheduling balances who hosts), 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates a real change in home advantage from non-conference scheduling of weaker visitors.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261227T0808Z-Q-043-S1",
+   "status": "backlog",
+   "origin": "C-20261227T0808Z-Q-043",
+   "depth": 1
   }
  ]
 }

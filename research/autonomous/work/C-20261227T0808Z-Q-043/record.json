@@ -1,0 +1,183 @@
+{
+ "cycle_id": "C-20261227T0808Z-Q-043",
+ "item_id": "Q-043",
+ "question": "How large was FBS home-field advantage in each regular season 2016-2024 and 2026, estimated by a per-season ridge rating fit (margin = home edge + team ratings) on FBS-vs-FBS games, neutral sites coded 0, 2025 excluded? Preregister what counts as a change (2026 outside the 2016-2024 range).",
+ "pillar": "competition",
+ "relevance": "Home edge is a fixed input in margin forecasts; a season-to-season change would matter for 2026 matchups.",
+ "existing_knowledge": [
+  "C-20261225T0412Z-Q-034 (upheld): an extra home term added 0.84 points (CI -2.0 to 3.0) to the replay calibration over 2017-2024.",
+  "C-20261223T1608Z-Q-025-S1 (qualified): replay used a fixed 2.5-point home edge in week 1 and a fitted edge thereafter.",
+  "No prior cycle estimates home edge by season (cycles/ searched 'home edge', 'home-field' on 2026-12-27)."
+ ],
+ "expected_value": "Tells forecasters whether the 2026 home edge should differ from the long-run value.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered per-season fits and bootstrap intervals computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261227T0808Z-Q-043/preregistration.md",
+ "hypothesis": "H: the 2026 home edge differed from 2016-2024. Supported if the 2026 95% CI lies entirely outside the 2016-2024 range of point estimates; contradicted if the 2026 point estimate lies inside it; inconclusive otherwise.",
+ "method": "hfa.py reuses games() and ridge() from the Q-025-S1 replay: one ridge fit per season (penalty 1.0 on team ratings, unpenalised home edge, neutral sites 0) on FBS-vs-FBS regular-season games, with a within-season game bootstrap (2,000 reps, seed 20261227).",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Home-field advantage in 2026 FBS games was the largest of the ten retained seasons by point estimate but not clearly outside the usual range. A per-season rating fit gives the 2026 home team a 3.66-point edge (CI 2.68 to 4.80) against 1.15 to 3.43 in 2016-2024 (average 2.57); the interval overlaps the range, so the preregistered rule gives inconclusive. The 2020 season had the smallest edge (1.15, CI -0.14 to 2.41); without it the earlier range is 2.08 to 3.43. The estimates have risen since 2021 (2.08, 2.26, 2.90, 3.43, 3.66).",
+ "claims": [
+  {
+   "text": "Per-season ridge rating fits on FBS-vs-FBS regular-season games give a 2026 home edge of 3.66 points (game-bootstrap CI 2.68 to 4.80), against season estimates of 1.15 to 3.43 in 2016-2024; the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The 2020 estimate was the lowest, 1.15 points (CI -0.14 to 2.41); the other 2016-2024 seasons ranged from 2.08 (2021) to 3.43 (2024).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.2020, range_without_2020"
+    }
+   ]
+  },
+  {
+   "text": "From 2021 the estimates rose each season: 2.08, 2.26, 2.90, 3.43 (2021-2024) and 3.66 in 2026.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season"
+    }
+   ]
+  },
+  {
+   "text": "Raw home win rates at true home sites were 0.565 to 0.602 in 2016-2024 and 0.598 in 2026; raw mean home margins 2.13 to 5.29 and 5.23.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season raw_home_win_rate, raw_mean_home_margin"
+    }
+   ]
+  },
+  {
+   "text": "Why home edge was low in 2020 and higher in 2024-2026 (attendance, travel, scheduling of home opponents) is unknown; no attendance or travel facts are used or verified here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive estimates only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 has the highest point estimate, continuing a rise since 2021 [D]."
+ ],
+ "evidence_against": [
+  "Each season's interval is about 2 points wide, so year-to-year differences of 0.5 points are within noise [D].",
+  "Ridge shrinkage of team ratings can push some team-strength difference into the home term when home teams are systematically stronger (scheduling), so the edge may partly reflect who hosts whom [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.json",
+   "sha256": "99b13b007f793fc0471322ca3bce68269a2c03bd444bf3550242c7330cce983d",
+   "role": "output of hfa.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261227T0808Z-Q-043/hfa.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the post-2021 rise in home edge is real or schedule composition."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "competition",
+   "question": "Is the rise in the fitted FBS home edge from 2021 to 2026 present within conference games only (where home-and-home scheduling balances who hosts), 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates a real change in home advantage from non-conference scheduling of weaker visitors.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "FBS home-field edge was the largest of recent seasons in 2026 by estimate, but within normal range",
+  "summary": "A rating fit on 2026 FBS games gives home teams an edge of about 3.7 points, the highest estimate among 2016-2024 and 2026 (2025 not examined), but the uncertainty overlaps earlier seasons' 1.2-3.4 points, so a real change is not shown. Estimates have risen each season since 2021; 2020 was lowest.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-27T08:08:42+00:00",
+ "finished_at": "2026-12-27T08:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

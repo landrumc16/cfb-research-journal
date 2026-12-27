@@ -1,0 +1,124 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 719,
+   "home_site_games": 693,
+   "home_edge": 2.75,
+   "ci95": [
+    1.6,
+    4.02
+   ],
+   "raw_home_win_rate": 0.583,
+   "raw_mean_home_margin": 4.24
+  },
+  "2017": {
+   "games": 736,
+   "home_site_games": 715,
+   "home_edge": 2.8,
+   "ci95": [
+    1.79,
+    4.07
+   ],
+   "raw_home_win_rate": 0.58,
+   "raw_mean_home_margin": 4.43
+  },
+  "2018": {
+   "games": 733,
+   "home_site_games": 710,
+   "home_edge": 2.64,
+   "ci95": [
+    1.6,
+    3.87
+   ],
+   "raw_home_win_rate": 0.596,
+   "raw_mean_home_margin": 4.37
+  },
+  "2019": {
+   "games": 734,
+   "home_site_games": 714,
+   "home_edge": 3.1,
+   "ci95": [
+    2.09,
+    4.24
+   ],
+   "raw_home_win_rate": 0.602,
+   "raw_mean_home_margin": 4.6
+  },
+  "2020": {
+   "games": 508,
+   "home_site_games": 499,
+   "home_edge": 1.15,
+   "ci95": [
+    -0.14,
+    2.41
+   ],
+   "raw_home_win_rate": 0.565,
+   "raw_mean_home_margin": 2.13
+  },
+  "2021": {
+   "games": 732,
+   "home_site_games": 712,
+   "home_edge": 2.08,
+   "ci95": [
+    1.0,
+    3.24
+   ],
+   "raw_home_win_rate": 0.584,
+   "raw_mean_home_margin": 3.68
+  },
+  "2022": {
+   "games": 734,
+   "home_site_games": 715,
+   "home_edge": 2.26,
+   "ci95": [
+    1.23,
+    3.45
+   ],
+   "raw_home_win_rate": 0.586,
+   "raw_mean_home_margin": 4.2
+  },
+  "2023": {
+   "games": 750,
+   "home_site_games": 728,
+   "home_edge": 2.9,
+   "ci95": [
+    1.88,
+    4.06
+   ],
+   "raw_home_win_rate": 0.584,
+   "raw_mean_home_margin": 4.16
+  },
+  "2024": {
+   "games": 752,
+   "home_site_games": 717,
+   "home_edge": 3.43,
+   "ci95": [
+    2.42,
+    4.58
+   ],
+   "raw_home_win_rate": 0.594,
+   "raw_mean_home_margin": 5.29
+  },
+  "2026": {
+   "games": 774,
+   "home_site_games": 759,
+   "home_edge": 3.66,
+   "ci95": [
+    2.68,
+    4.8
+   ],
+   "raw_home_win_rate": 0.598,
+   "raw_mean_home_margin": 5.23
+  }
+ },
+ "range_2016_2024": [
+  1.15,
+  3.43
+ ],
+ "range_without_2020": [
+  2.08,
+  3.43
+ ],
+ "mean_2016_2024": 2.57,
+ "preregistered_verdict": "inconclusive"
+}
