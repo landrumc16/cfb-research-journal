@@ -1051,7 +1051,7 @@
   },
   {
    "id": "Q-043",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-27; C-20261225T0412Z-Q-034 found no extra home edge beyond the replay gaps, but no cycle has tracked home-field size over time.",
    "pillar": "competition",
@@ -1059,7 +1059,9 @@
    "relevance": "Home edge is a core matchup input; a shift would change every home/away evaluation.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-27T08:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
