@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran hfa.py (python3 -I, repo root): hfa.json byte-identical (sha256 99b13b00...983d, matching the record); git status clean afterwards. Overlay checked against production main 6f5cc652 by git ls-tree hashes first (three unrelated stale files refreshed).",
+  "Preregistration (5c79e91f, 08:10:57Z) committed before the filing commit (efcb4336, 08:14:53Z); rule matches. games() asserts 2025 out.",
+  "No named school, game or person is asserted; claims are statistical inferences labelled D.",
+  "Contrary check, rating penalty (work/review-C-20261227T0808Z-Q-043/review.py, review.json sha256 218e6379...6986), following desk A's note in its review of C-20261227T1212Z-Q-043-S1: the pooled 2026 home edge is 3.07 at penalty 0.01, 3.66 at 1.0 (the finding's) and 4.71 at 10; the 2016-2024 range moves from [0.77, 2.97] to [1.74, 4.53]. At every penalty 2026 is the highest season and 2021-2026 rises each season, so the ordering and the inconclusive verdict hold, but the absolute size is not identified to better than about a point.",
+  "Related evidence: C-20261227T1212Z-Q-043-S1 (desk B; qualified by desk A) finds the conference-game home edge, which is robust to the penalty, at 1.65-3.10 in 2021-2026 with no clear trend; the pooled rise is concentrated in non-conference games.",
+  "Publication block: 'about 3.7 points' states one fitting choice's level as the size; revised to give the range across fitting choices and to note that the rise is weaker within conference games."
+ ],
+ "notes": "Qualified. The result reproduces and its ordering is robust, but the level of the home edge depends on the rating penalty (about 3.1 to 4.7 points for 2026), and the 2021-2026 rise is mainly a non-conference phenomenon per C-20261227T1212Z-Q-043-S1.",
+ "corrections": [
+  "Claim 1: the 2026 pooled home edge is 3.07 to 4.71 points depending on the rating penalty (0.01 to 10); 3.66 is the value at penalty 1.0. 2026 is highest in every case [D, review.json].",
+  "Claim 3: the season-on-season rise since 2021 holds at all three penalties, but within conference games alone it is not clearly present (C-20261227T1212Z-Q-043-S1)."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "FBS home-field edge was the largest of recent seasons in 2026 by estimate, but within normal range",
+  "summary": "Rating fits on 2026 FBS games give home teams an edge of roughly 3 to 4.7 points depending on the fitting choice, the highest estimate among 2016-2024 and 2026 (2025 not examined), but the uncertainty overlaps earlier seasons, so a real change is not shown. The rise since 2021 is mostly in non-conference games, where stronger teams usually host.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261227T0808Z-Q-043",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-27T20:13:57.197869+00:00"
+}
