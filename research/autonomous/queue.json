@@ -1039,7 +1039,7 @@
   },
   {
    "id": "Q-042",
-   "status": "claimed",
+   "status": "suspended",
    "depth": 0,
    "origin": "C-20261226T1212Z-Q-038 (bye effect against the replay gap) and the 2026 forecast archive (data/pregame-2026-history.json, weeks 9-15).",
    "pillar": "accountability",
@@ -1048,8 +1048,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-27T16:35Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261227T1608Z-Q-042"
   },
   {
    "id": "Q-043",

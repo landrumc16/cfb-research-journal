@@ -1,0 +1,152 @@
+{
+ "cycle_id": "C-20261227T1608Z-Q-042",
+ "item_id": "Q-042",
+ "question": "In the archived 2026 production forecasts (weeks 9-15, regular-season FBS-vs-FBS games), did teams coming off a bye (13+ days of rest) beat the published forecast margin more than teams on normal rest? Descriptive; preregister; stop below 30 bye-vs-normal games.",
+ "pillar": "accountability",
+ "relevance": "Checks on the published forecasts themselves whether the replay's bye pattern (C-20261226T1212Z-Q-038) appears.",
+ "existing_knowledge": [
+  "C-20261226T1212Z-Q-038 (upheld): teams off a bye beat the v8 replay gap by about 1.2 points, 2017-2024, mostly from 2022 on.",
+  "C-20261227T0412Z-Q-038-S1 (upheld): a rest term does not improve replay forecasts out of sample.",
+  "C-20261225T1220Z-Q-029-S1-S1 (upheld): the 2026 archive (data/pregame-2026-history.json) covers weeks 9-15; 253 of 976 forecasts match FBS-vs-FBS games under exact names."
+ ],
+ "expected_value": "Would show whether the published model leaves points on the table after byes.",
+ "permitted_sources": [
+  "retained repository data only: data/pregame-2026-history.json, research/v8/team-games/2026.json.gz (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data; preserved forecasts evaluated, nothing fitted"
+ },
+ "completion_criteria": "Bye-vs-normal games counted; residual analysed only with at least 30 such games, otherwise suspended.",
+ "period": {
+  "start": "2026",
+  "end": "2026",
+  "as_of": "2026-12-27",
+  "note": "archived 2026 production forecasts matched to 2026 regular-season FBS-vs-FBS games (weeks 10-14 matched); evaluation of preserved forecasts only; 2025 never opened; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261227T1608Z-Q-042/preregistration.md",
+ "hypothesis": "H: bye teams beat the published forecast. D = mean bye-side residual (actual minus forecast margin) in bye-vs-normal games; supported if its CI is above 0, contradicted if below, inconclusive otherwise; suspended below 30 games.",
+ "method": "bye_forecasts.py matches archived forecasts to 2026 regular-season FBS-vs-FBS team-games by game id, keeps forecasts recorded before the game date, computes rest from team-game dates and counts rest-category pairs; the bye-side residual is computed only if 30 or more bye-vs-normal games exist. After the first run reported 10 team-name mismatches, a four-name alias map (App State, Miami, UL Monroe, Sam Houston) was added before any bye-side residual was produced; the count of bye-vs-normal games was 23 both before and after.",
+ "verdict": "suspended",
+ "confidence": "high",
+ "summary": "Too few games to judge. Of 976 archived 2026 forecasts, 269 match regular-season FBS-vs-FBS games (weeks 10-14), and only 23 pit a team coming off a bye against one on normal rest, below the preset minimum of 30, so the comparison was not computed and the item is suspended. The archive starts at week 9, after most byes have been taken. Descriptively, home teams in games where both sides had normal rest finished 0.81 points below the forecast on average (238 games). The question can be revisited once more archived forecasts accumulate in 2027.",
+ "claims": [
+  {
+   "text": "Of 976 forecasts in data/pregame-2026-history.json, 269 match 2026 regular-season FBS-vs-FBS games in weeks 10-14 (after a four-name alias fix); rest pairs were 238 normal-normal, 23 bye-normal, 4 bye-bye, 3 short-short and 1 normal-short.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "as_of": "2026-12-27",
+    "note": "archived 2026 production forecasts matched to 2026 regular-season FBS-vs-FBS games (weeks 10-14 matched); evaluation of preserved forecasts only; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1608Z-Q-042/bye_forecasts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "matched_games, category_pairs, weeks"
+    }
+   ]
+  },
+  {
+   "text": "With 23 bye-vs-normal games, below the preregistered 30, the verdict is suspended and the bye-side residual was not computed.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "as_of": "2026-12-27",
+    "note": "archived 2026 production forecasts matched to 2026 regular-season FBS-vs-FBS games (weeks 10-14 matched); evaluation of preserved forecasts only; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1608Z-Q-042/bye_forecasts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "In the 238 normal-vs-normal games, the home side's mean margin was 0.81 points below the archived forecast.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "as_of": "2026-12-27",
+    "note": "archived 2026 production forecasts matched to 2026 regular-season FBS-vs-FBS games (weeks 10-14 matched); evaluation of preserved forecasts only; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1608Z-Q-042/bye_forecasts.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.normal_vs_normal_mean_home_residual"
+    }
+   ]
+  },
+  {
+   "text": "Whether the published model under-rates teams off a bye is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2026",
+    "end": "2026",
+    "as_of": "2026-12-27",
+    "note": "archived 2026 production forecasts matched to 2026 regular-season FBS-vs-FBS games (weeks 10-14 matched); evaluation of preserved forecasts only; 2025 never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1608Z-Q-042/bye_forecasts.json",
+     "label": "U",
+     "stance": "for",
+     "note": "too few games"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Count of qualifying games recorded from matched retained data [D]."
+ ],
+ "evidence_against": [
+  "A looser bye definition (for example 11+ days) would add games, but was not preregistered and was not tried [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261227T1608Z-Q-042/bye_forecasts.json",
+   "sha256": "b77d4d4f8cf3b7f1dfe5668e99641c63a91a469afdb51e2f06d8237790c882ee",
+   "role": "output of bye_forecasts.py"
+  },
+  {
+   "path": "data/pregame-2026-history.json",
+   "sha256": "bc9f0201bcdf85303cd430010ceaa032ab31f6564f678895f380410d181a476b",
+   "role": "input (production overlay; preserved forecasts)"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261227T1608Z-Q-042/bye_forecasts.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Bye-side forecast residual, once 30 or more bye-vs-normal archived forecasts exist (2027 season)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "started_at": "2026-12-27T16:08:37+00:00",
+ "finished_at": "2026-12-27T16:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
