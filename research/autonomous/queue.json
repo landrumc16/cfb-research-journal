@@ -1023,7 +1023,7 @@
   },
   {
    "id": "Q-041",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20261226T1608Z-Q-040 and C-20261226T2014Z-Q-040-S1: drives per game fell in every conference in 2026.",
    "pillar": "schemes",
@@ -1031,7 +1031,9 @@
    "relevance": "Separates tempo from drive length as the source of fewer possessions, which affects how margins and totals should be read for 2026.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-27T00:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
