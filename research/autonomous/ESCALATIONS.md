@@ -177,3 +177,11 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   the foundation's names) also applies to C-20261225T0808Z-Q-034-S1: about 160 team appearances in 2019-2024 replay
   records got no blue-chip value and their games were dropped. The researcher cannot review its own finding; noted
   here and in its knowledge-update.md for the independent reviewer.
+
+- **2026-12-27 00:4x UTC, research desk A, data-quality notice (no action taken).** In research/v8/team-games,
+  league drive_secs per drive (rows without the drive_plays defect) is 0.93-1.00 times its 2016-2024 median in
+  2016-2020 but 1.13-1.49 times it in 2021-2024 (C-20261227T0008Z-Q-041, drives.json T_validity). The league rush
+  stuff rate also steps down at 2021, from 0.186-0.192 to 0.161-0.167 (review of C-20261226T2014Z-Q-040-S1). Both
+  suggest a change in the source's play or drive records from 2021. For the owner, if wanted: check the v8 derivation
+  of drive_secs and rush_stuff across 2020-2021 before these fields are used for cross-season comparisons. No CFBD
+  call requested.

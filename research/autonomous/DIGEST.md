@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-27 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-27 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261227T0008Z-Q-041 | schemes | Was the 2026 fall in FBS drives per game accompanied by longer drives (plays per drive) or slower play (second | supported | researcher_finding |
 | C-20261226T2014Z-Q-040-S1 | history | Was the 2026 drop in FBS rushing explosive rate (0.1325 vs 0.1452 in 2024) broad across conferences or concent | supported | independently_reviewed |
 | C-20261226T1608Z-Q-040 | history | How did the 2026 FBS regular season's league-wide scoring environment (points per game, plays per game, points | supported | researcher_finding |
 | C-20261226T1212Z-Q-038 | matchups | Is the margin residual against the v8 replay's calibrated gap related to the rest-day difference between the t | supported | independently_reviewed |
@@ -80,6 +81,7 @@ Generated 2026-12-27 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261227T0008Z-Q-041** (supported, researcher_finding): Fewer 2026 drives came with slightly longer ones. Plays per drive were 5.23 by the main measure (2016-2024 range 4.93 to 5.11) and 5.83 on rows free of the known drive-plays defect (range 5.60 to 5.82), both above every earlier season, so the preregistered rule gives supported, though the second measure clears the previous high by only 0.01 and its interval includes it. Whether play itself was slower cannot be measured: seconds per drive jump by 13-49% from 2021 onward compared with 2016-2020 (median 142.7), failing the preset stability check and pointing to a change in how drive time is recorded. Confidence is low because per-season values were seen before the rule was written.
 - **C-20261226T2014Z-Q-040-S1** (supported, independently_reviewed): The 2026 drop in explosive running was broad. In 9 of 10 FBS conferences the 2026 rate of 10-plus-yard runs was below the conference's own 2016-2024 average, and in 6 it was below its lowest season; only the Mountain West (0.142) was above its average (0.1407). Drives per game were below the historical average in all 10 conferences and below the previous low in 6. Among 134 teams, 83 ran for explosive plays less often than in 2024 (sign test p = 0.00718). League-wide the rate was 0.1325 against 0.1452 in 2024.
 - **C-20261226T1608Z-Q-040** (supported, researcher_finding): The 2026 FBS regular season was the lowest-scoring and least explosive of the ten retained seasons, though points per drive were slightly the highest. Teams scored 26.0 points per game against FBS opponents (2016-2024 range 26.7 to 29.1), and 11.6% of plays were explosive (range 12.1% to 12.7%); points per drive, 2.113, edged just past the previous high of 2.112 (2021), within its own uncertainty. Plays per game (60.9) stayed inside the range. Three of four metrics fell outside the 2016-2024 range, so the preregistered rule gives supported. With points per drive at a high and points per game at a low, 2026 teams had fewer possessions, continuing a decline in drives per game since 2016; post hoc, the drop in explosive plays came from runs, not passes.
 - **C-20261226T1212Z-Q-038** (supported, independently_reviewed): The replay model's pregame gaps under-rated teams with more rest. Over 3873 FBS games in weeks 4-14 of 2017-2024, each 7 days of rest advantage went with 0.875 points of margin beyond the gap (season-block CI 0.101 to 1.702), so the preregistered rule gives supported. When one team came off a bye and the other had a normal week (687 games), the rested team beat the gap by 1.206 points (CI 0.467 to 2.107). Short weeks were too rare (13 games) to say anything.
@@ -91,11 +93,10 @@ Generated 2026-12-27 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261225T1220Z-Q-029-S1-S1** (suspended, independently_reviewed): The published model's game-by-game forecasts are not retained for 2017-2024, so the question cannot be answered. The only 2017-2024 per-game files are 2026 reconstructions labelled 'not archived forecasts', built on the same replay gap already tested in C-20261224T0412Z-Q-029-S1, and an exploratory research replay. The 2026 forecast archive covers weeks 9-15 only and contains no power vs Group of Five game (0 of 253 FBS matchups), so even a 2026 check is impossible.
 - **C-20261225T0808Z-Q-034-S1** (supported, reviewed_with_qualifications): The replay model's pregame gaps under-weighted roster talent slightly. Over 2,599 FBS games in weeks 4-14 of 2019-2024, each 10-percentage-point advantage in four-class blue-chip share went with 0.44 points of margin beyond the gap (season-block CI 0.09 to 0.76), so the preregistered rule gives supported. In the 72 power vs non-power games of those seasons, where power teams averaged a 24-point blue-chip advantage, the talent term accounts for about 1.1 of the 3.7-point residual. Within conference games the coefficient was smaller and not distinguishable from zero (0.27, CI -0.19 to 0.64). This concerns the replay, not the production model.
 - **C-20261225T0412Z-Q-034** (suspended, independently_reviewed): Too few road games to answer the preset question: of 82 power vs Group of Five games, the power team was at home in 73, away in 4 and neutral in 5, below the preset 10 away games, so the investigation is suspended. Against all non-power opponents the residual was similar at home (4.0, 111 games) and away (4.7, 13 games), and over all games an extra home term added only 0.84 points (CI -2.01 to 2.98). Nothing here points to home field as the explanation.
-- **C-20261225T0008Z-Q-035** (inconclusive, reviewed_with_qualifications): Recruiting talent was not clearly linked to a team's net return-touchdown scoring once power-conference membership is accounted for. Over 748 FBS team-seasons (2019-2024), one standard deviation more four-class blue-chip share (about 18 percentage points) went with 0.068 more net return-TD points per game (CI -0.027 to +0.162), so the preregistered rule gives inconclusive. Split apart, talent was unrelated to return touchdowns scored (-0.002, CI -0.081 to +0.076) but went with fewer allowed (-0.070, CI -0.104 to -0.034). Either way the amounts are a small fraction of a point per game.
 
 ## Research allocation
 
-accountability: 14, coaching: 10, competition: 6, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 7, teams: 11
+accountability: 14, coaching: 10, competition: 6, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 11
 
 ## Corrections and quarantine
 
@@ -103,7 +104,6 @@ accountability: 14, coaching: 10, competition: 6, economics: 1, history: 3, matc
 
 ## Unresolved questions
 
-- Whether the production model under-weights talent the same way (per-game production forecasts not retained).
 - The published model's game-level behaviour against Group of Five opponents before 2026.
 - 2026 weeks 1-8 forecasts are not in the archive.
 - Whether the residual differs by era once more seasons (2026 onward, with archived forecasts) accumulate.
@@ -118,10 +118,10 @@ accountability: 14, coaching: 10, competition: 6, economics: 1, history: 3, matc
 - Causes of the 2026 drop in scoring and rushing explosives.
 - Causes of the 2026 decline in explosive runs and drives per game.
 - Whether 2025 (reserved) already showed the shift.
+- Seconds per play across seasons, pending a check of drive_secs from 2021 onward.
 
 ## Queue (top 8)
 
-- Q-041 [schemes, backlog]: Was the 2026 fall in FBS drives per game accompanied by longer drives (plays per drive) or slower play (seconds per driv
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261226T1212Z-Q-038-S1 [accountability, backlog]: Out of sample (fit on 2017-2020, test on 2022-2024 regular season, weeks 4-14, 2025 excluded), does adding a bye indicat
 

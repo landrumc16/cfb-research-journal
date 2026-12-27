@@ -1,0 +1,142 @@
+{
+ "by_season": {
+  "2016": {
+   "A_plays_per_drive": 4.938,
+   "B_drive_plays_per_drive_clean": 5.604,
+   "T_secs_per_drive_play_clean": 24.308,
+   "secs_per_drive_clean": 136.233,
+   "drives_per_game": 13.125,
+   "defect_share": 0.257
+  },
+  "2017": {
+   "A_plays_per_drive": 4.93,
+   "B_drive_plays_per_drive_clean": 5.595,
+   "T_secs_per_drive_play_clean": 24.927,
+   "secs_per_drive_clean": 139.477,
+   "drives_per_game": 12.916,
+   "defect_share": 0.265
+  },
+  "2018": {
+   "A_plays_per_drive": 4.959,
+   "B_drive_plays_per_drive_clean": 5.633,
+   "T_secs_per_drive_play_clean": 25.331,
+   "secs_per_drive_clean": 142.701,
+   "drives_per_game": 12.832,
+   "defect_share": 0.256
+  },
+  "2019": {
+   "A_plays_per_drive": 4.937,
+   "B_drive_plays_per_drive_clean": 5.682,
+   "T_secs_per_drive_play_clean": 23.343,
+   "secs_per_drive_clean": 132.629,
+   "drives_per_game": 12.646,
+   "defect_share": 0.286
+  },
+  "2020": {
+   "A_plays_per_drive": 5.099,
+   "B_drive_plays_per_drive_clean": 5.769,
+   "T_secs_per_drive_play_clean": 23.613,
+   "secs_per_drive_clean": 136.214,
+   "drives_per_game": 12.508,
+   "defect_share": 0.251
+  },
+  "2021": {
+   "A_plays_per_drive": 5.073,
+   "B_drive_plays_per_drive_clean": 5.802,
+   "T_secs_per_drive_play_clean": 32.343,
+   "secs_per_drive_clean": 187.654,
+   "drives_per_game": 12.209,
+   "defect_share": 0.267
+  },
+  "2022": {
+   "A_plays_per_drive": 5.102,
+   "B_drive_plays_per_drive_clean": 5.78,
+   "T_secs_per_drive_play_clean": 36.759,
+   "secs_per_drive_clean": 212.458,
+   "drives_per_game": 12.199,
+   "defect_share": 0.238
+  },
+  "2023": {
+   "A_plays_per_drive": 5.068,
+   "B_drive_plays_per_drive_clean": 5.721,
+   "T_secs_per_drive_play_clean": 28.187,
+   "secs_per_drive_clean": 161.272,
+   "drives_per_game": 12.029,
+   "defect_share": 0.243
+  },
+  "2024": {
+   "A_plays_per_drive": 5.111,
+   "B_drive_plays_per_drive_clean": 5.818,
+   "T_secs_per_drive_play_clean": 30.81,
+   "secs_per_drive_clean": 179.267,
+   "drives_per_game": 11.86,
+   "defect_share": 0.249
+  },
+  "2026": {
+   "A_plays_per_drive": 5.227,
+   "B_drive_plays_per_drive_clean": 5.83,
+   "T_secs_per_drive_play_clean": 26.377,
+   "secs_per_drive_clean": 153.768,
+   "drives_per_game": 11.658,
+   "defect_share": 0.22
+  }
+ },
+ "summary_2026_vs_2016_2024": {
+  "A_plays_per_drive": {
+   "value_2026": 5.227,
+   "ci95_2026": [
+    5.155,
+    5.303
+   ],
+   "min_2016_2024": 4.93,
+   "median_2016_2024": 5.068,
+   "max_2016_2024": 5.111
+  },
+  "B_drive_plays_per_drive_clean": {
+   "value_2026": 5.83,
+   "ci95_2026": [
+    5.775,
+    5.888
+   ],
+   "min_2016_2024": 5.595,
+   "median_2016_2024": 5.721,
+   "max_2016_2024": 5.818
+  },
+  "T_secs_per_drive_play_clean": {
+   "value_2026": 26.377,
+   "ci95_2026": [
+    26.213,
+    26.541
+   ],
+   "min_2016_2024": 23.343,
+   "median_2016_2024": 25.331,
+   "max_2016_2024": 36.759
+  },
+  "drives_per_game": {
+   "value_2026": 11.658,
+   "ci95_2026": [
+    11.541,
+    11.771
+   ],
+   "min_2016_2024": 11.86,
+   "median_2016_2024": 12.508,
+   "max_2016_2024": 13.125
+  }
+ },
+ "T_validity": {
+  "secs_per_drive_clean_median_2016_2024": 142.7,
+  "valid": false,
+  "ratio_to_median_by_season": {
+   "2016": 0.955,
+   "2017": 0.977,
+   "2018": 1.0,
+   "2019": 0.929,
+   "2020": 0.955,
+   "2021": 1.315,
+   "2022": 1.489,
+   "2023": 1.13,
+   "2024": 1.256
+  }
+ },
+ "preregistered_verdict": "supported"
+}

@@ -1,0 +1,156 @@
+{
+ "cycle_id": "C-20261227T0008Z-Q-041",
+ "item_id": "Q-041",
+ "question": "Was the 2026 fall in FBS drives per game accompanied by longer drives (plays per drive) or slower play (seconds per drive play), compared with 2016-2024 regular seasons, using drive_plays, drive_secs and drives from research/v8/team-games (garbage-time caveat noted), 2025 excluded? Report as statistical tendencies, not scheme claims. Preregister.",
+ "pillar": "schemes",
+ "relevance": "Locates where the 2026 loss of possessions came from before any scheme or rules explanation is considered.",
+ "existing_knowledge": [
+  "C-20261226T1608Z-Q-040 (awaiting review): 2026 drives per game 11.66, lowest of 2016-2024 and 2026, points per drive at the high.",
+  "C-20261226T2014Z-Q-040-S1 (upheld): the drive decline appears in all ten conferences.",
+  "ESCALATIONS.md 2026-12-21: about a quarter of 2016-2024 rows have drive_plays above 1.2 x plays; drives and drive_pts unaffected."
+ ],
+ "expected_value": "Says whether 2026 teams had longer possessions, which would explain fewer drives without any change in pace.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered measures A, B and the T validity check computed; rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (weeks 1-14, data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded; not blind (see preregistration)"
+ },
+ "preregistration": "research/autonomous/work/C-20261227T0008Z-Q-041/preregistration.md",
+ "hypothesis": "H: 2026 drives were longer. Supported if plays per drive by both measures (A: off.plays / drives, all rows; B: drive_plays / drives, rows without the drive_plays defect) exceed their 2016-2024 maximum; contradicted if both are at or below the 2016-2024 median; inconclusive otherwise. Seconds per drive play (T) is reported only if drive_secs per drive passes a stability check.",
+ "method": "drives.py computes A, B, T and drives per game by season from FBS-vs-FBS regular-season rows with drives, excluding rows with drive_plays > 1.2 x plays from B and T, checks that clean drive_secs per drive stays within 15% of its 2016-2024 median in every season, and bootstraps 2026 games (2,000 reps, seed 20261227). Not blind: per-season values were seen in a feasibility check before the preregistration.",
+ "verdict": "supported",
+ "confidence": "low",
+ "summary": "Fewer 2026 drives came with slightly longer ones. Plays per drive were 5.23 by the main measure (2016-2024 range 4.93 to 5.11) and 5.83 on rows free of the known drive-plays defect (range 5.60 to 5.82), both above every earlier season, so the preregistered rule gives supported, though the second measure clears the previous high by only 0.01 and its interval includes it. Whether play itself was slower cannot be measured: seconds per drive jump by 13-49% from 2021 onward compared with 2016-2020 (median 142.7), failing the preset stability check and pointing to a change in how drive time is recorded. Confidence is low because per-season values were seen before the rule was written.",
+ "claims": [
+  {
+   "text": "Offensive plays per drive (off.plays / off.drives, FBS vs FBS regular season) were 5.227 in 2026 (CI 5.155 to 5.303) against a 2016-2024 range of 4.930 to 5.111.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (weeks 1-14, data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded; not blind (see preregistration)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0008Z-Q-041/drives.json",
+     "label": "D",
+     "stance": "for",
+     "note": "summary_2026_vs_2016_2024.A_plays_per_drive"
+    }
+   ]
+  },
+  {
+   "text": "On rows without the drive_plays defect, drive plays per drive were 5.830 in 2026 (CI 5.775 to 5.888) against 5.595 to 5.818 in 2016-2024; both measures exceed the 2016-2024 maximum, so the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (weeks 1-14, data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded; not blind (see preregistration)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0008Z-Q-041/drives.json",
+     "label": "D",
+     "stance": "for",
+     "note": "summary_2026_vs_2016_2024.B_drive_plays_per_drive_clean, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Drive seconds per drive (clean rows) were 0.93-1.00 times their 2016-2024 median in 2016-2020 but 1.13-1.49 times it in 2021-2024, failing the preregistered stability check, so seconds per play cannot be compared across seasons with these data.",
+   "kind": "contemporary_fact",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "as_of": "2026-12-27",
+    "note": "state of research/v8/team-games drive_secs on 2026-12-27 (data derived 2026-12-06)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0008Z-Q-041/drives.json",
+     "label": "D",
+     "stance": "for",
+     "note": "T_validity"
+    }
+   ]
+  },
+  {
+   "text": "Whether 2026 play was slower, and why possessions fell, are unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season team-games 2016-2024 and 2026 (weeks 1-14, data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded; not blind (see preregistration)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T0008Z-Q-041/drives.json",
+     "label": "U",
+     "stance": "for",
+     "note": "drive time not comparable across seasons"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Plays per drive rose to a high on both measures [D]."
+ ],
+ "evidence_against": [
+  "Measure B clears the previous high by 0.012, inside its own interval [D].",
+  "Measure A mixes garbage-time-excluded plays with all drives, so it shifts with how often games reach garbage time [I].",
+  "Not blind: values were seen before the rule was written [I].",
+  "Plays per drive has risen gradually since 2016 (4.94 to 5.11), so 2026 may continue a trend rather than break from it [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261227T0008Z-Q-041/drives.json",
+   "sha256": "a92b4564d412560c51511b379d0b89d6bfbcafdd44776652a109e55477afabbc",
+   "role": "output of drives.py"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261227T0008Z-Q-041/drives.py"
+ ],
+ "usage": {
+  "minutes": 30,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Seconds per play across seasons, pending a check of drive_secs from 2021 onward."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Fewer 2026 FBS drives came with slightly longer ones; play speed could not be measured",
+  "summary": "In the 2026 regular season, FBS offenses ran slightly more plays per drive than in any season from 2016 to 2024 (2025 not examined), consistent with fewer possessions per game, though one measure only barely set a high. Whether play was also slower cannot be told, because the retained drive-time data change from 2021 on.",
+  "categories": [
+   "evolution",
+   "offense"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-27T00:08:41+00:00",
+ "finished_at": "2026-12-27T00:50:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

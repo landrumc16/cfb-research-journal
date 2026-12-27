@@ -1023,7 +1023,7 @@
   },
   {
    "id": "Q-041",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261226T1608Z-Q-040 and C-20261226T2014Z-Q-040-S1: drives per game fell in every conference in 2026.",
    "pillar": "schemes",
@@ -1032,8 +1032,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-27T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261227T0008Z-Q-041"
   }
  ]
 }
