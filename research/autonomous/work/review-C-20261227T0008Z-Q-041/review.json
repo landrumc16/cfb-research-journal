@@ -1,0 +1,124 @@
+{
+ "by_season": {
+  "2016": {
+   "B_all_rows": 5.56,
+   "A_weeks_1_14": 4.938,
+   "B_clean_weeks_1_14": 5.605,
+   "B_all_weeks_1_14": 5.56,
+   "excluded_share": 0.257,
+   "excluded_share_margin_28plus": 0.877,
+   "excluded_share_margin_0_8": 0.014,
+   "share_margin_28plus": 0.214
+  },
+  "2017": {
+   "B_all_rows": 5.53,
+   "A_weeks_1_14": 4.929,
+   "B_clean_weeks_1_14": 5.594,
+   "B_all_weeks_1_14": 5.529,
+   "excluded_share": 0.265,
+   "excluded_share_margin_28plus": 0.839,
+   "excluded_share_margin_0_8": 0.008,
+   "share_margin_28plus": 0.234
+  },
+  "2018": {
+   "B_all_rows": 5.567,
+   "A_weeks_1_14": 4.959,
+   "B_clean_weeks_1_14": 5.634,
+   "B_all_weeks_1_14": 5.567,
+   "excluded_share": 0.256,
+   "excluded_share_margin_28plus": 0.836,
+   "excluded_share_margin_0_8": 0.006,
+   "share_margin_28plus": 0.226
+  },
+  "2019": {
+   "B_all_rows": 5.59,
+   "A_weeks_1_14": 4.937,
+   "B_clean_weeks_1_14": 5.683,
+   "B_all_weeks_1_14": 5.588,
+   "excluded_share": 0.286,
+   "excluded_share_margin_28plus": 0.926,
+   "excluded_share_margin_0_8": 0.0,
+   "share_margin_28plus": 0.239
+  },
+  "2020": {
+   "B_all_rows": 5.688,
+   "A_weeks_1_14": 5.111,
+   "B_clean_weeks_1_14": 5.796,
+   "B_all_weeks_1_14": 5.716,
+   "excluded_share": 0.251,
+   "excluded_share_margin_28plus": 0.827,
+   "excluded_share_margin_0_8": 0.0,
+   "share_margin_28plus": 0.217
+  },
+  "2021": {
+   "B_all_rows": 5.748,
+   "A_weeks_1_14": 5.073,
+   "B_clean_weeks_1_14": 5.802,
+   "B_all_weeks_1_14": 5.748,
+   "excluded_share": 0.267,
+   "excluded_share_margin_28plus": 0.863,
+   "excluded_share_margin_0_8": 0.007,
+   "share_margin_28plus": 0.214
+  },
+  "2022": {
+   "B_all_rows": 5.732,
+   "A_weeks_1_14": 5.104,
+   "B_clean_weeks_1_14": 5.783,
+   "B_all_weeks_1_14": 5.735,
+   "excluded_share": 0.238,
+   "excluded_share_margin_28plus": 0.842,
+   "excluded_share_margin_0_8": 0.027,
+   "share_margin_28plus": 0.199
+  },
+  "2023": {
+   "B_all_rows": 5.693,
+   "A_weeks_1_14": 5.067,
+   "B_clean_weeks_1_14": 5.721,
+   "B_all_weeks_1_14": 5.692,
+   "excluded_share": 0.243,
+   "excluded_share_margin_28plus": 0.875,
+   "excluded_share_margin_0_8": 0.014,
+   "share_margin_28plus": 0.192
+  },
+  "2024": {
+   "B_all_rows": 5.752,
+   "A_weeks_1_14": 5.106,
+   "B_clean_weeks_1_14": 5.815,
+   "B_all_weeks_1_14": 5.745,
+   "excluded_share": 0.249,
+   "excluded_share_margin_28plus": 0.878,
+   "excluded_share_margin_0_8": 0.0,
+   "share_margin_28plus": 0.192
+  },
+  "2026": {
+   "B_all_rows": 5.796,
+   "A_weeks_1_14": 5.227,
+   "B_clean_weeks_1_14": 5.83,
+   "B_all_weeks_1_14": 5.796,
+   "excluded_share": 0.22,
+   "excluded_share_margin_28plus": 0.789,
+   "excluded_share_margin_0_8": 0.002,
+   "share_margin_28plus": 0.193
+  }
+ },
+ "B_all_rows": {
+  "2026": 5.796,
+  "max_2016_2024": 5.752,
+  "above_max": true
+ },
+ "A_weeks_1_14": {
+  "2026": 5.227,
+  "max_2016_2024": 5.111,
+  "above_max": true
+ },
+ "B_clean_weeks_1_14": {
+  "2026": 5.83,
+  "max_2016_2024": 5.815,
+  "above_max": true
+ },
+ "B_all_weeks_1_14": {
+  "2026": 5.796,
+  "max_2016_2024": 5.748,
+  "above_max": true
+ }
+}

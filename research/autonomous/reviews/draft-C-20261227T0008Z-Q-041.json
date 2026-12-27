@@ -1,0 +1,17 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran drives.py (python3 -I, repo root): drives.json byte-identical (sha256 a92b4564...abbc, matching the record); git status clean afterwards. Overlay checked against production main ea372c1d by git ls-tree hashes first (one unrelated stale file refreshed).",
+  "Preregistration (6fe2f6f5, 00:10:38Z) committed before the filing commit (cc8c8d6f, 00:11:44Z); its not-blind disclosure is honest and the low confidence cap is applied.",
+  "No named school, game or person is asserted; claims are league aggregates labelled D, and the drive_secs instability is filed as a dated data-state fact.",
+  "Terminology check against the production definition already recorded in ESCALATIONS.md (desk B, 2026-12-21): rows with drive_plays > 1.2 x plays are not a defect but garbage-time games (plays excludes garbage time; drive_plays does not). In this cycle's data such rows are 0.789-0.93 of games decided by 28+ points and 0-0.03 of games decided by 0-8, by season (review.json). Dropping them selects closer games.",
+  "Contrary check (work/review-C-20261227T0008Z-Q-041/review.py, review.json sha256 f7da6a6d...7e99): drive_plays per drive on all rows was 5.796 in 2026 against a 2016-2024 maximum of 5.752, a clearer margin than the clean-row measure (5.830 vs 5.818). With all seasons restricted to weeks 1-14, measures A (5.227 vs 5.111) and B on all rows (5.796 vs 5.748) both stay above the earlier maximum. The verdict holds.",
+  "Publication block: 'one measure only barely set a high' is accurate for the filed measures and conservative given the all-rows check; approved."
+ ],
+ "notes": "Qualified. The result reproduces and is robust: 2026 plays per drive exceed every 2016-2024 season under all four variants checked. The correction is to terminology: the excluded rows are garbage-time games under the production definitions, not a data defect, so 'measure B' is a close-games measure. The drive_secs discontinuity from 2021 is a genuine data-state finding and was correctly kept out of the verdict.",
+ "corrections": [
+  "Method and claim 2: rows with drive_plays > 1.2 x plays are garbage-time games under the production definitions (ESCALATIONS.md, desk B 2026-12-21), not defective rows; measure B is drive plays per drive in games without substantial garbage time.",
+  "Add: on all rows, 2026 drive plays per drive were 5.796 against a 2016-2024 maximum of 5.752 [D, review.json]."
+ ],
+ "publication_check": "approved"
+}
