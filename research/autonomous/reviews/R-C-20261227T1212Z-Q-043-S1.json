@@ -1,0 +1,19 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); three stale copies (data/postseason-announced-2026.json, data/season-2026-report.json, data/season-recaps/ledger-2026.jsonl; none an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran conf_hfa.py (python3 -I, repo root): conf_hfa.json byte-identical (sha256 d9eb1daa...e457, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261227T1212Z-Q-043-S1/preregistration.md) is in commit 561d467a (12:09:56Z), before the result commit f7f74ff9 (12:14:52Z).",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261227T1212Z-Q-043-S1/review_checks.py), rating-penalty sensitivity with the finding's data: conference-game home edges are nearly unchanged across penalty weights 0.01, 1 and 10 (2026: 2.80, 2.78, 2.78; 2021: 1.65, 1.65, 1.71), so the primary conference result is robust. The non-conference home edge is not: 2026 is 4.29 almost unpenalised, 7.21 at the finding's penalty and 11.26 at 10; 2016-2024 values move from -1.07 to 3.0 (unpenalised) to 6.0 to 8.7 (penalty 10). With the penalty near zero, 2026's 4.29 is still the highest non-conference value, but by less."
+ ],
+ "notes": "Qualified. The primary (conference-game) result reproduces and is robust to the rating penalty. The non-conference estimates, including the headline 7.21 for 2026, are mostly a product of shrinking team ratings in mismatched games: they rise steeply with the penalty. The finding flags this as a possibility; this check shows it is the main driver. The same caveat applies to the pooled home edge in C-20261227T0808Z-Q-043 (this reviewer's own finding, which the reviewer cannot correct here). Publication approved: it already says the 2026 figure may reflect scheduling and that this is open.",
+ "corrections": [
+  "Claim 3: the non-conference home edge depends strongly on the rating penalty: 2026 is 4.29 at penalty 0.01, 7.21 at 1.0 and 11.26 at 10; earlier seasons range -1.07 to 3.0 at 0.01. The 2026 non-conference value is highest at every penalty but its size is not identified [D, review_checks.json].",
+  "Evidence_against item 2 is confirmed as the main driver of the non-conference estimates, not only a possibility [D, review_checks.json]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20261227T1212Z-Q-043-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-27T16:13:34.022547+00:00"
+}
