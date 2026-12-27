@@ -1,0 +1,78 @@
+{
+ "weeks_1_14_all_seasons": {
+  "points_per_game": {
+   "2026": 25.9968,
+   "range_2016_2024": [
+    26.719,
+    29.094
+   ],
+   "outside": true
+  },
+  "plays_per_game": {
+   "2026": 60.9328,
+   "range_2016_2024": [
+    60.6413,
+    64.8326
+   ],
+   "outside": false
+  },
+  "points_per_drive": {
+   "2026": 2.1128,
+   "range_2016_2024": [
+    1.9684,
+    2.1163
+   ],
+   "outside": false
+  },
+  "explosive_rate": {
+   "2026": 0.1156,
+   "range_2016_2024": [
+    0.1209,
+    0.1269
+   ],
+   "outside": true
+  }
+ },
+ "n_outside_weeks_1_14": 2,
+ "stable_teams": {
+  "points_per_game": {
+   "2026": 26.2152,
+   "range_2016_2024": [
+    26.6424,
+    29.1193
+   ],
+   "outside": true
+  },
+  "plays_per_game": {
+   "2026": 60.8297,
+   "range_2016_2024": [
+    60.3992,
+    64.9586
+   ],
+   "outside": false
+  },
+  "points_per_drive": {
+   "2026": 2.1487,
+   "range_2016_2024": [
+    1.9656,
+    2.1245
+   ],
+   "outside": true
+  },
+  "explosive_rate": {
+   "2026": 0.1162,
+   "range_2016_2024": [
+    0.1203,
+    0.1264
+   ],
+   "outside": true
+  }
+ },
+ "n_outside_stable_teams": 3,
+ "n_stable_teams": 124,
+ "within_team_ppg_2024_to_2026": {
+  "teams": 134,
+  "mean_change": -0.7,
+  "share_fell": 0.56
+ }
+}

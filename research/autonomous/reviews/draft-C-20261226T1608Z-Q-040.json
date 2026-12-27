@@ -1,0 +1,16 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran environment.py (python3 -I, repo root): environment.json byte-identical (sha256 541b98fe...36fb, matching the record); git status clean afterwards. Overlay checked against production main 71fcd273 by git ls-tree hashes first (one unrelated stale file refreshed).",
+  "Preregistration (d945474f, 16:10:47Z) committed before the filing commit (9c096bd1, 16:12:33Z); rule matches. Post-hoc descriptives are labelled as such in the script and claims.",
+  "No named school, game or person is asserted; claims are league-wide aggregates labelled D.",
+  "Contrary check, matched coverage (work/review-C-20261226T1608Z-Q-040/review.py, review.json sha256 6cad1b88...862d): restricting 2016-2024 to weeks 1-14 like 2026, points per game (25.9968 vs range 26.719 to 29.094) and explosive rate (0.1156 vs 0.1209 to 0.1269) remain outside; points per drive (2.1128) falls inside (2016-2024 weeks 1-14 maximum 2.1163). Two of four metrics stay notable, so the preregistered verdict (supported) holds.",
+  "Composition check: games among the 124 teams in FBS in every season give 3 of 4 metrics outside the range (points per game 26.2152, explosive rate 0.1162, points per drive 2.1487 above the 2.1245 maximum). Within teams, points per game fell by -0.7 from 2024 to 2026 on average (0.56 of 134 teams fell).",
+  "Publication block: 'lowest-scoring, least explosive' holds under both checks; 'points per drive about as high as ever' is suitably hedged. Approved."
+ ],
+ "notes": "Qualified. The verdict holds, but the points-per-drive 'notable' call depends on comparing 2026 weeks 1-14 with full earlier seasons: with weeks matched, 2026 points per drive sit just below the 2016-2024 high; among stable FBS members they sit above it. The finding's own evidence_against already treats it as a tie.",
+ "corrections": [
+  "Claim 3: with all seasons restricted to weeks 1-14, 2026 points per drive (2.1128) are inside the 2016-2024 range (maximum 2.1163); the 'just above the maximum' statement holds only against full-season earlier values. Read as tied for the high [D, review.json]."
+ ],
+ "publication_check": "approved"
+}

@@ -991,7 +991,9 @@
    "id": "C-20261226T1212Z-Q-038-S1",
    "status": "backlog",
    "origin": "C-20261226T1212Z-Q-038",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-27T04:09:52Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-040",
@@ -1034,6 +1036,30 @@
    "urgency": 2,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261227T0008Z-Q-041"
+  },
+  {
+   "id": "Q-042",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261226T1212Z-Q-038 (bye effect against the replay gap) and the 2026 forecast archive (data/pregame-2026-history.json, weeks 9-15).",
+   "pillar": "accountability",
+   "question": "In the archived 2026 production forecasts (weeks 9-15, regular-season FBS-vs-FBS games), did teams coming off a bye (13+ days of rest) beat the published forecast margin more than teams on normal rest? Descriptive; preregister; stop below 30 bye-vs-normal games.",
+   "relevance": "Checks whether the published model, not only the replay, misses rest.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-043",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-27; C-20261225T0412Z-Q-034 found no extra home edge beyond the replay gaps, but no cycle has tracked home-field size over time.",
+   "pillar": "competition",
+   "question": "How large was FBS home-field advantage in each regular season 2016-2024 and 2026, estimated by a per-season ridge rating fit (margin = home edge + team ratings) on FBS-vs-FBS games, neutral sites coded 0, 2025 excluded? Preregister what counts as a change (2026 outside the 2016-2024 range).",
+   "relevance": "Home edge is a core matchup input; a shift would change every home/away evaluation.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }
