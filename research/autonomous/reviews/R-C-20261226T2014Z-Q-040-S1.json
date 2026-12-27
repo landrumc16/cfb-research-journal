@@ -1,0 +1,19 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); two stale copies (data/postseason-announced-2026.json, data/season-2026-report.json; neither an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran conferences.py (python3 -I, repo root): conferences.json byte-identical (sha256 ac0b776a...a34c, matching the record); git status clean afterwards.",
+  "Preregistration and script are in commit 911ef63e (20:10:07Z), before the result commit 3e840e8e (20:10:55Z).",
+  "No named school, game or person asserted beyond conference names, which are data labels; inferences labelled D, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261226T2014Z-Q-040-S1/review_checks.py): league yards per rush were 4.981 in 2026 against 5.130-5.229 in 2016-2024, also the lowest, so the explosive-run drop comes with lower rushing output generally rather than a change in how 10-yard runs are counted.",
+  "Contrary check 2: the 2026 rushing explosive rate was 0.1325 in both weeks 1-7 and weeks 8-14, so the drop is not confined to part of the season.",
+  "Contrary check 3: across 134 teams with 100+ rushes in both seasons, the mean change 2024 to 2026 was -0.0124 (team bootstrap CI -0.0183 to -0.0063), consistent with the sign test.",
+  "Incidental: the league rush stuff rate drops from 0.186-0.192 (2016-2020) to 0.161-0.167 (2021-2024), a step change at 2021 that may reflect a change in source play classification; it does not bear on this finding but should be checked before any study of stuff rates across 2021."
+ ],
+ "notes": "Upheld. The breadth result reproduces and is consistent with lower yards per rush, holds in both halves of 2026 and in a team-level paired comparison. The publication says no more than the claims support; approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261226T2014Z-Q-040-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-27T00:10:03.373162+00:00"
+}

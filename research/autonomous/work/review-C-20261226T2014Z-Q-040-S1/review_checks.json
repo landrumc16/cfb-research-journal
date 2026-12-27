@@ -1,0 +1,105 @@
+{
+ "league_by_season": {
+  "2016": {
+   "yards_per_rush": 5.229,
+   "stuff_rate": 0.1834,
+   "expl_rate": 0.1514
+  },
+  "2017": {
+   "yards_per_rush": 5.154,
+   "stuff_rate": 0.1865,
+   "expl_rate": 0.1476
+  },
+  "2018": {
+   "yards_per_rush": 5.147,
+   "stuff_rate": 0.1859,
+   "expl_rate": 0.1497
+  },
+  "2019": {
+   "yards_per_rush": 5.133,
+   "stuff_rate": 0.1867,
+   "expl_rate": 0.1492
+  },
+  "2020": {
+   "yards_per_rush": 5.13,
+   "stuff_rate": 0.1922,
+   "expl_rate": 0.1501
+  },
+  "2021": {
+   "yards_per_rush": 5.182,
+   "stuff_rate": 0.1613,
+   "expl_rate": 0.1463
+  },
+  "2022": {
+   "yards_per_rush": 5.154,
+   "stuff_rate": 0.1633,
+   "expl_rate": 0.1433
+  },
+  "2023": {
+   "yards_per_rush": 5.145,
+   "stuff_rate": 0.163,
+   "expl_rate": 0.1448
+  },
+  "2024": {
+   "yards_per_rush": 5.147,
+   "stuff_rate": 0.1672,
+   "expl_rate": 0.1452
+  },
+  "2026": {
+   "yards_per_rush": 4.981,
+   "stuff_rate": 0.1739,
+   "expl_rate": 0.1325
+  }
+ },
+ "expl_rate_by_half_season": {
+  "2016": {
+   "weeks_1_7": 0.146,
+   "weeks_8_14": 0.157
+  },
+  "2017": {
+   "weeks_1_7": 0.146,
+   "weeks_8_14": 0.1494
+  },
+  "2018": {
+   "weeks_1_7": 0.1477,
+   "weeks_8_14": 0.1519
+  },
+  "2019": {
+   "weeks_1_7": 0.1469,
+   "weeks_8_14": 0.1512
+  },
+  "2020": {
+   "weeks_1_7": 0.1523,
+   "weeks_8_14": 0.1496
+  },
+  "2021": {
+   "weeks_1_7": 0.1453,
+   "weeks_8_14": 0.1475
+  },
+  "2022": {
+   "weeks_1_7": 0.1414,
+   "weeks_8_14": 0.1454
+  },
+  "2023": {
+   "weeks_1_7": 0.145,
+   "weeks_8_14": 0.1447
+  },
+  "2024": {
+   "weeks_1_7": 0.1459,
+   "weeks_8_14": 0.1442
+  },
+  "2026": {
+   "weeks_1_7": 0.1325,
+   "weeks_8_14": 0.1325
+  }
+ },
+ "team_paired_2024_to_2026": {
+  "teams": 134,
+  "mean_change": -0.0124,
+  "ci95": [
+   -0.0183,
+   -0.0063
+  ],
+  "share_lower": 0.619
+ }
+}

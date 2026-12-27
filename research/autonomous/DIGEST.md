@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-26 20:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-27 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261226T2014Z-Q-040-S1 | history | Was the 2026 drop in FBS rushing explosive rate (0.1325 vs 0.1452 in 2024) broad across conferences or concent | supported | researcher_finding |
+| C-20261226T2014Z-Q-040-S1 | history | Was the 2026 drop in FBS rushing explosive rate (0.1325 vs 0.1452 in 2024) broad across conferences or concent | supported | independently_reviewed |
 | C-20261226T1608Z-Q-040 | history | How did the 2026 FBS regular season's league-wide scoring environment (points per game, plays per game, points | supported | researcher_finding |
 | C-20261226T1212Z-Q-038 | matchups | Is the margin residual against the v8 replay's calibrated gap related to the rest-day difference between the t | supported | independently_reviewed |
 | C-20261226T0808Z-Q-039 | personnel | Does the difference in returning production (retained percentPPA, extreme values clipped as in C-20261221T0408 | inconclusive | independently_reviewed |
@@ -80,7 +80,7 @@ Generated 2026-12-26 20:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261226T2014Z-Q-040-S1** (supported, researcher_finding): The 2026 drop in explosive running was broad. In 9 of 10 FBS conferences the 2026 rate of 10-plus-yard runs was below the conference's own 2016-2024 average, and in 6 it was below its lowest season; only the Mountain West (0.142) was above its average (0.1407). Drives per game were below the historical average in all 10 conferences and below the previous low in 6. Among 134 teams, 83 ran for explosive plays less often than in 2024 (sign test p = 0.00718). League-wide the rate was 0.1325 against 0.1452 in 2024.
+- **C-20261226T2014Z-Q-040-S1** (supported, independently_reviewed): The 2026 drop in explosive running was broad. In 9 of 10 FBS conferences the 2026 rate of 10-plus-yard runs was below the conference's own 2016-2024 average, and in 6 it was below its lowest season; only the Mountain West (0.142) was above its average (0.1407). Drives per game were below the historical average in all 10 conferences and below the previous low in 6. Among 134 teams, 83 ran for explosive plays less often than in 2024 (sign test p = 0.00718). League-wide the rate was 0.1325 against 0.1452 in 2024.
 - **C-20261226T1608Z-Q-040** (supported, researcher_finding): The 2026 FBS regular season was the lowest-scoring and least explosive of the ten retained seasons, though points per drive were slightly the highest. Teams scored 26.0 points per game against FBS opponents (2016-2024 range 26.7 to 29.1), and 11.6% of plays were explosive (range 12.1% to 12.7%); points per drive, 2.113, edged just past the previous high of 2.112 (2021), within its own uncertainty. Plays per game (60.9) stayed inside the range. Three of four metrics fell outside the 2016-2024 range, so the preregistered rule gives supported. With points per drive at a high and points per game at a low, 2026 teams had fewer possessions, continuing a decline in drives per game since 2016; post hoc, the drop in explosive plays came from runs, not passes.
 - **C-20261226T1212Z-Q-038** (supported, independently_reviewed): The replay model's pregame gaps under-rated teams with more rest. Over 3873 FBS games in weeks 4-14 of 2017-2024, each 7 days of rest advantage went with 0.875 points of margin beyond the gap (season-block CI 0.101 to 1.702), so the preregistered rule gives supported. When one team came off a bye and the other had a normal week (687 games), the rested team beat the gap by 1.206 points (CI 0.467 to 2.107). Short weeks were too rare (13 games) to say anything.
 - **C-20261226T0808Z-Q-039** (inconclusive, independently_reviewed): Returning production did not improve the replay model's early-season margin forecasts. Trained on weeks 4-6 of 2019-2021 (176 games) and tested on weeks 4-6 of 2022-2024 (281 games), adding the teams' returning-production difference changed mean absolute error by +0.07 points, slightly worse (joint-bootstrap CI -0.09 to +0.52), so the preregistered rule gives inconclusive. Training on weeks 4-14 (+0.09) or adding it on top of the talent term (+0.06) gave the same picture, and win-probability Brier scores did not change. In training, more returning production did go with a better margin (0.55 points per 10 percentage points), but that did not carry over to new seasons.
