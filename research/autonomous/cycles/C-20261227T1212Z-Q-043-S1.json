@@ -1,0 +1,210 @@
+{
+ "cycle_id": "C-20261227T1212Z-Q-043-S1",
+ "item_id": "C-20261227T0808Z-Q-043-S1",
+ "question": "Is the rise in the fitted FBS home edge from 2021 to 2026 present within conference games only (where home-and-home scheduling balances who hosts), 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+ "pillar": "competition",
+ "relevance": "Separates a genuine change in home-field advantage from scheduling effects in non-conference games.",
+ "existing_knowledge": [
+  "C-20261227T0808Z-Q-043 (desk A): per-season ridge home edge rose from 2.08 (2021) to 3.66 (2026); 2026 inside the 2016-2024 range at the interval level (inconclusive).",
+  "C-20261225T0412Z-Q-034: no extra home edge beyond the replay gaps in 2017-2024."
+ ],
+ "expected_value": "Tells matchup evaluation whether to raise home edge for 2026-style seasons or treat the rise as a scheduling artefact.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Slope of the conference-game home edge over 2021-2026 with bootstrap CI and the preregistered rule applied; per-season split edges reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2015 not used); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: the rise is present within conference games. Supported if the slope of h_conf on season over 2021, 2022, 2023, 2024 and 2026 has a 95% CI entirely above 0; contradicted if entirely below 0; inconclusive otherwise.",
+ "method": "conf_hfa.py imports games() from C-20261223T1608Z-Q-025-S1/replay.py without its output step, tags each game as a conference game when both teams share a team_conf other than FBS Independents (team-games), and fits per season a ridge rating model (ratings penalised at 1.0, as in Q-043) with separate unpenalised home terms for conference and non-conference games; within-season game bootstrap, 2,000 reps, seed 20261227.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "The recent rise in FBS home-field edge is not clearly present within conference games. Estimated separately, the home edge in conference games went 1.65, 1.92, 2.61, 3.1 and 2.78 points from 2021 to 2026, a slope of 0.257 a season (CI -0.038 to 0.569), so the preregistered rule gives inconclusive; its 2021-2026 average was only 0.21 above 2016-2020 (CI -0.643 to 0.992). The 2026 jump comes from non-conference games, where the fitted home edge was 7.21 (CI 5.395 to 9.852) against 2.1 to 4.9 in earlier seasons; there, stronger teams usually host, so home edge and team strength are hard to separate.",
+ "claims": [
+  {
+   "text": "In per-season ridge fits of FBS-vs-FBS regular-season games with separate home terms, the conference-game home edge was 1.65 (2021), 1.92, 2.61, 3.1 and 2.78 (2026) points; its slope over those seasons was 0.257 per season (bootstrap CI -0.038 to 0.569), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2015 not used); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.h_conf, primary_slope_h_conf_2021_2026, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The 2021-2026 mean conference-game home edge exceeded the 2016-2020 mean by 0.21 points (CI -0.643 to 0.992).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2015 not used); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_h_conf_mean_2021_2026_minus_2016_2020"
+    }
+   ]
+  },
+  {
+   "text": "The non-conference home edge was 7.21 points in 2026 (CI 5.395 to 9.852, 182 games) against 2.09 to 4.89 in 2016-2024; its 2021-2026 slope was 0.779 (CI 0.24 to 1.384).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2015 not used); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.h_non, secondary_slope_h_non_2021_2026"
+    }
+   ]
+  },
+  {
+   "text": "Whether the 2026 non-conference home edge reflects real home advantage or the scheduling of stronger hosts against weaker visitors (which a shrunken rating fit can push into the home term) is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2015 not used); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "The conference-game slope is positive with an interval reaching only -0.04, so a modest rise is not ruled out [D].",
+  "Ridge shrinkage of ratings toward zero can move part of a strength gap into an unpenalised home term in mismatched non-conference games [I].",
+  "2026 covers weeks 1-14 while earlier seasons include later regular-season weeks [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.json",
+   "sha256": "d9eb1daa3cfd7e427fdb389951a1954e4609e1938df78d1b96f486d5ee41e457",
+   "role": "output of conf_hfa.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261227T1212Z-Q-043-S1/conf_hfa.py"
+ ],
+ "usage": {
+  "minutes": 5,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Source of the 2026 non-conference home edge (scheduling vs advantage).",
+  "Whether the conference-game edge is rising slowly."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "competition",
+   "question": "Does the 2026 non-conference home edge (FBS-vs-FBS regular season) shrink when ratings are fitted without shrinkage, or when only non-conference games between teams of similar season strength (rating difference under 10 points) are used, compared with 2016-2024, 2025 excluded? Preregister.",
+   "relevance": "Tests whether the 2026 non-conference home edge in C-20261227T1212Z-Q-043-S1 is a fitting artefact of mismatched games.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 1,
+ "publication": {
+  "headline": "The rise in FBS home-field edge through 2026 did not clearly show up in conference games",
+  "summary": "Estimated separately, home-field edge in FBS conference games stayed between about 1.7 and 3.1 points from 2021 to 2026 with no clear upward trend. The large 2026 figure came from non-conference games, where stronger teams usually host weaker visitors, so it may reflect scheduling rather than a bigger home advantage. That remains open.",
+  "categories": [
+   "matchup",
+   "evolution"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-27T12:09:56Z",
+ "finished_at": "2026-12-27T12:14:52Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

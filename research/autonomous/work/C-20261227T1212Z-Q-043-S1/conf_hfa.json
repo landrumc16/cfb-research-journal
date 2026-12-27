@@ -1,0 +1,176 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 719,
+   "conf_home_games": 510,
+   "nonconf_home_games": 183,
+   "h_conf": 2.38,
+   "ci95_h_conf": [
+    1.026,
+    3.809
+   ],
+   "h_non": 4.05,
+   "ci95_h_non": [
+    1.792,
+    6.684
+   ]
+  },
+  "2017": {
+   "games": 736,
+   "conf_home_games": 521,
+   "nonconf_home_games": 194,
+   "h_conf": 3.02,
+   "ci95_h_conf": [
+    1.833,
+    4.376
+   ],
+   "h_non": 2.09,
+   "ci95_h_non": [
+    0.124,
+    4.888
+   ]
+  },
+  "2018": {
+   "games": 733,
+   "conf_home_games": 514,
+   "nonconf_home_games": 196,
+   "h_conf": 1.97,
+   "ci95_h_conf": [
+    0.739,
+    3.288
+   ],
+   "h_non": 4.89,
+   "ci95_h_non": [
+    2.816,
+    7.606
+   ]
+  },
+  "2019": {
+   "games": 734,
+   "conf_home_games": 516,
+   "nonconf_home_games": 198,
+   "h_conf": 2.66,
+   "ci95_h_conf": [
+    1.473,
+    3.855
+   ],
+   "h_non": 4.52,
+   "ci95_h_non": [
+    2.547,
+    7.104
+   ]
+  },
+  "2020": {
+   "games": 508,
+   "conf_home_games": 441,
+   "nonconf_home_games": 58,
+   "h_conf": 0.98,
+   "ci95_h_conf": [
+    -0.414,
+    2.361
+   ],
+   "h_non": 2.91,
+   "ci95_h_non": [
+    -1.054,
+    7.637
+   ]
+  },
+  "2021": {
+   "games": 732,
+   "conf_home_games": 510,
+   "nonconf_home_games": 202,
+   "h_conf": 1.65,
+   "ci95_h_conf": [
+    0.354,
+    2.859
+   ],
+   "h_non": 3.4,
+   "ci95_h_non": [
+    1.437,
+    5.854
+   ]
+  },
+  "2022": {
+   "games": 734,
+   "conf_home_games": 511,
+   "nonconf_home_games": 204,
+   "h_conf": 1.92,
+   "ci95_h_conf": [
+    0.631,
+    3.276
+   ],
+   "h_non": 3.31,
+   "ci95_h_non": [
+    1.145,
+    5.924
+   ]
+  },
+  "2023": {
+   "games": 750,
+   "conf_home_games": 533,
+   "nonconf_home_games": 195,
+   "h_conf": 2.61,
+   "ci95_h_conf": [
+    1.389,
+    3.863
+   ],
+   "h_non": 3.9,
+   "ci95_h_non": [
+    1.9,
+    6.356
+   ]
+  },
+  "2024": {
+   "games": 752,
+   "conf_home_games": 517,
+   "nonconf_home_games": 200,
+   "h_conf": 3.1,
+   "ci95_h_conf": [
+    1.864,
+    4.325
+   ],
+   "h_non": 4.47,
+   "ci95_h_non": [
+    2.463,
+    7.153
+   ]
+  },
+  "2026": {
+   "games": 774,
+   "conf_home_games": 577,
+   "nonconf_home_games": 182,
+   "h_conf": 2.78,
+   "ci95_h_conf": [
+    1.657,
+    3.936
+   ],
+   "h_non": 7.21,
+   "ci95_h_non": [
+    5.395,
+    9.852
+   ]
+  }
+ },
+ "primary_slope_h_conf_2021_2026": {
+  "slope_per_season": 0.257,
+  "ci95": [
+   -0.038,
+   0.569
+  ]
+ },
+ "secondary_slope_h_non_2021_2026": {
+  "slope_per_season": 0.779,
+  "ci95": [
+   0.24,
+   1.384
+  ]
+ },
+ "secondary_h_conf_mean_2021_2026_minus_2016_2020": {
+  "diff": 0.21,
+  "ci95": [
+   -0.643,
+   0.992
+  ]
+ },
+ "preregistered_verdict": "inconclusive"
+}
