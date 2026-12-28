@@ -1151,7 +1151,7 @@
   },
   {
    "id": "Q-046",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk A review of C-20261228T0412Z-Q-044: the no-prior replay was overconfident in 2026 (best sigma 20 against 12-18 earlier) and had its lowest difficulty-adjusted skill.",
    "pillar": "teams",
@@ -1160,8 +1160,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-28T16:35Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261228T1608Z-Q-046"
   },
   {
    "id": "Q-047",
