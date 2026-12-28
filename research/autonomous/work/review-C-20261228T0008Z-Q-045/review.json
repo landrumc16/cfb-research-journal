@@ -1,0 +1,98 @@
+{
+ "coverage": {
+  "2016": {
+   "fbs_teams": 128,
+   "missing_special_teams": []
+  },
+  "2017": {
+   "fbs_teams": 130,
+   "missing_special_teams": []
+  },
+  "2018": {
+   "fbs_teams": 130,
+   "missing_special_teams": []
+  },
+  "2019": {
+   "fbs_teams": 130,
+   "missing_special_teams": []
+  },
+  "2020": {
+   "fbs_teams": 127,
+   "missing_special_teams": []
+  },
+  "2021": {
+   "fbs_teams": 130,
+   "missing_special_teams": []
+  },
+  "2022": {
+   "fbs_teams": 131,
+   "missing_special_teams": []
+  },
+  "2023": {
+   "fbs_teams": 133,
+   "missing_special_teams": []
+  },
+  "2024": {
+   "fbs_teams": 134,
+   "missing_special_teams": []
+  },
+  "2026": {
+   "fbs_teams": 138,
+   "missing_special_teams": []
+  }
+ },
+ "fbs_only": {
+  "2016": {
+   "A_share": 0.0431,
+   "sd_margin": 11.63
+  },
+  "2017": {
+   "A_share": 0.0302,
+   "sd_margin": 11.8
+  },
+  "2018": {
+   "A_share": 0.0245,
+   "sd_margin": 11.74
+  },
+  "2019": {
+   "A_share": 0.0175,
+   "sd_margin": 12.25
+  },
+  "2020": {
+   "A_share": 0.0316,
+   "sd_margin": 12.6
+  },
+  "2021": {
+   "A_share": 0.0184,
+   "sd_margin": 11.58
+  },
+  "2022": {
+   "A_share": 0.0201,
+   "sd_margin": 10.42
+  },
+  "2023": {
+   "A_share": 0.0245,
+   "sd_margin": 10.64
+  },
+  "2024": {
+   "A_share": 0.0063,
+   "sd_margin": 11.07
+  },
+  "2026": {
+   "A_share": 0.0365,
+   "sd_margin": 10.06
+  }
+ },
+ "fbs_only_summary": {
+  "A_2026": 0.0365,
+  "A_range_2016_2024": [
+   0.0063,
+   0.0431
+  ],
+  "sd_margin_2026": 10.06,
+  "sd_margin_range_2016_2024": [
+   10.42,
+   12.6
+  ]
+ }
+}

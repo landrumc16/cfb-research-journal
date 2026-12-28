@@ -1145,7 +1145,33 @@
    "id": "C-20261228T0412Z-Q-044-S1",
    "status": "backlog",
    "origin": "C-20261228T0412Z-Q-044",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-28T12:09:43Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+  },
+  {
+   "id": "Q-046",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk A review of C-20261228T0412Z-Q-044: the no-prior replay was overconfident in 2026 (best sigma 20 against 12-18 earlier) and had its lowest difficulty-adjusted skill.",
+   "pillar": "teams",
+   "question": "Was FBS team form less stable within the 2026 regular season than in 2016-2024: across teams, how strongly did margin per game in weeks 1-7 correlate with margin per game in weeks 8-14 (FBS-vs-FBS games, schedule-unadjusted and ridge-adjusted within each half), 2025 excluded? Preregister; 2026 counts as notable outside the 2016-2024 range.",
+   "relevance": "Unstable form would explain why season-to-date ratings forecast 2026 poorly, and affects how much weight recent games deserve.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 2
+  },
+  {
+   "id": "Q-047",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-28, following C-20261228T0808Z-Q-045-S1 (2026 strength spread).",
+   "pillar": "competition",
+   "question": "Did 2026 have more FBS upsets by a fixed pregame measure than 2016-2024: the share of FBS-vs-FBS regular-season games in weeks 5-14 won by the team with the worse season-to-date scoring margin per game (schedule-unadjusted, games before the week only), with ties in the measure excluded, 2025 excluded? Preregister.",
+   "relevance": "A model-free upset rate checks the replay-based finding that 2026 results departed more than usual from season-to-date form.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

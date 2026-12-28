@@ -1,0 +1,14 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran st_share.py (python3 -I, repo root): st_share.json byte-identical (sha256 fc2c6661...18cd, matching the record); git status clean afterwards. Overlay matched production main c1b16f9e by git ls-tree hashes (no stale files).",
+  "Preregistration (6a148ad7, 00:11:20Z) committed before the filing commit (e7a2eb89, 00:12:05Z); rule matches. Special-teams inputs are the D4 regular-season-only files; 2025 is asserted out in the reused season().",
+  "No named school or person is asserted; league-level statistics labelled D; no team rankings are published.",
+  "Coverage check (work/review-C-20261228T0008Z-Q-045/review.py, review.json sha256 91729864...1b90): every FBS team in team-games has a special-teams row in every season (no join losses).",
+  "Contrary check, FBS-vs-FBS margins only (FCS games excluded): A = 0.0365 in 2026 against 0.0063 to 0.0431 in 2016-2024, still inside the range (verdict unchanged); the across-team SD of margin per game is 10.06 in 2026 against 10.42 to 12.6, still the smallest of the ten seasons.",
+  "Publication block: says no more than the claims; approved."
+ ],
+ "notes": "Upheld. The result reproduces, has full team coverage, and does not depend on including FCS games; the observation that 2026 had the narrowest spread of team margins also holds on FBS-only margins.",
+ "corrections": [],
+ "publication_check": "approved"
+}
