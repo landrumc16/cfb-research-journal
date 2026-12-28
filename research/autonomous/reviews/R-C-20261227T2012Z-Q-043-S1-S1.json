@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); two stale copies (data/postseason-announced-2026.json, data/season-2026-report.json; neither an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran similar.py (python3 -I, repo root): similar.json byte-identical (sha256 510884e0...5829, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261227T2012Z-Q-043-S1-S1/preregistration.md) is in commit 11c9aaef (20:14:27Z), before the result commit d21579e7 (20:16:13Z).",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown. Claim 3 cites this desk's earlier review output, which is computed data (D), not narrative.",
+  "Contrary check (research/autonomous/work/review-C-20261227T2012Z-Q-043-S1-S1/review_checks.py), robustness to a few large margins in the same similar-strength games at penalty 1.0: the 2026 median is 6.34 and the 10% trimmed mean 6.28 (mean 6.96), against 2016-2024 medians of 0.39 to 5.28 and trimmed means of 1.91 to 4.10. The 2026 home win rate in these games was 0.716 against 0.560 to 0.632 in every earlier season. The high 2026 value is not driven by outliers."
+ ],
+ "notes": "Upheld. The inconclusive verdict follows the preregistered rule, and the 2026 pattern is robust to outliers and visible in raw home win rates (0.716, the highest by about 8 points). The publication's 'not just stronger teams hosting weaker ones, but a real change is not shown' fits; approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261227T2012Z-Q-043-S1-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-28T00:11:00.290677+00:00"
+}

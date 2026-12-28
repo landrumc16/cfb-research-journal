@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-27 20:16 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-28 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261227T2012Z-Q-043-S1-S1 | competition | Does the 2026 non-conference home edge (FBS-vs-FBS regular season) shrink when ratings are fitted without shri | inconclusive | researcher_finding |
+| C-20261227T2012Z-Q-043-S1-S1 | competition | Does the 2026 non-conference home edge (FBS-vs-FBS regular season) shrink when ratings are fitted without shri | inconclusive | independently_reviewed |
 | C-20261227T1608Z-Q-042 | accountability | In the archived 2026 production forecasts (weeks 9-15, regular-season FBS-vs-FBS games), did teams coming off  | suspended | researcher_finding |
 | C-20261227T1212Z-Q-043-S1 | competition | Is the rise in the fitted FBS home edge from 2021 to 2026 present within conference games only (where home-and | inconclusive | reviewed_with_qualifications |
 | C-20261227T0808Z-Q-043 | competition | How large was FBS home-field advantage in each regular season 2016-2024 and 2026, estimated by a per-season ri | inconclusive | reviewed_with_qualifications |
@@ -86,7 +86,7 @@ Generated 2026-12-27 20:16 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261227T2012Z-Q-043-S1-S1** (inconclusive, researcher_finding): Restricting to non-conference games between teams of similar strength did not make 2026's unusual home edge go away. In 88 such 2026 games, home teams beat their leave-this-game-out ratings by 6.96 points (CI 3.68 to 10.2), above every 2016-2024 season (1.91 to 4.88) but with an interval that overlaps them, so the preregistered rule gives inconclusive. With almost no rating shrinkage the 2026 value was 5.6 (CI 2.3 to 8.99), again the highest except for the 22-game 2020 season. A pure mismatch artefact looks unlikely, but a real 2026 rise is not shown.
+- **C-20261227T2012Z-Q-043-S1-S1** (inconclusive, independently_reviewed): Restricting to non-conference games between teams of similar strength did not make 2026's unusual home edge go away. In 88 such 2026 games, home teams beat their leave-this-game-out ratings by 6.96 points (CI 3.68 to 10.2), above every 2016-2024 season (1.91 to 4.88) but with an interval that overlaps them, so the preregistered rule gives inconclusive. With almost no rating shrinkage the 2026 value was 5.6 (CI 2.3 to 8.99), again the highest except for the 22-game 2020 season. A pure mismatch artefact looks unlikely, but a real 2026 rise is not shown.
 - **C-20261227T1608Z-Q-042** (suspended, researcher_finding): Too few games to judge. Of 976 archived 2026 forecasts, 269 match regular-season FBS-vs-FBS games (weeks 10-14), and only 23 pit a team coming off a bye against one on normal rest, below the preset minimum of 30, so the comparison was not computed and the item is suspended. The archive starts at week 9, after most byes have been taken. Descriptively, home teams in games where both sides had normal rest finished 0.81 points below the forecast on average (238 games). The question can be revisited once more archived forecasts accumulate in 2027.
 - **C-20261227T1212Z-Q-043-S1** (inconclusive, reviewed_with_qualifications): The recent rise in FBS home-field edge is not clearly present within conference games. Estimated separately, the home edge in conference games went 1.65, 1.92, 2.61, 3.1 and 2.78 points from 2021 to 2026, a slope of 0.257 a season (CI -0.038 to 0.569), so the preregistered rule gives inconclusive; its 2021-2026 average was only 0.21 above 2016-2020 (CI -0.643 to 0.992). The 2026 jump comes from non-conference games, where the fitted home edge was 7.21 (CI 5.395 to 9.852) against 2.1 to 4.9 in earlier seasons; there, stronger teams usually host, so home edge and team strength are hard to separate.
 - **C-20261227T0808Z-Q-043** (inconclusive, reviewed_with_qualifications): Home-field advantage in 2026 FBS games was the largest of the ten retained seasons by point estimate but not clearly outside the usual range. A per-season rating fit gives the 2026 home team a 3.66-point edge (CI 2.68 to 4.80) against 1.15 to 3.43 in 2016-2024 (average 2.57); the interval overlaps the range, so the preregistered rule gives inconclusive. The 2020 season had the smallest edge (1.15, CI -0.14 to 2.41); without it the earlier range is 2.08 to 3.43. The estimates have risen since 2021 (2.08, 2.26, 2.90, 3.43, 3.66).

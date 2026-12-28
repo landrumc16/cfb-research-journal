@@ -1,0 +1,72 @@
+{
+ "2016": {
+  "n": 87,
+  "mean": 3.71,
+  "median": 3.62,
+  "trimmed_mean_10pct": 3.87,
+  "home_win_rate": 0.632
+ },
+ "2017": {
+  "n": 76,
+  "mean": 1.96,
+  "median": 2.83,
+  "trimmed_mean_10pct": 2.51,
+  "home_win_rate": 0.592
+ },
+ "2018": {
+  "n": 81,
+  "mean": 2.71,
+  "median": 1.26,
+  "trimmed_mean_10pct": 2.8,
+  "home_win_rate": 0.58
+ },
+ "2019": {
+  "n": 75,
+  "mean": 2.36,
+  "median": 0.39,
+  "trimmed_mean_10pct": 2.23,
+  "home_win_rate": 0.56
+ },
+ "2020": {
+  "n": 25,
+  "mean": 3.1,
+  "median": 5.14,
+  "trimmed_mean_10pct": 2.97,
+  "home_win_rate": 0.56
+ },
+ "2021": {
+  "n": 85,
+  "mean": 3.43,
+  "median": 5.28,
+  "trimmed_mean_10pct": 3.92,
+  "home_win_rate": 0.588
+ },
+ "2022": {
+  "n": 98,
+  "mean": 1.91,
+  "median": 1.92,
+  "trimmed_mean_10pct": 1.91,
+  "home_win_rate": 0.571
+ },
+ "2023": {
+  "n": 93,
+  "mean": 3.18,
+  "median": 4.88,
+  "trimmed_mean_10pct": 3.62,
+  "home_win_rate": 0.591
+ },
+ "2024": {
+  "n": 81,
+  "mean": 4.88,
+  "median": 1.93,
+  "trimmed_mean_10pct": 4.1,
+  "home_win_rate": 0.58
+ },
+ "2026": {
+  "n": 88,
+  "mean": 6.96,
+  "median": 6.34,
+  "trimmed_mean_10pct": 6.28,
+  "home_win_rate": 0.716
+ }
+}
