@@ -1,0 +1,12 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran bye_forecasts.py (python3 -I, repo root): bye_forecasts.json byte-identical (sha256 b77d4d4f...82ee, matching the record); git status clean afterwards. Overlay checked against production main f0cacc86 by git ls-tree hashes first (one unrelated stale file refreshed).",
+  "Preregistration (15a29c20, 16:13:57Z) committed before the filing commit (eb2d3b40, 16:15:10Z); the alias fix is disclosed in the script as applied before any residual was printed. Only regular-season team-game rows are used; forecasts are evaluated, nothing is fitted (R-POST respected).",
+  "No named school, game or person is asserted as fact beyond counts; claims are labelled D.",
+  "Independent match check (work/review-C-20261227T1608Z-Q-042/review.py, review.json sha256 fc518707...f279): 269 forecasts match regular-season FBS-vs-FBS games, as in the finding. The only forecast with two FBS teams left unmatched is Army vs Navy (week 15), which is not in the 2026 team-game data (derived 2026-12-06). Unmatched forecasts by week: {'9': 20, '10': 259, '11': 256, '12': 103, '13': 35, '14': 23, '15': 11}.",
+  "Rest recomputed from calendar dates instead of rounded timestamps gives 22 bye-vs-normal games (the finding: 23); either way below the preregistered 30, so the suspension is robust to the rest definition."
+ ],
+ "notes": "Upheld. The suspension is correct and robust: fewer than 30 bye-vs-normal games exist in the archive under either rest computation, because the archive starts at week 9. Small category differences (short weeks) come from timestamp rounding and do not affect the verdict.",
+ "corrections": []
+}

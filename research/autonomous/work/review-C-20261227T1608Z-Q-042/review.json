@@ -1,0 +1,27 @@
+{
+ "forecasts": 976,
+ "matched_fbs_vs_fbs": 269,
+ "both_teams_fbs_but_unmatched": [
+  [
+   "401862844",
+   15,
+   "Army",
+   "Navy"
+  ]
+ ],
+ "unmatched_by_week": {
+  "9": 20,
+  "10": 259,
+  "11": 256,
+  "12": 103,
+  "13": 35,
+  "14": 23,
+  "15": 11
+ },
+ "rest_pairs_calendar_dates": {
+  "bye+bye": 4,
+  "bye+normal": 22,
+  "normal+normal": 240,
+  "normal+short": 3
+ }
+}

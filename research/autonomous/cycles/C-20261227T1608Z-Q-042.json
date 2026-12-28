@@ -148,5 +148,12 @@
  "started_at": "2026-12-27T16:08:37+00:00",
  "finished_at": "2026-12-27T16:45:00+00:00",
  "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
- "status": "researcher_finding"
+ "status": "independently_reviewed",
+ "review_history": [
+  {
+   "review": "R-C-20261227T1608Z-Q-042",
+   "outcome": "upheld",
+   "reviewed_at": "2026-12-28T04:09:16.489717+00:00"
+  }
+ ]
 }

@@ -1103,7 +1103,9 @@
    "relevance": "Tells whether 2026 was an unusually upset-prone season, which matters for reading 2026 forecasts and rankings.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 2
+   "urgency": 2,
+   "claimed_at": "2026-12-28T04:09:33Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-045",
