@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); one stale copy (data/postseason-announced-2026.json, not an input) refreshed by deleting it and re-running the overlay.",
+  "Re-ran predictability.py (python3 -I, repo root): predictability.json byte-identical (sha256 67f4649f...2f0c, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261228T0412Z-Q-044/preregistration.md) is in commit 24ddb187 (04:09:33Z), before the result commit 5cec7a1f (04:10:41Z).",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261228T0412Z-Q-044/review_checks.py), using the finding's replay with predicted margins kept: (a) Brier skill against a constant forecast at each season's home-win rate was 0.137 in 2026 against 0.170 (2022) to 0.263 (2018) in 2016-2024, the lowest; (b) the best fixed sigma was 20 in 2026 against 12-18 earlier, and refitting sigma lowers 2026 Brier only to 0.2109, so the preset sigma of 16 is not what makes 2026 look hard; (c) the share of games the replay itself forecast within 7 points was 0.451 in 2026, ordinary (0.412-0.588).",
+  "From predictability.json: margin error relative to the size of games (MAE divided by mean absolute margin) was 0.860 in 2026 against 0.773-0.833 in 2016-2021 and 2023-2024, and 0.870 in 2022. Relative to how close games were, 2026 margins were among the hardest to predict."
+ ],
+ "notes": "Qualified. The inconclusive primary verdict follows the preregistered rule. But the finding's interpretation, that 2026's higher Brier score 'reflects closer games more than worse predictions' and that 'margins were no harder to predict', does not hold up: the replay did not forecast more close games in 2026 than usual, its difficulty-adjusted skill was the lowest of the ten seasons, its predictions were overconfident (best sigma 20), and its margin error was high relative to the size of 2026 margins. 2026 results departed more from season-to-date form than usual in this replay. Publication revised.",
+ "corrections": [
+  "Summary and evidence_against item 2: the higher 2026 Brier score is not explained by closer games alone; the replay forecast an ordinary share of close games (0.451), its Brier skill against a home-rate baseline was the lowest of the ten seasons (0.137 vs 0.170-0.263), and its margin error relative to mean absolute margin was 0.860 (second highest after 2022's 0.870) [D, review_checks.json; predictability.json].",
+  "Claim 2: margin error was inside the 2016-2024 range in points, but not relative to the size of 2026 margins [D]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026 FBS results were among the hardest of recent seasons to predict from season-to-date form",
+  "summary": "A replay model working only from each season's results so far called 2026 winners less well than in any season from 2016 to 2024 (2025 not examined), and its margin errors were large relative to how close games were, though the gap is within normal variation on the preset test. 2026 results departed more than usual from teams' form. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261228T0412Z-Q-044",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-28T08:10:36.403289+00:00"
+}
