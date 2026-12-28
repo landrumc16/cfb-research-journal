@@ -1095,7 +1095,7 @@
   },
   {
    "id": "Q-044",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-27: 2026 regular season complete; reviewed findings on home edge, rest and talent use the replay or per-season fits; no cycle has measured 2026 game-level predictability.",
    "pillar": "accountability",
@@ -1104,8 +1104,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-28T04:09:33Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261228T0412Z-Q-044"
   },
   {
    "id": "Q-045",
@@ -1131,6 +1131,18 @@
    "id": "C-20261228T0008Z-Q-045-S1",
    "status": "backlog",
    "origin": "C-20261228T0008Z-Q-045",
+   "depth": 1
+  },
+  {
+   "pillar": "accountability",
+   "question": "Is the higher 2026 Brier score in the no-prior replay explained by closer games: does 2026 remain the hardest season after stratifying by the replay's predicted margin (bands 0-7, 7-14, 14+), weeks 5-14, 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates game closeness from model difficulty in 2026 predictability.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261228T0412Z-Q-044-S1",
+   "status": "backlog",
+   "origin": "C-20261228T0412Z-Q-044",
    "depth": 1
   }
  ]

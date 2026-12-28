@@ -1,0 +1,107 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 524,
+   "brier_no_prior": 0.1937,
+   "mae_no_prior": 13.85,
+   "mean_abs_margin": 16.98,
+   "brier_with_prior": 0.1899,
+   "mae_with_prior": 13.61
+  },
+  "2017": {
+   "games": 538,
+   "brier_no_prior": 0.1803,
+   "mae_no_prior": 13.01,
+   "mean_abs_margin": 16.84,
+   "brier_with_prior": 0.1788,
+   "mae_with_prior": 12.83
+  },
+  "2018": {
+   "games": 534,
+   "brier_no_prior": 0.1794,
+   "mae_no_prior": 13.14,
+   "mean_abs_margin": 16.58,
+   "brier_with_prior": 0.1688,
+   "mae_with_prior": 12.71
+  },
+  "2019": {
+   "games": 535,
+   "brier_no_prior": 0.1797,
+   "mae_no_prior": 13.31,
+   "mean_abs_margin": 17.16,
+   "brier_with_prior": 0.1763,
+   "mae_with_prior": 12.85
+  },
+  "2020": {
+   "games": 391,
+   "brier_no_prior": 0.1919,
+   "mae_no_prior": 13.76,
+   "mean_abs_margin": 16.71,
+   "brier_with_prior": 0.1836,
+   "mae_with_prior": 13.23
+  },
+  "2021": {
+   "games": 526,
+   "brier_no_prior": 0.1953,
+   "mae_no_prior": 13.5,
+   "mean_abs_margin": 16.51,
+   "brier_with_prior": 0.1897,
+   "mae_with_prior": 13.13
+  },
+  "2022": {
+   "games": 523,
+   "brier_no_prior": 0.2047,
+   "mae_no_prior": 12.75,
+   "mean_abs_margin": 14.65,
+   "brier_with_prior": 0.2004,
+   "mae_with_prior": 12.46
+  },
+  "2023": {
+   "games": 533,
+   "brier_no_prior": 0.1913,
+   "mae_no_prior": 13.03,
+   "mean_abs_margin": 15.64,
+   "brier_with_prior": 0.1841,
+   "mae_with_prior": 12.68
+  },
+  "2024": {
+   "games": 548,
+   "brier_no_prior": 0.1922,
+   "mae_no_prior": 12.54,
+   "mean_abs_margin": 15.2,
+   "brier_with_prior": 0.1897,
+   "mae_with_prior": 12.35
+  },
+  "2026": {
+   "games": 559,
+   "brier_no_prior": 0.2123,
+   "mae_no_prior": 12.64,
+   "mean_abs_margin": 14.7
+  }
+ },
+ "primary_brier": {
+  "2026": 0.2123,
+  "ci95_2026": [
+   0.1992,
+   0.2252
+  ],
+  "range_2016_2024": [
+   0.1794,
+   0.2047
+  ],
+  "verdict": "inconclusive"
+ },
+ "secondary_mae": {
+  "2026": 12.64,
+  "ci95_2026": [
+   11.8022,
+   13.4331
+  ],
+  "range_2016_2024": [
+   12.54,
+   13.85
+  ],
+  "verdict": "contradicted"
+ },
+ "preregistered_verdict": "inconclusive"
+}
