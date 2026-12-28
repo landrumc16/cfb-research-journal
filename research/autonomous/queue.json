@@ -1107,7 +1107,7 @@
   },
   {
    "id": "Q-045",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20261226T1225Z-Q-032 (special teams persist weakly) and the D4 regular-season-only special-teams counts for 2026.",
    "pillar": "teams",
@@ -1115,7 +1115,9 @@
    "relevance": "Says whether special teams mattered more or less in 2026 than usual.",
    "value": 1,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-28T00:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
