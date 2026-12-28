@@ -1,0 +1,104 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 719,
+   "rating_sd_pen001": 14.169,
+   "rating_sd_pen1": 12.035,
+   "resid_sd": 13.96,
+   "home_edge": 2.34,
+   "points_per_team_game": 29.08,
+   "relative_rating_sd": 0.4872
+  },
+  "2017": {
+   "games": 736,
+   "rating_sd_pen001": 14.777,
+   "rating_sd_pen1": 12.426,
+   "resid_sd": 12.863,
+   "home_edge": 2.36,
+   "points_per_team_game": 27.904,
+   "relative_rating_sd": 0.5296
+  },
+  "2018": {
+   "games": 733,
+   "rating_sd_pen001": 14.036,
+   "rating_sd_pen1": 11.969,
+   "resid_sd": 13.006,
+   "home_edge": 2.18,
+   "points_per_team_game": 28.357,
+   "relative_rating_sd": 0.495
+  },
+  "2019": {
+   "games": 734,
+   "rating_sd_pen001": 15.132,
+   "rating_sd_pen1": 12.973,
+   "resid_sd": 12.643,
+   "home_edge": 2.72,
+   "points_per_team_game": 27.907,
+   "relative_rating_sd": 0.5422
+  },
+  "2020": {
+   "games": 508,
+   "rating_sd_pen001": 13.69,
+   "rating_sd_pen1": 10.636,
+   "resid_sd": 12.396,
+   "home_edge": 0.77,
+   "points_per_team_game": 28.751,
+   "relative_rating_sd": 0.4762
+  },
+  "2021": {
+   "games": 732,
+   "rating_sd_pen001": 13.467,
+   "rating_sd_pen1": 11.563,
+   "resid_sd": 13.039,
+   "home_edge": 1.69,
+   "points_per_team_game": 27.473,
+   "relative_rating_sd": 0.4902
+  },
+  "2022": {
+   "games": 734,
+   "rating_sd_pen001": 13.427,
+   "rating_sd_pen1": 11.163,
+   "resid_sd": 13.027,
+   "home_edge": 1.8,
+   "points_per_team_game": 27.169,
+   "relative_rating_sd": 0.4942
+  },
+  "2023": {
+   "games": 750,
+   "rating_sd_pen001": 13.175,
+   "rating_sd_pen1": 11.122,
+   "resid_sd": 12.845,
+   "home_edge": 2.52,
+   "points_per_team_game": 26.702,
+   "relative_rating_sd": 0.4934
+  },
+  "2024": {
+   "games": 752,
+   "rating_sd_pen001": 13.904,
+   "rating_sd_pen1": 11.524,
+   "resid_sd": 12.836,
+   "home_edge": 2.97,
+   "points_per_team_game": 26.794,
+   "relative_rating_sd": 0.5189
+  },
+  "2026": {
+   "games": 774,
+   "rating_sd_pen001": 14.653,
+   "rating_sd_pen1": 11.48,
+   "resid_sd": 12.59,
+   "home_edge": 3.07,
+   "points_per_team_game": 25.997,
+   "relative_rating_sd": 0.5636
+  }
+ },
+ "ci95_rating_sd_2026": [
+  14.037,
+  16.923
+ ],
+ "range_rating_sd_2016_2024": [
+  13.175,
+  15.132
+ ],
+ "preregistered_verdict": "contradicted",
+ "note": "bootstrap resamples games with replacement, which adds estimation noise to ratings; the CI is indicative"
+}

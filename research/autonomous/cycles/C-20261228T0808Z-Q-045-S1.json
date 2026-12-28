@@ -1,0 +1,158 @@
+{
+ "cycle_id": "C-20261228T0808Z-Q-045-S1",
+ "item_id": "C-20261228T0008Z-Q-045-S1",
+ "question": "Was the 2026 FBS spread of margin per game (SD 9.71, the smallest of 2016-2024 and 2026) matched by a smaller spread of team strength (ridge ratings, FBS-vs-FBS games, near-zero penalty) or only by lower scoring (spread of margin relative to points per game), regular season, 2025 excluded? Preregister.",
+ "pillar": "competition",
+ "relevance": "Separates competitive balance from the lower-scoring 2026 environment.",
+ "existing_knowledge": [
+  "C-20261228T0008Z-Q-045 (awaiting review): across-team SD of margin per game 9.71 in 2026, smallest of the retained seasons (all regular-season games including FCS opponents).",
+  "C-20261226T1608Z-Q-040 (qualified): 2026 lowest points per game of the retained seasons.",
+  "Reviews of C-20261227T1212Z-Q-043-S1 and C-20261227T0808Z-Q-043: ridge penalty changes estimated levels, so a near-zero penalty is used here."
+ ],
+ "expected_value": "Tells readers whether 2026 had more evenly matched teams or simply fewer points.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered rating spreads computed per season and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261228T0808Z-Q-045-S1/preregistration.md",
+ "hypothesis": "H: 2026 teams were more evenly matched. Supported if the 2026 95% CI of the SD of team ratings lies entirely below the 2016-2024 minimum; contradicted if the 2026 point estimate lies inside the 2016-2024 range; inconclusive otherwise.",
+ "method": "strength_spread.py reuses games() and ridge() from the Q-025-S1 replay to fit one rating set per season on FBS-vs-FBS regular-season games (penalty 0.01 primary, 1.0 secondary, home edge fitted), takes the SD of ratings, and divides it by league points per FBS-vs-FBS team-game; 2026 game bootstrap with refitting (2,000 reps, seed 20261228). A leftover no-op placeholder line was removed after the run; the output was byte-identical on re-running.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "2026 FBS teams were not more evenly matched in strength than in earlier seasons. The spread of fitted team ratings in FBS-vs-FBS games was 14.65 points (SD) in 2026, inside the 2016-2024 range of 13.18 to 15.13, so the preregistered rule gives contradicted; with heavier rating shrinkage it was 11.48, also inside its range (10.64 to 12.97). Measured against the lower 2026 scoring, the spread of strength was the widest of the ten seasons (0.56 of points per team-game, against 0.48 to 0.54). The smaller 2026 spread of margins in the earlier finding is therefore not a sign of greater balance among FBS teams; it may come from schedules, including games against FCS opponents, which this cycle does not test.",
+ "claims": [
+  {
+   "text": "The SD of FBS team ratings (ridge, penalty 0.01, FBS-vs-FBS regular-season games) was 14.653 points in 2026 (game-bootstrap CI 14.037 to 16.923) against 13.175 to 15.132 in 2016-2024; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0808Z-Q-045-S1/strength_spread.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.rating_sd_pen001, ci95_rating_sd_2026, range_rating_sd_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "At penalty 1.0 the 2026 rating SD was 11.480 against 10.636 to 12.973 in 2016-2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0808Z-Q-045-S1/strength_spread.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.rating_sd_pen1"
+    }
+   ]
+  },
+  {
+   "text": "Relative to league points per FBS-vs-FBS team-game, the 2026 rating SD was 0.5636, above every 2016-2024 season (0.4762 to 0.5422).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0808Z-Q-045-S1/strength_spread.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.relative_rating_sd"
+    }
+   ]
+  },
+  {
+   "text": "Why the across-team spread of margin per game over all games was smallest in 2026 while the FBS strength spread was ordinary is unknown; schedule composition, including FCS opponents, is untested here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0808Z-Q-045-S1/strength_spread.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher inference; FCS games not analysed"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The 2026 rating spread sits in the middle of the 2016-2024 range at both penalties [D]."
+ ],
+ "evidence_against": [
+  "Rating SD includes estimation noise, which depends on schedule connectivity; seasons with more cross-conference games may show different noise [I].",
+  "The bootstrap resamples games with replacement, which adds noise to ratings, so the CI is indicative only [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261228T0808Z-Q-045-S1/strength_spread.json",
+   "sha256": "55c92fe4d986f9a96ace18c63eade6a6d36d0f2df3cd8b47f320e182092656ee",
+   "role": "output of strength_spread.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261228T0808Z-Q-045-S1/strength_spread.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The source of the smaller 2026 spread of margin per game (schedules, FCS games)."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "2026 FBS teams were not more evenly matched than in recent seasons",
+  "summary": "The spread of team strength among FBS teams in 2026 games against each other was within the range of 2016-2024 (2025 not examined), and relative to the lower scoring it was the widest. So 2026's narrower range of team scoring margins does not show greater balance among FBS teams; schedules may explain it, which is still open.",
+  "categories": [
+   "history",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-28T08:08:35+00:00",
+ "finished_at": "2026-12-28T08:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
