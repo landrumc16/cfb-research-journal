@@ -1,0 +1,81 @@
+{
+ "by_season": {
+  "2016": {
+   "rating_sd": 14.169,
+   "split_half_r": 0.728,
+   "reliability": 0.843,
+   "true_sd_est": 13.007
+  },
+  "2017": {
+   "rating_sd": 14.777,
+   "split_half_r": 0.78,
+   "reliability": 0.877,
+   "true_sd_est": 13.835
+  },
+  "2018": {
+   "rating_sd": 14.036,
+   "split_half_r": 0.753,
+   "reliability": 0.859,
+   "true_sd_est": 13.007
+  },
+  "2019": {
+   "rating_sd": 15.132,
+   "split_half_r": 0.799,
+   "reliability": 0.888,
+   "true_sd_est": 14.261
+  },
+  "2020": {
+   "rating_sd": 13.69,
+   "split_half_r": 0.516,
+   "reliability": 0.681,
+   "true_sd_est": 11.296
+  },
+  "2021": {
+   "rating_sd": 13.467,
+   "split_half_r": 0.729,
+   "reliability": 0.843,
+   "true_sd_est": 12.367
+  },
+  "2022": {
+   "rating_sd": 13.427,
+   "split_half_r": 0.73,
+   "reliability": 0.844,
+   "true_sd_est": 12.334
+  },
+  "2023": {
+   "rating_sd": 13.175,
+   "split_half_r": 0.731,
+   "reliability": 0.844,
+   "true_sd_est": 12.107
+  },
+  "2024": {
+   "rating_sd": 13.904,
+   "split_half_r": 0.764,
+   "reliability": 0.866,
+   "true_sd_est": 12.94
+  },
+  "2026": {
+   "rating_sd": 14.653,
+   "split_half_r": 0.787,
+   "reliability": 0.881,
+   "true_sd_est": 13.752
+  }
+ },
+ "true_sd_2026": 13.752,
+ "true_sd_range_2016_2024": [
+  11.296,
+  14.261
+ ],
+ "fbs_only_margin_sd_from_review_of_Q045": {
+  "A_2026": 0.0365,
+  "A_range_2016_2024": [
+   0.0063,
+   0.0431
+  ],
+  "sd_margin_2026": 10.06,
+  "sd_margin_range_2016_2024": [
+   10.42,
+   12.6
+  ]
+ }
+}

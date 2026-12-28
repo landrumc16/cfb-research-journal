@@ -1,0 +1,19 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran strength_spread.py (python3 -I, repo root): strength_spread.json byte-identical (sha256 55c92fe4...56ee, matching the record); git status clean afterwards. Overlay checked against production main 70d09cb1 by git ls-tree hashes first (three unrelated stale files refreshed).",
+  "Preregistration (f6fddfcc, 08:10:55Z) committed before the filing commit (0c090def, 08:12:27Z); rule matches. games() asserts 2025 out.",
+  "No named school or person is asserted; league-level statistics labelled D.",
+  "Contrary check, estimation noise (work/review-C-20261228T0808Z-Q-045-S1/review.py, review.json sha256 5a1d7650...2c18): split-half reliability of ratings (20 random half-splits per season) is 0.88 in 2026 against 0.68 (2020) to 0.89 in 2016-2024; the noise-corrected strength SD is 13.752 in 2026 against 11.296 to 14.261, still inside the range. The verdict holds.",
+  "Interpretation check: the summary suggests the narrow 2026 spread of margins 'may come from schedules, including games against FCS opponents'. The desk B review of C-20261228T0008Z-Q-045 found that with FBS-vs-FBS margins only, 2026 is still the narrowest season (SD 10.06 against 10.42 to 12.6), so FCS games do not explain it; a schedule explanation within FBS (teams facing opponents nearer their own level) remains open.",
+  "Publication block: 'schedules may explain it, which is still open' stays accurate and does not mention FCS games; approved."
+ ],
+ "notes": "Qualified. The result reproduces and survives a noise correction: 2026 FBS teams were not more evenly matched. One interpretive sentence needs correcting: FCS games cannot explain the narrow 2026 margin spread, since it persists in FBS-only games.",
+ "corrections": [
+  "Summary, last sentence: games against FCS opponents do not explain the smaller 2026 spread of margins; it persists with FBS-vs-FBS games only (SD 10.06 against 10.42-12.60; review of C-20261228T0008Z-Q-045). Schedules within FBS remain a possible explanation [D]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20261228T0808Z-Q-045-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-28T20:10:01.880500+00:00"
+}
