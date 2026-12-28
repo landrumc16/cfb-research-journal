@@ -1,0 +1,197 @@
+{
+ "cycle_id": "C-20261228T2012Z-Q-047",
+ "item_id": "Q-047",
+ "question": "Did 2026 have more FBS upsets by a fixed pregame measure than 2016-2024: the share of FBS-vs-FBS regular-season games in weeks 5-14 won by the team with the worse season-to-date scoring margin per game (schedule-unadjusted, games before the week only), with ties in the measure excluded, 2025 excluded? Preregister.",
+ "pillar": "competition",
+ "relevance": "A model-free upset rate checks the replay-based finding that 2026 results departed more than usual from season-to-date form.",
+ "existing_knowledge": [
+  "C-20261228T0412Z-Q-044 and C-20261228T1212Z-Q-044-S1 (desk B; reviewed by desk A): in the no-prior replay 2026 had the worst band-standardised Brier score of ten seasons, overlapping the range, with confident forecasts failing most.",
+  "Desk A's review of C-20261228T0412Z-Q-044: 2026 had the lowest difficulty-adjusted skill."
+ ],
+ "expected_value": "Confirms or questions the replay-based picture with a measure that uses no model at all.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not opened (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Per-season upset rate with the 2026 interval compared with the 2016-2024 range under the preregistered rule; site, gap and half-season splits reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: 2026 had more upsets. Supported if the 2026 upset rate's 95% CI lower bound exceeds the 2016-2024 maximum; contradicted if the 2026 point estimate lies within or below the 2016-2024 range; inconclusive otherwise.",
+ "method": "upsets.py computes for each FBS team its mean scoring margin in FBS-vs-FBS regular-season games before each week, and for each game in weeks 5-14 where both teams have at least two prior FBS games, unequal measures and no tie, records whether the team with the lower measure won; week-block bootstrap for 2026 (2,000 reps, seed 20261228). One coding fix (JSON serialisation of a numpy integer) was made after the first run failed and before any output was read.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "By a simple model-free measure, 2026 had the most FBS upsets of the ten seasons, but not clearly beyond the usual range. The team with the worse season-to-date scoring margin won 33.9% of 558 FBS games in weeks 5-14 (CI 30.6% to 36.9%), against 27.7% to 33.1% in 2016-2024, so the preregistered rule gives inconclusive. The difference was clearest in lopsided-looking games: when the margin gap was 10 points or more, underdogs won 29.4% in 2026 against 19.6% to 24.6% in every earlier season, matching the replay finding that confident 2026 forecasts failed most.",
+ "claims": [
+  {
+   "text": "In 558 FBS-vs-FBS regular-season games in weeks 5-14 of 2026, the team with the lower season-to-date scoring margin per game won 0.3387 of the time (week-block CI 0.3062 to 0.3686), against 0.2767 (2020) to 0.3308 (2021) in 2016-2024; the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.json",
+     "label": "D",
+     "stance": "for",
+     "note": "upset_rate_2026, ci95_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "When the measure differed by 10 or more points (299 games in 2026), the lower team won 0.294 of 2026 games against 0.196 to 0.246 in 2016-2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.gap_10_plus"
+    }
+   ]
+  },
+  {
+   "text": "Upset rates were 0.366 in weeks 5-9 and 0.31 in weeks 10-14 of 2026; with the lower team at home they were 0.406 and away 0.275.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.2026"
+    }
+   ]
+  },
+  {
+   "text": "Why lopsided-looking 2026 games produced more upsets is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never opened; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 has the highest upset rate overall and in the 10+ gap stratum [D].",
+  "It agrees with two replay-based findings that use a model [D]."
+ ],
+ "evidence_against": [
+  "The overall 2026 interval overlaps 2021's 0.3308 [D].",
+  "The measure is schedule-unadjusted, so differences in non-conference scheduling across seasons affect it [I].",
+  "The 10+ gap split was a preregistered descriptive secondary, not the deciding test [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.json",
+   "sha256": "a3af4b1a93f0421b25710cb8879d8a3c2c9faa361b4f7335e9db86eeb27be27f",
+   "role": "output of upsets.py"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The cause of more upsets in lopsided-looking 2026 games (Q-049 queued)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "2026 FBS underdogs won more often than in recent seasons, especially big underdogs; not confirmed",
+  "summary": "In weeks 5-14 of 2026, the team with the worse scoring margin so far won about 34% of FBS games, the most since 2016 (2025 not examined), though within the normal range. The clearer change was in mismatches: teams 10 or more points worse by that measure won about 29%, against 20-25% in every season from 2016 to 2024. Why is not known.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-28T20:10:26Z",
+ "finished_at": "2026-12-28T20:11:22Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

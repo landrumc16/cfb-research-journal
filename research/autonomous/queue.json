@@ -1165,7 +1165,7 @@
   },
   {
    "id": "Q-047",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-28, following C-20261228T0808Z-Q-045-S1 (2026 strength spread).",
    "pillar": "competition",
@@ -1174,8 +1174,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-28T20:10:26Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261228T2012Z-Q-047"
   },
   {
    "id": "Q-048",
