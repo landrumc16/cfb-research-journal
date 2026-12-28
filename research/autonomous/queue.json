@@ -1129,9 +1129,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261228T0008Z-Q-045-S1",
-   "status": "backlog",
+   "status": "claimed",
    "origin": "C-20261228T0008Z-Q-045",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-28T08:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "pillar": "accountability",
