@@ -1,0 +1,187 @@
+{
+ "cycle_id": "C-20261228T1212Z-Q-044-S1",
+ "item_id": "C-20261228T0412Z-Q-044-S1",
+ "question": "Is the higher 2026 Brier score in the no-prior replay explained by closer games: does 2026 remain the hardest season after stratifying by the replay's predicted margin (bands 0-7, 7-14, 14+), weeks 5-14, 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+ "pillar": "accountability",
+ "relevance": "Separates game closeness from model difficulty in 2026 predictability.",
+ "existing_knowledge": [
+  "C-20261228T0412Z-Q-044 (desk B; qualified by desk A): no-prior replay weeks 5-14 Brier 0.212 in 2026, highest of ten seasons but overlapping 2016-2024 (0.179-0.205).",
+  "Desk A's review of that cycle: 2026 Brier skill against a home-rate baseline was the lowest (0.137 vs 0.170-0.263); best sigma 20 in 2026 vs 12-18 earlier; the replay forecast an ordinary share of close games; the 'closer games' explanation does not hold."
+ ],
+ "expected_value": "Locates where 2026 forecasts went wrong: close calls or confident ones.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Band-standardised Brier per season with the 2026 interval compared with the 2016-2024 range under the preregistered rule; per-band values reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026, independent replay without a preseason prior (not the production model); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: 2026 remains hardest after stratification. Standardised Brier = sum over predicted-margin bands (|m| <7, 7-14, 14+) of pooled band share x season band Brier; supported if the 2026 95% CI lower bound exceeds the 2016-2024 maximum, contradicted if the 2026 point estimate lies within the 2016-2024 range, inconclusive otherwise.",
+ "method": "bands.py imports C-20261228T0412Z-Q-044/predictability.py's code up to its season loop (not its output), re-runs the no-prior season-to-date ridge replay keeping predicted margins, scores weeks 5-14 by band, standardises with band shares pooled over all ten seasons (0.465, 0.320, 0.215), and bootstraps 2026 over week blocks (2,000 reps, seed 20261228).",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Close games do not explain why 2026 was hard to call. After weighting every season to the same mix of close and lopsided forecasts, 2026 remained the hardest of the ten seasons (standardised Brier 0.2132, CI 0.2016 to 0.2248, against 0.1761 to 0.2043); the interval just overlaps the earlier maximum, so the preregistered rule gives inconclusive. The difference was largest where the replay was most confident: in games it forecast by 14 or more points, 2026 scored 0.1529 against 0.0575 to 0.1243 in 2016-2024.",
+ "claims": [
+  {
+   "text": "In the no-prior replay, the band-standardised weeks 5-14 Brier score was 0.2132 in 2026 (week-block CI 0.2016 to 0.2248) against 0.1761 to 0.2043 in 2016-2024; the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026, independent replay without a preseason prior (not the production model); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T1212Z-Q-044-S1/bands.json",
+     "label": "D",
+     "stance": "for",
+     "note": "standardised_2026, ci95_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "In games the replay forecast by 14 or more points, the 2026 Brier score was 0.1529 (123 games), worse than every 2016-2024 season (0.0575 to 0.1243); in the under-7 and 7-14 bands 2026 ranked second worst (0.2499 and 0.2004).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026, independent replay without a preseason prior (not the production model); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T1212Z-Q-044-S1/bands.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.bands, rank_2026_within_band_worst_is_1"
+    }
+   ]
+  },
+  {
+   "text": "Why confident 2026 forecasts failed more often (unstable team form, roster turnover, or chance) is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2016-2024 and 2026, independent replay without a preseason prior (not the production model); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T1212Z-Q-044-S1/bands.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 is worst or second worst in every band and worst after standardisation [D]."
+ ],
+ "evidence_against": [
+  "The 2026 interval lower bound (0.2016) sits just below 2022's 0.2043 [D].",
+  "The 14+ band holds 123 games in 2026, so its Brier score is noisy [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261228T1212Z-Q-044-S1/bands.json",
+   "sha256": "d284e8111ed1393ad46e4ad67a0bd0ea2f671fcf8852d9c03312ed0ba286ae32",
+   "role": "output of bands.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261228T0412Z-Q-044/predictability.py",
+   "sha256": "a9ebd94fb308973b319c0d1c856661109e4daed957a13b5b70ff3658ec0169ff",
+   "role": "replay code imported"
+  },
+  {
+   "path": "research/autonomous/reviews/R-C-20261228T0412Z-Q-044.json",
+   "sha256": "d20abf49f6542b4f0e007c9b1c835c28b5e89428e42c53f5d39375bcde9d831f",
+   "role": "cited review"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261228T1212Z-Q-044-S1/bands.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why confident 2026 forecasts failed more often; Q-046 (within-season stability of team form) is queued."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Confident 2026 FBS forecasts went wrong more often than in earlier seasons; not confirmed",
+  "summary": "A replay model working only from each season's results so far was hardest to trust in 2026 even after accounting for how many games looked close. The gap was largest in games it expected to be lopsided, where 2026 results departed from form more than in any season from 2016 to 2024 (2025 not examined). The overall difference is just within normal variation. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-28T12:09:43Z",
+ "finished_at": "2026-12-28T12:10:38Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

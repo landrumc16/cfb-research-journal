@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-28 12:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-28 12:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261228T1212Z-Q-044-S1 | accountability | Is the higher 2026 Brier score in the no-prior replay explained by closer games: does 2026 remain the hardest  | inconclusive | researcher_finding |
 | C-20261228T0808Z-Q-045-S1 | competition | Was the 2026 FBS spread of margin per game (SD 9.71, the smallest of 2016-2024 and 2026) matched by a smaller  | contradicted | researcher_finding |
 | C-20261228T0412Z-Q-044 | accountability | How predictable were 2026 FBS-vs-FBS regular-season results from season-to-date information compared with 2016 | inconclusive | reviewed_with_qualifications |
 | C-20261228T0008Z-Q-045 | competition | Which share of 2026 FBS teams' scoring margin per game is accounted for by field-goal points over expectation  | contradicted | independently_reviewed |
@@ -89,6 +90,7 @@ Generated 2026-12-28 12:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261228T1212Z-Q-044-S1** (inconclusive, researcher_finding): Close games do not explain why 2026 was hard to call. After weighting every season to the same mix of close and lopsided forecasts, 2026 remained the hardest of the ten seasons (standardised Brier 0.2132, CI 0.2016 to 0.2248, against 0.1761 to 0.2043); the interval just overlaps the earlier maximum, so the preregistered rule gives inconclusive. The difference was largest where the replay was most confident: in games it forecast by 14 or more points, 2026 scored 0.1529 against 0.0575 to 0.1243 in 2016-2024.
 - **C-20261228T0808Z-Q-045-S1** (contradicted, researcher_finding): 2026 FBS teams were not more evenly matched in strength than in earlier seasons. The spread of fitted team ratings in FBS-vs-FBS games was 14.65 points (SD) in 2026, inside the 2016-2024 range of 13.18 to 15.13, so the preregistered rule gives contradicted; with heavier rating shrinkage it was 11.48, also inside its range (10.64 to 12.97). Measured against the lower 2026 scoring, the spread of strength was the widest of the ten seasons (0.56 of points per team-game, against 0.48 to 0.54). The smaller 2026 spread of margins in the earlier finding is therefore not a sign of greater balance among FBS teams; it may come from schedules, including games against FCS opponents, which this cycle does not test.
 - **C-20261228T0412Z-Q-044** (inconclusive, reviewed_with_qualifications): 2026 was the hardest season of the ten to call winners in, but not clearly outside the usual range, and its margins were no harder to predict. With the same season-to-date replay and no preseason prior in any season, the 2026 weeks 5-14 Brier score was 0.2123 (CI 0.1992 to 0.2252) against 0.1794 to 0.2047 in 2016-2024, so the preregistered rule gives inconclusive. Mean absolute margin error was 12.64 points, inside the 2016-2024 range (12.54 to 13.85). 2026 games were close (mean absolute margin 14.7, like 2022's 14.65), which makes winners harder to pick without making margins harder to predict.
 - **C-20261228T0008Z-Q-045** (contradicted, independently_reviewed): Special teams did not carry an unusual share of the gap between FBS teams in 2026. Field-goal points over expectation plus net return-touchdown points accounted for 3.9% of the cross-team variance in margin per game (CI 2.2% to 5.2%), inside the 2016-2024 range of 0.7% to 4.7% (average 2.5%), so the preregistered rule gives contradicted. The spread of special-teams value across teams (SD 1.01 points per game) was also within the earlier range (0.80 to 1.32). One thing did stand out: the spread of margin per game across teams was the smallest of the ten seasons (SD 9.71 points, against 10.14 to 12.75).
@@ -100,11 +102,10 @@ Generated 2026-12-28 12:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261227T0008Z-Q-041** (supported, reviewed_with_qualifications): Fewer 2026 drives came with slightly longer ones. Plays per drive were 5.23 by the main measure (2016-2024 range 4.93 to 5.11) and 5.83 on rows free of the known drive-plays defect (range 5.60 to 5.82), both above every earlier season, so the preregistered rule gives supported, though the second measure clears the previous high by only 0.01 and its interval includes it. Whether play itself was slower cannot be measured: seconds per drive jump by 13-49% from 2021 onward compared with 2016-2020 (median 142.7), failing the preset stability check and pointing to a change in how drive time is recorded. Confidence is low because per-season values were seen before the rule was written.
 - **C-20261226T2014Z-Q-040-S1** (supported, independently_reviewed): The 2026 drop in explosive running was broad. In 9 of 10 FBS conferences the 2026 rate of 10-plus-yard runs was below the conference's own 2016-2024 average, and in 6 it was below its lowest season; only the Mountain West (0.142) was above its average (0.1407). Drives per game were below the historical average in all 10 conferences and below the previous low in 6. Among 134 teams, 83 ran for explosive plays less often than in 2024 (sign test p = 0.00718). League-wide the rate was 0.1325 against 0.1452 in 2024.
 - **C-20261226T1608Z-Q-040** (supported, reviewed_with_qualifications): The 2026 FBS regular season was the lowest-scoring and least explosive of the ten retained seasons, though points per drive were slightly the highest. Teams scored 26.0 points per game against FBS opponents (2016-2024 range 26.7 to 29.1), and 11.6% of plays were explosive (range 12.1% to 12.7%); points per drive, 2.113, edged just past the previous high of 2.112 (2021), within its own uncertainty. Plays per game (60.9) stayed inside the range. Three of four metrics fell outside the 2016-2024 range, so the preregistered rule gives supported. With points per drive at a high and points per game at a low, 2026 teams had fewer possessions, continuing a decline in drives per game since 2016; post hoc, the drop in explosive plays came from runs, not passes.
-- **C-20261226T1212Z-Q-038** (supported, independently_reviewed): The replay model's pregame gaps under-rated teams with more rest. Over 3873 FBS games in weeks 4-14 of 2017-2024, each 7 days of rest advantage went with 0.875 points of margin beyond the gap (season-block CI 0.101 to 1.702), so the preregistered rule gives supported. When one team came off a bye and the other had a normal week (687 games), the rested team beat the gap by 1.206 points (CI 0.467 to 2.107). Short weeks were too rare (13 games) to say anything.
 
 ## Research allocation
 
-accountability: 17, coaching: 10, competition: 11, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 11
+accountability: 18, coaching: 10, competition: 11, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 11
 
 ## Corrections and quarantine
 
@@ -112,7 +113,6 @@ accountability: 17, coaching: 10, competition: 11, economics: 1, history: 3, mat
 
 ## Unresolved questions
 
-- Causes of the 2026 decline in explosive runs and drives per game.
 - Whether 2025 (reserved) already showed the shift.
 - Seconds per play across seasons, pending a check of drive_secs from 2021 onward.
 - Stability of the rest effect across seasons.
@@ -127,11 +127,13 @@ accountability: 17, coaching: 10, competition: 11, economics: 1, history: 3, mat
 - Whether the published model found 2026 harder to call.
 - Why 2026 and 2022 had the closest games.
 - The source of the smaller 2026 spread of margin per game (schedules, FCS games).
+- Why confident 2026 forecasts failed more often; Q-046 (within-season stability of team form) is queued.
 
 ## Queue (top 8)
 
+- Q-046 [teams, backlog]: Was FBS team form less stable within the 2026 regular season than in 2016-2024: across teams, how strongly did margin pe
+- Q-047 [competition, backlog]: Did 2026 have more FBS upsets by a fixed pregame measure than 2016-2024: the share of FBS-vs-FBS regular-season games in
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
-- C-20261228T0412Z-Q-044-S1 [accountability, backlog]: Is the higher 2026 Brier score in the no-prior replay explained by closer games: does 2026 remain the hardest season aft
 
 ## Escalations for the owner
 
