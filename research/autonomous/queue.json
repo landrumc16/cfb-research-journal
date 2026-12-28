@@ -1107,7 +1107,7 @@
   },
   {
    "id": "Q-045",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261226T1225Z-Q-032 (special teams persist weakly) and the D4 regular-season-only special-teams counts for 2026.",
    "pillar": "teams",
@@ -1116,8 +1116,20 @@
    "value": 1,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-28T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261228T0008Z-Q-045"
+  },
+  {
+   "pillar": "competition",
+   "question": "Was the 2026 FBS spread of margin per game (SD 9.71, the smallest of 2016-2024 and 2026) matched by a smaller spread of team strength (ridge ratings, FBS-vs-FBS games, near-zero penalty) or only by lower scoring (spread of margin relative to points per game), regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates competitive balance from the lower-scoring 2026 environment.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261228T0008Z-Q-045-S1",
+   "status": "backlog",
+   "origin": "C-20261228T0008Z-Q-045",
+   "depth": 1
   }
  ]
 }

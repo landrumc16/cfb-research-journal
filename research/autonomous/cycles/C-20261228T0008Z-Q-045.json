@@ -1,0 +1,167 @@
+{
+ "cycle_id": "C-20261228T0008Z-Q-045",
+ "item_id": "Q-045",
+ "question": "Which share of 2026 FBS teams' scoring margin per game is accounted for by field-goal points over expectation and net return-TD points, and how does the 2026 spread of those values compare with 2016-2024 (standard deviation per season), regular season, 2025 excluded? Preregister; league-level only, no team rankings published.",
+ "pillar": "competition",
+ "relevance": "Says whether special teams mattered more in the lower-scoring 2026 season than before.",
+ "existing_knowledge": [
+  "C-20261224T0008Z-Q-023-S1 (qualified): special teams add about 0.014-0.024 of R-squared to season margin beyond efficiency.",
+  "C-20261224T1225Z-Q-032 (upheld): both special-teams measures persist only weakly across seasons.",
+  "C-20261226T1608Z-Q-040 (qualified): 2026 was the lowest-scoring regular season of the retained set."
+ ],
+ "expected_value": "Tells matchup analysis whether to weight special teams differently in 2026.",
+ "permitted_sources": [
+  "retained repository data only: data/knowledge/acquired/special_teams_plays-2016..2024 and 2026 (D4), research/v8/team-games (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered per-season share and spreads computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS regular seasons 2016-2024 and 2026 (D4 regular-season-only special-teams counts; all regular-season games of each FBS team); 2025 (R-2025-W6-14) never opened; postseason excluded; league level only"
+ },
+ "preregistration": "research/autonomous/work/C-20261228T0008Z-Q-045/preregistration.md",
+ "hypothesis": "H: special teams carried a different share of cross-team margin variance in 2026. A = cov(ST, M) / var(M); supported if the 2026 95% CI lies entirely outside the 2016-2024 range; contradicted if the 2026 point estimate is inside it; inconclusive otherwise.",
+ "method": "st_share.py reuses Q-032's season() for per-team FG points over expectation and net return-TD points per game, computes margin per game from regular-season team-games, and per season the accounting share A and standard deviations; team bootstrap for 2026 (2,000 reps, seed 20261228).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Special teams did not carry an unusual share of the gap between FBS teams in 2026. Field-goal points over expectation plus net return-touchdown points accounted for 3.9% of the cross-team variance in margin per game (CI 2.2% to 5.2%), inside the 2016-2024 range of 0.7% to 4.7% (average 2.5%), so the preregistered rule gives contradicted. The spread of special-teams value across teams (SD 1.01 points per game) was also within the earlier range (0.80 to 1.32). One thing did stand out: the spread of margin per game across teams was the smallest of the ten seasons (SD 9.71 points, against 10.14 to 12.75).",
+ "claims": [
+  {
+   "text": "In 2026, the covariance of special-teams points per game (FG points over expectation plus net return-TD points) with margin per game, divided by the variance of margin per game across 138 FBS teams, was 0.0389 (team-bootstrap CI 0.0223 to 0.0522), inside the 2016-2024 range of 0.0070 to 0.0474; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026 (D4 regular-season-only special-teams counts; all regular-season games of each FBS team); 2025 (R-2025-W6-14) never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0008Z-Q-045/st_share.json",
+     "label": "D",
+     "stance": "for",
+     "note": "A_2026, ci95_A_2026, range_A_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The across-team SD of special-teams points per game was 1.006 in 2026 against 0.805 to 1.319 in 2016-2024 (FG component 0.507 vs 0.436 to 0.589; return-TD component 0.818 vs 0.590 to 1.245).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026 (D4 regular-season-only special-teams counts; all regular-season games of each FBS team); 2025 (R-2025-W6-14) never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0008Z-Q-045/st_share.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season sd_st, sd_fg_poe, sd_ret_td"
+    }
+   ]
+  },
+  {
+   "text": "The across-team SD of scoring margin per game was 9.71 points in 2026, below every season 2016-2024 (10.14 to 12.75).",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026 (D4 regular-season-only special-teams counts; all regular-season games of each FBS team); 2025 (R-2025-W6-14) never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0008Z-Q-045/st_share.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season sd_margin"
+    }
+   ]
+  },
+  {
+   "text": "Whether the smaller 2026 spread in margins reflects more balance between teams or the lower-scoring environment is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS regular seasons 2016-2024 and 2026 (D4 regular-season-only special-teams counts; all regular-season games of each FBS team); 2025 (R-2025-W6-14) never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T0008Z-Q-045/st_share.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The 2026 share lies near the upper part of, but inside, the earlier range [D]."
+ ],
+ "evidence_against": [
+  "The share is an accounting measure, not a causal one; special-teams points can co-move with overall team quality [I].",
+  "Margin per game includes games against FCS opponents, whose number varies by team and season [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261228T0008Z-Q-045/st_share.json",
+   "sha256": "fc2c66617587ac7c29bffcf359ef63886582604f1dc408c714e6728451d818cd",
+   "role": "output of st_share.py"
+  },
+  {
+   "path": "data/knowledge/acquired/special_teams_plays-2026.json",
+   "sha256": "d610c812ffd377f50536880fc935a9129f14b2c544a9a78d7bc200c6d27a4e27",
+   "role": "input (production overlay; 2016-2024 D4 files likewise)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261224T1225Z-Q-032/persistence.py",
+   "sha256": "0703dc18762066fe7df0da1975798a57c380cdc554275a84b6e6eba1e00d1534",
+   "role": "season() reused"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261228T0008Z-Q-045/st_share.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why the 2026 spread of team margins was the smallest of the retained seasons."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "competition",
+   "question": "Was the 2026 FBS spread of margin per game (SD 9.71, the smallest of 2016-2024 and 2026) matched by a smaller spread of team strength (ridge ratings, FBS-vs-FBS games, near-zero penalty) or only by lower scoring (spread of margin relative to points per game), regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates competitive balance from the lower-scoring 2026 environment.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Special teams' share of the gap between FBS teams was ordinary in 2026",
+  "summary": "In the 2026 regular season, field goals against expectation and return touchdowns accounted for about 4% of the differences in teams' scoring margins, within the 1-5% seen from 2016 to 2024 (2025 not examined). What did stand out was that the spread of margins between teams was the smallest of those seasons.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-28T00:08:37+00:00",
+ "finished_at": "2026-12-28T00:40:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

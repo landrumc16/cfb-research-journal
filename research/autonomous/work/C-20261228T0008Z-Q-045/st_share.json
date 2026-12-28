@@ -1,0 +1,95 @@
+{
+ "by_season": {
+  "2016": {
+   "teams": 128,
+   "A_share": 0.0474,
+   "sd_st": 1.0864,
+   "sd_fg_poe": 0.5125,
+   "sd_ret_td": 0.8722,
+   "sd_margin": 10.9372
+  },
+  "2017": {
+   "teams": 130,
+   "A_share": 0.0312,
+   "sd_st": 0.9242,
+   "sd_fg_poe": 0.5154,
+   "sd_ret_td": 0.8045,
+   "sd_margin": 11.5107
+  },
+  "2018": {
+   "teams": 130,
+   "A_share": 0.026,
+   "sd_st": 0.8751,
+   "sd_fg_poe": 0.4355,
+   "sd_ret_td": 0.7746,
+   "sd_margin": 11.447
+  },
+  "2019": {
+   "teams": 130,
+   "A_share": 0.0194,
+   "sd_st": 0.9794,
+   "sd_fg_poe": 0.4956,
+   "sd_ret_td": 0.7666,
+   "sd_margin": 11.9704
+  },
+  "2020": {
+   "teams": 127,
+   "A_share": 0.031,
+   "sd_st": 1.3192,
+   "sd_fg_poe": 0.589,
+   "sd_ret_td": 1.2451,
+   "sd_margin": 12.752
+  },
+  "2021": {
+   "teams": 130,
+   "A_share": 0.018,
+   "sd_st": 0.87,
+   "sd_fg_poe": 0.4941,
+   "sd_ret_td": 0.7321,
+   "sd_margin": 11.135
+  },
+  "2022": {
+   "teams": 131,
+   "A_share": 0.0205,
+   "sd_st": 0.8659,
+   "sd_fg_poe": 0.4899,
+   "sd_ret_td": 0.6986,
+   "sd_margin": 10.138
+  },
+  "2023": {
+   "teams": 133,
+   "A_share": 0.0247,
+   "sd_st": 0.8093,
+   "sd_fg_poe": 0.4723,
+   "sd_ret_td": 0.6242,
+   "sd_margin": 10.4087
+  },
+  "2024": {
+   "teams": 134,
+   "A_share": 0.007,
+   "sd_st": 0.8049,
+   "sd_fg_poe": 0.4942,
+   "sd_ret_td": 0.5895,
+   "sd_margin": 10.6649
+  },
+  "2026": {
+   "teams": 138,
+   "A_share": 0.0389,
+   "sd_st": 1.006,
+   "sd_fg_poe": 0.5066,
+   "sd_ret_td": 0.8175,
+   "sd_margin": 9.7077
+  }
+ },
+ "A_2026": 0.0389,
+ "ci95_A_2026": [
+  0.0223,
+  0.0522
+ ],
+ "range_A_2016_2024": [
+  0.007,
+  0.0474
+ ],
+ "mean_A_2016_2024": 0.025,
+ "preregistered_verdict": "contradicted"
+}
