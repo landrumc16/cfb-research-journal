@@ -1,0 +1,73 @@
+{
+ "by_season": {
+  "2016": {
+   "teams": 128,
+   "r_ridge_pen1": 0.5443,
+   "r_ridge_pen001": 0.5333,
+   "r_raw_margin": 0.5114
+  },
+  "2017": {
+   "teams": 130,
+   "r_ridge_pen1": 0.6356,
+   "r_ridge_pen001": 0.6653,
+   "r_raw_margin": 0.5428
+  },
+  "2018": {
+   "teams": 130,
+   "r_ridge_pen1": 0.6921,
+   "r_ridge_pen001": 0.7357,
+   "r_raw_margin": 0.602
+  },
+  "2019": {
+   "teams": 130,
+   "r_ridge_pen1": 0.6889,
+   "r_ridge_pen001": 0.6838,
+   "r_raw_margin": 0.6154
+  },
+  "2020": {
+   "teams": 64,
+   "r_ridge_pen1": 0.658,
+   "r_ridge_pen001": 0.5206,
+   "r_raw_margin": 0.6159
+  },
+  "2021": {
+   "teams": 130,
+   "r_ridge_pen1": 0.6376,
+   "r_ridge_pen001": 0.6564,
+   "r_raw_margin": 0.5191
+  },
+  "2022": {
+   "teams": 131,
+   "r_ridge_pen1": 0.5572,
+   "r_ridge_pen001": 0.5745,
+   "r_raw_margin": 0.5115
+  },
+  "2023": {
+   "teams": 133,
+   "r_ridge_pen1": 0.5845,
+   "r_ridge_pen001": 0.6134,
+   "r_raw_margin": 0.5324
+  },
+  "2024": {
+   "teams": 134,
+   "r_ridge_pen1": 0.6065,
+   "r_ridge_pen001": 0.6794,
+   "r_raw_margin": 0.4993
+  },
+  "2026": {
+   "teams": 138,
+   "r_ridge_pen1": 0.5097,
+   "r_ridge_pen001": 0.7122,
+   "r_raw_margin": 0.5106
+  }
+ },
+ "ci95_r_2026": [
+  0.3904,
+  0.6191
+ ],
+ "range_r_2016_2024": [
+  0.5443,
+  0.6921
+ ],
+ "preregistered_verdict": "inconclusive"
+}

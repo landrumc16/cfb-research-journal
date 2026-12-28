@@ -1,6 +1,6 @@
 # Autonomous research digest
 
-Generated 2026-12-28 16:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-28 16:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
@@ -131,7 +131,6 @@ accountability: 18, coaching: 10, competition: 11, economics: 1, history: 3, mat
 
 ## Queue (top 8)
 
-- Q-046 [teams, backlog]: Was FBS team form less stable within the 2026 regular season than in 2016-2024: across teams, how strongly did margin pe
 - Q-047 [competition, backlog]: Did 2026 have more FBS upsets by a fixed pregame measure than 2016-2024: the share of FBS-vs-FBS regular-season games in
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 

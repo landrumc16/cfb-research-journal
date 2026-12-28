@@ -1,0 +1,140 @@
+{
+ "cycle_id": "C-20261228T1608Z-Q-046",
+ "item_id": "Q-046",
+ "question": "Was FBS team form less stable within the 2026 regular season than in 2016-2024: across teams, how strongly did margin per game in weeks 1-7 correlate with margin per game in weeks 8-14 (FBS-vs-FBS games, schedule-unadjusted and ridge-adjusted within each half), 2025 excluded? Preregister; 2026 counts as notable outside the 2016-2024 range.",
+ "pillar": "teams",
+ "relevance": "Tests whether unstable team form explains why 2026 results were hard to predict from season-to-date information.",
+ "existing_knowledge": [
+  "C-20261228T0412Z-Q-044 (qualified) and C-20261228T1212Z-Q-044-S1 (upheld): in the no-prior replay 2026 had the lowest difficulty-adjusted skill and the highest upset rate in confident forecasts (18.7%), persisting late in the season.",
+  "C-20261228T0808Z-Q-045-S1 (awaiting review): the 2026 spread of FBS strength was ordinary."
+ ],
+ "expected_value": "Would say whether 2026 teams changed more during the season than usual.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered half-season correlations computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games 2016-2024 and 2026, weeks 1-7 vs 8-14 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261228T1608Z-Q-046/preregistration.md",
+ "hypothesis": "H: 2026 form was less stable. r = across-team correlation of first-half and second-half ridge ratings (penalty 1.0); supported if the 2026 95% CI upper bound is below the 2016-2024 minimum; contradicted if the 2026 point estimate lies inside the 2016-2024 range; inconclusive otherwise.",
+ "method": "stability.py reuses games() and ridge() from the Q-025-S1 replay, fits ratings separately on weeks 1-7 and weeks 8-14 FBS-vs-FBS games for teams with 3+ games in each half, and correlates them across teams (penalty 1.0 primary; penalty 0.01 and raw margin per game secondary); 2026 team bootstrap, 2,000 reps, seed 20261228.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "Whether 2026 team form was less stable within the season depends on how strength is measured. With the preregistered half-season ratings, first-half and second-half strength correlated 0.51 across 138 teams in 2026 (CI 0.39 to 0.62), the lowest of the ten seasons but overlapping the 2016-2024 range (0.54 to 0.69), so the preregistered rule gives inconclusive. Raw margins per game gave 0.51, mid-range (0.50 to 0.62), and nearly unshrunk ratings gave 0.71, among the highest. There is no consistent sign that teams changed more during 2026 than before.",
+ "claims": [
+  {
+   "text": "Across 138 FBS teams, 2026 first-half (weeks 1-7) and second-half (weeks 8-14) ridge ratings (penalty 1.0) correlated 0.510 (team-bootstrap CI 0.390 to 0.619), against 0.544 to 0.692 in 2016-2024; the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026, weeks 1-7 vs 8-14 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T1608Z-Q-046/stability.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.r_ridge_pen1, ci95_r_2026, range_r_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "With raw margin per game the 2026 correlation was 0.511 (2016-2024: 0.499 to 0.616); with ratings at penalty 0.01 it was 0.712 (2016-2024: 0.521 to 0.736).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026, weeks 1-7 vs 8-14 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T1608Z-Q-046/stability.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.r_raw_margin, r_ridge_pen001"
+    }
+   ]
+  },
+  {
+   "text": "Why the 2026 replay's confident forecasts failed more often than before, if not because of unstable form, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026, weeks 1-7 vs 8-14 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261228T1608Z-Q-046/stability.json",
+     "label": "U",
+     "stance": "for",
+     "note": "measure-dependent result"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The preregistered measure puts 2026 lowest of the ten seasons [D]."
+ ],
+ "evidence_against": [
+  "The ordering of 2026 changes with the rating penalty (lowest at 1.0, second highest at 0.01), so the measure, not the season, drives the ranking [D].",
+  "Half-season ratings rest on about 5-6 FBS games per team, so each correlation is noisy [I].",
+  "2020 has only 64 qualifying teams [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261228T1608Z-Q-046/stability.json",
+   "sha256": "5b7ae983fdabcca974142e22617755b4ec4f837f58122c3faea8a51829fc3017",
+   "role": "output of stability.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261228T1608Z-Q-046/stability.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The cause of the replay's 2026 confident-forecast failures."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "No consistent sign that FBS team form was less stable within the 2026 season",
+  "summary": "Comparing how teams played in the first and second halves of each regular season from 2016 to 2024 and in 2026 (2025 not examined), one measure put 2026 among the least stable seasons and another among the most stable. With results depending on the method, there is no clear evidence that teams changed more during 2026.",
+  "categories": [
+   "teams",
+   "evolution"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-28T16:08:43+00:00",
+ "finished_at": "2026-12-28T16:40:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
