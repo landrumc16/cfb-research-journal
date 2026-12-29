@@ -1,0 +1,214 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 252,
+   "skipped": 0,
+   "MAR": 14.879,
+   "eliminated": {
+    "team_games": 26,
+    "mean_signed_residual": 6.29,
+    "MAR_games_involving": 14.166
+   },
+   "contending": {
+    "team_games": 322,
+    "mean_signed_residual": -0.351,
+    "MAR_games_involving": 15.286
+   },
+   "eligible": {
+    "team_games": 156,
+    "mean_signed_residual": -0.324,
+    "MAR_games_involving": 15.073
+   }
+  },
+  "2017": {
+   "games": 258,
+   "skipped": 0,
+   "MAR": 12.66,
+   "eliminated": {
+    "team_games": 50,
+    "mean_signed_residual": 0.557,
+    "MAR_games_involving": 11.675
+   },
+   "contending": {
+    "team_games": 306,
+    "mean_signed_residual": -0.103,
+    "MAR_games_involving": 12.798
+   },
+   "eligible": {
+    "team_games": 160,
+    "mean_signed_residual": 0.022,
+    "MAR_games_involving": 12.138
+   }
+  },
+  "2018": {
+   "games": 260,
+   "skipped": 0,
+   "MAR": 12.483,
+   "eliminated": {
+    "team_games": 49,
+    "mean_signed_residual": 0.717,
+    "MAR_games_involving": 12.428
+   },
+   "contending": {
+    "team_games": 315,
+    "mean_signed_residual": 1.296,
+    "MAR_games_involving": 12.366
+   },
+   "eligible": {
+    "team_games": 156,
+    "mean_signed_residual": -2.842,
+    "MAR_games_involving": 12.879
+   }
+  },
+  "2019": {
+   "games": 268,
+   "skipped": 0,
+   "MAR": 12.394,
+   "eliminated": {
+    "team_games": 23,
+    "mean_signed_residual": -2.566,
+    "MAR_games_involving": 11.208
+   },
+   "contending": {
+    "team_games": 385,
+    "mean_signed_residual": 0.171,
+    "MAR_games_involving": 12.726
+   },
+   "eligible": {
+    "team_games": 128,
+    "mean_signed_residual": -0.054,
+    "MAR_games_involving": 12.19
+   }
+  },
+  "2020": {
+   "games": 171,
+   "skipped": 51,
+   "MAR": 13.133,
+   "eliminated": {
+    "team_games": 76,
+    "mean_signed_residual": -0.401,
+    "MAR_games_involving": 13.749
+   },
+   "contending": {
+    "team_games": 242,
+    "mean_signed_residual": -0.388,
+    "MAR_games_involving": 12.977
+   },
+   "eligible": {
+    "team_games": 24,
+    "mean_signed_residual": 5.181,
+    "MAR_games_involving": 13.257
+   }
+  },
+  "2021": {
+   "games": 257,
+   "skipped": 0,
+   "MAR": 13.626,
+   "eliminated": {
+    "team_games": 44,
+    "mean_signed_residual": 4.047,
+    "MAR_games_involving": 12.94
+   },
+   "contending": {
+    "team_games": 317,
+    "mean_signed_residual": -0.269,
+    "MAR_games_involving": 13.765
+   },
+   "eligible": {
+    "team_games": 153,
+    "mean_signed_residual": -0.606,
+    "MAR_games_involving": 12.615
+   }
+  },
+  "2022": {
+   "games": 259,
+   "skipped": 0,
+   "MAR": 12.999,
+   "eliminated": {
+    "team_games": 33,
+    "mean_signed_residual": -3.741,
+    "MAR_games_involving": 14.233
+   },
+   "contending": {
+    "team_games": 331,
+    "mean_signed_residual": 0.987,
+    "MAR_games_involving": 13.245
+   },
+   "eligible": {
+    "team_games": 154,
+    "mean_signed_residual": -1.321,
+    "MAR_games_involving": 13.125
+   }
+  },
+  "2023": {
+   "games": 265,
+   "skipped": 0,
+   "MAR": 12.757,
+   "eliminated": {
+    "team_games": 27,
+    "mean_signed_residual": 0.499,
+    "MAR_games_involving": 11.293
+   },
+   "contending": {
+    "team_games": 321,
+    "mean_signed_residual": 0.586,
+    "MAR_games_involving": 13.358
+   },
+   "eligible": {
+    "team_games": 182,
+    "mean_signed_residual": -1.108,
+    "MAR_games_involving": 12.871
+   }
+  },
+  "2024": {
+   "games": 280,
+   "skipped": 0,
+   "MAR": 13.354,
+   "eliminated": {
+    "team_games": 27,
+    "mean_signed_residual": -2.599,
+    "MAR_games_involving": 14.393
+   },
+   "contending": {
+    "team_games": 394,
+    "mean_signed_residual": 0.957,
+    "MAR_games_involving": 13.214
+   },
+   "eligible": {
+    "team_games": 139,
+    "mean_signed_residual": -2.208,
+    "MAR_games_involving": 12.503
+   }
+  },
+  "2026": {
+   "games": 274,
+   "skipped": 0,
+   "MAR": 13.133,
+   "eliminated": {
+    "team_games": 43,
+    "mean_signed_residual": 2.382,
+    "MAR_games_involving": 10.629
+   },
+   "contending": {
+    "team_games": 334,
+    "mean_signed_residual": 0.568,
+    "MAR_games_involving": 13.182
+   },
+   "eligible": {
+    "team_games": 171,
+    "mean_signed_residual": -1.708,
+    "MAR_games_involving": 13.533
+   }
+  }
+ },
+ "MAR_2026": 13.133,
+ "ci95_MAR_2026": [
+  12.091,
+  13.898
+ ],
+ "range_MAR_2016_2024": [
+  12.394,
+  14.879
+ ],
+ "preregistered_verdict": "contradicted"
+}

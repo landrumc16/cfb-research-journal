@@ -1,0 +1,157 @@
+{
+ "cycle_id": "C-20261229T0808Z-Q-049-S1",
+ "item_id": "C-20261229T0412Z-Q-049-S1",
+ "question": "Did 2026 FBS teams' late-season results (weeks 10-14) depart more from their weeks 1-9 ratings than in 2016-2024, and is the departure larger for teams that were already out of bowl eligibility contention or already bowl-eligible after week 9 (win-loss records from team-games), regular season, 2025 excluded? Preregister.",
+ "pillar": "teams",
+ "relevance": "Tests whether late-season motivation or form changes explain why 2026 results were hard to predict.",
+ "existing_knowledge": [
+  "C-20261228T0412Z-Q-044 (qualified) and C-20261228T1212Z-Q-044-S1 (upheld): the no-prior replay's 2026 confident forecasts failed more often, also late in the season.",
+  "C-20261229T0412Z-Q-049 (qualified): conference moves do not explain the largest 2026 misses; a late-season lean of those misses is not distinguishable from chance.",
+  "C-20261228T1608Z-Q-046 (qualified): within-season stability of form depends on the measure."
+ ],
+ "expected_value": "Says whether late-season 2026 results broke from earlier form more than usual, and whether bowl status matters.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered late-season MAR per season computed and the rule applied; status groups reported descriptively.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/preregistration.md",
+ "hypothesis": "H: 2026 late results departed more from weeks 1-9 ratings. Supported if the 2026 mean absolute residual (weeks 10-14) has a CI lower bound above the 2016-2024 maximum; contradicted if the 2026 point estimate is at or below that maximum; inconclusive otherwise.",
+ "method": "late_departure.py reuses games() and ridge() from the Q-025-S1 replay, fits ratings (penalty 1.0, home edge) on weeks 1-9 FBS-vs-FBS games per season, computes residuals for weeks 10-14 FBS-vs-FBS games, and groups teams by a six-win label after week 9 (eliminated if wins plus remaining games are under six, eligible at six wins); week-block bootstrap for 2026 (2,000 reps, seed 20261229).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Late-season 2026 results did not break from teams' earlier form more than usual. Against ratings built on weeks 1-9, the average weeks 10-14 miss was 13.13 points in 2026 (CI 12.09 to 13.90), inside the 2016-2024 range of 12.39 to 14.88, so the preregistered rule gives contradicted. By bowl status after week 9, the groups were noisy from season to season; teams already at six wins underperformed their earlier ratings in 2026 (-1.71 points a game), as in most earlier seasons, and teams already out of contention did slightly better than expected (+2.38, 43 team-games). This suggests that the replay's 2026 difficulty, measured on all weeks 5-14 with season-to-date ratings, is not a late-season effect.",
+ "claims": [
+  {
+   "text": "With ridge ratings fitted on weeks 1-9 FBS-vs-FBS games, the mean absolute residual of weeks 10-14 FBS-vs-FBS games was 13.133 points in 2026 (274 games; week-block CI 12.091 to 13.898), within the 2016-2024 range of 12.394 to 14.879; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.json",
+     "label": "D",
+     "stance": "for",
+     "note": "MAR_2026, ci95_MAR_2026, range_MAR_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Teams with six or more wins after week 9 had a mean weeks 10-14 residual of -1.708 points per game in 2026 (171 team-games), and it was negative in 7 of the 9 seasons 2016-2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.eligible.mean_signed_residual"
+    }
+   ]
+  },
+  {
+   "text": "Teams already unable to reach six wins after week 9 had a mean residual of +2.382 in 2026 (43 team-games); across 2016-2024 the same group ranged from -3.741 to +6.290, so no consistent pattern exists.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.eliminated"
+    }
+   ]
+  },
+  {
+   "text": "Whether late-season motivation affects results is unknown; the six-win grouping is a simplified label, not a verified eligibility status.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive grouping only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 late-season MAR sits in the middle of the 2016-2024 range [D]."
+ ],
+ "evidence_against": [
+  "Ratings from weeks 1-9 are shrunk toward zero, which can make strong teams look as if they underperform later; the negative residual for six-win teams may partly reflect that, not motivation [I].",
+  "Status groups are small in some seasons (eliminated: 23 to 76 team-games) [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.json",
+   "sha256": "84cc0018df5ddcb7c8bcd5208f3ae03984ff090ad4a4dc4838de2e8012cf2c39",
+   "role": "output of late_departure.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "What made 2026 hard to predict in the season-to-date replay, if not late-season breaks or conference moves."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "Late-season 2026 FBS results did not break from earlier form more than usual",
+  "summary": "Measured against ratings from the first nine weeks, 2026 results in weeks 10-14 missed by about 13 points a game on average, within the range of 2016-2024 (2025 not examined). Teams already at six wins tended to do a little worse than their early ratings, as in most seasons. Grouping by bowl status otherwise showed no consistent pattern.",
+  "categories": [
+   "evolution",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-29T08:08:42+00:00",
+ "finished_at": "2026-12-29T08:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
