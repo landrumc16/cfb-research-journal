@@ -1272,6 +1272,18 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1
+  },
+  {
+   "id": "Q-054",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261229T2012Z-Q-052: a talent term helps frozen weeks 1-7 ratings in weeks 8-14 (about -0.20 MAE) far more than weekly-updated ratings seemed to (about -0.02).",
+   "pillar": "accountability",
+   "question": "In one like-for-like setup (same games, same training 2019-2021 and test 2022-2024 regular seasons, weeks 8-14), how does the out-of-sample gain from the blue-chip gap compare between frozen weeks 1-7 ridge ratings and weekly-updated season-to-date ridge ratings, 2025 excluded? Preregister with a joint bootstrap of the difference in gains.",
+   "relevance": "Settles whether talent adds late-season value beyond what weekly rating updates already capture.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

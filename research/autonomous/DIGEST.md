@@ -140,6 +140,7 @@ accountability: 20, coaching: 10, competition: 13, economics: 1, history: 3, mat
 ## Queue (top 8)
 
 - Q-053 [teams, backlog]: Is the late-season underperformance of teams with strong early records (six or more wins after week 9) explained by regr
+- Q-054 [accountability, backlog]: In one like-for-like setup (same games, same training 2019-2021 and test 2022-2024 regular seasons, weeks 8-14), how doe
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
