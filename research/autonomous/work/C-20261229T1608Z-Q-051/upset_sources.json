@@ -1,0 +1,80 @@
+{
+ "n_2026": 299,
+ "n_pooled_2016_2024": 2561,
+ "overall_U_2026": 0.294,
+ "overall_U_pooled": 0.221,
+ "subgroups": {
+  "fav_road": {
+   "n_2026": 151,
+   "U_2026": 0.358,
+   "n_pooled": 1244,
+   "U_pooled": 0.281,
+   "excess": 0.076,
+   "ci95_excess": [
+    -0.002,
+    0.159
+   ]
+  },
+  "fav_home": {
+   "n_2026": 144,
+   "U_2026": 0.229,
+   "n_pooled": 1261,
+   "U_pooled": 0.162,
+   "excess": 0.067,
+   "ci95_excess": [
+    -0.005,
+    0.143
+   ]
+  },
+  "weeks_5_9": {
+   "n_2026": 162,
+   "U_2026": 0.333,
+   "n_pooled": 1306,
+   "U_pooled": 0.243,
+   "excess": 0.091,
+   "ci95_excess": [
+    0.017,
+    0.167
+   ]
+  },
+  "weeks_10_14": {
+   "n_2026": 137,
+   "U_2026": 0.248,
+   "n_pooled": 1255,
+   "U_pooled": 0.198,
+   "excess": 0.051,
+   "ci95_excess": [
+    -0.021,
+    0.129
+   ]
+  },
+  "fav_short_or_bye": {
+   "n_2026": 39,
+   "U_2026": 0.282,
+   "n_pooled": 378,
+   "U_pooled": 0.243,
+   "excess": 0.039,
+   "ci95_excess": [
+    -0.1,
+    0.197
+   ]
+  },
+  "fav_normal_rest": {
+   "n_2026": 260,
+   "U_2026": 0.296,
+   "n_pooled": 2183,
+   "U_pooled": 0.217,
+   "excess": 0.079,
+   "ci95_excess": [
+    0.024,
+    0.141
+   ]
+  }
+ },
+ "DiD_road_minus_home": 0.009,
+ "ci95_DiD": [
+  -0.1,
+  0.116
+ ],
+ "preregistered_verdict": "inconclusive"
+}

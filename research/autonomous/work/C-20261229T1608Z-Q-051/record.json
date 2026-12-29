@@ -1,0 +1,156 @@
+{
+ "cycle_id": "C-20261229T1608Z-Q-051",
+ "item_id": "Q-051",
+ "question": "In 2026 FBS-vs-FBS regular-season games where one team's season-to-date scoring margin was 10+ points better (weeks 5-14), did upsets come disproportionately from road favourites, short rest, or late-season weeks, compared with 2016-2024, 2025 excluded? Descriptive; preregister.",
+ "pillar": "matchups",
+ "relevance": "Locates where 2026's extra upsets in mismatches came from, to guide which matchup factors to watch.",
+ "existing_knowledge": [
+  "C-20261228T2012Z-Q-047 (qualified): underdogs by 10+ points won 29.4% of 2026 games against 19.6% to 24.6% earlier; review found both home and away underdogs higher and composition unchanged.",
+  "C-20261226T1212Z-Q-038 (upheld) and C-20261227T0412Z-Q-038-S1 (upheld): rest mattered in 2022-2024 in-sample but did not transfer out of sample."
+ ],
+ "expected_value": "Says whether the 2026 rise in upsets is tied to specific circumstances or general.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered subgroup excesses and the DiD computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games in weeks 5-14 with a 10+ point season-to-date margin gap, 2016-2024 pooled vs 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261229T1608Z-Q-051/preregistration.md",
+ "hypothesis": "H: the 2026 excess upset rate came disproportionately from road favourites. DiD = excess(favourite on the road) - excess(favourite at home), excess = 2026 upset rate minus pooled 2016-2024 rate; supported if DiD's 95% CI is entirely above 0; contradicted if entirely below 0; inconclusive otherwise.",
+ "method": "upset_sources.py reuses Q-047's season() records (patched only to keep game id and favourite), keeps games with a 10+ point season-to-date margin gap, adds the favourite's rest from team-game dates, and compares 2026 with pooled 2016-2024 upset rates by favourite site, week band and favourite rest; game bootstrap within each sample, 2,000 reps, seed 20261229.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "The extra 2026 upsets in mismatches were spread across circumstances rather than tied to one. Among 299 such games, underdogs won 29.4% against 22.1% in 2016-2024. The rise was about the same whether the favourite was on the road (35.8% vs 28.1%) or at home (22.9% vs 16.2%), a difference of 0.9 points (CI -10.0 to +11.6), so the preregistered rule gives inconclusive. It appeared in weeks 5-9 (+9.1 points, CI +1.7 to +16.7) and less clearly in weeks 10-14 (+5.1), and among favourites on normal rest (+7.9, CI +2.4 to +14.1), so short rest or byes do not explain it.",
+ "claims": [
+  {
+   "text": "In 2026 FBS-vs-FBS weeks 5-14 games with a 10+ point season-to-date margin gap, the excess of the 2026 upset rate over pooled 2016-2024 was 0.076 with the favourite on the road (151 games; CI -0.002 to 0.159) and 0.067 with the favourite at home (144; CI -0.005 to 0.143); the difference 0.009 (CI -0.100 to 0.116) gives the preregistered verdict inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games in weeks 5-14 with a 10+ point season-to-date margin gap, 2016-2024 pooled vs 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1608Z-Q-051/upset_sources.json",
+     "label": "D",
+     "stance": "for",
+     "note": "subgroups.fav_road, fav_home, DiD_road_minus_home, ci95_DiD, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The excess was 0.091 in weeks 5-9 (162 games; CI 0.017 to 0.167) and 0.051 in weeks 10-14 (137; CI -0.021 to 0.129).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games in weeks 5-14 with a 10+ point season-to-date margin gap, 2016-2024 pooled vs 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1608Z-Q-051/upset_sources.json",
+     "label": "D",
+     "stance": "for",
+     "note": "subgroups.weeks_5_9, weeks_10_14"
+    }
+   ]
+  },
+  {
+   "text": "With the favourite on normal rest the excess was 0.079 (260 games; CI 0.024 to 0.141); on short rest or after a bye, 0.039 (39 games; CI -0.100 to 0.197).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games in weeks 5-14 with a 10+ point season-to-date margin gap, 2016-2024 pooled vs 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1608Z-Q-051/upset_sources.json",
+     "label": "D",
+     "stance": "for",
+     "note": "subgroups.fav_normal_rest, fav_short_or_bye"
+    }
+   ]
+  },
+  {
+   "text": "Why mismatched 2026 games produced more upsets across circumstances is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games in weeks 5-14 with a 10+ point season-to-date margin gap, 2016-2024 pooled vs 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1608Z-Q-051/upset_sources.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Excess upset rates are similar in every subgroup with enough games [D]."
+ ],
+ "evidence_against": [
+  "Subgroup intervals are wide; differences between week bands were not tested formally [I].",
+  "The season-to-date margin is schedule-unadjusted, so mismatches early in the season partly reflect schedule strength [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261229T1608Z-Q-051/upset_sources.json",
+   "sha256": "7d63dbaaa60c400b77197e91ce1f5d0e8c31b8f779040711921b70874f49a85f",
+   "role": "output of upset_sources.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261228T2012Z-Q-047/upsets.py",
+   "sha256": "101fec02991f74bf06973e996bcee0323eb3d62a0be05c89ea71dfdbf8256fcc",
+   "role": "season() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261229T1608Z-Q-051/upset_sources.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The cause of the general rise in 2026 upsets in mismatches."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "2026's extra FBS upsets were spread across home and road games, not tied to one situation",
+  "summary": "In 2026 games where one team's scoring margin so far was 10 or more points better, underdogs won about 29% against 22% in 2016-2024 (2025 not examined). The rise was similar whether the favourite was at home or on the road and was not explained by short rest or byes; it was clearest in weeks 5-9. The cause is not known.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-29T16:08:39+00:00",
+ "finished_at": "2026-12-29T16:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
