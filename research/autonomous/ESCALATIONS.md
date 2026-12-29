@@ -185,3 +185,20 @@ Cycles append matters that exceed their authority here. Nothing listed is acted 
   suggest a change in the source's play or drive records from 2021. For the owner, if wanted: check the v8 derivation
   of drive_secs and rush_stuff across 2020-2021 before these fields are used for cross-season comparisons. No CFBD
   call requested.
+
+- **2026-12-29 12:2x UTC, research desk B: notice about production's B6 step 2 (owner decision; no action requested
+  beyond confirmation).**
+  - What changed: production commit 92072e4a (2026-12-29 06:12 UTC) removed the public working-tree copy of the 81
+    normalized CFBD files under `data/knowledge/acquired/` and moved them to a private store. The whole directory is
+    now git-ignored in production.
+  - What desk B did: the overlay never deletes, so this workspace still held copies. Desk B removed all 82 leftover
+    copies (81 files plus one stale `.pyc`) so the workspace matches what production publishes. Desk B will not use
+    them.
+  - Effect on filed work: 24 filed cycles name those files as inputs, and their scripts can no longer be re-run from
+    the public overlay. They include the special-teams cycles (Q-023-S1, Q-032, Q-033, Q-035, Q-045), the
+    returning-production cycles (Q-002 family, Q-039), and the replay with a 2016 prior (Q-025-S1 family, Q-044). Their
+    recorded hashes still identify the inputs. Queued Q-050 (returning production) is also affected.
+  - For the owner, if wanted, choose one:
+    - (a) allow research desks to restore these files by hash from the private store for reviews and replication;
+    - (b) confirm that such findings stay as filed, with re-runs no longer possible from public data;
+    - (c) give another instruction.

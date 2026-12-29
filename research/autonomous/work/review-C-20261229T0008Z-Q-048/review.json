@@ -1,0 +1,156 @@
+{
+ "by_season": {
+  "2016": {
+   "conference": {
+    "sd_weeks_1_14": 21.297,
+    "n_weeks_1_14": 522,
+    "sd_over_total_points": 0.3686
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 22.823,
+    "n_weeks_1_14": 196,
+    "sd_over_total_points": 0.3847
+   }
+  },
+  "2017": {
+   "conference": {
+    "sd_weeks_1_14": 20.83,
+    "n_weeks_1_14": 531,
+    "sd_over_total_points": 0.3739
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 22.792,
+    "n_weeks_1_14": 204,
+    "sd_over_total_points": 0.4057
+   }
+  },
+  "2018": {
+   "conference": {
+    "sd_weeks_1_14": 20.22,
+    "n_weeks_1_14": 524,
+    "sd_over_total_points": 0.3606
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 22.398,
+    "n_weeks_1_14": 208,
+    "sd_over_total_points": 0.3831
+   }
+  },
+  "2019": {
+   "conference": {
+    "sd_weeks_1_14": 20.905,
+    "n_weeks_1_14": 515,
+    "sd_over_total_points": 0.3766
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 24.23,
+    "n_weeks_1_14": 208,
+    "sd_over_total_points": 0.4312
+   }
+  },
+  "2020": {
+   "conference": {
+    "sd_weeks_1_14": 20.212,
+    "n_weeks_1_14": 397,
+    "sd_over_total_points": 0.3481
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 25.451,
+    "n_weeks_1_14": 55,
+    "sd_over_total_points": 0.4751
+   }
+  },
+  "2021": {
+   "conference": {
+    "sd_weeks_1_14": 20.014,
+    "n_weeks_1_14": 521,
+    "sd_over_total_points": 0.3647
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 22.753,
+    "n_weeks_1_14": 210,
+    "sd_over_total_points": 0.4121
+   }
+  },
+  "2022": {
+   "conference": {
+    "sd_weeks_1_14": 18.917,
+    "n_weeks_1_14": 523,
+    "sd_over_total_points": 0.3478
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 21.566,
+    "n_weeks_1_14": 210,
+    "sd_over_total_points": 0.3971
+   }
+  },
+  "2023": {
+   "conference": {
+    "sd_weeks_1_14": 19.173,
+    "n_weeks_1_14": 546,
+    "sd_over_total_points": 0.358
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 22.21,
+    "n_weeks_1_14": 203,
+    "sd_over_total_points": 0.418
+   }
+  },
+  "2024": {
+   "conference": {
+    "sd_weeks_1_14": 18.489,
+    "n_weeks_1_14": 530,
+    "sd_over_total_points": 0.3472
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 24.049,
+    "n_weeks_1_14": 212,
+    "sd_over_total_points": 0.4471
+   }
+  },
+  "2026": {
+   "conference": {
+    "sd_weeks_1_14": 18.249,
+    "n_weeks_1_14": 586,
+    "sd_over_total_points": 0.3512
+   },
+   "non_conference": {
+    "sd_weeks_1_14": 21.772,
+    "n_weeks_1_14": 188,
+    "sd_over_total_points": 0.4178
+   }
+  }
+ },
+ "conference_sd_weeks_1_14": {
+  "2026": 18.249,
+  "range_2016_2024": [
+   18.489,
+   21.297
+  ],
+  "below_min": true
+ },
+ "conference_sd_over_total_points": {
+  "2026": 0.3512,
+  "range_2016_2024": [
+   0.3472,
+   0.3766
+  ],
+  "below_min": false
+ },
+ "non_conference_sd_weeks_1_14": {
+  "2026": 21.772,
+  "range_2016_2024": [
+   21.566,
+   25.451
+  ],
+  "below_min": false
+ },
+ "non_conference_sd_over_total_points": {
+  "2026": 0.4178,
+  "range_2016_2024": [
+   0.3831,
+   0.4751
+  ],
+  "below_min": false
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran margins_by_type.py (python3 -I, repo root): margins_by_type.json byte-identical (sha256 a801488f...b999, matching the record); git status clean afterwards. Overlay checked against production main 0e56286d (two unrelated stale files refreshed; 82 copies of files production moved to a private store on 2026-12-29 removed from this workspace; this finding uses none of them).",
+  "Preregistration (a818ca56, 00:10:25Z) committed before the filing commit (5a810184, 00:11:12Z); rule matches.",
+  "No named school or person is asserted; league-level statistics labelled D.",
+  "Contrary check, week coverage (work/review-C-20261229T0008Z-Q-048/review.py, review.json sha256 29ebf145...55e5): with every season restricted to weeks 1-14 like 2026 (excluding week 15-16 conference championship games), the 2026 conference-game SD (18.249) is still below the 2016-2024 minimum (18.489); the verdict holds.",
+  "Contrary check, scoring level (the finding's own evidence_against item 3): conference-game margin SD divided by mean total points per game is 0.3512 in 2026 against 0.3472 to 0.3766 in 2016-2024, inside the range. Relative to the lower 2026 scoring, conference games were not unusually close.",
+  "Publication block: 'the closest of recent seasons' is true in raw points but not relative to scoring; revised."
+ ],
+ "notes": "Qualified. The preregistered verdict holds and survives matched week coverage, but the narrowing is accounted for by lower 2026 scoring: scaled by total points, conference-game margins were ordinary. The finding named this possibility; this check confirms it.",
+ "corrections": [
+  "Summary: scaled by mean total points per game, the 2026 conference-game margin spread (0.3512) lies inside 2016-2024 (0.3472 to 0.3766); the raw narrowing reflects lower scoring rather than more evenly matched conference games [D, review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026 FBS conference games had the narrowest margins of recent seasons, mostly because scoring fell",
+  "summary": "The spread of scoring margins in 2026 FBS conference games was the narrowest of the seasons from 2016 to 2024 (2025 not examined), while non-conference games looked as usual. Measured against the lower 2026 scoring, though, conference games were about as close as in earlier seasons, so fewer points, not more balance, explains most of it.",
+  "categories": [
+   "history",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261229T0008Z-Q-048",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-29T12:10:28.429902+00:00"
+}
