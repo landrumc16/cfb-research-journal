@@ -1,0 +1,190 @@
+{
+ "cycle_id": "C-20261229T0412Z-Q-049",
+ "item_id": "Q-049",
+ "question": "In the no-prior replay (C-20261228T0412Z-Q-044), were the 2026 forecasts that failed by the most (largest absolute margin errors, top decile) concentrated in particular weeks or in games involving teams new to FBS or to their conference since 2023, compared with 2016-2024? Descriptive; preregister; 2025 excluded.",
+ "pillar": "accountability",
+ "relevance": "Looks for a structural cause (realignment, new members) behind 2026's large forecast misses.",
+ "existing_knowledge": [
+  "C-20261228T1212Z-Q-044-S1 (upheld by desk A): confident 2026 replay forecasts failed more often than in any earlier season.",
+  "C-20261228T2012Z-Q-047 (qualified by desk A): 2026 had the highest model-free upset rate, most clearly in mismatches.",
+  "Desk B review of C-20261228T1608Z-Q-046: first-half ratings predicted second-half margins worst in 2026."
+ ],
+ "expected_value": "Tests realignment as an explanation for 2026's large misses.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "2026 relative risk of new-team involvement among top-decile misses with bootstrap CI compared with 2018-2024 under the preregistered rule; week concentration reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2018-2024 and 2026 (conference membership compared with two seasons earlier, so 2016 enters only as a reference); independent no-prior replay, not the production model; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: 2026 misses are concentrated on new teams. RR = share of top-decile misses involving a team whose conference (or FBS status) differs from two seasons earlier, divided by that share among all games; supported if the 2026 RR 95% CI lower bound exceeds both 1 and the pooled 2018-2024 RR; contradicted if the CI upper bound is at or below 1; inconclusive otherwise. Preregistered deviation: newness is measured against two seasons earlier because 2025 is reserved, so 2026 compares with 2024, not 2023.",
+ "method": "misses.py imports C-20261228T0412Z-Q-044/predictability.py's code up to its season loop (not its output), re-runs the no-prior replay keeping absolute margin errors for weeks 5-14, marks teams whose team_conf differs from two seasons earlier (or who were not FBS then), and compares their share among each season's top-decile misses with their share of all games; game bootstrap for 2026 re-selecting the top decile, 2,000 reps, seed 20261229. One reporting fix after the first run (a relative risk of exactly 0 for 2021 was printed as null); no other change.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "Conference realignment does not explain 2026's biggest forecast misses. Games involving the 14 FBS teams whose conference changed since 2024 (or that were new to FBS) made up 17% of games and were 1.168 times as common among the largest 10% of misses (CI 0.567 to 1.836), close to the 2018-2024 pooled 1.094, so the preregistered rule gives inconclusive. One pattern stood out descriptively: 2026's largest misses leaned to weeks 10-14 (only 41% in weeks 5-9 against 51% of games), while in most earlier seasons they leaned early.",
+ "claims": [
+  {
+   "text": "In the 2026 no-prior replay (weeks 5-14, 559 games), games involving one of 14 teams whose conference or FBS status differed from 2024 were 0.168 of all games and 1.168 times as frequent among the top decile of absolute margin errors (game-bootstrap CI 0.567 to 1.836); the 2018-2024 pooled ratio was 1.094; the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2018-2024 and 2026 (conference membership compared with two seasons earlier, so 2016 enters only as a reference); independent no-prior replay, not the production model; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0412Z-Q-049/misses.json",
+     "label": "D",
+     "stance": "for",
+     "note": "RR_2026, ci95_RR_2026, RR_pooled_2018_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Weeks 5-9 held 0.411 of 2026 top-decile misses against 0.51 of games; in 2018-2024 the top-decile share minus the game share ranged -0.04 to 0.068.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2018-2024 and 2026 (conference membership compared with two seasons earlier, so 2016 enters only as a reference); independent no-prior replay, not the production model; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0412Z-Q-049/misses.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.top_decile_share_weeks_5_9"
+    }
+   ]
+  },
+  {
+   "text": "Why 2026's largest misses came later in the season is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games, weeks 5-14, 2018-2024 and 2026 (conference membership compared with two seasons earlier, so 2016 enters only as a reference); independent no-prior replay, not the production model; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0412Z-Q-049/misses.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "The 2026 RR interval is wide (0.57 to 1.84) because only 56 top-decile games exist [D].",
+  "Newness measured against two seasons earlier misses teams that moved in 2025 and back, and counts teams that moved in 2025 as new in 2026 [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261229T0412Z-Q-049/misses.json",
+   "sha256": "4aa50c10641bc491e439f7aac261e82934ec027fd3f0a8346a077b6e905c182c",
+   "role": "output of misses.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261228T0412Z-Q-044/predictability.py",
+   "sha256": "a9ebd94fb308973b319c0d1c856661109e4daed957a13b5b70ff3658ec0169ff",
+   "role": "replay code imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261229T0412Z-Q-049/misses.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why 2026's largest misses came later in the season (late-season form changes, motivation or scheduling)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "teams",
+   "question": "Did 2026 FBS teams' late-season results (weeks 10-14) depart more from their weeks 1-9 ratings than in 2016-2024, and is the departure larger for teams that were already out of bowl eligibility contention or already bowl-eligible after week 9 (win-loss records from team-games), regular season, 2025 excluded? Preregister.",
+   "relevance": "Tests one explanation (late-season motivation) for 2026's late large misses.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Conference moves did not explain the biggest 2026 FBS forecast misses",
+  "summary": "In a replay model working only from each season's results so far, games involving teams that had changed conference since 2024 were no more over-represented among the worst 2026 misses than such teams were in 2018-2024 (2025 not examined). The worst 2026 misses did come later in the season than usual, which is not yet explained. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-29T04:09:53Z",
+ "finished_at": "2026-12-29T04:10:51Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

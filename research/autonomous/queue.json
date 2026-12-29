@@ -1193,7 +1193,7 @@
   },
   {
    "id": "Q-049",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261228T1212Z-Q-044-S1: confident 2026 replay forecasts failed more often than in earlier seasons.",
    "pillar": "accountability",
@@ -1202,8 +1202,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1,
-   "claimed_at": "2026-12-29T04:09:53Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261229T0412Z-Q-049"
   },
   {
    "id": "Q-050",
@@ -1228,6 +1228,18 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1
+  },
+  {
+   "pillar": "teams",
+   "question": "Did 2026 FBS teams' late-season results (weeks 10-14) depart more from their weeks 1-9 ratings than in 2016-2024, and is the departure larger for teams that were already out of bowl eligibility contention or already bowl-eligible after week 9 (win-loss records from team-games), regular season, 2025 excluded? Preregister.",
+   "relevance": "Tests one explanation (late-season motivation) for 2026's late large misses.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261229T0412Z-Q-049-S1",
+   "status": "backlog",
+   "origin": "C-20261229T0412Z-Q-049",
+   "depth": 1
   }
  ]
 }

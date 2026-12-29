@@ -1,0 +1,91 @@
+{
+ "by_season": {
+  "2018": {
+   "games": 534,
+   "new_teams": 4,
+   "share_games_with_new_team": 0.054,
+   "RR_new_team": 1.705,
+   "top_decile_share_weeks_5_9": 0.574,
+   "all_share_weeks_5_9": 0.513
+  },
+  "2019": {
+   "games": 535,
+   "new_teams": 2,
+   "share_games_with_new_team": 0.022,
+   "RR_new_team": 0.826,
+   "top_decile_share_weeks_5_9": 0.537,
+   "all_share_weeks_5_9": 0.499
+  },
+  "2020": {
+   "games": 391,
+   "new_teams": 1,
+   "share_games_with_new_team": 0.02,
+   "RR_new_team": 1.222,
+   "top_decile_share_weeks_5_9": 0.5,
+   "all_share_weeks_5_9": 0.432
+  },
+  "2021": {
+   "games": 526,
+   "new_teams": 1,
+   "share_games_with_new_team": 0.011,
+   "RR_new_team": 0.0,
+   "top_decile_share_weeks_5_9": 0.509,
+   "all_share_weeks_5_9": 0.511
+  },
+  "2022": {
+   "games": 523,
+   "new_teams": 7,
+   "share_games_with_new_team": 0.092,
+   "RR_new_team": 1.233,
+   "top_decile_share_weeks_5_9": 0.491,
+   "all_share_weeks_5_9": 0.505
+  },
+  "2023": {
+   "games": 533,
+   "new_teams": 18,
+   "share_games_with_new_team": 0.231,
+   "RR_new_team": 0.883,
+   "top_decile_share_weeks_5_9": 0.463,
+   "all_share_weeks_5_9": 0.503
+  },
+  "2024": {
+   "games": 548,
+   "new_teams": 29,
+   "share_games_with_new_team": 0.347,
+   "RR_new_team": 1.154,
+   "top_decile_share_weeks_5_9": 0.545,
+   "all_share_weeks_5_9": 0.489
+  },
+  "2026": {
+   "games": 559,
+   "new_teams": 14,
+   "share_games_with_new_team": 0.168,
+   "RR_new_team": 1.168,
+   "top_decile_share_weeks_5_9": 0.411,
+   "all_share_weeks_5_9": 0.51
+  }
+ },
+ "new_teams_2026_vs_2024": [
+  "Boise State",
+  "Colorado State",
+  "Delaware",
+  "Fresno State",
+  "Louisiana Tech",
+  "Massachusetts",
+  "Missouri State",
+  "North Dakota State",
+  "Northern Illinois",
+  "Sacramento State",
+  "San Diego State",
+  "Texas State",
+  "UTEP",
+  "Utah State"
+ ],
+ "RR_2026": 1.168,
+ "ci95_RR_2026": [
+  0.567,
+  1.836
+ ],
+ "RR_pooled_2018_2024": 1.094,
+ "preregistered_verdict": "inconclusive"
+}

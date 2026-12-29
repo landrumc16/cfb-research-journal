@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-29 04:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-29 04:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261229T0412Z-Q-049 | accountability | In the no-prior replay (C-20261228T0412Z-Q-044), were the 2026 forecasts that failed by the most (largest abso | inconclusive | researcher_finding |
 | C-20261229T0008Z-Q-048 | competition | Was the narrow 2026 spread of FBS-vs-FBS game margins concentrated in conference games or in non-conference ga | supported | researcher_finding |
 | C-20261228T2012Z-Q-047 | competition | Did 2026 have more FBS upsets by a fixed pregame measure than 2016-2024: the share of FBS-vs-FBS regular-seaso | inconclusive | reviewed_with_qualifications |
 | C-20261228T1608Z-Q-046 | teams | Was FBS team form less stable within the 2026 regular season than in 2016-2024: across teams, how strongly did | inconclusive | reviewed_with_qualifications |
@@ -93,6 +94,7 @@ Generated 2026-12-29 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261229T0412Z-Q-049** (inconclusive, researcher_finding): Conference realignment does not explain 2026's biggest forecast misses. Games involving the 14 FBS teams whose conference changed since 2024 (or that were new to FBS) made up 17% of games and were 1.168 times as common among the largest 10% of misses (CI 0.567 to 1.836), close to the 2018-2024 pooled 1.094, so the preregistered rule gives inconclusive. One pattern stood out descriptively: 2026's largest misses leaned to weeks 10-14 (only 41% in weeks 5-9 against 51% of games), while in most earlier seasons they leaned early.
 - **C-20261229T0008Z-Q-048** (supported, researcher_finding): The narrower 2026 game margins came from conference games. The SD of conference-game margins was 18.25 points in 2026 (CI 17.10 to 19.29), below every season from 2016 to 2024 (18.58 to 21.30), while non-conference games (21.77) stayed inside their earlier range (21.52 to 25.02), so the preregistered rule gives supported. Confidence is low: the 2026 conference figure is only 0.33 below 2024's, its interval overlaps earlier seasons, and conference margins have narrowed fairly steadily since 2016 (21.30 in 2016, 18.92 in 2022, 18.58 in 2024), so 2026 continues a trend more than it breaks one. Mean absolute conference margin was also the lowest, 14.38 points.
 - **C-20261228T2012Z-Q-047** (inconclusive, reviewed_with_qualifications): By a simple model-free measure, 2026 had the most FBS upsets of the ten seasons, but not clearly beyond the usual range. The team with the worse season-to-date scoring margin won 33.9% of 558 FBS games in weeks 5-14 (CI 30.6% to 36.9%), against 27.7% to 33.1% in 2016-2024, so the preregistered rule gives inconclusive. The difference was clearest in lopsided-looking games: when the margin gap was 10 points or more, underdogs won 29.4% in 2026 against 19.6% to 24.6% in every earlier season, matching the replay finding that confident 2026 forecasts failed most.
 - **C-20261228T1608Z-Q-046** (inconclusive, reviewed_with_qualifications): Whether 2026 team form was less stable within the season depends on how strength is measured. With the preregistered half-season ratings, first-half and second-half strength correlated 0.51 across 138 teams in 2026 (CI 0.39 to 0.62), the lowest of the ten seasons but overlapping the 2016-2024 range (0.54 to 0.69), so the preregistered rule gives inconclusive. Raw margins per game gave 0.51, mid-range (0.50 to 0.62), and nearly unshrunk ratings gave 0.71, among the highest. There is no consistent sign that teams changed more during 2026 than before.
@@ -104,11 +106,10 @@ Generated 2026-12-29 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261227T1608Z-Q-042** (suspended, independently_reviewed): Too few games to judge. Of 976 archived 2026 forecasts, 269 match regular-season FBS-vs-FBS games (weeks 10-14), and only 23 pit a team coming off a bye against one on normal rest, below the preset minimum of 30, so the comparison was not computed and the item is suspended. The archive starts at week 9, after most byes have been taken. Descriptively, home teams in games where both sides had normal rest finished 0.81 points below the forecast on average (238 games). The question can be revisited once more archived forecasts accumulate in 2027.
 - **C-20261227T1212Z-Q-043-S1** (inconclusive, reviewed_with_qualifications): The recent rise in FBS home-field edge is not clearly present within conference games. Estimated separately, the home edge in conference games went 1.65, 1.92, 2.61, 3.1 and 2.78 points from 2021 to 2026, a slope of 0.257 a season (CI -0.038 to 0.569), so the preregistered rule gives inconclusive; its 2021-2026 average was only 0.21 above 2016-2020 (CI -0.643 to 0.992). The 2026 jump comes from non-conference games, where the fitted home edge was 7.21 (CI 5.395 to 9.852) against 2.1 to 4.9 in earlier seasons; there, stronger teams usually host, so home edge and team strength are hard to separate.
 - **C-20261227T0808Z-Q-043** (inconclusive, reviewed_with_qualifications): Home-field advantage in 2026 FBS games was the largest of the ten retained seasons by point estimate but not clearly outside the usual range. A per-season rating fit gives the 2026 home team a 3.66-point edge (CI 2.68 to 4.80) against 1.15 to 3.43 in 2016-2024 (average 2.57); the interval overlaps the range, so the preregistered rule gives inconclusive. The 2020 season had the smallest edge (1.15, CI -0.14 to 2.41); without it the earlier range is 2.08 to 3.43. The estimates have risen since 2021 (2.08, 2.26, 2.90, 3.43, 3.66).
-- **C-20261227T0412Z-Q-038-S1** (inconclusive, independently_reviewed): A rest adjustment did not improve the replay model's margin forecasts in new seasons. Fitted on 2017-2020 (1773 games) and tested on 2022-2024 (1578 games), adding the rest difference changed mean absolute error by -0.0012 points (joint CI -0.0286 to 0.0443), so the preregistered rule gives inconclusive; a bye indicator gave -0.0117 (CI -0.0398 to 0.028). The 2017-2020 fit found almost no rest effect (0.044 points per 7 days, against 0.88 over 2017-2024), so the in-sample effect appears to come mostly from later seasons.
 
 ## Research allocation
 
-accountability: 18, coaching: 10, competition: 13, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 12
+accountability: 19, coaching: 10, competition: 13, economics: 1, history: 3, matchups: 12, personnel: 7, schemes: 8, teams: 12
 
 ## Corrections and quarantine
 
@@ -116,7 +117,6 @@ accountability: 18, coaching: 10, competition: 13, economics: 1, history: 3, mat
 
 ## Unresolved questions
 
-- Whether the published model shares any rest residual (Q-042 queued).
 - Whether the post-2021 rise in home edge is real or schedule composition.
 - Source of the 2026 non-conference home edge (scheduling vs advantage).
 - Whether the conference-game edge is rising slowly.
@@ -131,11 +131,14 @@ accountability: 18, coaching: 10, competition: 13, economics: 1, history: 3, mat
 - The cause of the replay's 2026 confident-forecast failures.
 - The cause of more upsets in lopsided-looking 2026 games (Q-049 queued).
 - Whether conference margins narrowed because of realignment, scheduling or play, and whether scaling by scoring removes the trend.
+- Why 2026's largest misses came later in the season (late-season form changes, motivation or scheduling).
 
 ## Queue (top 8)
 
+- C-20261229T0412Z-Q-049-S1 [teams, backlog]: Did 2026 FBS teams' late-season results (weeks 10-14) depart more from their weeks 1-9 ratings than in 2016-2024, and is
+- Q-050 [teams, backlog]: Which FBS teams' 2026 second-half results departed most from their first-half ratings, and is the departure related to t
+- Q-051 [matchups, backlog]: In 2026 FBS-vs-FBS regular-season games where one team's season-to-date scoring margin was 10+ points better (weeks 5-14
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
-- Q-049 [accountability, backlog]: In the no-prior replay (C-20261228T0412Z-Q-044), were the 2026 forecasts that failed by the most (largest absolute margi
 
 ## Escalations for the owner
 
