@@ -1,0 +1,169 @@
+{
+ "cycle_id": "C-20261229T2012Z-Q-052",
+ "item_id": "Q-052",
+ "question": "Out of sample (fit on 2019-2021, test on 2022-2024 regular season), does adding the blue-chip gap to weeks 1-7 ridge ratings reduce margin error for weeks 8-14 FBS-vs-FBS games, and by how much compared with the weeks 4-6 gain in C-20261226T0414Z-Q-036-S1, 2025 excluded? Preregister with a joint bootstrap.",
+ "pillar": "accountability",
+ "relevance": "Tests whether the late-season talent effect is usable for forecasts.",
+ "existing_knowledge": [
+  "C-20261229T1215Z-Q-050 (upheld by desk A): in 2019-2024, higher-talent teams beat their weeks 1-7 ratings in weeks 8-14 by about 2.2 points per SD of blue-chip share.",
+  "C-20261226T0414Z-Q-036-S1 (qualified by desk A): with season-to-date replay ratings, a talent term cut weeks 4-6 MAE by about 0.10 and weeks 7-14 by about 0.02."
+ ],
+ "expected_value": "Says whether a talent term is worth adding to frozen early-season ratings used for late-season forecasts.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "dMAE with joint-bootstrap CI and the preregistered rule applied; Brier and coefficient reported.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS-vs-FBS regular-season games; ratings from weeks 1-7, predictions for weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+ },
+ "hypothesis": "H: the talent term lowers out-of-sample error. dMAE = MAE(m0 + blue-chip gap) - MAE(m0) on 2022-2024 weeks 8-14 games, m0 from weeks 1-7 ridge ratings; supported if the joint-bootstrap 95% CI is entirely below 0, contradicted if entirely above 0, inconclusive otherwise.",
+ "method": "late_talent.py imports games()/ridge() (C-20261223T1608Z-Q-025-S1/replay.py) and blue4() with name aliases (C-20261229T1215Z-Q-050/departures.py), not their outputs; per season fits ridge ratings (penalty 1.0) on weeks 1-7 FBS-vs-FBS games, forms base predictions for weeks 8-14 games, fits M0 (margin on m0) and M1 (+ blue-chip gap) by OLS on 2019-2021 and evaluates on 2022-2024; joint (season, week) block bootstrap of training and test games with refitting, 2,000 reps, seed 20261229.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Adding recruiting talent to ratings frozen after week 7 improved later-season margin forecasts in new seasons. Fitted on 2019-2021 and tested on 1064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error from 13.459 by 0.2041 points (joint CI 0.1205 to 0.301), so the preregistered rule gives supported; win-probability Brier improved slightly (-0.002, CI -0.0041 to 0.0001). The gain is about twice the weeks 4-6 gain found with weekly-updated ratings, but the base models differ: frozen early ratings leave more for talent to explain.",
+ "claims": [
+  {
+   "text": "With ridge ratings from weeks 1-7, adding the four-class blue-chip gap changed mean absolute error for 1064 weeks 8-14 FBS-vs-FBS games of 2022-2024 by -0.2041 points (fit on 901 games of 2019-2021; joint-bootstrap CI -0.301 to -0.1205); the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS-vs-FBS regular-season games; ratings from weeks 1-7, predictions for weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T2012Z-Q-052/late_talent.json",
+     "label": "D",
+     "stance": "for",
+     "note": "dMAE, joint_ci95_dMAE, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The fitted talent coefficient was 1.167 points per 10 percentage points of blue-chip share, and Brier changed by -0.002 (CI -0.0041 to 0.0001).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS-vs-FBS regular-season games; ratings from weeks 1-7, predictions for weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T2012Z-Q-052/late_talent.json",
+     "label": "D",
+     "stance": "for",
+     "note": "c_T_per_10pp, dBrier"
+    }
+   ]
+  },
+  {
+   "text": "Whether a talent term would help the published model, which updates weekly and uses other inputs, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS-vs-FBS regular-season games; ratings from weeks 1-7, predictions for weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T2012Z-Q-052/late_talent.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The joint interval, which allows for uncertainty in the fitted coefficient, excludes zero [D]."
+ ],
+ "evidence_against": [
+  "The gain (about 1.5% of MAE) is measured against frozen weeks 1-7 ratings, a weaker base than weekly-updated ratings [I].",
+  "129 games lacked a weeks 1-7 rating for one team and 88 lacked the talent measure [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261229T2012Z-Q-052/late_talent.json",
+   "sha256": "bacec0e7866181781b2a51290b7bdcf785e4914b09406b985ff6350b815fc8b9",
+   "role": "output of late_talent.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.py",
+   "sha256": "00d564ed39d1b8e60f13eff9e3fc172d1d9f4e360f3f1d237b8356e8f2324a4a",
+   "role": "games, ridge and blue4 imported"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261229T2012Z-Q-052/late_talent.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the gain survives against weekly-updated ratings in weeks 8-14 (C-20261226T0414Z-Q-036-S1 suggests it shrinks)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Recruiting talent improved late-season margin forecasts built on early-season ratings, 2022-2024",
+  "summary": "Tested on 2022-2024 games, adding teams' blue-chip recruiting gap to ratings built from the first seven weeks improved forecasts for weeks 8-14 by about 0.2 points of average error, a small but measurable gain. Ratings that update every week benefit less. This concerns research replay models, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-29T20:09:12Z",
+ "finished_at": "2026-12-29T20:10:04Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

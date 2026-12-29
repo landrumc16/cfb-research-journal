@@ -1249,7 +1249,7 @@
   },
   {
    "id": "Q-052",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261229T1215Z-Q-050: in 2019-2024, higher-talent teams beat their weeks 1-7 ratings in weeks 8-14 by about 2.2 points per SD of blue-chip share.",
    "pillar": "accountability",
@@ -1258,8 +1258,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-29T20:09:12Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261229T2012Z-Q-052"
   },
   {
    "id": "Q-053",

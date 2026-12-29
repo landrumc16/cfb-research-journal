@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-29 20:08 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-29 20:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261229T2012Z-Q-052 | accountability | Out of sample (fit on 2019-2021, test on 2022-2024 regular season), does adding the blue-chip gap to weeks 1-7 | supported | researcher_finding |
 | C-20261229T1608Z-Q-051 | matchups | In 2026 FBS-vs-FBS regular-season games where one team's season-to-date scoring margin was 10+ points better ( | inconclusive | researcher_finding |
 | C-20261229T1215Z-Q-050 | teams | Which FBS teams' 2026 second-half results departed most from their first-half ratings, and is the departure re | inconclusive | independently_reviewed |
 | C-20261229T0808Z-Q-049-S1 | teams | Did 2026 FBS teams' late-season results (weeks 10-14) depart more from their weeks 1-9 ratings than in 2016-20 | contradicted | independently_reviewed |
@@ -97,6 +98,7 @@ Generated 2026-12-29 20:08 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261229T2012Z-Q-052** (supported, researcher_finding): Adding recruiting talent to ratings frozen after week 7 improved later-season margin forecasts in new seasons. Fitted on 2019-2021 and tested on 1064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error from 13.459 by 0.2041 points (joint CI 0.1205 to 0.301), so the preregistered rule gives supported; win-probability Brier improved slightly (-0.002, CI -0.0041 to 0.0001). The gain is about twice the weeks 4-6 gain found with weekly-updated ratings, but the base models differ: frozen early ratings leave more for talent to explain.
 - **C-20261229T1608Z-Q-051** (inconclusive, researcher_finding): The extra 2026 upsets in mismatches were spread across circumstances rather than tied to one. Among 299 such games, underdogs won 29.4% against 22.1% in 2016-2024. The rise was about the same whether the favourite was on the road (35.8% vs 28.1%) or at home (22.9% vs 16.2%), a difference of 0.9 points (CI -10.0 to +11.6), so the preregistered rule gives inconclusive. It appeared in weeks 5-9 (+9.1 points, CI +1.7 to +16.7) and less clearly in weeks 10-14 (+5.1), and among favourites on normal rest (+7.9, CI +2.4 to +14.1), so short rest or byes do not explain it.
 - **C-20261229T1215Z-Q-050** (inconclusive, independently_reviewed): There is no clear sign that talent decided which teams moved during 2026. Holding power membership and first-half rating fixed, a team with one standard deviation more blue-chip talent beat its first-half rating in the second half by 1.547 points per game in 2026 (CI -0.736 to 4.016), so the preregistered rule gives inconclusive; over 2019-2024 the same association was 2.246 (CI 1.105 to 3.264), so 2026 looks similar. Power membership added little in either. The spread of second-half departures across teams was the smallest of the seven seasons (SD 8.56 against 9.21 to 11.3).
 - **C-20261229T0808Z-Q-049-S1** (contradicted, independently_reviewed): Late-season 2026 results did not break from teams' earlier form more than usual. Against ratings built on weeks 1-9, the average weeks 10-14 miss was 13.13 points in 2026 (CI 12.09 to 13.90), inside the 2016-2024 range of 12.39 to 14.88, so the preregistered rule gives contradicted. By bowl status after week 9, the groups were noisy from season to season; teams already at six wins underperformed their earlier ratings in 2026 (-1.71 points a game), as in most earlier seasons, and teams already out of contention did slightly better than expected (+2.38, 43 team-games). This suggests that the replay's 2026 difficulty, measured on all weeks 5-14 with season-to-date ratings, is not a late-season effect.
@@ -108,11 +110,10 @@ Generated 2026-12-29 20:08 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261228T0808Z-Q-045-S1** (contradicted, reviewed_with_qualifications): 2026 FBS teams were not more evenly matched in strength than in earlier seasons. The spread of fitted team ratings in FBS-vs-FBS games was 14.65 points (SD) in 2026, inside the 2016-2024 range of 13.18 to 15.13, so the preregistered rule gives contradicted; with heavier rating shrinkage it was 11.48, also inside its range (10.64 to 12.97). Measured against the lower 2026 scoring, the spread of strength was the widest of the ten seasons (0.56 of points per team-game, against 0.48 to 0.54). The smaller 2026 spread of margins in the earlier finding is therefore not a sign of greater balance among FBS teams; it may come from schedules, including games against FCS opponents, which this cycle does not test.
 - **C-20261228T0412Z-Q-044** (inconclusive, reviewed_with_qualifications): 2026 was the hardest season of the ten to call winners in, but not clearly outside the usual range, and its margins were no harder to predict. With the same season-to-date replay and no preseason prior in any season, the 2026 weeks 5-14 Brier score was 0.2123 (CI 0.1992 to 0.2252) against 0.1794 to 0.2047 in 2016-2024, so the preregistered rule gives inconclusive. Mean absolute margin error was 12.64 points, inside the 2016-2024 range (12.54 to 13.85). 2026 games were close (mean absolute margin 14.7, like 2022's 14.65), which makes winners harder to pick without making margins harder to predict.
 - **C-20261228T0008Z-Q-045** (contradicted, independently_reviewed): Special teams did not carry an unusual share of the gap between FBS teams in 2026. Field-goal points over expectation plus net return-touchdown points accounted for 3.9% of the cross-team variance in margin per game (CI 2.2% to 5.2%), inside the 2016-2024 range of 0.7% to 4.7% (average 2.5%), so the preregistered rule gives contradicted. The spread of special-teams value across teams (SD 1.01 points per game) was also within the earlier range (0.80 to 1.32). One thing did stand out: the spread of margin per game across teams was the smallest of the ten seasons (SD 9.71 points, against 10.14 to 12.75).
-- **C-20261227T2012Z-Q-043-S1-S1** (inconclusive, independently_reviewed): Restricting to non-conference games between teams of similar strength did not make 2026's unusual home edge go away. In 88 such 2026 games, home teams beat their leave-this-game-out ratings by 6.96 points (CI 3.68 to 10.2), above every 2016-2024 season (1.91 to 4.88) but with an interval that overlaps them, so the preregistered rule gives inconclusive. With almost no rating shrinkage the 2026 value was 5.6 (CI 2.3 to 8.99), again the highest except for the 22-game 2020 season. A pure mismatch artefact looks unlikely, but a real 2026 rise is not shown.
 
 ## Research allocation
 
-accountability: 19, coaching: 10, competition: 13, economics: 1, history: 3, matchups: 13, personnel: 7, schemes: 8, teams: 14
+accountability: 20, coaching: 10, competition: 13, economics: 1, history: 3, matchups: 13, personnel: 7, schemes: 8, teams: 14
 
 ## Corrections and quarantine
 
@@ -120,7 +121,6 @@ accountability: 19, coaching: 10, competition: 13, economics: 1, history: 3, mat
 
 ## Unresolved questions
 
-- Cause of the high 2026 non-conference home edge.
 - Whether it persists in later seasons.
 - Why the 2026 spread of team margins was the smallest of the retained seasons.
 - Whether the published model found 2026 harder to call.
@@ -135,10 +135,11 @@ accountability: 19, coaching: 10, competition: 13, economics: 1, history: 3, mat
 - Returning production's role (now private).
 - What drove the weaker 2026 within-season predictability, given departures were not unusually large.
 - The cause of the general rise in 2026 upsets in mismatches.
+- Whether the gain survives against weekly-updated ratings in weeks 8-14 (C-20261226T0414Z-Q-036-S1 suggests it shrinks).
 
 ## Queue (top 8)
 
-- Q-052 [accountability, backlog]: Out of sample (fit on 2019-2021, test on 2022-2024 regular season), does adding the blue-chip gap to weeks 1-7 ridge rat
+- Q-053 [teams, backlog]: Is the late-season underperformance of teams with strong early records (six or more wins after week 9) explained by regr
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
