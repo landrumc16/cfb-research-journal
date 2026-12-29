@@ -1,0 +1,96 @@
+{
+ "2016": {
+  "n": 310,
+  "share_lower_at_home": 0.5,
+  "U_all": 0.229,
+  "U_lower_home": 0.29,
+  "n_lower_home": 155,
+  "U_lower_away": 0.163,
+  "n_lower_away": 147
+ },
+ "2017": {
+  "n": 302,
+  "share_lower_at_home": 0.477,
+  "U_all": 0.209,
+  "U_lower_home": 0.257,
+  "n_lower_home": 144,
+  "U_lower_away": 0.169,
+  "n_lower_away": 154
+ },
+ "2018": {
+  "n": 312,
+  "share_lower_at_home": 0.478,
+  "U_all": 0.202,
+  "U_lower_home": 0.268,
+  "n_lower_home": 149,
+  "U_lower_away": 0.142,
+  "n_lower_away": 155
+ },
+ "2019": {
+  "n": 305,
+  "share_lower_at_home": 0.508,
+  "U_all": 0.213,
+  "U_lower_home": 0.29,
+  "n_lower_home": 155,
+  "U_lower_away": 0.135,
+  "n_lower_away": 148
+ },
+ "2020": {
+  "n": 180,
+  "share_lower_at_home": 0.511,
+  "U_all": 0.228,
+  "U_lower_home": 0.283,
+  "n_lower_home": 92,
+  "U_lower_away": 0.161,
+  "n_lower_away": 87
+ },
+ "2021": {
+  "n": 291,
+  "share_lower_at_home": 0.502,
+  "U_all": 0.234,
+  "U_lower_home": 0.308,
+  "n_lower_home": 146,
+  "U_lower_away": 0.15,
+  "n_lower_away": 140
+ },
+ "2022": {
+  "n": 272,
+  "share_lower_at_home": 0.482,
+  "U_all": 0.246,
+  "U_lower_home": 0.282,
+  "n_lower_home": 131,
+  "U_lower_away": 0.222,
+  "n_lower_away": 135
+ },
+ "2023": {
+  "n": 280,
+  "share_lower_at_home": 0.457,
+  "U_all": 0.196,
+  "U_lower_home": 0.234,
+  "n_lower_home": 128,
+  "U_lower_away": 0.162,
+  "n_lower_away": 142
+ },
+ "2024": {
+  "n": 309,
+  "share_lower_at_home": 0.466,
+  "U_all": 0.233,
+  "U_lower_home": 0.312,
+  "n_lower_home": 144,
+  "U_lower_away": 0.157,
+  "n_lower_away": 153
+ },
+ "2026": {
+  "n": 299,
+  "share_lower_at_home": 0.505,
+  "U_all": 0.294,
+  "U_lower_home": 0.358,
+  "n_lower_home": 151,
+  "U_lower_away": 0.229,
+  "n_lower_away": 144
+ },
+ "ci95_U_gap10_2026": [
+  0.241,
+  0.348
+ ]
+}

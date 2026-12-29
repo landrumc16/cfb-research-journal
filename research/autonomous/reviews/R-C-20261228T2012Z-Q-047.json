@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (923 git-ignored files by blob hash); two stale copies (data/postseason-announced-2026.json, data/season-2026-report.json; neither an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran upsets.py (python3 -I, repo root): upsets.json byte-identical (sha256 a3af4b1a...b27f, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261228T2012Z-Q-047/preregistration.md) is in commit 3f655124 (20:10:26Z), before the result commit e0f69bfe (20:11:32Z); the coded verdict rule matches it.",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261228T2012Z-Q-047/review_checks.py): for games with a 10+ point season-to-date gap, the 2026 upset rate of 0.294 has a week-block CI of 0.241 to 0.348, whose lower bound is below the 2016-2024 maximum (0.246, 2022). The mismatch result is the highest point estimate but, like the overall rate, not clearly outside the earlier range.",
+  "Contrary check 2: in those 10+ gap games the lower team was at home in 50.5% of 2026 games against 45.7% to 51.1% earlier, so composition does not explain 2026. The 2026 rate was higher for home underdogs (0.358 vs 0.234 to 0.312) and away underdogs (0.229 vs 0.135 to 0.222) alike."
+ ],
+ "notes": "Qualified. The inconclusive primary verdict follows the preregistered rule, and the 2026 excess is not a site-composition effect. But the record and publication present the mismatch subset as 'the clearer change' and the record's claim 2 gives no interval; with a week-block CI of 0.241 to 0.348 it overlaps the earlier maximum just as the overall rate does. Publication revised to say so.",
+ "corrections": [
+  "Claim 2: the 2026 upset rate in 10+ gap games (0.294) has a week-block CI of 0.241 to 0.348, overlapping the 2016-2024 maximum of 0.246 [D, review_checks.json].",
+  "Summary: 'the difference was clearest in lopsided-looking games' holds for point estimates only; it is not statistically clearer than the overall result."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026 FBS underdogs won more often than in recent seasons, though within normal variation",
+  "summary": "In weeks 5-14 of 2026, the team with the worse scoring margin so far won about 34% of FBS games, the highest share since 2016 (2025 not examined) but within the normal range. Big underdogs, 10 or more points worse by that measure, won about 29% against 20-25% earlier, also the highest but not clearly beyond chance. Why is not known.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261228T2012Z-Q-047",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-29T00:10:10.754843+00:00"
+}
