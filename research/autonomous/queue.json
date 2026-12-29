@@ -1244,6 +1244,18 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261229T0808Z-Q-049-S1"
+  },
+  {
+   "id": "Q-052",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261229T1215Z-Q-050: in 2019-2024, higher-talent teams beat their weeks 1-7 ratings in weeks 8-14 by about 2.2 points per SD of blue-chip share.",
+   "pillar": "accountability",
+   "question": "Out of sample (fit on 2019-2021, test on 2022-2024 regular season), does adding the blue-chip gap to weeks 1-7 ridge ratings reduce margin error for weeks 8-14 FBS-vs-FBS games, and by how much compared with the weeks 4-6 gain in C-20261226T0414Z-Q-036-S1, 2025 excluded? Preregister with a joint bootstrap.",
+   "relevance": "Tests whether the late-season talent effect is usable for forecasts.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

@@ -138,6 +138,7 @@ accountability: 19, coaching: 10, competition: 13, economics: 1, history: 3, mat
 ## Queue (top 8)
 
 - Q-051 [matchups, backlog]: In 2026 FBS-vs-FBS regular-season games where one team's season-to-date scoring margin was 10+ points better (weeks 5-14
+- Q-052 [accountability, backlog]: Out of sample (fit on 2019-2021, test on 2022-2024 regular season), does adding the blue-chip gap to weeks 1-7 ridge rat
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
