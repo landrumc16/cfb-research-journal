@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-29 04:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-29 08:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20261229T0412Z-Q-049 | accountability | In the no-prior replay (C-20261228T0412Z-Q-044), were the 2026 forecasts that failed by the most (largest abso | inconclusive | researcher_finding |
+| C-20261229T0412Z-Q-049 | accountability | In the no-prior replay (C-20261228T0412Z-Q-044), were the 2026 forecasts that failed by the most (largest abso | inconclusive | reviewed_with_qualifications |
 | C-20261229T0008Z-Q-048 | competition | Was the narrow 2026 spread of FBS-vs-FBS game margins concentrated in conference games or in non-conference ga | supported | researcher_finding |
 | C-20261228T2012Z-Q-047 | competition | Did 2026 have more FBS upsets by a fixed pregame measure than 2016-2024: the share of FBS-vs-FBS regular-seaso | inconclusive | reviewed_with_qualifications |
 | C-20261228T1608Z-Q-046 | teams | Was FBS team form less stable within the 2026 regular season than in 2016-2024: across teams, how strongly did | inconclusive | reviewed_with_qualifications |
@@ -94,7 +94,7 @@ Generated 2026-12-29 04:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20261229T0412Z-Q-049** (inconclusive, researcher_finding): Conference realignment does not explain 2026's biggest forecast misses. Games involving the 14 FBS teams whose conference changed since 2024 (or that were new to FBS) made up 17% of games and were 1.168 times as common among the largest 10% of misses (CI 0.567 to 1.836), close to the 2018-2024 pooled 1.094, so the preregistered rule gives inconclusive. One pattern stood out descriptively: 2026's largest misses leaned to weeks 10-14 (only 41% in weeks 5-9 against 51% of games), while in most earlier seasons they leaned early.
+- **C-20261229T0412Z-Q-049** (inconclusive, reviewed_with_qualifications): Conference realignment does not explain 2026's biggest forecast misses. Games involving the 14 FBS teams whose conference changed since 2024 (or that were new to FBS) made up 17% of games and were 1.168 times as common among the largest 10% of misses (CI 0.567 to 1.836), close to the 2018-2024 pooled 1.094, so the preregistered rule gives inconclusive. One pattern stood out descriptively: 2026's largest misses leaned to weeks 10-14 (only 41% in weeks 5-9 against 51% of games), while in most earlier seasons they leaned early.
 - **C-20261229T0008Z-Q-048** (supported, researcher_finding): The narrower 2026 game margins came from conference games. The SD of conference-game margins was 18.25 points in 2026 (CI 17.10 to 19.29), below every season from 2016 to 2024 (18.58 to 21.30), while non-conference games (21.77) stayed inside their earlier range (21.52 to 25.02), so the preregistered rule gives supported. Confidence is low: the 2026 conference figure is only 0.33 below 2024's, its interval overlaps earlier seasons, and conference margins have narrowed fairly steadily since 2016 (21.30 in 2016, 18.92 in 2022, 18.58 in 2024), so 2026 continues a trend more than it breaks one. Mean absolute conference margin was also the lowest, 14.38 points.
 - **C-20261228T2012Z-Q-047** (inconclusive, reviewed_with_qualifications): By a simple model-free measure, 2026 had the most FBS upsets of the ten seasons, but not clearly beyond the usual range. The team with the worse season-to-date scoring margin won 33.9% of 558 FBS games in weeks 5-14 (CI 30.6% to 36.9%), against 27.7% to 33.1% in 2016-2024, so the preregistered rule gives inconclusive. The difference was clearest in lopsided-looking games: when the margin gap was 10 points or more, underdogs won 29.4% in 2026 against 19.6% to 24.6% in every earlier season, matching the replay finding that confident 2026 forecasts failed most.
 - **C-20261228T1608Z-Q-046** (inconclusive, reviewed_with_qualifications): Whether 2026 team form was less stable within the season depends on how strength is measured. With the preregistered half-season ratings, first-half and second-half strength correlated 0.51 across 138 teams in 2026 (CI 0.39 to 0.62), the lowest of the ten seasons but overlapping the 2016-2024 range (0.54 to 0.69), so the preregistered rule gives inconclusive. Raw margins per game gave 0.51, mid-range (0.50 to 0.62), and nearly unshrunk ratings gave 0.71, among the highest. There is no consistent sign that teams changed more during 2026 than before.

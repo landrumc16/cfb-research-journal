@@ -1,0 +1,17 @@
+{
+ "with_oregon_state_washington_state": {
+  "share_games": 0.17,
+  "RR": 1.156,
+  "ci95": [
+   0.548,
+   1.783
+  ]
+ },
+ "weeks_5_9_lean_2026": {
+  "top_minus_all": -0.099,
+  "ci95_week_block": [
+   -0.165,
+   0.039
+  ]
+ }
+}

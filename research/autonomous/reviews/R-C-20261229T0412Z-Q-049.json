@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (843 git-ignored files by blob hash; production now has fewer overlay files than earlier cycles' 923); five stale copies (data/cfp-selections-2026.json, data/poll-2026-snapshot.json, data/postseason-announced-2026.json, data/season-2026-report.json, data/season-recaps/ledger-2026.jsonl; none an input) refreshed by deleting them and re-running the overlay.",
+  "Re-ran misses.py (python3 -I, repo root): misses.json byte-identical (sha256 4aa50c10...182c, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261229T0412Z-Q-049/preregistration.md) is in commit f28772b0 (04:09:53Z), before the result commit 411fd323 (04:11:06Z); it states the two-seasons-earlier deviation in advance.",
+  "Grounding: the 14 'new' teams were listed independently from team-games team_conf (2024 vs 2026): Boise State, Colorado State, Fresno State, San Diego State, Utah State and Texas State to the Pac-12; Louisiana Tech to the Sun Belt; Massachusetts and Sacramento State to the Mid-American; Northern Illinois, UTEP and North Dakota State to the Mountain West; Delaware and Missouri State to Conference USA. These are data labels, not verified conference facts.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261229T0412Z-Q-049/review_checks.py): Oregon State and Washington State keep the label Pac-12 from 2024 to 2026 though every other member of that conference changed; counting them as new too gives RR 1.156 (CI 0.548 to 1.783), essentially unchanged.",
+  "Contrary check 2: the 2026 top-decile weeks 5-9 share minus the all-game share is -0.099 with a week-block CI of -0.165 to +0.039, which includes zero. The 'later in the season' pattern is not distinguishable from chance."
+ ],
+ "notes": "Qualified. The inconclusive verdict follows the preregistered rule and survives a broader definition of new teams. But the summary calls the late-season lean of 2026's largest misses a pattern that 'stood out', and the publication states as fact that 'the worst 2026 misses did come later in the season than usual'; its interval includes zero. Publication revised.",
+ "corrections": [
+  "Claim 2 and summary: the 2026 late-season lean of top-decile misses (-0.099 in weeks 5-9 share) has a week-block CI of -0.165 to +0.039 and is not distinguishable from chance [D, review_checks.json].",
+  "Add: counting Oregon State and Washington State as new leaves RR at 1.156 (CI 0.548 to 1.783) [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Conference moves did not explain the biggest 2026 FBS forecast misses",
+  "summary": "In a replay model working only from each season's results so far, games involving teams that had changed conference since 2024 were no more over-represented among the worst 2026 misses than such teams were in 2018-2024 (2025 not examined). What did drive the worst 2026 misses is still unknown. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261229T0412Z-Q-049",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-29T08:10:33.918636+00:00"
+}
