@@ -1,0 +1,42 @@
+{
+ "n_2026": 133,
+ "n_2019_2024": 703,
+ "drops": {
+  "no_blue4": 22,
+  "few_games": 14
+ },
+ "primary_2026": {
+  "blue4_coef_per_sd": 1.547,
+  "ci95": [
+   -0.736,
+   4.016
+  ],
+  "power_coef": 2.395,
+  "ci95_power": [
+   -1.588,
+   6.5
+  ]
+ },
+ "secondary_pooled_2019_2024_season_fe": {
+  "blue4_coef_per_sd": 2.246,
+  "ci95": [
+   1.105,
+   3.264
+  ],
+  "power_coef": 0.251,
+  "ci95_power": [
+   -1.671,
+   2.205
+  ]
+ },
+ "sd_departure_by_season": {
+  "2019": 9.78,
+  "2020": 11.3,
+  "2021": 9.57,
+  "2022": 9.21,
+  "2023": 9.41,
+  "2024": 9.58,
+  "2026": 8.56
+ },
+ "preregistered_verdict": "inconclusive"
+}

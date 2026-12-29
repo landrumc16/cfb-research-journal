@@ -1,0 +1,197 @@
+{
+ "cycle_id": "C-20261229T1215Z-Q-050",
+ "item_id": "Q-050",
+ "question": "Which FBS teams' 2026 second-half results departed most from their first-half ratings, and is the departure related to team characteristics retained league-wide (power membership, four-class blue-chip share, returning production 2026 where retained), compared with 2018-2024, 2025 excluded? Preregister; report associations only, no team rankings published.",
+ "pillar": "teams",
+ "relevance": "Looks for which kinds of teams drove the weaker 2026 within-season predictability.",
+ "existing_knowledge": [
+  "Desk B review of C-20261228T1608Z-Q-046: first-half ratings predicted second-half margins worst in 2026 at every penalty (correlation about 0.48 vs 0.495-0.63).",
+  "C-20261225T0808Z-Q-034-S1 and C-20261225T2014Z-Q-036: the v8 replay gap under-weights talent slightly; a talent term helps most in weeks 4-6."
+ ],
+ "expected_value": "Says whether talent or conference level explains which teams moved during 2026.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "2026 blue-chip coefficient with team-bootstrap CI and the preregistered rule applied; pooled 2019-2024 comparison and departure spread reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2019-2024 and 2026, weeks 1-7 vs 8-14 (recruiting classes from 2016); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; returning production not used (private since production 92072e4a)"
+ },
+ "hypothesis": "H: talent is related to 2026 second-half departures. OLS of each team's mean weeks 8-14 residual against weeks 1-7 ridge ratings on standardised four-class blue-chip share, power flag and first-half rating; supported if the 2026 blue-chip coefficient's 95% CI excludes 0, contradicted if it lies within -0.75 to +0.75 points per SD, inconclusive otherwise. Preregistered deviations: returning production excluded (now private) and comparison seasons 2019-2024 (talent measure availability).",
+ "method": "departures.py imports games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py (not its output), fits ridge ratings (penalty 1.0) on weeks 1-7 FBS-vs-FBS games, computes each team's mean residual in weeks 8-14 (teams with 3+ games in each half), joins power flags (challenger features) and four-class blue-chip share (foundation, name aliases corrected), and fits OLS for 2026 and for 2019-2024 pooled with season fixed effects; team-clustered bootstrap, 2,000 reps, seed 20261229. No team names are written to the output.",
+ "verdict": "inconclusive",
+ "confidence": "low",
+ "summary": "There is no clear sign that talent decided which teams moved during 2026. Holding power membership and first-half rating fixed, a team with one standard deviation more blue-chip talent beat its first-half rating in the second half by 1.547 points per game in 2026 (CI -0.736 to 4.016), so the preregistered rule gives inconclusive; over 2019-2024 the same association was 2.246 (CI 1.105 to 3.264), so 2026 looks similar. Power membership added little in either. The spread of second-half departures across teams was the smallest of the seven seasons (SD 8.56 against 9.21 to 11.3).",
+ "claims": [
+  {
+   "text": "Across 133 FBS teams in 2026, the mean weeks 8-14 residual against weeks 1-7 ridge ratings rose 1.547 points per standard deviation of four-class blue-chip share, holding power membership and first-half rating fixed (team-bootstrap CI -0.736 to 4.016); the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2019-2024 and 2026, weeks 1-7 vs 8-14 (recruiting classes from 2016); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; returning production not used (private since production 92072e4a)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary_2026, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Over 2019-2024 (703 team-seasons, season fixed effects) the same coefficient was 2.246 (CI 1.105 to 3.264): higher-talent teams typically beat their first-half ratings later in the season. The power coefficient was 0.251 (CI -1.671 to 2.205) and in 2026 2.395 (CI -1.588 to 6.5).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2019-2024 and 2026, weeks 1-7 vs 8-14 (recruiting classes from 2016); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; returning production not used (private since production 92072e4a)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary_pooled_2019_2024_season_fe, primary_2026.power_coef"
+    }
+   ]
+  },
+  {
+   "text": "The SD of team second-half departures was 8.56 points per game in 2026 against 9.21 to 11.3 in 2019-2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2019-2024 and 2026, weeks 1-7 vs 8-14 (recruiting classes from 2016); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; returning production not used (private since production 92072e4a)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.json",
+     "label": "D",
+     "stance": "for",
+     "note": "sd_departure_by_season"
+    }
+   ]
+  },
+  {
+   "text": "Whether returning production relates to 2026 departures is unknown here; that file is no longer public.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2019-2024 and 2026, weeks 1-7 vs 8-14 (recruiting classes from 2016); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; returning production not used (private since production 92072e4a)"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The pooled 2019-2024 association is clearly positive and the 2026 point estimate has the same sign [D]."
+ ],
+ "evidence_against": [
+  "The 2026 interval is wide (one season, 133 teams) [D].",
+  "Half-season ratings rest on about 5-6 games per team [I].",
+  "22 team-seasons lack the four-class talent measure (mostly new FBS members) [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.json",
+   "sha256": "54951e476257db8804a11f324503830ca0eabfb88fc63190893502112687390a",
+   "role": "output of departures.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/challenger-features.json.gz",
+   "sha256": "58ec8344e3ab499df1f30b503122cb0272bd9d4ce93dca6dcb36a4ab25ca5d94",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261229T1215Z-Q-050/departures.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Returning production's role (now private).",
+  "What drove the weaker 2026 within-season predictability, given departures were not unusually large."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Higher-talent FBS teams tend to improve later in the season; 2026 looked similar",
+  "summary": "From 2019 to 2024, teams with more blue-chip recruits tended to do better in the second half of the season than their first-half form suggested, by about 2 points a game per step of talent. In 2026 the estimate was similar but too uncertain to confirm on its own. Teams' late-season changes were not unusually large in 2026.",
+  "categories": [
+   "trajectory",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-29T12:11:13Z",
+ "finished_at": "2026-12-29T12:12:09Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

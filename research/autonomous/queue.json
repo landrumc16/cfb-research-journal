@@ -1207,7 +1207,7 @@
   },
   {
    "id": "Q-050",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B review of C-20261228T1608Z-Q-046: first-half ratings predicted second-half margins worst in 2026 at every penalty.",
    "pillar": "teams",
@@ -1216,8 +1216,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1,
-   "claimed_at": "2026-12-29T12:11:13Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261229T1215Z-Q-050"
   },
   {
    "id": "Q-051",
