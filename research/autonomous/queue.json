@@ -1201,6 +1201,32 @@
    "relevance": "Looks for a structural cause (realignment, new members) behind 2026's large forecast misses.",
    "value": 2,
    "feasibility": 2,
+   "urgency": 1,
+   "claimed_at": "2026-12-29T04:09:53Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+  },
+  {
+   "id": "Q-050",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B review of C-20261228T1608Z-Q-046: first-half ratings predicted second-half margins worst in 2026 at every penalty.",
+   "pillar": "teams",
+   "question": "Which FBS teams' 2026 second-half results departed most from their first-half ratings, and is the departure related to team characteristics retained league-wide (power membership, four-class blue-chip share, returning production 2026 where retained), compared with 2018-2024, 2025 excluded? Preregister; report associations only, no team rankings published.",
+   "relevance": "Looks for which kinds of teams drove the weaker 2026 within-season predictability.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  },
+  {
+   "id": "Q-051",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-29; C-20261228T2012Z-Q-047 and C-20261228T1212Z-Q-044-S1 found more 2026 upsets in lopsided-looking games.",
+   "pillar": "matchups",
+   "question": "In 2026 FBS-vs-FBS regular-season games where one team's season-to-date scoring margin was 10+ points better (weeks 5-14), did upsets come disproportionately from road favourites, short rest, or late-season weeks, compared with 2016-2024, 2025 excluded? Descriptive; preregister.",
+   "relevance": "Characterises the big-favourite upsets that set 2026 apart.",
+   "value": 2,
+   "feasibility": 3,
    "urgency": 1
   }
  ]

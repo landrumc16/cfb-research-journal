@@ -1,0 +1,28 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran stability.py (python3 -I, repo root): stability.json byte-identical (sha256 5b7ae983...3017, matching the record); git status clean afterwards. Overlay checked against production main 14e27649 by git ls-tree hashes first (four unrelated stale files refreshed).",
+  "Preregistration (16880179, 16:10:27Z) committed before the result commits (a2d4308d 16:11:10Z with work files, 32c09e7f 16:11:25Z filing the record); the split commit is disclosed in its message.",
+  "No named school or person is asserted; league-level statistics labelled D, plus one unknown.",
+  "Contrary check, predictive stability (work/review-C-20261228T1608Z-Q-046/review.py, review.json sha256 f0bbbc4a...c7a6): fitting ratings on weeks 1-7 and predicting each weeks 8-14 FBS-vs-FBS margin, the correlation of predicted and actual margins in 2026 was 0.4801 (penalty 0.01), 0.484 (1.0) and 0.4822 (3.0), the lowest of the ten seasons at every penalty (2016-2024: 0.498 to 0.6264 at 1.0). Unlike the half-vs-half rating correlation, this measure does not change ordering with the penalty.",
+  "Publication block: 'no clear evidence that teams changed more during 2026' understates the predictive check; revised to say first-half form predicted second-half results less well in 2026 than in any season examined, though by a small margin."
+ ],
+ "notes": "Qualified. The preregistered measure is penalty-sensitive, as the finding says, and its inconclusive verdict stands. But a direct predictive measure, which is not penalty-sensitive in ordering, ranks 2026 lowest at every penalty: first-half ratings predicted second-half margins less well in 2026 than in 2016-2024. The summary's 'no consistent sign' should be revised.",
+ "corrections": [
+  "Summary and claim 3: first-half ratings predicted second-half game margins less well in 2026 than in any 2016-2024 season under all three penalties checked (correlation about 0.48 against 0.495 to 0.63) [D, review.json]; the 2026 shortfall is small, just below the 2016-2024 minimum."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "First-half form predicted second-half results slightly worse in 2026 than in recent seasons",
+  "summary": "Comparing how teams played in the first and second halves of each regular season from 2016 to 2024 and in 2026 (2025 not examined), simple correlations between halves gave mixed answers depending on the method, but ratings from the first half predicted second-half margins less well in 2026 than in any earlier season, by a small margin.",
+  "categories": [
+   "evolution",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261228T1608Z-Q-046",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-29T04:09:25.519552+00:00"
+}
