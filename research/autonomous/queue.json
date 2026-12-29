@@ -1257,6 +1257,20 @@
    "relevance": "Tests whether the late-season talent effect is usable for forecasts.",
    "value": 2,
    "feasibility": 3,
+   "urgency": 1,
+   "claimed_at": "2026-12-29T20:09:12Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+  },
+  {
+   "id": "Q-053",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B review of C-20261229T0808Z-Q-049-S1: teams with six or more wins after week 9 underperform their weeks 1-9 ratings later in 8 of 9 seasons, even without rating shrinkage.",
+   "pillar": "teams",
+   "question": "Is the late-season underperformance of teams with strong early records (six or more wins after week 9) explained by regression toward the mean of their weeks 1-9 results: does it vanish when the weeks 1-9 rating is replaced by a rating fitted on weeks 1-9 with each team's own weeks 1-9 luck removed (margin residual shrunk by its split-half reliability), 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+   "relevance": "Separates statistical regression from motivation or fatigue as the reason strong early teams fade.",
+   "value": 2,
+   "feasibility": 2,
    "urgency": 1
   }
  ]

@@ -1,0 +1,102 @@
+{
+ "0.01": {
+  "by_season": {
+   "2016": {
+    "MAR": 15.054,
+    "eligible_mean_signed": -1.687
+   },
+   "2017": {
+    "MAR": 13.065,
+    "eligible_mean_signed": -1.004
+   },
+   "2018": {
+    "MAR": 12.657,
+    "eligible_mean_signed": -4.177
+   },
+   "2019": {
+    "MAR": 12.552,
+    "eligible_mean_signed": -1.416
+   },
+   "2020": {
+    "MAR": 15.826,
+    "eligible_mean_signed": 4.219
+   },
+   "2021": {
+    "MAR": 13.73,
+    "eligible_mean_signed": -1.907
+   },
+   "2022": {
+    "MAR": 13.004,
+    "eligible_mean_signed": -2.313
+   },
+   "2023": {
+    "MAR": 12.976,
+    "eligible_mean_signed": -2.028
+   },
+   "2024": {
+    "MAR": 14.05,
+    "eligible_mean_signed": -3.876
+   },
+   "2026": {
+    "MAR": 13.235,
+    "eligible_mean_signed": -2.548
+   }
+  },
+  "MAR_2026": 13.235,
+  "MAR_range_2016_2024": [
+   12.552,
+   15.826
+  ],
+  "eligible_negative_seasons_2016_2024": 8
+ },
+ "1.0": {
+  "by_season": {
+   "2016": {
+    "MAR": 14.879,
+    "eligible_mean_signed": -0.324
+   },
+   "2017": {
+    "MAR": 12.66,
+    "eligible_mean_signed": 0.022
+   },
+   "2018": {
+    "MAR": 12.483,
+    "eligible_mean_signed": -2.842
+   },
+   "2019": {
+    "MAR": 12.394,
+    "eligible_mean_signed": -0.054
+   },
+   "2020": {
+    "MAR": 13.133,
+    "eligible_mean_signed": 5.181
+   },
+   "2021": {
+    "MAR": 13.626,
+    "eligible_mean_signed": -0.606
+   },
+   "2022": {
+    "MAR": 12.999,
+    "eligible_mean_signed": -1.321
+   },
+   "2023": {
+    "MAR": 12.757,
+    "eligible_mean_signed": -1.108
+   },
+   "2024": {
+    "MAR": 13.354,
+    "eligible_mean_signed": -2.208
+   },
+   "2026": {
+    "MAR": 13.133,
+    "eligible_mean_signed": -1.708
+   }
+  },
+  "MAR_2026": 13.133,
+  "MAR_range_2016_2024": [
+   12.394,
+   14.879
+  ],
+  "eligible_negative_seasons_2016_2024": 7
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran late_departure.py (python3 -I, repo root): late_departure.json byte-identical (sha256 84cc0018...2c39, matching the record); git status clean afterwards. Overlay checked against production main d1d18fde by git ls-tree hashes (one unrelated stale file refreshed; no file removed by production B6 is used).",
+  "Preregistration (49cfe8ae, 08:10:59Z) committed before the filing commit (f142faa5, 08:12:03Z); rule matches; the six-win label is correctly described as a grouping simplification, not an eligibility fact.",
+  "No named school or person is asserted; league-level statistics labelled D.",
+  "Contrary check of evidence_against item 1 (work/review-C-20261229T0808Z-Q-049-S1/review.py, review.json sha256 ad66dded...7b66): refitting weeks 1-9 ratings with almost no shrinkage (penalty 0.01), the 2026 MAR is 13.235 against 12.552 to 15.826 (verdict unchanged), and teams with six or more wins after week 9 still underperform later: -2.548 in 2026 and negative in 8 of 9 seasons 2016-2024. The underperformance therefore does not come from rating shrinkage; it is larger with less shrinkage, consistent with ordinary regression of strong early records toward the mean.",
+  "Publication block: says no more than the claims; approved."
+ ],
+ "notes": "Upheld. The result reproduces and the verdict does not depend on shrinkage. The finding's own caveat (shrinkage might create the six-win underperformance) is answered: the pattern persists, and grows, with almost no shrinkage, so it is better read as regression toward the mean after a strong first nine weeks than as a shrinkage artefact. Motivation is not separated from that.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261229T0808Z-Q-049-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-29T20:08:56.394387+00:00"
+}
