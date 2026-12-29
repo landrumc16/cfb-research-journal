@@ -1,0 +1,151 @@
+{
+ "by_season": {
+  "2016": {
+   "conference": {
+    "games": 522,
+    "sd_margin": 21.297,
+    "mean_abs_margin": 16.761
+   },
+   "non_conference": {
+    "games": 197,
+    "sd_margin": 22.768,
+    "mean_abs_margin": 19.157
+   }
+  },
+  "2017": {
+   "conference": {
+    "games": 531,
+    "sd_margin": 20.83,
+    "mean_abs_margin": 16.505
+   },
+   "non_conference": {
+    "games": 205,
+    "sd_margin": 22.74,
+    "mean_abs_margin": 19.532
+   }
+  },
+  "2018": {
+   "conference": {
+    "games": 524,
+    "sd_margin": 20.22,
+    "mean_abs_margin": 16.015
+   },
+   "non_conference": {
+    "games": 209,
+    "sd_margin": 22.346,
+    "mean_abs_margin": 20.699
+   }
+  },
+  "2019": {
+   "conference": {
+    "games": 525,
+    "sd_margin": 20.946,
+    "mean_abs_margin": 16.571
+   },
+   "non_conference": {
+    "games": 209,
+    "sd_margin": 24.278,
+    "mean_abs_margin": 20.555
+   }
+  },
+  "2020": {
+   "conference": {
+    "games": 449,
+    "sd_margin": 20.236,
+    "mean_abs_margin": 16.027
+   },
+   "non_conference": {
+    "games": 59,
+    "sd_margin": 25.021,
+    "mean_abs_margin": 21.136
+   }
+  },
+  "2021": {
+   "conference": {
+    "games": 521,
+    "sd_margin": 20.014,
+    "mean_abs_margin": 15.86
+   },
+   "non_conference": {
+    "games": 211,
+    "sd_margin": 22.714,
+    "mean_abs_margin": 19.142
+   }
+  },
+  "2022": {
+   "conference": {
+    "games": 523,
+    "sd_margin": 18.917,
+    "mean_abs_margin": 14.654
+   },
+   "non_conference": {
+    "games": 211,
+    "sd_margin": 21.52,
+    "mean_abs_margin": 18.597
+   }
+  },
+  "2023": {
+   "conference": {
+    "games": 546,
+    "sd_margin": 19.173,
+    "mean_abs_margin": 15.242
+   },
+   "non_conference": {
+    "games": 204,
+    "sd_margin": 22.156,
+    "mean_abs_margin": 18.691
+   }
+  },
+  "2024": {
+   "conference": {
+    "games": 540,
+    "sd_margin": 18.579,
+    "mean_abs_margin": 14.889
+   },
+   "non_conference": {
+    "games": 212,
+    "sd_margin": 24.049,
+    "mean_abs_margin": 20.179
+   }
+  },
+  "2026": {
+   "conference": {
+    "games": 586,
+    "sd_margin": 18.249,
+    "mean_abs_margin": 14.377
+   },
+   "non_conference": {
+    "games": 188,
+    "sd_margin": 21.772,
+    "mean_abs_margin": 19.968
+   }
+  }
+ },
+ "narrow_test": {
+  "conference": {
+   "sd_2026": 18.249,
+   "ci95_2026": [
+    17.104,
+    19.286
+   ],
+   "range_2016_2024": [
+    18.579,
+    21.297
+   ],
+   "narrow": true
+  },
+  "non_conference": {
+   "sd_2026": 21.772,
+   "ci95_2026": [
+    19.734,
+    23.47
+   ],
+   "range_2016_2024": [
+    21.52,
+    25.021
+   ],
+   "narrow": false
+  }
+ },
+ "preregistered_verdict": "supported"
+}

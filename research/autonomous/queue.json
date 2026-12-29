@@ -1179,7 +1179,7 @@
   },
   {
    "id": "Q-048",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261228T0808Z-Q-045-S1 and its desk B review: the 2026 spread of FBS-vs-FBS margins was the narrowest of ten seasons while the spread of team strength was ordinary.",
    "pillar": "competition",
@@ -1188,8 +1188,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-29T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261229T0008Z-Q-048"
   },
   {
    "id": "Q-049",

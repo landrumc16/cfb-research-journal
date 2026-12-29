@@ -1,0 +1,153 @@
+{
+ "cycle_id": "C-20261229T0008Z-Q-048",
+ "item_id": "Q-048",
+ "question": "Was the narrow 2026 spread of FBS-vs-FBS game margins concentrated in conference games or in non-conference games: SD and mean absolute margin by game type (same-conference vs cross-conference), 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+ "pillar": "competition",
+ "relevance": "Locates where 2026 games were closer, which bears on balance within conferences versus scheduling between them.",
+ "existing_knowledge": [
+  "C-20261228T0008Z-Q-045 (upheld): across-team SD of margin per game smallest in 2026.",
+  "C-20261228T0808Z-Q-045-S1 (qualified): FBS strength spread ordinary in 2026; FCS games ruled out as the explanation by its review.",
+  "C-20261228T0412Z-Q-044 (qualified): mean absolute margin in weeks 5-14 was 14.7 in 2026 and 14.65 in 2022, the lowest."
+ ],
+ "expected_value": "Shows whether closer 2026 games came from conference play or from non-conference scheduling.",
+ "permitted_sources": [
+  "retained repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered SDs by game type computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261229T0008Z-Q-048/preregistration.md",
+ "hypothesis": "H: the narrow spread was concentrated in conference games. A game type is narrow if its 2026 SD of margin is below its 2016-2024 minimum; supported if conference games are narrow and non-conference are not; contradicted if the reverse; mixed if both; inconclusive if neither.",
+ "method": "margins_by_type.py takes one row per FBS-vs-FBS regular-season game, tags conference games (same team_conf, not FBS Independents), and computes the SD and mean absolute value of the home-minus-away margin per season and type; 2026 game bootstrap (2,000 reps, seed 20261229) for descriptive intervals.",
+ "verdict": "supported",
+ "confidence": "low",
+ "summary": "The narrower 2026 game margins came from conference games. The SD of conference-game margins was 18.25 points in 2026 (CI 17.10 to 19.29), below every season from 2016 to 2024 (18.58 to 21.30), while non-conference games (21.77) stayed inside their earlier range (21.52 to 25.02), so the preregistered rule gives supported. Confidence is low: the 2026 conference figure is only 0.33 below 2024's, its interval overlaps earlier seasons, and conference margins have narrowed fairly steadily since 2016 (21.30 in 2016, 18.92 in 2022, 18.58 in 2024), so 2026 continues a trend more than it breaks one. Mean absolute conference margin was also the lowest, 14.38 points.",
+ "claims": [
+  {
+   "text": "The SD of FBS conference-game margins was 18.249 points in 2026 (586 games; bootstrap CI 17.104 to 19.286), below the 2016-2024 range of 18.579 to 21.297; non-conference games had 21.772 (188 games; CI 19.734 to 23.470) against 21.520 to 25.021; the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0008Z-Q-048/margins_by_type.json",
+     "label": "D",
+     "stance": "for",
+     "note": "narrow_test, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Conference-game margin SD fell from 21.297 (2016) to 18.917 (2022) and 18.579 (2024), with 18.249 in 2026; mean absolute conference margin was 14.377 in 2026 against 14.654 to 16.761 in 2016-2024.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0008Z-Q-048/margins_by_type.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.conference"
+    }
+   ]
+  },
+  {
+   "text": "Non-conference mean absolute margin was 19.968 in 2026, inside its 2016-2024 range of 18.597 to 21.136.",
+   "kind": "historical_fact",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0008Z-Q-048/margins_by_type.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.non_conference"
+    }
+   ]
+  },
+  {
+   "text": "Why FBS conference games have become closer since 2016 is unknown; conference realignment changed membership over the period and is not separated here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never opened; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261229T0008Z-Q-048/margins_by_type.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 conference SD and mean absolute margin are both the lowest of the ten seasons [D]."
+ ],
+ "evidence_against": [
+  "The 2026 conference SD is 0.33 below 2024 and its interval overlaps 2016-2024 values [D].",
+  "Conference margins narrowed over most of the period, so 2026 may simply continue a trend [D].",
+  "Lower scoring in 2026 mechanically narrows margins; the SD is not scaled by points per game here [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261229T0008Z-Q-048/margins_by_type.json",
+   "sha256": "a801488f639690cf66bb6bccc1b365ecc0a0a64e5285b61924f2dbcb4edfb999",
+   "role": "output of margins_by_type.py"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261229T0008Z-Q-048/margins_by_type.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether conference margins narrowed because of realignment, scheduling or play, and whether scaling by scoring removes the trend."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "2026 FBS conference games were the closest of recent seasons, continuing a trend",
+  "summary": "The spread of scoring margins in 2026 FBS conference games was the narrowest of the seasons from 2016 to 2024 (2025 not examined), while non-conference games looked as usual. The change from 2024 was small, and conference games have been getting closer for most of the decade, so 2026 continues a trend rather than breaking one.",
+  "categories": [
+   "history",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-29T00:08:35+00:00",
+ "finished_at": "2026-12-29T00:40:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
