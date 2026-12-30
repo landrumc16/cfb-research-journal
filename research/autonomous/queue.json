@@ -1263,7 +1263,7 @@
   },
   {
    "id": "Q-053",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "Desk B review of C-20261229T0808Z-Q-049-S1: teams with six or more wins after week 9 underperform their weeks 1-9 ratings later in 8 of 9 seasons, even without rating shrinkage.",
    "pillar": "teams",
@@ -1271,7 +1271,9 @@
    "relevance": "Separates statistical regression from motivation or fatigue as the reason strong early teams fade.",
    "value": 2,
    "feasibility": 2,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-30T00:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-054",
