@@ -1,0 +1,92 @@
+{
+ "2016": {
+  "cross_conference_games": 197,
+  "sos_sd_pen0.01": 6.987,
+  "rating_sd_pen0.01": 14.169,
+  "sos_sd_pen1.0": 5.225,
+  "rating_sd_pen1.0": 12.035,
+  "sos_sd_pen3.0": 3.564,
+  "rating_sd_pen3.0": 9.679
+ },
+ "2017": {
+  "cross_conference_games": 205,
+  "sos_sd_pen0.01": 7.932,
+  "rating_sd_pen0.01": 14.777,
+  "sos_sd_pen1.0": 6.021,
+  "rating_sd_pen1.0": 12.426,
+  "sos_sd_pen3.0": 4.164,
+  "rating_sd_pen3.0": 9.875
+ },
+ "2018": {
+  "cross_conference_games": 209,
+  "sos_sd_pen0.01": 6.856,
+  "rating_sd_pen0.01": 14.036,
+  "sos_sd_pen1.0": 5.233,
+  "rating_sd_pen1.0": 11.969,
+  "sos_sd_pen3.0": 3.649,
+  "rating_sd_pen3.0": 9.634
+ },
+ "2019": {
+  "cross_conference_games": 209,
+  "sos_sd_pen0.01": 7.136,
+  "rating_sd_pen0.01": 15.132,
+  "sos_sd_pen1.0": 5.476,
+  "rating_sd_pen1.0": 12.973,
+  "sos_sd_pen3.0": 3.85,
+  "rating_sd_pen3.0": 10.468
+ },
+ "2020": {
+  "cross_conference_games": 59,
+  "sos_sd_pen0.01": 6.416,
+  "rating_sd_pen0.01": 13.69,
+  "sos_sd_pen1.0": 3.335,
+  "rating_sd_pen1.0": 10.636,
+  "sos_sd_pen3.0": 2.257,
+  "rating_sd_pen3.0": 8.477
+ },
+ "2021": {
+  "cross_conference_games": 211,
+  "sos_sd_pen0.01": 6.158,
+  "rating_sd_pen0.01": 13.467,
+  "sos_sd_pen1.0": 4.603,
+  "rating_sd_pen1.0": 11.563,
+  "sos_sd_pen3.0": 3.178,
+  "rating_sd_pen3.0": 9.402
+ },
+ "2022": {
+  "cross_conference_games": 211,
+  "sos_sd_pen0.01": 7.356,
+  "rating_sd_pen0.01": 13.427,
+  "sos_sd_pen1.0": 5.509,
+  "rating_sd_pen1.0": 11.163,
+  "sos_sd_pen3.0": 3.766,
+  "rating_sd_pen3.0": 8.776
+ },
+ "2023": {
+  "cross_conference_games": 204,
+  "sos_sd_pen0.01": 6.627,
+  "rating_sd_pen0.01": 13.175,
+  "sos_sd_pen1.0": 4.91,
+  "rating_sd_pen1.0": 11.122,
+  "sos_sd_pen3.0": 3.312,
+  "rating_sd_pen3.0": 8.902
+ },
+ "2024": {
+  "cross_conference_games": 212,
+  "sos_sd_pen0.01": 7.767,
+  "rating_sd_pen0.01": 13.904,
+  "sos_sd_pen1.0": 5.821,
+  "rating_sd_pen1.0": 11.524,
+  "sos_sd_pen3.0": 3.984,
+  "rating_sd_pen3.0": 9.043
+ },
+ "2026": {
+  "cross_conference_games": 188,
+  "sos_sd_pen0.01": 9.267,
+  "rating_sd_pen0.01": 14.653,
+  "sos_sd_pen1.0": 6.371,
+  "rating_sd_pen1.0": 11.48,
+  "sos_sd_pen3.0": 4.014,
+  "rating_sd_pen3.0": 8.701
+ }
+}
