@@ -1291,7 +1291,7 @@
   },
   {
    "id": "Q-055",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B review of C-20261229T1608Z-Q-051: with schedule-adjusted replay ratings, 2026's extra mismatch upsets came from home favourites (+0.085), and big road favourites were rare.",
    "pillar": "matchups",
@@ -1300,8 +1300,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-30T08:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261230T0808Z-Q-055"
   },
   {
    "id": "Q-056",
@@ -1314,6 +1314,18 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1
+  },
+  {
+   "pillar": "accountability",
+   "question": "Out of sample (fit on 2016-2020, test on 2021-2024 regular season, weeks 5-14), does capping or shrinking the no-prior replay's in-season home edge toward its full-season value reduce margin error, 2025 excluded? Preregister with a joint bootstrap.",
+   "relevance": "Tests a fix for the replay's systematic in-season home-edge overstatement found in C-20261230T0808Z-Q-055.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261230T0808Z-Q-055-S1",
+   "status": "backlog",
+   "origin": "C-20261230T0808Z-Q-055",
+   "depth": 1
   }
  ]
 }

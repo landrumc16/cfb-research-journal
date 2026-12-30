@@ -1,0 +1,166 @@
+{
+ "cycle_id": "C-20261230T0808Z-Q-055",
+ "item_id": "Q-055",
+ "question": "Did 2026 home favourites of 10+ points (no-prior replay, weeks 5-14, FBS-vs-FBS regular season) lose more often than in 2016-2024 because the replay's home edge was too large for 2026, i.e. is the 2026 mean residual of home favourites negative beyond 2016-2024, and does it vanish if the home edge is refitted on 2026 games only? Preregister; 2025 excluded.",
+ "pillar": "matchups",
+ "relevance": "Tests whether a mis-sized home edge explains the replay's confident-forecast failures in 2026.",
+ "existing_knowledge": [
+  "C-20261228T1212Z-Q-044-S1 (upheld): the replay's 2026 confident forecasts (14+) failed more often than in any earlier season.",
+  "C-20261227T0808Z-Q-043 and follow-ups: the 2026 fitted home edge was the highest estimate, partly a scheduling and shrinkage effect.",
+  "Premise: the replay already refits its home edge each week on the season's games to date (predictability.py)."
+ ],
+ "expected_value": "Says whether a home-edge correction would fix the replay's 2026 misses.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered favourite residuals and home-edge comparison computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "no-prior season-to-date replay, FBS vs FBS regular-season games in weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261230T0808Z-Q-055/preregistration.md",
+ "hypothesis": "H: 2026 home favourites of 10+ underperformed beyond 2016-2024. Supported if the 2026 CI upper bound of their mean residual is below the 2016-2024 minimum of season means; contradicted if the 2026 point estimate is at or above that minimum; inconclusive otherwise.",
+ "method": "favourites.py reuses the no-prior replay's run() (patched only to keep predicted margin, site flag, margin and home edge), selects 10+ point favourites at true home sites by side, averages residuals from the favourite's side per season, compares the mean in-season home edge (weeks 5-14) with a full-season fit, and bootstraps 2026 home favourites over week blocks (2,000 reps, seed 20261230).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "2026 home favourites did not fall short of the replay's forecasts by more than in earlier seasons, though they came close. Home teams forecast to win by 10 or more finished 2.74 points below the forecast on average (193 games; CI -5.23 to -0.23), against -3.11 to +2.81 in 2016-2024 (2022 lowest), so the preregistered rule gives contradicted. They won 76.7% of these games, the lowest of the ten seasons (79.8% to 88.5%). The replay's in-season home edge ran 1.29 points above the full-season figure in 2026, a gap in the usual range (-0.45 to 1.58), and road favourites beat the forecast in 8 of 9 earlier seasons as well as 2026: an in-season home edge set slightly too high is a general feature of this replay, not something specific to 2026.",
+ "claims": [
+  {
+   "text": "In the no-prior replay, 2026 home favourites of 10+ points (weeks 5-14) had a mean residual of -2.740 points (193 games; week-block CI -5.226 to -0.232), against season means of -3.107 (2022) to +2.814 (2017) in 2016-2024; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games in weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0808Z-Q-055/favourites.json",
+     "label": "D",
+     "stance": "for",
+     "note": "R_home_2026, ci95_R_home_2026, range_R_home_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "2026 home favourites of 10+ won 0.767 of their games against 0.798 to 0.885 in 2016-2024; road favourites of 10+ won all 20 of theirs in 2026.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games in weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0808Z-Q-055/favourites.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.home_fav_10.win_rate, road_fav_10"
+    }
+   ]
+  },
+  {
+   "text": "The replay's mean in-season home edge (weeks 5-14) exceeded the full-season fit by 1.29 points in 2026; in 2016-2024 the gap ranged from -0.45 to 1.58. Road favourites of 10+ beat the forecast in 8 of 9 seasons 2016-2024 and in 2026 (+5.049).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games in weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0808Z-Q-055/favourites.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.mean_h_weeks_5_14, full_season_h, road_fav_10.R"
+    }
+   ]
+  },
+  {
+   "text": "Why 2026 home favourites won less often than in earlier seasons, beyond the replay's usual home-edge bias, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games in weeks 5-14, 2016-2024 and 2026; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0808Z-Q-055/favourites.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The 2026 home-favourite residual is inside the earlier range, and the home-edge gap is ordinary [D]."
+ ],
+ "evidence_against": [
+  "The 2026 value is close to the earlier minimum and its interval excludes zero; with only nine reference seasons the range is narrow [D].",
+  "Road favourites of 10+ are few (20 to 57 per season), so their residuals are noisy [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261230T0808Z-Q-055/favourites.json",
+   "sha256": "90f1a65f1e5cbc3e1808441bb2b9bf693975640255720f73810a29b8567a7cb0",
+   "role": "output of favourites.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261228T0412Z-Q-044/predictability.py",
+   "sha256": "a9ebd94fb308973b319c0d1c856661109e4daed957a13b5b70ff3658ec0169ff",
+   "role": "run() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261230T0808Z-Q-055/favourites.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether a smaller in-season home edge would improve the replay across seasons (it overstates the edge in most seasons)."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Out of sample (fit on 2016-2020, test on 2021-2024 regular season, weeks 5-14), does capping or shrinking the no-prior replay's in-season home edge toward its full-season value reduce margin error, 2025 excluded? Preregister with a joint bootstrap.",
+   "relevance": "Tests a fix for the replay's systematic in-season home-edge overstatement found in C-20261230T0808Z-Q-055.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Big 2026 home favourites won less often, but a too-large home edge was not unique to 2026",
+  "summary": "In a replay model working from each season's results so far, home teams forecast to win by 10 or more won about 77% of 2026 games, the lowest share since 2016 (2025 not examined), and fell short of the forecast by about 3 points, close to the worst earlier season. The replay tends to overstate home edge in most seasons, so this is not only a 2026 issue.",
+  "categories": [
+   "matchup",
+   "accountability"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-30T08:08:38+00:00",
+ "finished_at": "2026-12-30T08:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

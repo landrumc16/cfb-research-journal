@@ -1,0 +1,154 @@
+{
+ "by_season": {
+  "2016": {
+   "home_fav_10": {
+    "n": 163,
+    "R": 0.451,
+    "win_rate": 0.853
+   },
+   "road_fav_10": {
+    "n": 45,
+    "R": 3.94,
+    "win_rate": 0.822
+   },
+   "mean_h_weeks_5_14": 4.267,
+   "full_season_h": 3.179
+  },
+  "2017": {
+   "home_fav_10": {
+    "n": 139,
+    "R": 2.814,
+    "win_rate": 0.885
+   },
+   "road_fav_10": {
+    "n": 57,
+    "R": 1.576,
+    "win_rate": 0.842
+   },
+   "mean_h_weeks_5_14": 2.818,
+   "full_season_h": 3.266
+  },
+  "2018": {
+   "home_fav_10": {
+    "n": 184,
+    "R": -0.629,
+    "win_rate": 0.859
+   },
+   "road_fav_10": {
+    "n": 41,
+    "R": 6.399,
+    "win_rate": 0.927
+   },
+   "mean_h_weeks_5_14": 4.14,
+   "full_season_h": 3.122
+  },
+  "2019": {
+   "home_fav_10": {
+    "n": 170,
+    "R": 1.688,
+    "win_rate": 0.882
+   },
+   "road_fav_10": {
+    "n": 48,
+    "R": 7.547,
+    "win_rate": 0.896
+   },
+   "mean_h_weeks_5_14": 4.688,
+   "full_season_h": 3.518
+  },
+  "2020": {
+   "home_fav_10": {
+    "n": 74,
+    "R": 1.89,
+    "win_rate": 0.878
+   },
+   "road_fav_10": {
+    "n": 31,
+    "R": 9.45,
+    "win_rate": 0.903
+   },
+   "mean_h_weeks_5_14": 1.533,
+   "full_season_h": 1.424
+  },
+  "2021": {
+   "home_fav_10": {
+    "n": 138,
+    "R": 0.96,
+    "win_rate": 0.833
+   },
+   "road_fav_10": {
+    "n": 50,
+    "R": 2.681,
+    "win_rate": 0.88
+   },
+   "mean_h_weeks_5_14": 3.501,
+   "full_season_h": 2.502
+  },
+  "2022": {
+   "home_fav_10": {
+    "n": 163,
+    "R": -3.107,
+    "win_rate": 0.798
+   },
+   "road_fav_10": {
+    "n": 28,
+    "R": 5.869,
+    "win_rate": 0.893
+   },
+   "mean_h_weeks_5_14": 4.342,
+   "full_season_h": 2.757
+  },
+  "2023": {
+   "home_fav_10": {
+    "n": 146,
+    "R": -0.048,
+    "win_rate": 0.829
+   },
+   "road_fav_10": {
+    "n": 35,
+    "R": 2.63,
+    "win_rate": 0.886
+   },
+   "mean_h_weeks_5_14": 3.692,
+   "full_season_h": 3.289
+  },
+  "2024": {
+   "home_fav_10": {
+    "n": 164,
+    "R": -1.162,
+    "win_rate": 0.86
+   },
+   "road_fav_10": {
+    "n": 25,
+    "R": -2.834,
+    "win_rate": 0.68
+   },
+   "mean_h_weeks_5_14": 4.415,
+   "full_season_h": 3.918
+  },
+  "2026": {
+   "home_fav_10": {
+    "n": 193,
+    "R": -2.74,
+    "win_rate": 0.767
+   },
+   "road_fav_10": {
+    "n": 20,
+    "R": 5.049,
+    "win_rate": 1.0
+   },
+   "mean_h_weeks_5_14": 5.466,
+   "full_season_h": 4.179
+  }
+ },
+ "R_home_2026": -2.74,
+ "ci95_R_home_2026": [
+  -5.226,
+  -0.232
+ ],
+ "range_R_home_2016_2024": [
+  -3.107,
+  2.814
+ ],
+ "preregistered_verdict": "contradicted"
+}
