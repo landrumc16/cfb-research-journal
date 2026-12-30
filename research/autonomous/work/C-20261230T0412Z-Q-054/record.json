@@ -1,0 +1,168 @@
+{
+ "cycle_id": "C-20261230T0412Z-Q-054",
+ "item_id": "Q-054",
+ "question": "In one like-for-like setup (same games, same training 2019-2021 and test 2022-2024 regular seasons, weeks 8-14), how does the out-of-sample gain from the blue-chip gap compare between frozen weeks 1-7 ridge ratings and weekly-updated season-to-date ridge ratings, 2025 excluded? Preregister with a joint bootstrap of the difference in gains.",
+ "pillar": "accountability",
+ "relevance": "Settles whether talent adds late-season value beyond what weekly rating updates already capture.",
+ "existing_knowledge": [
+  "C-20261229T2012Z-Q-052 (desk B; qualified by desk A, who removed an untested comparison from its publication): the blue-chip gap cut weeks 8-14 MAE by about 0.20 with frozen weeks 1-7 ratings.",
+  "C-20261226T0414Z-Q-036-S1 (qualified): with a different weekly-updated replay, the weeks 7-14 gain was about 0.02."
+ ],
+ "expected_value": "Gives a single, like-for-like estimate of what talent adds late in the season.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Delta with joint-bootstrap CI and the preregistered rule applied; each gain and base MAE reported.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "FBS-vs-FBS regular-season games, weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; research replay ratings, not the production model"
+ },
+ "hypothesis": "H: talent adds more to frozen than to weekly-updated ratings. Delta = gain(frozen) - gain(weekly), gain = MAE(base + blue-chip gap) - MAE(base) on 2022-2024 weeks 8-14 test games; supported if Delta's 95% CI is entirely below 0, contradicted if entirely above 0, inconclusive otherwise.",
+ "method": "compare.py imports games(), ridge() and blue4() via C-20261229T1215Z-Q-050/departures.py (not its output), builds for each weeks 8-14 FBS-vs-FBS game a frozen base (ridge on weeks 1-7) and a weekly base (ridge on all games before that week), both penalty 1.0, keeps games rated by both with blue-chip values, fits base-only and base-plus-talent OLS models on 2019-2021 and evaluates on 2022-2024; joint (season, week) block bootstrap with refitting, 2,000 reps, seed 20261230.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Recruiting talent adds more to stale ratings, but it still helps up-to-date ones late in the season. On the same 1064 weeks 8-14 games of 2022-2024 (fitted on 2019-2021), the blue-chip gap cut mean absolute margin error by 0.2041 points with ratings frozen after week 7 (CI 0.1179 to 0.2978) and by 0.0892 with ratings updated every week (CI 0.0228 to 0.1636); the difference, -0.1149 (CI -0.1814 to -0.0537), meets the preregistered rule, so the verdict is supported. Weekly ratings were the better base (12.91 against 13.459 points).",
+ "claims": [
+  {
+   "text": "On 1064 FBS-vs-FBS weeks 8-14 games of 2022-2024, adding the four-class blue-chip gap changed out-of-sample MAE by -0.2041 with frozen weeks 1-7 ridge ratings (joint CI -0.2978 to -0.1179) and by -0.0892 with weekly-updated ratings (CI -0.1636 to -0.0228); the difference -0.1149 (CI -0.1814 to -0.0537) gives the preregistered verdict supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS-vs-FBS regular-season games, weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; research replay ratings, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0412Z-Q-054/compare.json",
+     "label": "D",
+     "stance": "for",
+     "note": "gain_frozen, gain_weekly, Delta_frozen_minus_weekly, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Base MAE was 12.91 points for weekly-updated ratings and 13.459 for frozen ratings on the same games.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS-vs-FBS regular-season games, weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; research replay ratings, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0412Z-Q-054/compare.json",
+     "label": "D",
+     "stance": "for",
+     "note": "MAE_frozen_base, MAE_weekly_base"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model, which uses other inputs, would gain from talent late in the season is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "FBS-vs-FBS regular-season games, weeks 8-14; train 2019-2021, test 2022-2024; recruiting classes from 2016; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; research replay ratings, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0412Z-Q-054/compare.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Both gains and their difference exclude zero under a bootstrap that refits the models [D]."
+ ],
+ "evidence_against": [
+  "The weekly gain here (about 0.09) is larger than the 0.02 found with a different replay in C-20261226T0414Z-Q-036-S1 (different penalty, prior and weeks), so the size depends on the rating method [D].",
+  "Talent is fixed across the season while ratings update, so the comparison is specific to this pair of models [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261230T0412Z-Q-054/compare.json",
+   "sha256": "ef2627efbd22b20b64aaea2551e0be718f98f0efe964a9dd5ab4bb0b4984fadd",
+   "role": "output of compare.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261229T1215Z-Q-050/departures.py",
+   "sha256": "00d564ed39d1b8e60f13eff9e3fc172d1d9f4e360f3f1d237b8356e8f2324a4a",
+   "role": "functions imported"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261230T0412Z-Q-054/compare.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why the weekly gain differs between this ridge (penalty 1.0) and the earlier replay (penalty 3.0)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Recruiting talent sharpened late-season forecasts most when ratings were stale, 2022-2024",
+  "summary": "Tested on 2022-2024 games in weeks 8-14, adding teams' blue-chip recruiting gap cut average margin error by about 0.2 points when ratings stopped after week 7, and by about 0.09 when ratings updated every week, a clear difference. Up-to-date ratings were the better forecasts either way. This concerns research replay models, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-30T04:10:00Z",
+ "finished_at": "2026-12-30T04:11:04Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

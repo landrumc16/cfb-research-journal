@@ -1277,7 +1277,7 @@
   },
   {
    "id": "Q-054",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261229T2012Z-Q-052: a talent term helps frozen weeks 1-7 ratings in weeks 8-14 (about -0.20 MAE) far more than weekly-updated ratings seemed to (about -0.02).",
    "pillar": "accountability",
@@ -1286,8 +1286,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-30T04:10:00Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261230T0412Z-Q-054"
   },
   {
    "id": "Q-055",

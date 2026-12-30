@@ -1,0 +1,22 @@
+{
+ "n_train": 901,
+ "n_test": 1064,
+ "MAE_frozen_base": 13.459,
+ "MAE_weekly_base": 12.91,
+ "gain_frozen": -0.2041,
+ "ci95_gain_frozen": [
+  -0.2978,
+  -0.1179
+ ],
+ "gain_weekly": -0.0892,
+ "ci95_gain_weekly": [
+  -0.1636,
+  -0.0228
+ ],
+ "Delta_frozen_minus_weekly": -0.1149,
+ "ci95_Delta": [
+  -0.1814,
+  -0.0537
+ ],
+ "preregistered_verdict": "supported"
+}
