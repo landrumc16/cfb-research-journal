@@ -1313,7 +1313,9 @@
    "relevance": "Wider schedule-strength spread would explain why raw and adjusted measures diverge in 2026.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-30T12:10:01Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "pillar": "accountability",

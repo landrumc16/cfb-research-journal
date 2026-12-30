@@ -1,0 +1,60 @@
+{
+ "slope_vs_reliability": {
+  "2016": {
+   "ols_slope": 0.831,
+   "split_half_rel": 0.741
+  },
+  "2017": {
+   "ols_slope": 0.801,
+   "split_half_rel": 0.757
+  },
+  "2018": {
+   "ols_slope": 0.829,
+   "split_half_rel": 0.748
+  },
+  "2019": {
+   "ols_slope": 0.859,
+   "split_half_rel": 0.746
+  },
+  "2020": {
+   "ols_slope": 0.529,
+   "split_half_rel": 0.602
+  },
+  "2021": {
+   "ols_slope": 0.799,
+   "split_half_rel": 0.742
+  },
+  "2022": {
+   "ols_slope": 0.814,
+   "split_half_rel": 0.56
+  },
+  "2023": {
+   "ols_slope": 0.769,
+   "split_half_rel": 0.77
+  },
+  "2024": {
+   "ols_slope": 0.677,
+   "split_half_rel": 0.801
+  },
+  "2026": {
+   "ols_slope": 0.722,
+   "split_half_rel": 0.835
+  }
+ },
+ "eligible_pooled_2016_2024_within_season_calibration": {
+  "mean": 0.036,
+  "ci95": [
+   -0.876,
+   0.961
+  ],
+  "n": 1252
+ },
+ "eligible_pooled_2016_2024_leave_one_season_out": {
+  "mean": 0.353,
+  "ci95": [
+   -0.56,
+   1.29
+  ],
+  "n": 1252
+ }
+}

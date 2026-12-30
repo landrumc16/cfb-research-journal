@@ -1,0 +1,19 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran regression.py (python3 -I, repo root): regression.json byte-identical (sha256 5864a4c3...4c06, matching the record); git status clean afterwards. Overlay checked against production main a6a3ff5b by git ls-tree hashes (two stale copies refreshed; no file moved private by production B6 is used).",
+  "Preregistration (23b6061b, 00:10:09Z) committed before the filing commit (8c9438d5, 00:10:59Z); rule matches.",
+  "No named school or person is asserted; league-level statistics labelled D; the six-win label is described as a simplification.",
+  "Contrary check of the shrinkage model (work/review-C-20261230T0008Z-Q-053/review.py, review.json sha256 13144865...7c61): calibrating weeks 10-14 margins on weeks 1-9 rating differences by OLS (instead of split-half reliability) also removes the six-win fade: pooled 2016-2024 eligible residual 0.036 (CI -0.876 to 0.961) with within-season calibration and 0.353 (CI -0.56 to 1.29) with slopes estimated on the other seasons. The regression explanation holds under a different shrinkage model.",
+  "Side claim check: calibration slopes and split-half reliabilities differ by season (2022: 0.814 vs 0.56; 2026: 0.722 vs 0.835). By split-half reliability 2026 is highest (0.835), but by the calibration slope it is middling (0.722 against 0.529 to 0.859).",
+  "Publication block: says no more than the primary claims support; it does not repeat the 2026 reliability statement. Approved."
+ ],
+ "notes": "Qualified. The main result reproduces and survives an independent shrinkage model, including an out-of-season version: strong early teams' late fades are accounted for by regression toward the mean. One side statement needs narrowing: '2026 early ratings were the most reliable of the ten seasons' holds for split-half reliability but not for the calibration slope, so it should not be read as 2026 early ratings predicting better than usual (desk B's review of C-20261228T1608Z-Q-046 found the opposite for weeks 1-7 to 8-14).",
+ "corrections": [
+  "Summary, last sentence: 2026 had the highest split-half reliability of weeks 1-9 ratings (0.835), but its calibration slope of weeks 10-14 margins on those ratings (0.722) was middling; the reliability figure does not mean 2026 early ratings predicted later results better than usual [D, review.json]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20261230T0008Z-Q-053",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-30T12:09:36.130757+00:00"
+}
