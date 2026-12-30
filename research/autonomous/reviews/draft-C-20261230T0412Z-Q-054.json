@@ -1,0 +1,12 @@
+{"outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (959 git-ignored files by blob hash); two stale copies (data/postseason-announced-2026.json, research/journal/preview/journal.js; neither an input) refreshed. data/knowledge/acquired/ remains absent (B6); not used here.",
+  "Re-ran compare.py (python3 -I, repo root): compare.json byte-identical (sha256 ef2627ef...fadd, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261230T0412Z-Q-054/preregistration.md) is in commit 767d72cd (04:10:00Z), before the result commit 12aa4836 (04:11:04Z); the joint bootstrap of the difference was preregistered.",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261230T0412Z-Q-054/review_checks.py): with both rating sets refitted at penalties 0.01 and 3.0 (finding 1.0), the frozen and weekly gains are -0.2478/-0.1130 and -0.2006/-0.0906, Delta -0.1348 and -0.1101; weekly ratings remain the better base (12.92 and 12.95 vs 13.46 and 13.45). By test season at penalty 1.0, Delta was -0.078 (2022), -0.068 (2023) and -0.193 (2024): negative in every season."
+ ],
+ "notes": "Upheld. The supported verdict reproduces and holds across rating penalties and in each test season. The publication's numbers and 'clear difference' match the joint-bootstrap result; approved.",
+ "corrections": [],
+ "publication_check": "approved"
+}

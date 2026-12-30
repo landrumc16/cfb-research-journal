@@ -1,0 +1,31 @@
+{
+ "penalty_0.01": {
+  "n_test": 1064,
+  "gain_frozen": -0.2478,
+  "gain_weekly": -0.113,
+  "Delta": -0.1348,
+  "MAE_frozen_base": 13.457,
+  "MAE_weekly_base": 12.924
+ },
+ "penalty_1.0": {
+  "n_test": 1064,
+  "gain_frozen": -0.2041,
+  "gain_weekly": -0.0892,
+  "Delta": -0.1149,
+  "MAE_frozen_base": 13.459,
+  "MAE_weekly_base": 12.91,
+  "Delta_by_test_season": {
+   "2022": -0.0783,
+   "2023": -0.0677,
+   "2024": -0.1928
+  }
+ },
+ "penalty_3.0": {
+  "n_test": 1064,
+  "gain_frozen": -0.2006,
+  "gain_weekly": -0.0906,
+  "Delta": -0.1101,
+  "MAE_frozen_base": 13.446,
+  "MAE_weekly_base": 12.946
+ }
+}
