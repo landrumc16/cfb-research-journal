@@ -1,0 +1,26 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran upset_sources.py (python3 -I, repo root): upset_sources.json byte-identical (sha256 7d63dbaa...a85f, matching the record); git status clean afterwards. Overlay checked against production main 6fa40afb by git ls-tree hashes (stale copies refreshed; only public research/v8 inputs are used).",
+  "Preregistration (b31ced96, 16:11:21Z) committed before the filing commit (90e46511, 16:12:20Z); rule matches. Road plus home subgroups account for 295 of 299 games; the rest were at neutral sites.",
+  "No named school or person is asserted; league-level statistics labelled D.",
+  "Contrary check of evidence_against item 2 (schedule-unadjusted mismatches), work/review-C-20261229T1608Z-Q-051/review.py, review.json sha256 36bddc2f...f904: defining mismatches by the schedule-adjusted no-prior replay (|predicted margin| >= 10, weeks 5-14), the 2026 upset rate was 0.21 (214 games) against 0.145 pooled 2016-2024, excess 0.065 (season-clustered CI 0.01 to 0.122); 2026 is the highest season (0.21 against 0.115 to 0.185). The overall finding is robust.",
+  "But the home/road split is measure-dependent: under the schedule-adjusted definition only 20 of the 2026 mismatches had a road favourite (none upset), and the excess sits with home favourites (0.085, CI 0.024 to 0.149). Raw season margins label many more road teams as big favourites (151) than the schedule-adjusted ratings do.",
+  "Publication block: 'similar whether the favourite was at home or on the road' does not survive the schedule-adjusted check; revised."
+ ],
+ "notes": "Qualified. The 2026 excess of mismatch upsets is robust to a schedule-adjusted mismatch definition, but the conclusion that it was spread equally across home and road favourites is not: with schedule-adjusted ratings, big road favourites are rare and the excess comes from home favourites. The week and rest secondaries were not re-tested.",
+ "corrections": [
+  "Summary and claim 1: the home/road equality holds only for schedule-unadjusted season margins; with schedule-adjusted replay ratings, road favourites by 10+ were rare in 2026 (20 games, none upset) and the excess came from home favourites (+0.085, CI +0.024 to +0.149) [D, review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026's extra FBS upsets in mismatches were not explained by rest or byes",
+  "summary": "In 2026 games where one team looked 10 or more points better on form so far, underdogs won clearly more often than in 2016-2024 (2025 not examined), and this held with a schedule-adjusted measure too. Short rest or byes did not explain it, and whether it depended on where the game was played changes with the measure used. The cause is not known.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ }
+}

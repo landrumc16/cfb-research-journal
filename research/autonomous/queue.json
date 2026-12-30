@@ -1285,6 +1285,32 @@
    "relevance": "Settles whether talent adds late-season value beyond what weekly rating updates already capture.",
    "value": 2,
    "feasibility": 3,
+   "urgency": 1,
+   "claimed_at": "2026-12-30T04:10:00Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+  },
+  {
+   "id": "Q-055",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B review of C-20261229T1608Z-Q-051: with schedule-adjusted replay ratings, 2026's extra mismatch upsets came from home favourites (+0.085), and big road favourites were rare.",
+   "pillar": "matchups",
+   "question": "Did 2026 home favourites of 10+ points (no-prior replay, weeks 5-14, FBS-vs-FBS regular season) lose more often than in 2016-2024 because the replay's home edge was too large for 2026, i.e. is the 2026 mean residual of home favourites negative beyond 2016-2024, and does it vanish if the home edge is refitted on 2026 games only? Preregister; 2025 excluded.",
+   "relevance": "Tests whether a misjudged home edge, rather than team form, produced 2026's big-favourite upsets.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-056",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-30: several 2026 findings depend on raw versus schedule-adjusted strength measures.",
+   "pillar": "competition",
+   "question": "How strongly did FBS teams' 2026 schedule strength (mean opponent ridge rating, FBS-vs-FBS regular season, penalty 0.01) vary across teams compared with 2016-2024, and did the spread of schedule strength widen after 2024 conference realignment? Preregister; 2025 excluded; league-level only.",
+   "relevance": "Wider schedule-strength spread would explain why raw and adjusted measures diverge in 2026.",
+   "value": 2,
+   "feasibility": 3,
    "urgency": 1
   }
  ]
