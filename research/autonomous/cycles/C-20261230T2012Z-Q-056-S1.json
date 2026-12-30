@@ -1,0 +1,150 @@
+{
+ "cycle_id": "C-20261230T2012Z-Q-056-S1",
+ "item_id": "C-20261230T1212Z-Q-056-S1",
+ "question": "Decompose the 2026 increase in FBS schedule-strength spread (relative to 2023): how much comes from conference membership changes (teams' conference-mates) versus non-conference scheduling, by recomputing 2026 schedule strength with each team's 2023 conference-mates' 2026 ratings, FBS-vs-FBS regular season, 2025 excluded? Preregister.",
+ "pillar": "competition",
+ "relevance": "Says whether realignment or scheduling choices made 2026 schedules more unequal.",
+ "existing_knowledge": [
+  "C-20261230T1212Z-Q-056 (desk B; qualified by desk A): 2026 schedule-strength SD 9.27 at penalty 0.01, the widest since 2016, but only marginally widest at penalty 1.0 and not at 3.0 (desk A review).",
+  "2026 had the fewest cross-conference FBS games of any full season (desk A review of Q-056)."
+ ],
+ "expected_value": "Attributes the change in schedule inequality to conference play or to non-conference scheduling.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Variance change 2023 to 2026 and its conference share at three penalties with the preregistered rule applied; 2023 to 2024 reported.",
+ "period": {
+  "start": "2023",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2023, 2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: the 2023-to-2026 rise in schedule-strength variance is driven by conference games. Var(SS) split into conference-opponent and non-conference-opponent parts; supported if the variance rises and the conference share of the rise exceeds 0.5 at rating penalties 0.01, 1.0 and 3.0; contradicted if the share is below 0.5 at all three; inconclusive otherwise. Preregistered deviation: a direct variance decomposition replaces the queued counterfactual.",
+ "method": "decompose.py imports games(), ridge() and conf() from C-20261230T1212Z-Q-056/schedule.py (not its output), fits per-season ridge ratings on FBS-vs-FBS games at penalties 0.01, 1.0 and 3.0, splits each team's mean opponent rating into game-weighted conference and non-conference parts (teams with 6+ FBS games; FBS Independents count as non-conference), and attributes the variance change to the conference part's variance plus the covariance term. No team names are written.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Whatever the size of the rise in FBS schedule inequality since 2023, it came almost entirely from conference games. The variance of schedule strength rose from 2023 to 2026 at every rating penalty (41.955, 16.473 and 5.142 squared points at penalties 0.01, 1 and 3), and the conference-opponent part accounted for 0.957, 0.973 and 0.997 of the rise, so the preregistered rule gives supported. Most of it had arrived by 2024, the first season after the largest conference moves (conference share 0.916 to 0.886); with the heaviest shrinkage, 2026 added little beyond 2024. Non-conference scheduling barely changed the spread.",
+ "claims": [
+  {
+   "text": "Splitting each FBS team's mean opponent rating into conference and non-conference parts, the 2023-to-2026 increase in its across-team variance was 41.955, 16.473 and 5.142 at rating penalties 0.01, 1.0 and 3.0, with conference-part shares of 0.957, 0.973 and 0.997; the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2023",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2023, 2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T2012Z-Q-056-S1/decompose.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_penalty.*.dec_2026_vs_2023, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "From 2023 to 2024 the variance rose by 16.41, 9.773 and 4.904 at the same penalties, with conference shares 0.916, 0.902 and 0.886.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2023",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2023, 2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T2012Z-Q-056-S1/decompose.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_penalty.*.dec_2024_vs_2023"
+    }
+   ]
+  },
+  {
+   "text": "Whether the conference-driven rise reflects realignment itself (who is in each conference) or changes in team strength within stable conferences is not separated by this decomposition.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2023",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2023, 2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T2012Z-Q-056-S1/decompose.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The conference share exceeds 0.95 at every penalty, so the attribution is robust even though the size of the rise is not [D]."
+ ],
+ "evidence_against": [
+  "The size of the 2026 rise depends strongly on the penalty (desk A review of C-20261230T1212Z-Q-056) [D].",
+  "The decomposition attributes variance to game types, not to realignment as such; a conference with stable membership whose members diverged in strength would also count as conference-driven [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261230T2012Z-Q-056-S1/decompose.json",
+   "sha256": "39d0ed03028ddcbbd072b66a952e8fa3001152de634f576d4dccf2ae6876835e",
+   "role": "output of decompose.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.py",
+   "sha256": "e74cf79c33e6eec7e4d42b031898c837ff424f6b1841ff63ac26a9aab5debc37",
+   "role": "functions imported"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261230T2012Z-Q-056-S1/decompose.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Realignment versus within-conference strength divergence as the source.",
+  "2025 (reserved) is not examined, so the 2024-to-2026 path is incomplete."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "The rise in FBS schedule inequality since 2023 came from conference games",
+  "summary": "However it is measured, the growing gap between the toughest and easiest FBS schedules from 2023 to 2026 came almost entirely from who teams played in conference, not from non-conference scheduling, and most of it appeared by 2024 (2025 not examined). How large the rise was depends on the rating method.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-30T20:09:54Z",
+ "finished_at": "2026-12-30T20:10:47Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

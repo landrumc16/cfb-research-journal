@@ -1,0 +1,104 @@
+{
+ "by_penalty": {
+  "0.01": {
+   "components": {
+    "2023": {
+     "var_a": 43.215,
+     "var_b": 3.423,
+     "cov_ab": -1.362,
+     "var_ss": 43.913,
+     "teams": 133
+    },
+    "2024": {
+     "var_a": 58.005,
+     "var_b": 4.574,
+     "cov_ab": -1.128,
+     "var_ss": 60.323,
+     "teams": 134
+    },
+    "2026": {
+     "var_a": 82.384,
+     "var_b": 4.228,
+     "cov_ab": -0.372,
+     "var_ss": 85.868,
+     "teams": 138
+    }
+   },
+   "dec_2026_vs_2023": {
+    "dV": 41.955,
+    "conference_share": 0.957
+   },
+   "dec_2024_vs_2023": {
+    "dV": 16.41,
+    "conference_share": 0.916
+   }
+  },
+  "1.0": {
+   "components": {
+    "2023": {
+     "var_a": 23.738,
+     "var_b": 2.45,
+     "cov_ab": -1.038,
+     "var_ss": 24.112,
+     "teams": 133
+    },
+    "2024": {
+     "var_a": 32.409,
+     "var_b": 3.268,
+     "cov_ab": -0.896,
+     "var_ss": 33.885,
+     "teams": 134
+    },
+    "2026": {
+     "var_a": 39.603,
+     "var_b": 2.737,
+     "cov_ab": -0.877,
+     "var_ss": 40.585,
+     "teams": 138
+    }
+   },
+   "dec_2026_vs_2023": {
+    "dV": 16.473,
+    "conference_share": 0.973
+   },
+   "dec_2024_vs_2023": {
+    "dV": 9.773,
+    "conference_share": 0.902
+   }
+  },
+  "3.0": {
+   "components": {
+    "2023": {
+     "var_a": 10.668,
+     "var_b": 1.586,
+     "cov_ab": -0.641,
+     "var_ss": 10.972,
+     "teams": 133
+    },
+    "2024": {
+     "var_a": 14.927,
+     "var_b": 2.06,
+     "cov_ab": -0.555,
+     "var_ss": 15.876,
+     "teams": 134
+    },
+    "2026": {
+     "var_a": 15.86,
+     "var_b": 1.665,
+     "cov_ab": -0.706,
+     "var_ss": 16.114,
+     "teams": 138
+    }
+   },
+   "dec_2026_vs_2023": {
+    "dV": 5.142,
+    "conference_share": 0.997
+   },
+   "dec_2024_vs_2023": {
+    "dV": 4.904,
+    "conference_share": 0.886
+   }
+  }
+ },
+ "preregistered_verdict": "supported"
+}
