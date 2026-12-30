@@ -1291,7 +1291,7 @@
   },
   {
    "id": "Q-055",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "Desk B review of C-20261229T1608Z-Q-051: with schedule-adjusted replay ratings, 2026's extra mismatch upsets came from home favourites (+0.085), and big road favourites were rare.",
    "pillar": "matchups",
@@ -1299,7 +1299,9 @@
    "relevance": "Tests whether a misjudged home edge, rather than team form, produced 2026's big-favourite upsets.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-30T08:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-056",
