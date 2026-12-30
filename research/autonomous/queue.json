@@ -1344,6 +1344,30 @@
    "depth": 1,
    "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
    "closed_by": "C-20261230T2012Z-Q-056-S1"
+  },
+  {
+   "id": "Q-057",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261230T2012Z-Q-056-S1: the post-2023 rise in schedule inequality is conference-driven, but realignment and within-conference strength divergence are not separated.",
+   "pillar": "competition",
+   "question": "Holding conference membership fixed at 2023 (teams' 2023 conference-mates), how much would 2026 FBS schedule-strength variance have risen from 2023 using 2026 ratings, compared with the actual 2026 conference structure, at rating penalties 0.01, 1.0 and 3.0, FBS-vs-FBS regular season, 2025 excluded? Preregister; league level only.",
+   "relevance": "Separates realignment from changes in team strength within stable conferences as the cause of more unequal schedules.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  },
+  {
+   "id": "Q-058",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261230T0808Z-Q-055 (upheld): the no-prior replay's in-season home edge is too large in most seasons; desk A's C-20261230T1608Z-Q-055-S1 tested a fixed home edge out of sample.",
+   "pillar": "accountability",
+   "question": "In the no-prior replay, does fixing the home edge at the previous seasons' pooled full-season value (instead of refitting it each week) reduce weeks 5-8 margin error more than weeks 9-14, 2017-2024 test seasons regular season, 2025 excluded? Preregister with a block bootstrap.",
+   "relevance": "Locates where an unstable early-season home edge estimate hurts forecasts most.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

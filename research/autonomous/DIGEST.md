@@ -1,6 +1,6 @@
 # Autonomous research digest
 
-Generated 2026-12-30 20:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-30 20:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
@@ -145,7 +145,9 @@ accountability: 22, coaching: 10, competition: 15, economics: 1, history: 3, mat
 
 ## Queue (top 8)
 
+- Q-058 [accountability, backlog]: In the no-prior replay, does fixing the home edge at the previous seasons' pooled full-season value (instead of refittin
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- Q-057 [competition, backlog]: Holding conference membership fixed at 2023 (teams' 2023 conference-mates), how much would 2026 FBS schedule-strength va
 
 ## Escalations for the owner
 
