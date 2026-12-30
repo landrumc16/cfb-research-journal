@@ -1,0 +1,17 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran favourites.py (python3 -I, repo root): favourites.json byte-identical (sha256 90f1a65f...7cb0, matching the record); git status clean afterwards. Overlay matched production main 1dce1dd5 by git ls-tree hashes (no stale or removed files).",
+  "Preregistration (225f2b52, 08:11:00Z) committed before the filing commit (a4bba27a, 08:12:19Z); rule matches, and the premise note (the replay already refits home edge in-season) is disclosed before analysis.",
+  "No named school or person is asserted; statistics labelled D.",
+  "Secondary claims recomputed from favourites.json: road favourites of 10+ had positive mean residuals in 8 of 9 seasons 2016-2024 (2024 negative) and in 2026; the in-season minus full-season home edge was 1.29 in 2026 against -0.45 (2017) to 1.58 (2022).",
+  "Contrary check without selecting on forecast size (work/review-C-20261230T0808Z-Q-055/review.py, review.json sha256 f1ec48fd...250f): over all true-home-site games in weeks 5-14, the mean residual (actual minus predicted home margin) was negative in 7 of 9 seasons 2016-2024 and -2.566 in 2026 (CI -3.985 to -1.196), second only to 2022 (-2.686). This confirms the reading that the replay's in-season home edge is generally a little too large; neutral-site games are too few to serve as a control.",
+  "Publication block: says no more than the claims support; approved."
+ ],
+ "notes": "Upheld. The result reproduces; the descriptive claims check out; and an unselected check supports the finding's interpretation that an over-large in-season home edge is a general feature of this replay rather than a 2026 anomaly, though 2026 is at the high end.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261230T0808Z-Q-055",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-30T20:09:20.618257+00:00"
+}

@@ -1341,7 +1341,9 @@
    "id": "C-20261230T1212Z-Q-056-S1",
    "status": "backlog",
    "origin": "C-20261230T1212Z-Q-056",
-   "depth": 1
+   "depth": 1,
+   "claimed_at": "2026-12-30T20:09:54Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   }
  ]
 }

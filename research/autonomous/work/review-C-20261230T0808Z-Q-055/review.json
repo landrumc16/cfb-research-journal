@@ -1,0 +1,103 @@
+{
+ "2016": {
+  "home_site_n": 511,
+  "home_site_mean_residual": -1.644,
+  "ci95": [
+   -3.217,
+   -0.097
+  ],
+  "neutral_n": 13,
+  "neutral_mean_residual": -4.09
+ },
+ "2017": {
+  "home_site_n": 528,
+  "home_site_mean_residual": 0.972,
+  "ci95": [
+   -0.473,
+   2.399
+  ],
+  "neutral_n": 10,
+  "neutral_mean_residual": 0.244
+ },
+ "2018": {
+  "home_site_n": 521,
+  "home_site_mean_residual": -1.777,
+  "ci95": [
+   -3.109,
+   -0.386
+  ],
+  "neutral_n": 13,
+  "neutral_mean_residual": 3.257
+ },
+ "2019": {
+  "home_site_n": 532,
+  "home_site_mean_residual": -1.833,
+  "ci95": [
+   -3.218,
+   -0.449
+  ],
+  "neutral_n": 3,
+  "neutral_mean_residual": 0.209
+ },
+ "2020": {
+  "home_site_n": 389,
+  "home_site_mean_residual": 0.659,
+  "ci95": [
+   -1.098,
+   2.337
+  ],
+  "neutral_n": 2,
+  "neutral_mean_residual": 19.49
+ },
+ "2021": {
+  "home_site_n": 516,
+  "home_site_mean_residual": -1.575,
+  "ci95": [
+   -2.949,
+   -0.157
+  ],
+  "neutral_n": 10,
+  "neutral_mean_residual": -2.222
+ },
+ "2022": {
+  "home_site_n": 511,
+  "home_site_mean_residual": -2.686,
+  "ci95": [
+   -4.075,
+   -1.302
+  ],
+  "neutral_n": 12,
+  "neutral_mean_residual": -3.188
+ },
+ "2023": {
+  "home_site_n": 520,
+  "home_site_mean_residual": -1.174,
+  "ci95": [
+   -2.618,
+   0.21
+  ],
+  "neutral_n": 13,
+  "neutral_mean_residual": -7.667
+ },
+ "2024": {
+  "home_site_n": 528,
+  "home_site_mean_residual": -1.182,
+  "ci95": [
+   -2.5,
+   0.213
+  ],
+  "neutral_n": 20,
+  "neutral_mean_residual": -8.483
+ },
+ "2026": {
+  "home_site_n": 550,
+  "home_site_mean_residual": -2.566,
+  "ci95": [
+   -3.985,
+   -1.196
+  ],
+  "neutral_n": 9,
+  "neutral_mean_residual": 4.6
+ },
+ "seasons_home_residual_negative_2016_2024": 7
+}
