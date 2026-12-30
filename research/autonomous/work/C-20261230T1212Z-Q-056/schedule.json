@@ -1,0 +1,85 @@
+{
+ "by_season": {
+  "2016": {
+   "teams": 128,
+   "sd_ss": 6.987,
+   "sd_rating": 14.169,
+   "between_conference_share": 0.894,
+   "ratio": 0.493
+  },
+  "2017": {
+   "teams": 130,
+   "sd_ss": 7.932,
+   "sd_rating": 14.777,
+   "between_conference_share": 0.89,
+   "ratio": 0.537
+  },
+  "2018": {
+   "teams": 130,
+   "sd_ss": 6.856,
+   "sd_rating": 14.036,
+   "between_conference_share": 0.876,
+   "ratio": 0.488
+  },
+  "2019": {
+   "teams": 130,
+   "sd_ss": 7.136,
+   "sd_rating": 15.132,
+   "between_conference_share": 0.846,
+   "ratio": 0.472
+  },
+  "2020": {
+   "teams": 111,
+   "sd_ss": 6.416,
+   "sd_rating": 13.081,
+   "between_conference_share": 0.811,
+   "ratio": 0.49
+  },
+  "2021": {
+   "teams": 130,
+   "sd_ss": 6.158,
+   "sd_rating": 13.467,
+   "between_conference_share": 0.858,
+   "ratio": 0.457
+  },
+  "2022": {
+   "teams": 131,
+   "sd_ss": 7.356,
+   "sd_rating": 13.427,
+   "between_conference_share": 0.893,
+   "ratio": 0.548
+  },
+  "2023": {
+   "teams": 133,
+   "sd_ss": 6.627,
+   "sd_rating": 13.175,
+   "between_conference_share": 0.898,
+   "ratio": 0.503
+  },
+  "2024": {
+   "teams": 134,
+   "sd_ss": 7.767,
+   "sd_rating": 13.904,
+   "between_conference_share": 0.879,
+   "ratio": 0.559
+  },
+  "2026": {
+   "teams": 138,
+   "sd_ss": 9.267,
+   "sd_rating": 14.653,
+   "between_conference_share": 0.938,
+   "ratio": 0.632
+  }
+ },
+ "sd_ss_2026": 9.267,
+ "ci95_2026": [
+  8.592,
+  11.809
+ ],
+ "range_2016_2024": [
+  6.158,
+  7.932
+ ],
+ "preregistered_verdict": "supported",
+ "note": "game bootstrap refits ratings with replacement, adding noise; interval indicative"
+}

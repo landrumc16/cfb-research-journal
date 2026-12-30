@@ -1,0 +1,211 @@
+{
+ "cycle_id": "C-20261230T1212Z-Q-056",
+ "item_id": "Q-056",
+ "question": "How strongly did FBS teams' 2026 schedule strength (mean opponent ridge rating, FBS-vs-FBS regular season, penalty 0.01) vary across teams compared with 2016-2024, and did the spread of schedule strength widen after 2024 conference realignment? Preregister; 2025 excluded; league-level only.",
+ "pillar": "competition",
+ "relevance": "Wider schedule-strength spread would explain why raw and adjusted measures diverge in 2026.",
+ "existing_knowledge": [
+  "C-20261228T0808Z-Q-045-S1 (qualified): 2026 spread of team strength was ordinary while the spread of raw margins was the narrowest.",
+  "Desk B review of C-20261229T1608Z-Q-051: raw and schedule-adjusted mismatch definitions disagree sharply in 2026 (151 vs 20 road favourites of 10+)."
+ ],
+ "expected_value": "Explains why schedule-unadjusted 2026 measures mislead more than usual.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "2026 schedule-strength SD with bootstrap CI compared with 2016-2024 under the preregistered rule; ratio and between-conference share reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: the 2026 spread of schedule strength was wider. Supported if the 2026 SD's 95% CI lower bound exceeds the 2016-2024 maximum; contradicted if the 2026 point estimate lies within or below that range; inconclusive otherwise.",
+ "method": "schedule.py imports games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py (not its output), fits per-season ridge ratings (penalty 0.01, home edge fitted) on FBS-vs-FBS games, computes each team's mean FBS-opponent rating (teams with 6+ FBS games), and reports the SD across teams, its ratio to the SD of ratings, and the between-conference share of its variance; game bootstrap for 2026 refitting ratings (2,000 reps, seed 20261230; indicative because resampling adds rating noise). No team names are written.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "FBS schedules were far more unequal in 2026 than in any season from 2016 to 2024. The spread of schedule strength across teams (SD of the average opponent rating) was 9.267 points in 2026 (CI 8.592 to 11.809) against 6.158 to 7.932 before, so the preregistered rule gives supported. Relative to the spread of team strength it was also the widest (0.632 against 0.457 to 0.559), and 94% of it lay between conferences, the highest share. It had already risen in 2024 (7.767, from 6.627 in 2023). This helps explain why raw, schedule-blind 2026 measures differ so much from adjusted ones.",
+ "claims": [
+  {
+   "text": "Across 138 FBS teams with six or more FBS-vs-FBS games, the SD of mean opponent ridge rating was 9.267 points in 2026 (game-bootstrap CI 8.592 to 11.809) against 6.158 (2021) to 7.932 (2017) in 2016-2024; the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.json",
+     "label": "D",
+     "stance": "for",
+     "note": "sd_ss_2026, ci95_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The ratio of schedule-strength SD to team-rating SD was 0.632 in 2026 against 0.457 to 0.559; the between-conference share of schedule-strength variance was 0.938 against 0.811 to 0.898.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.ratio, between_conference_share"
+    }
+   ]
+  },
+  {
+   "text": "Schedule-strength SD was 6.627 in 2023 and 7.767 in 2024, the highest before 2026 apart from 2017 (7.932).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.sd_ss"
+    }
+   ]
+  },
+  {
+   "text": "How much of the 2026 widening comes from realignment rather than non-conference scheduling or new FBS members is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The 2026 point estimate exceeds every earlier season by more than 1.3 points, and the relative measure agrees [D]."
+ ],
+ "evidence_against": [
+  "The bootstrap refits ratings on resampled games, which adds noise and can widen the interval [I].",
+  "2026 covers weeks 1-14 only, while earlier seasons include conference championship games [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.json",
+   "sha256": "10901e31172dc82b7e32a834079e15df2855552cf0d49299777786718de152d8",
+   "role": "output of schedule.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The causes of the wider 2026 schedule-strength spread.",
+  "Whether it persists in 2027."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "competition",
+   "question": "Decompose the 2026 increase in FBS schedule-strength spread (relative to 2023): how much comes from conference membership changes (teams' conference-mates) versus non-conference scheduling, by recomputing 2026 schedule strength with each team's 2023 conference-mates' 2026 ratings, FBS-vs-FBS regular season, 2025 excluded? Preregister.",
+   "relevance": "Says whether realignment or scheduling choices made 2026 schedules more unequal.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "FBS schedules were more unequal in 2026 than in any season since 2016",
+  "summary": "The gap between the toughest and easiest FBS schedules was wider in 2026 than in any season from 2016 to 2024 (2025 not examined), and more of it came from which conference a team played in. It had already widened in 2024. So raw 2026 records and scoring margins are likely to mislead more than usual when comparing teams.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-30T12:10:01Z",
+ "finished_at": "2026-12-30T12:11:09Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

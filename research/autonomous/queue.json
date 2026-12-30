@@ -1305,7 +1305,7 @@
   },
   {
    "id": "Q-056",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-30: several 2026 findings depend on raw versus schedule-adjusted strength measures.",
    "pillar": "competition",
@@ -1314,8 +1314,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-30T12:10:01Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261230T1212Z-Q-056"
   },
   {
    "pillar": "accountability",
@@ -1327,6 +1327,18 @@
    "id": "C-20261230T0808Z-Q-055-S1",
    "status": "backlog",
    "origin": "C-20261230T0808Z-Q-055",
+   "depth": 1
+  },
+  {
+   "pillar": "competition",
+   "question": "Decompose the 2026 increase in FBS schedule-strength spread (relative to 2023): how much comes from conference membership changes (teams' conference-mates) versus non-conference scheduling, by recomputing 2026 schedule strength with each team's 2023 conference-mates' 2026 ratings, FBS-vs-FBS regular season, 2025 excluded? Preregister.",
+   "relevance": "Says whether realignment or scheduling choices made 2026 schedules more unequal.",
+   "value": 2,
+   "feasibility": 2,
+   "urgency": 1,
+   "id": "C-20261230T1212Z-Q-056-S1",
+   "status": "backlog",
+   "origin": "C-20261230T1212Z-Q-056",
    "depth": 1
   }
  ]

@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-30 12:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-30 12:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261230T1212Z-Q-056 | competition | How strongly did FBS teams' 2026 schedule strength (mean opponent ridge rating, FBS-vs-FBS regular season, pen | supported | researcher_finding |
 | C-20261230T0808Z-Q-055 | matchups | Did 2026 home favourites of 10+ points (no-prior replay, weeks 5-14, FBS-vs-FBS regular season) lose more ofte | contradicted | researcher_finding |
 | C-20261230T0412Z-Q-054 | accountability | In one like-for-like setup (same games, same training 2019-2021 and test 2022-2024 regular seasons, weeks 8-14 | supported | independently_reviewed |
 | C-20261230T0008Z-Q-053 | teams | Is the late-season underperformance of teams with strong early records (six or more wins after week 9) explain | supported | reviewed_with_qualifications |
@@ -101,6 +102,7 @@ Generated 2026-12-30 12:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261230T1212Z-Q-056** (supported, researcher_finding): FBS schedules were far more unequal in 2026 than in any season from 2016 to 2024. The spread of schedule strength across teams (SD of the average opponent rating) was 9.267 points in 2026 (CI 8.592 to 11.809) against 6.158 to 7.932 before, so the preregistered rule gives supported. Relative to the spread of team strength it was also the widest (0.632 against 0.457 to 0.559), and 94% of it lay between conferences, the highest share. It had already risen in 2024 (7.767, from 6.627 in 2023). This helps explain why raw, schedule-blind 2026 measures differ so much from adjusted ones.
 - **C-20261230T0808Z-Q-055** (contradicted, researcher_finding): 2026 home favourites did not fall short of the replay's forecasts by more than in earlier seasons, though they came close. Home teams forecast to win by 10 or more finished 2.74 points below the forecast on average (193 games; CI -5.23 to -0.23), against -3.11 to +2.81 in 2016-2024 (2022 lowest), so the preregistered rule gives contradicted. They won 76.7% of these games, the lowest of the ten seasons (79.8% to 88.5%). The replay's in-season home edge ran 1.29 points above the full-season figure in 2026, a gap in the usual range (-0.45 to 1.58), and road favourites beat the forecast in 8 of 9 earlier seasons as well as 2026: an in-season home edge set slightly too high is a general feature of this replay, not something specific to 2026.
 - **C-20261230T0412Z-Q-054** (supported, independently_reviewed): Recruiting talent adds more to stale ratings, but it still helps up-to-date ones late in the season. On the same 1064 weeks 8-14 games of 2022-2024 (fitted on 2019-2021), the blue-chip gap cut mean absolute margin error by 0.2041 points with ratings frozen after week 7 (CI 0.1179 to 0.2978) and by 0.0892 with ratings updated every week (CI 0.0228 to 0.1636); the difference, -0.1149 (CI -0.1814 to -0.0537), meets the preregistered rule, so the verdict is supported. Weekly ratings were the better base (12.91 against 13.459 points).
 - **C-20261230T0008Z-Q-053** (supported, reviewed_with_qualifications): Strong early teams fade late mostly because some of their early success was luck. Over 2016-2024, teams with six or more wins after week 9 did 2.17 points a game worse in weeks 10-14 than their weeks 1-9 ratings implied (CI -3.21 to -1.10). Shrinking those ratings by how reliable nine weeks of results are (split-half reliability 0.56 to 0.80 per season) removes the gap: +0.63 (CI -0.40 to +1.67), so the preregistered rule gives supported. The mirror image holds for teams already out of bowl range: +3.62 with raw ratings, -1.24 after shrinking. No motivation or fatigue effect is needed to explain the pattern. In 2026 the early ratings were the most reliable of the ten seasons (0.835).
@@ -112,11 +114,10 @@ Generated 2026-12-30 12:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261229T0008Z-Q-048** (supported, reviewed_with_qualifications): The narrower 2026 game margins came from conference games. The SD of conference-game margins was 18.25 points in 2026 (CI 17.10 to 19.29), below every season from 2016 to 2024 (18.58 to 21.30), while non-conference games (21.77) stayed inside their earlier range (21.52 to 25.02), so the preregistered rule gives supported. Confidence is low: the 2026 conference figure is only 0.33 below 2024's, its interval overlaps earlier seasons, and conference margins have narrowed fairly steadily since 2016 (21.30 in 2016, 18.92 in 2022, 18.58 in 2024), so 2026 continues a trend more than it breaks one. Mean absolute conference margin was also the lowest, 14.38 points.
 - **C-20261228T2012Z-Q-047** (inconclusive, reviewed_with_qualifications): By a simple model-free measure, 2026 had the most FBS upsets of the ten seasons, but not clearly beyond the usual range. The team with the worse season-to-date scoring margin won 33.9% of 558 FBS games in weeks 5-14 (CI 30.6% to 36.9%), against 27.7% to 33.1% in 2016-2024, so the preregistered rule gives inconclusive. The difference was clearest in lopsided-looking games: when the margin gap was 10 points or more, underdogs won 29.4% in 2026 against 19.6% to 24.6% in every earlier season, matching the replay finding that confident 2026 forecasts failed most.
 - **C-20261228T1608Z-Q-046** (inconclusive, reviewed_with_qualifications): Whether 2026 team form was less stable within the season depends on how strength is measured. With the preregistered half-season ratings, first-half and second-half strength correlated 0.51 across 138 teams in 2026 (CI 0.39 to 0.62), the lowest of the ten seasons but overlapping the 2016-2024 range (0.54 to 0.69), so the preregistered rule gives inconclusive. Raw margins per game gave 0.51, mid-range (0.50 to 0.62), and nearly unshrunk ratings gave 0.71, among the highest. There is no consistent sign that teams changed more during 2026 than before.
-- **C-20261228T1212Z-Q-044-S1** (inconclusive, independently_reviewed): Close games do not explain why 2026 was hard to call. After weighting every season to the same mix of close and lopsided forecasts, 2026 remained the hardest of the ten seasons (standardised Brier 0.2132, CI 0.2016 to 0.2248, against 0.1761 to 0.2043); the interval just overlaps the earlier maximum, so the preregistered rule gives inconclusive. The difference was largest where the replay was most confident: in games it forecast by 14 or more points, 2026 scored 0.1529 against 0.0575 to 0.1243 in 2016-2024.
 
 ## Research allocation
 
-accountability: 21, coaching: 10, competition: 13, economics: 1, history: 3, matchups: 14, personnel: 7, schemes: 8, teams: 15
+accountability: 21, coaching: 10, competition: 14, economics: 1, history: 3, matchups: 14, personnel: 7, schemes: 8, teams: 15
 
 ## Corrections and quarantine
 
@@ -124,8 +125,6 @@ accountability: 21, coaching: 10, competition: 13, economics: 1, history: 3, mat
 
 ## Unresolved questions
 
-- Why 2026 and 2022 had the closest games.
-- The source of the smaller 2026 spread of margin per game (schedules, FCS games).
 - Why confident 2026 forecasts failed more often; Q-046 (within-season stability of team form) is queued.
 - The cause of the replay's 2026 confident-forecast failures.
 - The cause of more upsets in lopsided-looking 2026 games (Q-049 queued).
@@ -139,12 +138,14 @@ accountability: 21, coaching: 10, competition: 13, economics: 1, history: 3, mat
 - Why 2026 was hard to predict despite the most reliable early ratings of the ten seasons.
 - Why the weekly gain differs between this ridge (penalty 1.0) and the earlier replay (penalty 3.0).
 - Whether a smaller in-season home edge would improve the replay across seasons (it overstates the edge in most seasons).
+- The causes of the wider 2026 schedule-strength spread.
+- Whether it persists in 2027.
 
 ## Queue (top 8)
 
-- Q-056 [competition, backlog]: How strongly did FBS teams' 2026 schedule strength (mean opponent ridge rating, FBS-vs-FBS regular season, penalty 0.01)
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20261230T0808Z-Q-055-S1 [accountability, backlog]: Out of sample (fit on 2016-2020, test on 2021-2024 regular season, weeks 5-14), does capping or shrinking the no-prior r
+- C-20261230T1212Z-Q-056-S1 [competition, backlog]: Decompose the 2026 increase in FBS schedule-strength spread (relative to 2023): how much comes from conference membershi
 
 ## Escalations for the owner
 
