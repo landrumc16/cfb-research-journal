@@ -1263,7 +1263,7 @@
   },
   {
    "id": "Q-053",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B review of C-20261229T0808Z-Q-049-S1: teams with six or more wins after week 9 underperform their weeks 1-9 ratings later in 8 of 9 seasons, even without rating shrinkage.",
    "pillar": "teams",
@@ -1272,8 +1272,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1,
-   "claimed_at": "2026-12-30T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261230T0008Z-Q-053"
   },
   {
    "id": "Q-054",

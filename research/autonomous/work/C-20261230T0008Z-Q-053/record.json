@@ -1,0 +1,173 @@
+{
+ "cycle_id": "C-20261230T0008Z-Q-053",
+ "item_id": "Q-053",
+ "question": "Is the late-season underperformance of teams with strong early records (six or more wins after week 9) explained by regression toward the mean of their weeks 1-9 results: does it vanish when the weeks 1-9 rating is replaced by a rating fitted on weeks 1-9 with each team's own weeks 1-9 luck removed (margin residual shrunk by its split-half reliability), 2016-2024 and 2026 regular season, 2025 excluded? Preregister.",
+ "pillar": "teams",
+ "relevance": "Separates statistical regression from motivation or fatigue as the reason strong early teams fade.",
+ "existing_knowledge": [
+  "C-20261229T0808Z-Q-049-S1 (upheld): six-win-after-week-9 teams underperformed weeks 1-9 ratings in weeks 10-14 in most seasons; review found it survives without rating shrinkage (8 of 9 seasons)."
+ ],
+ "expected_value": "Says whether late-season fades of strong early teams need any explanation beyond statistics.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered raw and regressed residuals computed for the eligible group and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, pooled 2016-2024 with 2026 reported separately; 2025 (R-2025-W6-14) never loaded; postseason excluded"
+ },
+ "preregistration": "research/autonomous/work/C-20261230T0008Z-Q-053/preregistration.md",
+ "hypothesis": "H: regression to the mean explains the underperformance. Supported if the eligible group's pooled 2016-2024 mean signed residual is below 0 (CI) with raw weeks 1-9 ratings and its CI includes 0 with ratings regressed by split-half reliability; contradicted if it stays below 0 with regressed ratings; inconclusive otherwise.",
+ "method": "regression.py reuses games(), ridge() and status() from earlier cycles, fits weeks 1-9 ratings (penalty 0.01), estimates each season's reliability by Spearman-Brown from odd-week and even-week fits, and compares weeks 10-14 residuals from each team's side under raw and reliability-shrunk rating differences; team-season cluster bootstrap, 2,000 reps, seed 20261230. A guard assertion was narrowed after it tripped on a literal string in the imported script, before any output was produced.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "Strong early teams fade late mostly because some of their early success was luck. Over 2016-2024, teams with six or more wins after week 9 did 2.17 points a game worse in weeks 10-14 than their weeks 1-9 ratings implied (CI -3.21 to -1.10). Shrinking those ratings by how reliable nine weeks of results are (split-half reliability 0.56 to 0.80 per season) removes the gap: +0.63 (CI -0.40 to +1.67), so the preregistered rule gives supported. The mirror image holds for teams already out of bowl range: +3.62 with raw ratings, -1.24 after shrinking. No motivation or fatigue effect is needed to explain the pattern. In 2026 the early ratings were the most reliable of the ten seasons (0.835).",
+ "claims": [
+  {
+   "text": "Pooled over 2016-2024, teams with six or more wins after week 9 had a mean weeks 10-14 residual of -2.166 points per game against raw weeks 1-9 ratings (1,252 team-games; CI -3.210 to -1.097) and +0.634 against reliability-shrunk ratings (CI -0.398 to 1.674); the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, pooled 2016-2024 with 2026 reported separately; 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0008Z-Q-053/regression.json",
+     "label": "D",
+     "stance": "for",
+     "note": "pooled_2016_2024.eligible, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Teams unable to reach six wins after week 9 had +3.616 (CI 1.260 to 6.113) with raw ratings and -1.238 (CI -3.335 to 0.962) with shrunk ratings; contending teams +0.487 and -0.121.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, pooled 2016-2024 with 2026 reported separately; 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0008Z-Q-053/regression.json",
+     "label": "D",
+     "stance": "for",
+     "note": "pooled_2016_2024.eliminated, contending"
+    }
+   ]
+  },
+  {
+   "text": "Split-half (Spearman-Brown) reliability of weeks 1-9 ratings ranged from 0.560 (2022) and 0.602 (2020) to 0.801 (2024) in 2016-2024, and was 0.835 in 2026.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, pooled 2016-2024 with 2026 reported separately; 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0008Z-Q-053/regression.json",
+     "label": "D",
+     "stance": "for",
+     "note": "reliability_by_season"
+    }
+   ]
+  },
+  {
+   "text": "In 2026 alone the eligible group's residual was -2.548 raw (CI -5.644 to 0.725) and -1.091 shrunk (CI -4.138 to 2.069).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, pooled 2016-2024 with 2026 reported separately; 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0008Z-Q-053/regression.json",
+     "label": "D",
+     "stance": "for",
+     "note": "season_2026.eligible"
+    }
+   ]
+  },
+  {
+   "text": "Whether motivation or fatigue contributes anything beyond regression is unknown; the remaining effect after shrinking is not distinguishable from zero.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season games, ratings from weeks 1-9 and residuals for weeks 10-14, pooled 2016-2024 with 2026 reported separately; 2025 (R-2025-W6-14) never loaded; postseason excluded"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T0008Z-Q-053/regression.json",
+     "label": "I",
+     "stance": "for",
+     "note": "researcher inference"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Shrinking by measured reliability removes both the eligible group's shortfall and the eliminated group's surplus [D]."
+ ],
+ "evidence_against": [
+  "Split-half reliability from odd and even weeks uses about half the games each and is itself noisy, especially in 2020 and 2022 [I].",
+  "The six-win label is simplified (FCS wins and other rules not modelled) [I].",
+  "Shrinking all rating differences by one factor per season is a simple model of regression; team-specific reliability may differ [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261230T0008Z-Q-053/regression.json",
+   "sha256": "5864a4c3bcee6f34b65ffe41bbb21cb86d15b712fb57414b026fe12a02bd4c06",
+   "role": "output of regression.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261229T0808Z-Q-049-S1/late_departure.py",
+   "sha256": "72d7bf7bc26061ea38b4848c6cb9904933de48577dd09cc5087519c046819db6",
+   "role": "status(), games() and ridge() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261230T0008Z-Q-053/regression.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why 2026 was hard to predict despite the most reliable early ratings of the ten seasons."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Strong early FBS teams fade late mostly because early results include luck, 2016-2024",
+  "summary": "From 2016 to 2024, teams with six wins after week 9 did about 2 points a game worse later than their early results suggested, and teams already out of bowl range did better. Once early results are discounted for how much nine weeks of games can be trusted, both gaps disappear, so no motivation or fatigue effect is needed to explain them.",
+  "categories": [
+   "trajectory",
+   "history"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-30T00:08:37+00:00",
+ "finished_at": "2026-12-30T00:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
