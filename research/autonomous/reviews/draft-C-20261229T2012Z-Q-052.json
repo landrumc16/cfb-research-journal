@@ -1,0 +1,26 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (957 git-ignored files by blob hash); one stale copy (data/season-2026-report.json, not an input) refreshed. data/knowledge/acquired/ remains absent in this workspace (B6); this finding does not use it.",
+  "Re-ran late_talent.py (python3 -I, repo root): late_talent.json byte-identical (sha256 bacec0e7...fc8b9, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261229T2012Z-Q-052/preregistration.md) is in commit 3b8657cc (20:09:12Z), before the result commit 247343850 (20:10:04Z); the joint bootstrap was preregistered.",
+  "No named school, game or person asserted; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261229T2012Z-Q-052/review_checks.py): with weeks 1-7 rating penalties 0.01, 1.0 and 3.0, dMAE is -0.2478, -0.2041 and -0.2006 (talent coefficient 1.47, 1.17, 1.22 per 10 points), so the gain is not a by-product of rating shrinkage. By test season at penalty 1.0: -0.136 (2022), -0.202 (2023), -0.269 (2024); the gain appears in every test season."
+ ],
+ "notes": "Qualified only on the publication. The supported verdict reproduces and is robust to the rating penalty and across test seasons. But the publication states that 'ratings that update every week benefit less', a comparison this cycle did not test (the weeks 4-6 weekly-rating result in C-20261226T0414Z-Q-036-S1 covers different weeks and a different base model; desk B's queued Q-054 asks exactly this). Publication revised to remove the untested comparison.",
+ "corrections": [
+  "Publication and summary: the comparison with weekly-updated ratings ('benefit less', 'about twice the weeks 4-6 gain') is not tested here; it is a hypothesis for Q-054, not a finding.",
+  "Add: the gain holds at rating penalties 0.01 (-0.2478) and 3.0 (-0.2006) and in each test season 2022-2024 [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Recruiting talent improved late-season margin forecasts built on early-season ratings, 2022-2024",
+  "summary": "Tested on 2022-2024 games, adding teams' blue-chip recruiting gap to ratings built from the first seven weeks improved forecasts for weeks 8-14 by about 0.2 points of average error, a small but measurable gain that appeared in each of the three seasons. Whether weekly-updated ratings gain as much is still being tested. This concerns research replay models, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ }
+}

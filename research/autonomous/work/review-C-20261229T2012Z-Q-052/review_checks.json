@@ -1,0 +1,22 @@
+{
+ "penalty_0.01": {
+  "dMAE": -0.2478,
+  "MAE_base": 13.457,
+  "talent_coef_per_10pp": 1.474
+ },
+ "penalty_1.0": {
+  "dMAE": -0.2041,
+  "MAE_base": 13.459,
+  "talent_coef_per_10pp": 1.167,
+  "by_test_season": {
+   "2022": -0.1362,
+   "2023": -0.2017,
+   "2024": -0.2691
+  }
+ },
+ "penalty_3.0": {
+  "dMAE": -0.2006,
+  "MAE_base": 13.446,
+  "talent_coef_per_10pp": 1.22
+ }
+}

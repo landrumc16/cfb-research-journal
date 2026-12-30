@@ -165,5 +165,12 @@
  "started_at": "2026-12-29T20:09:12Z",
  "finished_at": "2026-12-29T20:10:04Z",
  "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
- "status": "researcher_finding"
+ "status": "reviewed_with_qualifications",
+ "review_history": [
+  {
+   "review": "R-C-20261229T2012Z-Q-052",
+   "outcome": "qualified",
+   "reviewed_at": "2026-12-30T00:09:51.084923+00:00"
+  }
+ ]
 }
