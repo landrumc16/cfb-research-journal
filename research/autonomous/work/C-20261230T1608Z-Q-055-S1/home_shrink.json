@@ -1,0 +1,45 @@
+{
+ "H0_mean_full_season_home_edge_2016_2020": 2.902,
+ "lambda_chosen": 0.0,
+ "lambda_bootstrap_share": {
+  "0.0": 0.754,
+  "0.25": 0.171,
+  "0.5": 0.062,
+  "0.75": 0.013,
+  "1.0": 0.001
+ },
+ "n_train": 2522,
+ "n_test": 2130,
+ "MAE_test_original": 12.9495,
+ "MAE_test_shrunk": 12.8631,
+ "dMAE": -0.0864,
+ "joint_ci95_dMAE": [
+  -0.147,
+  -0.0267
+ ],
+ "preregistered_verdict": "supported",
+ "secondary": {
+  "test_dMAE_by_lambda": {
+   "0.0": -0.0864,
+   "0.25": -0.073,
+   "0.5": -0.054,
+   "0.75": -0.0299,
+   "1.0": 0.0
+  },
+  "train_MAE_by_lambda": {
+   "0.0": 13.3425,
+   "0.25": 13.3466,
+   "0.5": 13.3554,
+   "0.75": 13.37,
+   "1.0": 13.3917
+  },
+  "season_2026_dMAE_by_lambda": {
+   "0.0": -0.0995,
+   "0.25": -0.1117,
+   "0.5": -0.0998,
+   "0.75": -0.0606,
+   "1.0": 0.0
+  },
+  "mean_in_season_h_test": 3.988
+ }
+}

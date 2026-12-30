@@ -1325,11 +1325,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20261230T0808Z-Q-055-S1",
-   "status": "claimed",
+   "status": "closed",
    "origin": "C-20261230T0808Z-Q-055",
    "depth": 1,
-   "claimed_at": "2026-12-30T16:35Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261230T1608Z-Q-055-S1"
   },
   {
    "pillar": "competition",

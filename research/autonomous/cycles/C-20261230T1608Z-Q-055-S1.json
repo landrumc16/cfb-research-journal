@@ -1,0 +1,158 @@
+{
+ "cycle_id": "C-20261230T1608Z-Q-055-S1",
+ "item_id": "C-20261230T0808Z-Q-055-S1",
+ "question": "Out of sample (fit on 2016-2020, test on 2021-2024 regular season, weeks 5-14), does capping or shrinking the no-prior replay's in-season home edge toward its full-season value reduce margin error, 2025 excluded? Preregister with a joint bootstrap.",
+ "pillar": "accountability",
+ "relevance": "Tests a fix for the replay's systematic in-season home-edge overstatement found in C-20261230T0808Z-Q-055.",
+ "existing_knowledge": [
+  "C-20261230T0808Z-Q-055 (awaiting review): the replay's in-season home edge exceeds its full-season value in most seasons; road favourites beat its forecasts in 8 of 9 seasons.",
+  "C-20261227T0808Z-Q-043 (qualified): fitted home edges are sensitive to rating shrinkage."
+ ],
+ "expected_value": "A simple, leakage-free correction that would make the replay's margins more accurate.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered shrinkage chosen on training seasons and evaluated on test seasons with the joint bootstrap.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14; train 2016-2020, test 2021-2024, 2026 descriptive; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261230T1608Z-Q-055-S1/preregistration.md",
+ "hypothesis": "H: shrinking the in-season home edge toward a training-season mean helps. dMAE = MAE(shrunk, lambda chosen on 2016-2020) - MAE(original) on 2021-2024 weeks 5-14; supported if the joint-bootstrap CI is entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "home_shrink.py reuses the no-prior replay's run() (patched only to keep the in-season home edge and rating difference), sets the shrinkage target H0 to the mean full-season home edge of 2016-2020, chooses lambda in {0, 0.25, 0.5, 0.75, 1} by training MAE, and evaluates on 2021-2024; joint (season, week) block bootstrap of training and test games with lambda re-chosen each rep (H0 fixed), 2,000 reps, seed 20261230.",
+ "verdict": "supported",
+ "confidence": "moderate",
+ "summary": "The replay forecast margins better with a fixed home edge than with one re-estimated from each season's games so far. Fitted on 2016-2020, the best choice was to replace the in-season home edge entirely (lambda 0) with the 2016-2020 average full-season edge of 2.90 points; on 2,130 weeks 5-14 games of 2021-2024 that cut mean absolute margin error from 12.95 to 12.86 points (difference -0.086, joint CI -0.147 to -0.027), so the preregistered rule gives supported. The in-season edge it replaced averaged 3.99 points in the test seasons. Every degree of shrinkage helped, and in 2026 a fixed edge would have cut error by about 0.10 points.",
+ "claims": [
+  {
+   "text": "In the no-prior replay, replacing the in-season home edge with the 2016-2020 mean full-season home edge (2.902 points; lambda 0 chosen on 2016-2020) changed mean absolute margin error on 2,130 weeks 5-14 FBS-vs-FBS games of 2021-2024 by -0.0864 (12.9495 to 12.8631; joint-bootstrap CI -0.1470 to -0.0267); the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14; train 2016-2020, test 2021-2024, 2026 descriptive; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1608Z-Q-055-S1/home_shrink.json",
+     "label": "D",
+     "stance": "for",
+     "note": "H0, lambda_chosen, dMAE, joint_ci95_dMAE, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Test-season changes by lambda were -0.0864 (0), -0.0730 (0.25), -0.0540 (0.5) and -0.0299 (0.75); lambda 0 was chosen in 75.4% of bootstrap reps.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14; train 2016-2020, test 2021-2024, 2026 descriptive; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1608Z-Q-055-S1/home_shrink.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.test_dMAE_by_lambda, lambda_bootstrap_share"
+    }
+   ]
+  },
+  {
+   "text": "The replay's mean in-season home edge at true home sites was 3.988 points in 2021-2024; in 2026 a fixed edge would have changed MAE by -0.0995 (descriptive).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14; train 2016-2020, test 2021-2024, 2026 descriptive; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1608Z-Q-055-S1/home_shrink.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.mean_in_season_h_test, season_2026_dMAE_by_lambda"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model's home-edge setting has the same problem is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14; train 2016-2020, test 2021-2024, 2026 descriptive; 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261230T1608Z-Q-055-S1/home_shrink.json",
+     "label": "U",
+     "stance": "for",
+     "note": "replay only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The gain grows steadily with shrinkage and appears in both the test seasons and 2026 [D]."
+ ],
+ "evidence_against": [
+  "The gain is under 1% of mean absolute error [D].",
+  "H0 is fixed from training seasons in the bootstrap, so its own uncertainty is not included [I].",
+  "This concerns the replay's in-season home-edge estimate; a model with a prior or a fixed edge may not have the same issue [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261230T1608Z-Q-055-S1/home_shrink.json",
+   "sha256": "56f6e7df7fbf4c53df57490bebb3e33c9025ff45d132dd07de29f9016b809c6e",
+   "role": "output of home_shrink.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261228T0412Z-Q-044/predictability.py",
+   "sha256": "a9ebd94fb308973b319c0d1c856661109e4daed957a13b5b70ff3658ec0169ff",
+   "role": "run() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261230T1608Z-Q-055-S1/home_shrink.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the production model's home edge is set in-season or fixed, and whether it overstates home advantage."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "A fixed home-field edge beat a season-to-date estimate in a replay model's forecasts, 2021-2024",
+  "summary": "In a replay model working from each season's results so far, using a fixed home-field edge of about 2.9 points, taken from earlier seasons, instead of re-estimating it each week made margin forecasts slightly more accurate in 2021-2024, by about 0.09 points of average error. The weekly estimate tended to run high. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-30T16:08:39+00:00",
+ "finished_at": "2026-12-30T16:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}
