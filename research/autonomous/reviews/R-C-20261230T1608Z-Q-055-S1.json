@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran home_shrink.py (python3 -I, repo root): home_shrink.json byte-identical (sha256 56f6e7df...c6e, matching the record); git status clean afterwards. Overlay checked against production main by git ls-tree hashes (four stale copies refreshed; no file moved private by production B6 is used).",
+  "Preregistration (3a2d7c67, 16:10:45Z) committed before the filing commit (cf0fc7fd, 16:11:51Z); rule matches; H0 is fixed from training seasons only, so there is no leakage from test seasons.",
+  "No named school or person is asserted; statistics labelled D.",
+  "Contrary check of evidence_against item 2 (H0 uncertainty), work/review-C-20261230T1608Z-Q-055-S1/review.py, review.json sha256 f6ccfd75...91db: with H0 from each leave-one-season-out mean of 2016-2020 full-season edges the test dMAE ranges -0.0895 to -0.0738; with H0 from ridge penalties 0.01, 1.0 and 3.0 (2.075, 2.49, 2.902) it is -0.0898, -0.0925 and -0.0864; on a grid, any fixed edge from 2.0 to 3.5 gives -0.0627 to -0.0924, and even 4.0 gives -0.0285. The gain does not depend on the exact fixed value.",
+  "Publication block: says no more than the claims; approved."
+ ],
+ "notes": "Upheld. The result reproduces and is robust to the choice of fixed home edge: any value in the plausible range beats the replay's week-by-week estimate on 2021-2024, consistent with C-20261230T0808Z-Q-055's finding that the in-season edge runs high.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261230T1608Z-Q-055-S1",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-31T04:09:45.409413+00:00"
+}

@@ -1355,7 +1355,9 @@
    "relevance": "Separates realignment from changes in team strength within stable conferences as the cause of more unequal schedules.",
    "value": 2,
    "feasibility": 2,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-31T04:10:11Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-058",
