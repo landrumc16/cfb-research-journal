@@ -1,0 +1,201 @@
+{
+ "cycle_id": "C-20261231T1212Z-Q-057-S1",
+ "item_id": "C-20261231T0412Z-Q-057-S1",
+ "question": "Did the spread of FBS conference-average strength (between-conference SD of mean ridge rating, FBS-vs-FBS regular season) rise from 2016-2024 to 2026, and is any rise robust to rating penalty and to a split-half noise correction, 2025 excluded? Preregister; league level only.",
+ "pillar": "competition",
+ "relevance": "Tests whether conferences really pulled apart in strength, the main remaining explanation for more unequal 2026 schedules.",
+ "existing_knowledge": [
+  "C-20261231T0412Z-Q-057 (desk B; qualified by desk A): realignment's share of the rise in schedule inequality is order-dependent (0.14-0.27 one way, 0.44-0.95 the other).",
+  "C-20261230T1212Z-Q-056 (qualified): 2026 schedule-strength spread is widest at low rating penalty, marginal at moderate penalty."
+ ],
+ "expected_value": "Directly measures whether conference strength levels diverged in 2026.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Noise-corrected between-conference spread for 2026 compared with 2016-2024 at three penalties under the preregistered rule.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: conferences diverged in 2026. B* = team-weighted SD of conference mean ratings (conferences with 8+ teams, independents excluded) times the square root of split-half reliability; supported if 2026 B* exceeds the 2016-2024 maximum at penalties 0.01, 1.0 and 3.0; contradicted if within the range at all three; inconclusive otherwise.",
+ "method": "conf_spread.py imports games(), ridge() and conf() from C-20261230T1212Z-Q-056/schedule.py (not its output), fits per-season ridge ratings at three penalties, computes team-weighted SDs of conference mean ratings, and corrects them with split-half reliability (20 random game half-splits per season, Spearman-Brown). No team names are written.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "FBS conferences were further apart in average strength in 2026 than in almost any season since 2016, but not clearly beyond 2024. After correcting for rating noise, the spread of conference averages in 2026 was 11.475, 7.848 and 4.859 points at rating penalties 0.01, 1 and 3, against 2016-2024 maxima of 10.01, 7.399 and 4.868 (all 2024); 2026 is highest at the first two and level with 2024 at the third, so the preregistered rule gives inconclusive. Split-half reliability of conference means was high in 2026 (0.93 to 0.97), so noise does not explain the spread. The divergence grew from 2023 (6.163 at penalty 1) to 2024 (7.399) and 2026 (7.848).",
+ "claims": [
+  {
+   "text": "The noise-corrected, team-weighted SD of FBS conference mean ridge ratings was 11.475 (penalty 0.01), 7.848 (1.0) and 4.859 (3.0) in 2026, against 2016-2024 maxima of 10.01, 7.399 and 4.868; the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1212Z-Q-057-S1/conf_spread.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_penalty.*.B_corrected_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Split-half reliability of 2026 conference means was 0.965, 0.95 and 0.932 at the three penalties; 2026 had 188 cross-conference FBS games against 195 to 211 in other full seasons.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1212Z-Q-057-S1/conf_spread.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_penalty.*.by_season.2026.rel, cross_conference_games"
+    }
+   ]
+  },
+  {
+   "text": "At penalty 1.0 the corrected spread was 6.163 in 2023, 7.399 in 2024 and 7.848 in 2026.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1212Z-Q-057-S1/conf_spread.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_penalty.1.0.by_season"
+    }
+   ]
+  },
+  {
+   "text": "Whether the divergence reflects realignment composition or changes in team strength within conferences is not separated here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1212Z-Q-057-S1/conf_spread.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 is highest or tied highest at every penalty, with high reliability [D]."
+ ],
+ "evidence_against": [
+  "2024 is level with 2026 at the strongest penalty, so the 2026 increase over 2024 is not robust [D].",
+  "Ten conferences give a noisy correlation for the reliability correction [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261231T1212Z-Q-057-S1/conf_spread.json",
+   "sha256": "e56d4dfe04d81e8e1b620c36f819cbd2dae0143e842e6f27909940653fdfb9dc",
+   "role": "output of conf_spread.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261230T1212Z-Q-056/schedule.py",
+   "sha256": "e74cf79c33e6eec7e4d42b031898c837ff424f6b1841ff63ac26a9aab5debc37",
+   "role": "functions imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261231T1212Z-Q-057-S1/conf_spread.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Composition versus within-conference change as the cause of divergence."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "FBS conferences were further apart in strength in 2026 and 2024 than in earlier seasons",
+  "summary": "After correcting for rating noise, the gap between stronger and weaker FBS conferences' average team strength was larger in 2024 and 2026 than in any season from 2016 to 2023 (2025 not examined), but whether 2026 went beyond 2024 depends on the rating method. The margin over 2017 is small at the stronger rating settings.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-31T12:09:49Z",
+ "finished_at": "2026-12-31T12:10:38Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

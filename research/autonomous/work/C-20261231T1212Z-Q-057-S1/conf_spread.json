@@ -1,0 +1,257 @@
+{
+ "by_penalty": {
+  "0.01": {
+   "by_season": {
+    "2016": {
+     "conferences": 10,
+     "B": 9.158,
+     "r_half": 0.838,
+     "rel": 0.912,
+     "B_corrected": 8.746
+    },
+    "2017": {
+     "conferences": 10,
+     "B": 10.182,
+     "r_half": 0.901,
+     "rel": 0.948,
+     "B_corrected": 9.914
+    },
+    "2018": {
+     "conferences": 10,
+     "B": 9.1,
+     "r_half": 0.828,
+     "rel": 0.906,
+     "B_corrected": 8.662
+    },
+    "2019": {
+     "conferences": 10,
+     "B": 9.075,
+     "r_half": 0.819,
+     "rel": 0.901,
+     "B_corrected": 8.613
+    },
+    "2020": {
+     "conferences": 10,
+     "B": 7.053,
+     "r_half": 0.207,
+     "rel": 0.343,
+     "B_corrected": 4.129
+    },
+    "2021": {
+     "conferences": 10,
+     "B": 7.988,
+     "r_half": 0.775,
+     "rel": 0.873,
+     "B_corrected": 7.463
+    },
+    "2022": {
+     "conferences": 10,
+     "B": 9.641,
+     "r_half": 0.879,
+     "rel": 0.935,
+     "B_corrected": 9.325
+    },
+    "2023": {
+     "conferences": 10,
+     "B": 8.689,
+     "r_half": 0.874,
+     "rel": 0.933,
+     "B_corrected": 8.391
+    },
+    "2024": {
+     "conferences": 9,
+     "B": 10.248,
+     "r_half": 0.912,
+     "rel": 0.954,
+     "B_corrected": 10.01
+    },
+    "2026": {
+     "conferences": 10,
+     "B": 11.681,
+     "r_half": 0.933,
+     "rel": 0.965,
+     "B_corrected": 11.475
+    }
+   },
+   "B_corrected_2026": 11.475,
+   "range_2016_2024": [
+    4.129,
+    10.01
+   ],
+   "status_2026": "above"
+  },
+  "1.0": {
+   "by_season": {
+    "2016": {
+     "conferences": 10,
+     "B": 6.76,
+     "r_half": 0.862,
+     "rel": 0.926,
+     "B_corrected": 6.504
+    },
+    "2017": {
+     "conferences": 10,
+     "B": 7.563,
+     "r_half": 0.898,
+     "rel": 0.946,
+     "B_corrected": 7.358
+    },
+    "2018": {
+     "conferences": 10,
+     "B": 6.84,
+     "r_half": 0.851,
+     "rel": 0.92,
+     "B_corrected": 6.559
+    },
+    "2019": {
+     "conferences": 10,
+     "B": 6.791,
+     "r_half": 0.841,
+     "rel": 0.913,
+     "B_corrected": 6.49
+    },
+    "2020": {
+     "conferences": 10,
+     "B": 2.803,
+     "r_half": 0.429,
+     "rel": 0.6,
+     "B_corrected": 2.171
+    },
+    "2021": {
+     "conferences": 10,
+     "B": 5.886,
+     "r_half": 0.803,
+     "rel": 0.891,
+     "B_corrected": 5.556
+    },
+    "2022": {
+     "conferences": 10,
+     "B": 7.131,
+     "r_half": 0.881,
+     "rel": 0.937,
+     "B_corrected": 6.901
+    },
+    "2023": {
+     "conferences": 10,
+     "B": 6.385,
+     "r_half": 0.872,
+     "rel": 0.931,
+     "B_corrected": 6.163
+    },
+    "2024": {
+     "conferences": 9,
+     "B": 7.584,
+     "r_half": 0.908,
+     "rel": 0.952,
+     "B_corrected": 7.399
+    },
+    "2026": {
+     "conferences": 10,
+     "B": 8.053,
+     "r_half": 0.904,
+     "rel": 0.95,
+     "B_corrected": 7.848
+    }
+   },
+   "B_corrected_2026": 7.848,
+   "range_2016_2024": [
+    2.171,
+    7.399
+   ],
+   "status_2026": "above"
+  },
+  "3.0": {
+   "by_season": {
+    "2016": {
+     "conferences": 10,
+     "B": 4.465,
+     "r_half": 0.854,
+     "rel": 0.921,
+     "B_corrected": 4.286
+    },
+    "2017": {
+     "conferences": 10,
+     "B": 5.006,
+     "r_half": 0.878,
+     "rel": 0.935,
+     "B_corrected": 4.84
+    },
+    "2018": {
+     "conferences": 10,
+     "B": 4.596,
+     "r_half": 0.842,
+     "rel": 0.914,
+     "B_corrected": 4.395
+    },
+    "2019": {
+     "conferences": 10,
+     "B": 4.549,
+     "r_half": 0.829,
+     "rel": 0.906,
+     "B_corrected": 4.33
+    },
+    "2020": {
+     "conferences": 10,
+     "B": 1.486,
+     "r_half": 0.42,
+     "rel": 0.591,
+     "B_corrected": 1.143
+    },
+    "2021": {
+     "conferences": 10,
+     "B": 3.909,
+     "r_half": 0.794,
+     "rel": 0.885,
+     "B_corrected": 3.677
+    },
+    "2022": {
+     "conferences": 10,
+     "B": 4.726,
+     "r_half": 0.868,
+     "rel": 0.93,
+     "B_corrected": 4.556
+    },
+    "2023": {
+     "conferences": 10,
+     "B": 4.201,
+     "r_half": 0.855,
+     "rel": 0.922,
+     "B_corrected": 4.034
+    },
+    "2024": {
+     "conferences": 9,
+     "B": 5.023,
+     "r_half": 0.886,
+     "rel": 0.939,
+     "B_corrected": 4.868
+    },
+    "2026": {
+     "conferences": 10,
+     "B": 5.032,
+     "r_half": 0.873,
+     "rel": 0.932,
+     "B_corrected": 4.859
+    }
+   },
+   "B_corrected_2026": 4.859,
+   "range_2016_2024": [
+    1.143,
+    4.868
+   ],
+   "status_2026": "within"
+  }
+ },
+ "cross_conference_games": {
+  "2016": 195,
+  "2017": 204,
+  "2018": 203,
+  "2019": 203,
+  "2020": 58,
+  "2021": 205,
+  "2022": 202,
+  "2023": 202,
+  "2024": 211,
+  "2026": 188
+ },
+ "preregistered_verdict": "inconclusive"
+}
