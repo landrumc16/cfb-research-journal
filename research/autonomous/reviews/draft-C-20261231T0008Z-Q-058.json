@@ -1,0 +1,13 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran early_late.py (python3 -I, repo root): early_late.json byte-identical (sha256 4bb0ec2b...b815, matching the record); git status clean afterwards. Overlay checked against production main e8148487 by git ls-tree hashes (one stale copy refreshed; no file moved private by production B6 is used).",
+  "Preregistration (984705dd, 00:10:54Z) committed before the filing commit (ea093acd, 00:11:55Z); rule matches; the fixed edge for each test season uses only earlier seasons (no leakage).",
+  "No named school or person is asserted; statistics labelled D.",
+  "Contrary checks (work/review-C-20261231T0008Z-Q-058/review.py, review.json sha256 cbcc5c14...b43f): with whole seasons resampled instead of (season, week) blocks, Delta's CI is -0.1801 to -0.0237, still entirely below zero. Without 2024, Delta is -0.0535; leave-one-season-out values range -0.1115 to -0.0535; the early gain exceeded the late gain in 6 of 8 seasons.",
+  "Publication block: names the one-season concentration and stays within the claims; approved."
+ ],
+ "notes": "Upheld. The result reproduces and survives a season-clustered bootstrap and leave-one-season-out, with the direction holding in 6 of 8 seasons; the finding's own caveat that 2024 supplies much of the size is accurate (Delta halves without it).",
+ "corrections": [],
+ "publication_check": "approved"
+}
