@@ -1,0 +1,29 @@
+{
+ "label": "post-hoc, not preregistered",
+ "by_penalty": {
+  "0.01": {
+   "rating_var_2023": 168.15,
+   "rating_var_2026": 207.21,
+   "V23_rel": 0.2605,
+   "V26_rel": 0.4007,
+   "Vcf_rel": 0.375,
+   "realignment_share_rel": 0.183
+  },
+  "1.0": {
+   "rating_var_2023": 119.58,
+   "rating_var_2026": 126.95,
+   "V23_rel": 0.1992,
+   "V26_rel": 0.3066,
+   "Vcf_rel": 0.2841,
+   "realignment_share_rel": 0.21
+  },
+  "3.0": {
+   "rating_var_2023": 76.57,
+   "rating_var_2026": 72.92,
+   "V23_rel": 0.139,
+   "V26_rel": 0.2088,
+   "Vcf_rel": 0.192,
+   "realignment_share_rel": 0.241
+  }
+ }
+}

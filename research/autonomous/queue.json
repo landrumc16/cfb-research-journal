@@ -1347,7 +1347,7 @@
   },
   {
    "id": "Q-057",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261230T2012Z-Q-056-S1: the post-2023 rise in schedule inequality is conference-driven, but realignment and within-conference strength divergence are not separated.",
    "pillar": "competition",
@@ -1356,8 +1356,8 @@
    "value": 2,
    "feasibility": 2,
    "urgency": 1,
-   "claimed_at": "2026-12-31T04:10:11Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261231T0412Z-Q-057"
   },
   {
    "id": "Q-058",
@@ -1372,6 +1372,18 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261231T0008Z-Q-058"
+  },
+  {
+   "pillar": "competition",
+   "question": "Did the spread of FBS conference-average strength (between-conference SD of mean ridge rating, FBS-vs-FBS regular season) rise from 2016-2024 to 2026, and is any rise robust to rating penalty and to a split-half noise correction, 2025 excluded? Preregister; league level only.",
+   "relevance": "Tests whether conferences really pulled apart in strength, the main remaining explanation for more unequal 2026 schedules.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20261231T0412Z-Q-057-S1",
+   "status": "backlog",
+   "origin": "C-20261231T0412Z-Q-057",
+   "depth": 1
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "common_teams": 129,
+ "common_teams_conference_changed": 22,
+ "by_penalty": {
+  "0.01": {
+   "V23": 43.807,
+   "V26": 83.023,
+   "Vcf_2023_structure_2026_ratings": 77.706,
+   "realignment_share": 0.136
+  },
+  "1.0": {
+   "V23": 23.82,
+   "V26": 38.928,
+   "Vcf_2023_structure_2026_ratings": 36.067,
+   "realignment_share": 0.189
+  },
+  "3.0": {
+   "V23": 10.641,
+   "V26": 15.229,
+   "Vcf_2023_structure_2026_ratings": 14.003,
+   "realignment_share": 0.267
+  }
+ },
+ "preregistered_verdict": "contradicted"
+}
