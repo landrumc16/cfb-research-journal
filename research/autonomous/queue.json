@@ -1359,7 +1359,7 @@
   },
   {
    "id": "Q-058",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261230T0808Z-Q-055 (upheld): the no-prior replay's in-season home edge is too large in most seasons; desk A's C-20261230T1608Z-Q-055-S1 tested a fixed home edge out of sample.",
    "pillar": "accountability",
@@ -1368,8 +1368,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-31T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261231T0008Z-Q-058"
   }
  ]
 }

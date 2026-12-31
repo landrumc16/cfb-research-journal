@@ -1,0 +1,156 @@
+{
+ "cycle_id": "C-20261231T0008Z-Q-058",
+ "item_id": "Q-058",
+ "question": "In the no-prior replay, does fixing the home edge at the previous seasons' pooled full-season value (instead of refitting it each week) reduce weeks 5-8 margin error more than weeks 9-14, 2017-2024 test seasons regular season, 2025 excluded? Preregister with a block bootstrap.",
+ "pillar": "accountability",
+ "relevance": "Locates when in the season the replay's weekly home-edge estimate goes wrong.",
+ "existing_knowledge": [
+  "C-20261230T1608Z-Q-055-S1 (awaiting review): a fixed 2.90-point home edge beat the weekly in-season edge out of sample (2021-2024 MAE -0.086).",
+  "C-20261230T0808Z-Q-055 (upheld): the replay's in-season home edge exceeds the full-season value in most seasons."
+ ],
+ "expected_value": "Says whether the weekly home-edge problem is an early-season sample-size issue.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered per-band gains and Delta computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14 of 2017-2024 (2016 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261231T0008Z-Q-058/preregistration.md",
+ "hypothesis": "H: the fixed edge helps more early. Delta = mean per-game change in absolute error (fixed minus weekly edge) in weeks 5-8 minus that in weeks 9-14; supported if Delta's 95% CI is entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "early_late.py reuses the no-prior replay's run() (patched only to keep the in-season home edge and rating difference), sets each test season's fixed edge to the mean full-season home edge of all earlier retained seasons, and compares absolute errors by week band; (season, week) block bootstrap within each band, 2,000 reps, seed 20261231.",
+ "verdict": "supported",
+ "confidence": "low",
+ "summary": "The replay's week-by-week home-edge estimate goes wrong mostly early in the season. Replacing it with the average full-season edge of earlier seasons cut margin error by 0.115 points per game in weeks 5-8 (1,641 games) and by 0.020 in weeks 9-14 (2,487 games) over 2017-2024; the difference, -0.095 (CI -0.185 to -0.014), meets the preregistered rule, so the verdict is supported. The weekly estimate averaged 4.24 points at home sites in weeks 5-8 against 3.36 in weeks 9-14, while the fixed values ran 2.82 to 3.27. Confidence is low because 2024 contributes much of the difference (-0.39 in weeks 5-8) and the early gain was not larger in every season.",
+ "claims": [
+  {
+   "text": "Over 2017-2024 weeks 5-14 of the no-prior replay, replacing the weekly home edge with the mean full-season edge of earlier seasons changed absolute margin error by -0.1146 points per game in weeks 5-8 and -0.0201 in weeks 9-14; the difference -0.0945 (block-bootstrap CI -0.1850 to -0.0135) gives the preregistered verdict supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14 of 2017-2024 (2016 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0008Z-Q-058/early_late.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_gain_weeks_5_8, mean_gain_weeks_9_14, Delta, ci95_Delta, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The replay's mean in-season home edge at true home sites was 4.237 points in weeks 5-8 and 3.360 in weeks 9-14; the fixed edges used were 2.824 to 3.271.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14 of 2017-2024 (2016 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0008Z-Q-058/early_late.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.mean_in_season_h_home_games, H0_by_season"
+    }
+   ]
+  },
+  {
+   "text": "The weeks 5-8 gain exceeded the weeks 9-14 gain in 6 of 8 test seasons; the largest weeks 5-8 gain was in 2024 (-0.3875).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14 of 2017-2024 (2016 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0008Z-Q-058/early_late.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary.mean_gain_by_season"
+    }
+   ]
+  },
+  {
+   "text": "Whether the production model's early-season home edge shows the same pattern is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "no-prior season-to-date replay, FBS vs FBS regular-season games weeks 5-14 of 2017-2024 (2016 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0008Z-Q-058/early_late.json",
+     "label": "U",
+     "stance": "for",
+     "note": "replay only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The weekly home edge is highest early, when it rests on few games, and that is where the fixed edge helps most [D]."
+ ],
+ "evidence_against": [
+  "One season (2024) supplies a large share of the early gain [D].",
+  "The interval's upper bound (-0.0135) is close to zero [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261231T0008Z-Q-058/early_late.json",
+   "sha256": "4bb0ec2b11bc344d40c5a0edaaa196b0565e7cf72bbc5f0ed1ec25842e50b815",
+   "role": "output of early_late.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261228T0412Z-Q-044/predictability.py",
+   "sha256": "a9ebd94fb308973b319c0d1c856661109e4daed957a13b5b70ff3658ec0169ff",
+   "role": "run() reused"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input (production overlay; 2016-2023 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261231T0008Z-Q-058/early_late.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why the early weekly home edge was especially inflated in 2024."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "A replay model's weekly home-field estimate went most wrong early in the season, 2017-2024",
+  "summary": "In a replay model working from each season's results so far, swapping its week-by-week home-field estimate for a fixed value from earlier seasons improved weeks 5-8 margin forecasts by about 0.1 point a game and later weeks by almost nothing. The weekly estimate ran high early, when few games had been played. One season accounts for much of the gap. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-31T00:08:36+00:00",
+ "finished_at": "2026-12-31T00:40:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}
