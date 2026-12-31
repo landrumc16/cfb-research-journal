@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2026-12-31 20:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-31 20:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20261231T2012Z-Q-060 | competition | Is the 2024-2026 rise in between-conference strength spread explained by membership composition: recompute 202 | inconclusive | researcher_finding |
 | C-20261231T1608Z-Q-061 | accountability | Out of sample (train 2019-2021, test 2022-2024 regular season, weeks 8-14), does a combined adjustment (fixed  | inconclusive | researcher_finding |
 | C-20261231T1212Z-Q-057-S1 | competition | Did the spread of FBS conference-average strength (between-conference SD of mean ridge rating, FBS-vs-FBS regu | inconclusive | reviewed_with_qualifications |
 | C-20261231T0808Z-Q-059 | competition | Were 2026 FBS non-conference games between teams of more unequal strength than in 2016-2024: mean absolute ful | contradicted | reviewed_with_qualifications |
@@ -109,6 +110,7 @@ Generated 2026-12-31 20:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20261231T2012Z-Q-060** (inconclusive, researcher_finding): Conference moves were not the main reason FBS conferences grew further apart from 2023 to 2026; changes in team strength were, except under one setting. Among 129 teams in FBS conferences both years (22 of which moved), membership composition accounted for 0.104, 0.134 and 0.17 of the rise in between-conference variance at rating penalties 0.01, 1 and 3 when 2026 ratings are held fixed, and 0.038, 0.179 and 0.561 when 2023 ratings are held fixed. Five of the six shares are below 0.2, but the sixth exceeds 0.5, so the preregistered rule gives inconclusive.
 - **C-20261231T1608Z-Q-061** (inconclusive, researcher_finding): Late in the season the talent adjustment does nearly all the work, and adding a fixed home edge contributes little. On 1,064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error by 0.089 points (CI 0.026 to 0.161), a fixed home edge by 0.012 (CI -0.036 to 0.073), and both together by 0.104 (CI 0.033 to 0.180). The combination's extra 0.014 over talent alone (CI -0.081 to +0.030) is not distinguishable from zero, so the preregistered rule gives inconclusive. This matches the earlier finding that a fixed home edge helps mainly in weeks 5-8.
 - **C-20261231T1212Z-Q-057-S1** (inconclusive, reviewed_with_qualifications): FBS conferences were further apart in average strength in 2026 than in almost any season since 2016, but not clearly beyond 2024. After correcting for rating noise, the spread of conference averages in 2026 was 11.475, 7.848 and 4.859 points at rating penalties 0.01, 1 and 3, against 2016-2024 maxima of 10.01, 7.399 and 4.868 (all 2024); 2026 is highest at the first two and level with 2024 at the third, so the preregistered rule gives inconclusive. Split-half reliability of conference means was high in 2026 (0.93 to 0.97), so noise does not explain the spread. The divergence grew from 2023 (6.163 at penalty 1) to 2024 (7.399) and 2026 (7.848).
 - **C-20261231T0808Z-Q-059** (contradicted, reviewed_with_qualifications): 2026 FBS non-conference games were not more lopsided than usual. The average rating gap between non-conference opponents was 13.75 points in 2026 (CI 12.25 to 15.26), within the 2016-2024 range (12.70 to 15.02), and inside the range at the other two rating penalties as well, so the preregistered rule gives contradicted. What did shift is who played whom: the correlation between a team's own strength and its non-conference opponents' strength was -0.158 in 2026, the most negative of the ten seasons (from -0.125 to +0.125 before), and it has been negative since 2022. Stronger teams increasingly scheduled weaker non-conference opponents, without making the average game more one-sided.
@@ -120,11 +122,10 @@ Generated 2026-12-31 20:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261230T0808Z-Q-055** (contradicted, independently_reviewed): 2026 home favourites did not fall short of the replay's forecasts by more than in earlier seasons, though they came close. Home teams forecast to win by 10 or more finished 2.74 points below the forecast on average (193 games; CI -5.23 to -0.23), against -3.11 to +2.81 in 2016-2024 (2022 lowest), so the preregistered rule gives contradicted. They won 76.7% of these games, the lowest of the ten seasons (79.8% to 88.5%). The replay's in-season home edge ran 1.29 points above the full-season figure in 2026, a gap in the usual range (-0.45 to 1.58), and road favourites beat the forecast in 8 of 9 earlier seasons as well as 2026: an in-season home edge set slightly too high is a general feature of this replay, not something specific to 2026.
 - **C-20261230T0412Z-Q-054** (supported, independently_reviewed): Recruiting talent adds more to stale ratings, but it still helps up-to-date ones late in the season. On the same 1064 weeks 8-14 games of 2022-2024 (fitted on 2019-2021), the blue-chip gap cut mean absolute margin error by 0.2041 points with ratings frozen after week 7 (CI 0.1179 to 0.2978) and by 0.0892 with ratings updated every week (CI 0.0228 to 0.1636); the difference, -0.1149 (CI -0.1814 to -0.0537), meets the preregistered rule, so the verdict is supported. Weekly ratings were the better base (12.91 against 13.459 points).
 - **C-20261230T0008Z-Q-053** (supported, reviewed_with_qualifications): Strong early teams fade late mostly because some of their early success was luck. Over 2016-2024, teams with six or more wins after week 9 did 2.17 points a game worse in weeks 10-14 than their weeks 1-9 ratings implied (CI -3.21 to -1.10). Shrinking those ratings by how reliable nine weeks of results are (split-half reliability 0.56 to 0.80 per season) removes the gap: +0.63 (CI -0.40 to +1.67), so the preregistered rule gives supported. The mirror image holds for teams already out of bowl range: +3.62 with raw ratings, -1.24 after shrinking. No motivation or fatigue effect is needed to explain the pattern. In 2026 the early ratings were the most reliable of the ten seasons (0.835).
-- **C-20261229T2012Z-Q-052** (supported, reviewed_with_qualifications): Adding recruiting talent to ratings frozen after week 7 improved later-season margin forecasts in new seasons. Fitted on 2019-2021 and tested on 1064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error from 13.459 by 0.2041 points (joint CI 0.1205 to 0.301), so the preregistered rule gives supported; win-probability Brier improved slightly (-0.002, CI -0.0041 to 0.0001). The gain is about twice the weeks 4-6 gain found with weekly-updated ratings, but the base models differ: frozen early ratings leave more for talent to explain.
 
 ## Research allocation
 
-accountability: 24, coaching: 10, competition: 18, economics: 1, history: 3, matchups: 14, personnel: 7, schemes: 8, teams: 15
+accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, matchups: 14, personnel: 7, schemes: 8, teams: 15
 
 ## Corrections and quarantine
 
@@ -132,7 +133,6 @@ accountability: 24, coaching: 10, competition: 18, economics: 1, history: 3, mat
 
 ## Unresolved questions
 
-- The cause of the general rise in 2026 upsets in mismatches.
 - Whether the gain survives against weekly-updated ratings in weeks 8-14 (C-20261226T0414Z-Q-036-S1 suggests it shrinks).
 - Why 2026 was hard to predict despite the most reliable early ratings of the ten seasons.
 - Why the weekly gain differs between this ridge (penalty 1.0) and the earlier replay (penalty 3.0).
@@ -147,10 +147,10 @@ accountability: 24, coaching: 10, competition: 18, economics: 1, history: 3, mat
 - Uncertainty and causes of the negative own-rating vs non-conference-opponent correlation since 2022.
 - Composition versus within-conference change as the cause of divergence.
 - Combined value of the two adjustments in weeks 5-8.
+- Sources of within-conference strength change since 2023.
 
 ## Queue (top 8)
 
-- Q-060 [competition, backlog]: Is the 2024-2026 rise in between-conference strength spread explained by membership composition: recompute 2026 conferen
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner

@@ -1403,7 +1403,7 @@
   },
   {
    "id": "Q-060",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261231T1212Z-Q-057-S1: noise-corrected between-conference strength spread at or near its 2016-2026 high in 2024 and 2026.",
    "pillar": "competition",
@@ -1412,8 +1412,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2026-12-31T20:10:12Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20261231T2012Z-Q-060"
   },
   {
    "id": "Q-061",

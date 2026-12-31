@@ -1,0 +1,80 @@
+{
+ "by_penalty": {
+  "0.01": {
+   "common_teams": 129,
+   "moved": 22,
+   "V": {
+    "R23K23": {
+     "var": 75.501,
+     "conferences": 10
+    },
+    "R26K26": {
+     "var": 130.935,
+     "conferences": 10
+    },
+    "R26K23": {
+     "var": 125.193,
+     "conferences": 10
+    },
+    "R23K26": {
+     "var": 77.623,
+     "conferences": 10
+    }
+   },
+   "total_change": 55.434,
+   "composition_share_order_A": 0.104,
+   "composition_share_order_B": 0.038
+  },
+  "1.0": {
+   "common_teams": 129,
+   "moved": 22,
+   "V": {
+    "R23K23": {
+     "var": 40.774,
+     "conferences": 10
+    },
+    "R26K26": {
+     "var": 61.852,
+     "conferences": 10
+    },
+    "R26K23": {
+     "var": 59.033,
+     "conferences": 10
+    },
+    "R23K26": {
+     "var": 44.54,
+     "conferences": 10
+    }
+   },
+   "total_change": 21.078,
+   "composition_share_order_A": 0.134,
+   "composition_share_order_B": 0.179
+  },
+  "3.0": {
+   "common_teams": 129,
+   "moved": 22,
+   "V": {
+    "R23K23": {
+     "var": 17.645,
+     "conferences": 10
+    },
+    "R26K26": {
+     "var": 23.968,
+     "conferences": 10
+    },
+    "R26K23": {
+     "var": 22.895,
+     "conferences": 10
+    },
+    "R23K26": {
+     "var": 21.194,
+     "conferences": 10
+    }
+   },
+   "total_change": 6.323,
+   "composition_share_order_A": 0.17,
+   "composition_share_order_B": 0.561
+  }
+ },
+ "preregistered_verdict": "inconclusive"
+}
