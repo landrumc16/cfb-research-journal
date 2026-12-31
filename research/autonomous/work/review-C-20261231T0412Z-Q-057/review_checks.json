@@ -1,0 +1,23 @@
+{
+ "0.01": {
+  "V23": 43.807,
+  "V26": 83.023,
+  "share_forward_finding": 0.136,
+  "V_2023_ratings_2026_structure": 52.036,
+  "share_reverse": 0.21
+ },
+ "1.0": {
+  "V23": 23.82,
+  "V26": 38.928,
+  "share_forward_finding": 0.189,
+  "V_2023_ratings_2026_structure": 30.435,
+  "share_reverse": 0.438
+ },
+ "3.0": {
+  "V23": 10.641,
+  "V26": 15.229,
+  "share_forward_finding": 0.267,
+  "V_2023_ratings_2026_structure": 15.003,
+  "share_reverse": 0.951
+ }
+}

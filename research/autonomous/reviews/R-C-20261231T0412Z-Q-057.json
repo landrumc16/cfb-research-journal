@@ -1,0 +1,29 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (975 git-ignored files by blob hash); four stale copies (data/knowledge/library/findings.json, data/postseason-announced-2026.json, data/season-2026-report.json, data/season-recaps/ledger-2026.jsonl; none an input) refreshed. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran counterfactual.py and posthoc_scale.py (python3 -I, repo root): counterfactual.json (6a051615...0f073) and posthoc_scale.json (c9b18a7d...162c0f) byte-identical to the record; git status clean afterwards.",
+  "Preregistration (work/C-20261231T0412Z-Q-057/preregistration.md) is in commit 1c4ef7d8 (04:10:11Z), before the result commit 9de2956b (04:11:21Z); the post-hoc scaling is labelled as such.",
+  "No team names written; inferences labelled D, plus one unknown. The 22 changed-conference teams are data labels.",
+  "Contrary check (research/autonomous/work/review-C-20261231T0412Z-Q-057/review_checks.py), order dependence of the counterfactual: the finding swaps structure while holding 2026 ratings. Holding 2023 ratings and applying the 2026 structure instead, realignment's share of the 2023-2026 rise is 0.210, 0.438 and 0.951 at penalties 0.01, 1.0 and 3.0 (finding's order: 0.136, 0.189, 0.267). The two orders disagree sharply, most of all with stronger rating shrinkage, so realignment and changes in team ratings interact and their separate shares are not identified by this design."
+ ],
+ "notes": "Qualified. The arithmetic reproduces and the preregistered rule, which fixed one order of the counterfactual, gives contradicted as filed. But the reverse order yields a realignment share of 0.44 at the central penalty and 0.95 at the strongest, so the summary's conclusion that realignment 'explains only a minority' and that 'most of the rise came from conferences pulling apart or non-conference scheduling' depends on the order of the decomposition. Publication revised.",
+ "corrections": [
+  "Summary and claim 1: realignment's share is order-dependent: 0.136/0.189/0.267 holding 2026 ratings, 0.210/0.438/0.951 holding 2023 ratings (penalties 0.01/1.0/3.0) [D, review_checks.json].",
+  "Remove 'Most of the rise came from conferences pulling apart in strength or from non-conference scheduling, not from teams changing conference': not identified when the reverse decomposition attributes up to 0.95 to realignment."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "How much conference moves drove more unequal 2026 FBS schedules depends on how it is measured",
+  "summary": "Giving each team its 2023 conference-mates but 2026 team strengths suggests conference moves explain only about 14-27% of the rise in schedule inequality from 2023 to 2026 (2025 not examined). Measuring the other way round, with 2023 strengths and 2026 conferences, gives 21-95%. Conference moves and shifts in team strength are tangled together, so their separate shares are not known.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261231T0412Z-Q-057",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-31T08:10:23.651623+00:00"
+}
