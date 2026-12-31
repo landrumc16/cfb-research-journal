@@ -1,0 +1,140 @@
+{
+ "cycle_id": "C-20261231T0808Z-Q-059",
+ "item_id": "Q-059",
+ "question": "Were 2026 FBS non-conference games between teams of more unequal strength than in 2016-2024: mean absolute full-season ridge rating gap (penalty 1.0) in FBS-vs-FBS non-conference regular-season games, and the correlation between a team's own rating and its non-conference opponents' mean rating, 2025 excluded? Preregister; league level only.",
+ "pillar": "competition",
+ "relevance": "Tests whether non-conference scheduling made 2026 schedules more unequal, after the schedule-inequality findings.",
+ "existing_knowledge": [
+  "C-20261230T1212Z-Q-056 (qualified): the 2026 schedule-strength spread is widest only with near-unshrunk ratings.",
+  "C-20261230T2012Z-Q-056-S1 (qualified) and C-20261231T0412Z-Q-057 (qualified): conference opponents dominate schedule variance; the realignment share is not identified.",
+  "C-20261227T2012Z-Q-043-S1-S1 (upheld): 2026 home teams did unusually well in evenly matched non-conference games."
+ ],
+ "expected_value": "Says whether non-conference games became more lopsided and whether strong teams scheduled weaker opponents.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered gaps at three penalties computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular-season non-conference games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded; league level only"
+ },
+ "preregistration": "research/autonomous/work/C-20261231T0808Z-Q-059/preregistration.md",
+ "hypothesis": "H: 2026 non-conference games were more unequal. Supported if the 2026 mean absolute rating gap (penalty 1.0) has a CI lower bound above the 2016-2024 maximum and is the highest at all three penalties; contradicted if the 2026 point estimate is at or below the 2016-2024 maximum at penalty 1.0; inconclusive otherwise.",
+ "method": "nonconf_gap.py reuses games() and ridge() from the Q-025-S1 replay, fits full-season ratings per season at penalties 0.01, 1.0 and 3.0, and computes the mean absolute rating gap in non-conference and conference FBS-vs-FBS games and the across-team correlation between own rating and non-conference opponents' mean rating; 2026 game bootstrap at penalty 1.0 (2,000 reps, seed 20261231).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "2026 FBS non-conference games were not more lopsided than usual. The average rating gap between non-conference opponents was 13.75 points in 2026 (CI 12.25 to 15.26), within the 2016-2024 range (12.70 to 15.02), and inside the range at the other two rating penalties as well, so the preregistered rule gives contradicted. What did shift is who played whom: the correlation between a team's own strength and its non-conference opponents' strength was -0.158 in 2026, the most negative of the ten seasons (from -0.125 to +0.125 before), and it has been negative since 2022. Stronger teams increasingly scheduled weaker non-conference opponents, without making the average game more one-sided.",
+ "claims": [
+  {
+   "text": "The mean absolute full-season rating gap (ridge, penalty 1.0) in FBS-vs-FBS non-conference regular-season games was 13.750 points in 2026 (188 games; bootstrap CI 12.252 to 15.256), against 12.701 to 15.017 in 2016-2024; at penalties 0.01 and 3.0 it was 17.168 and 10.553 against maxima of 17.891 and 12.187; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season non-conference games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0808Z-Q-059/nonconf_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "nonconf_gap_2026, max_2016_2024, ci95_2026_pen1, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The across-team correlation between a team's rating and its non-conference FBS opponents' mean rating was -0.158 in 2026 at penalty 1.0 (-0.093 at 0.01, -0.201 at 3.0), against -0.125 to +0.125 in 2016-2024; it was negative in 2022, 2023 and 2024 (-0.083, -0.070, -0.125).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season non-conference games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0808Z-Q-059/nonconf_gap.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.*.pen1.0.own_vs_nonconf_opp_corr"
+    }
+   ]
+  },
+  {
+   "text": "Why stronger FBS teams have increasingly scheduled weaker non-conference opponents since 2022 is unknown; no scheduling policy facts are used or verified here.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular-season non-conference games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T0808Z-Q-059/nonconf_gap.json",
+     "label": "U",
+     "stance": "for",
+     "note": "descriptive"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The 2026 non-conference gap lies inside the 2016-2024 range at all three penalties [D]."
+ ],
+ "evidence_against": [
+  "The correlation result is a preregistered secondary, not the deciding test, and with about 120 teams a correlation of -0.16 has a wide interval (not computed) [I].",
+  "Full-season ratings include the non-conference games themselves, so the gap and the correlation are not pregame measures [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261231T0808Z-Q-059/nonconf_gap.json",
+   "sha256": "37be62bbcba8535a67d9c0d6fabba38582d1c0860d75e29156ba71f9fc1fdf6e",
+   "role": "output of nonconf_gap.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() reused"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay; 2016-2024 files likewise)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261231T0808Z-Q-059/nonconf_gap.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Uncertainty and causes of the negative own-rating vs non-conference-opponent correlation since 2022."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "2026 non-conference FBS games were no more lopsided than usual",
+  "summary": "The average strength gap in 2026 FBS non-conference games was within the range of 2016-2024 (2025 not examined). Stronger teams did tend to play weaker non-conference opponents, more so than in earlier seasons, a pattern seen since 2022, but this did not make the average game more one-sided.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2026-12-31T08:08:39+00:00",
+ "finished_at": "2026-12-31T08:40:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

@@ -1,0 +1,239 @@
+{
+ "by_season": {
+  "2016": {
+   "nonconf_games": 197,
+   "conf_games": 522,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 15.517,
+    "conf_mean_abs_gap": 12.82,
+    "own_vs_nonconf_opp_corr": 0.025,
+    "teams_corr": 128
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 13.163,
+    "conf_mean_abs_gap": 11.818,
+    "own_vs_nonconf_opp_corr": 0.021,
+    "teams_corr": 128
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 10.597,
+    "conf_mean_abs_gap": 10.209,
+    "own_vs_nonconf_opp_corr": 0.012,
+    "teams_corr": 128
+   }
+  },
+  "2017": {
+   "nonconf_games": 205,
+   "conf_games": 531,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 16.693,
+    "conf_mean_abs_gap": 12.687,
+    "own_vs_nonconf_opp_corr": 0.035,
+    "teams_corr": 130
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 14.059,
+    "conf_mean_abs_gap": 11.69,
+    "own_vs_nonconf_opp_corr": 0.005,
+    "teams_corr": 130
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 11.231,
+    "conf_mean_abs_gap": 10.115,
+    "own_vs_nonconf_opp_corr": -0.038,
+    "teams_corr": 130
+   }
+  },
+  "2018": {
+   "nonconf_games": 209,
+   "conf_games": 524,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 16.518,
+    "conf_mean_abs_gap": 12.347,
+    "own_vs_nonconf_opp_corr": -0.006,
+    "teams_corr": 129
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 14.2,
+    "conf_mean_abs_gap": 11.419,
+    "own_vs_nonconf_opp_corr": 0.002,
+    "teams_corr": 129
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 11.449,
+    "conf_mean_abs_gap": 9.915,
+    "own_vs_nonconf_opp_corr": 0.004,
+    "teams_corr": 129
+   }
+  },
+  "2019": {
+   "nonconf_games": 209,
+   "conf_games": 525,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 17.473,
+    "conf_mean_abs_gap": 12.942,
+    "own_vs_nonconf_opp_corr": 0.11,
+    "teams_corr": 130
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 15.017,
+    "conf_mean_abs_gap": 11.937,
+    "own_vs_nonconf_opp_corr": 0.125,
+    "teams_corr": 130
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 12.177,
+    "conf_mean_abs_gap": 10.311,
+    "own_vs_nonconf_opp_corr": 0.13,
+    "teams_corr": 130
+   }
+  },
+  "2020": {
+   "nonconf_games": 59,
+   "conf_games": 449,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 17.891,
+    "conf_mean_abs_gap": 12.927,
+    "own_vs_nonconf_opp_corr": -0.003,
+    "teams_corr": 28
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 14.88,
+    "conf_mean_abs_gap": 11.513,
+    "own_vs_nonconf_opp_corr": -0.072,
+    "teams_corr": 28
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 12.187,
+    "conf_mean_abs_gap": 9.528,
+    "own_vs_nonconf_opp_corr": -0.133,
+    "teams_corr": 28
+   }
+  },
+  "2021": {
+   "nonconf_games": 211,
+   "conf_games": 521,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 16.303,
+    "conf_mean_abs_gap": 11.892,
+    "own_vs_nonconf_opp_corr": 0.048,
+    "teams_corr": 130
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 14.208,
+    "conf_mean_abs_gap": 10.98,
+    "own_vs_nonconf_opp_corr": 0.027,
+    "teams_corr": 130
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 11.703,
+    "conf_mean_abs_gap": 9.513,
+    "own_vs_nonconf_opp_corr": 0.008,
+    "teams_corr": 130
+   }
+  },
+  "2022": {
+   "nonconf_games": 211,
+   "conf_games": 523,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 15.296,
+    "conf_mean_abs_gap": 10.672,
+    "own_vs_nonconf_opp_corr": -0.065,
+    "teams_corr": 131
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 12.701,
+    "conf_mean_abs_gap": 9.865,
+    "own_vs_nonconf_opp_corr": -0.083,
+    "teams_corr": 131
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 9.934,
+    "conf_mean_abs_gap": 8.56,
+    "own_vs_nonconf_opp_corr": -0.103,
+    "teams_corr": 131
+   }
+  },
+  "2023": {
+   "nonconf_games": 204,
+   "conf_games": 546,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 15.531,
+    "conf_mean_abs_gap": 11.178,
+    "own_vs_nonconf_opp_corr": -0.06,
+    "teams_corr": 133
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 13.174,
+    "conf_mean_abs_gap": 10.354,
+    "own_vs_nonconf_opp_corr": -0.07,
+    "teams_corr": 133
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 10.609,
+    "conf_mean_abs_gap": 9.0,
+    "own_vs_nonconf_opp_corr": -0.079,
+    "teams_corr": 133
+   }
+  },
+  "2024": {
+   "nonconf_games": 212,
+   "conf_games": 540,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 16.71,
+    "conf_mean_abs_gap": 10.88,
+    "own_vs_nonconf_opp_corr": -0.09,
+    "teams_corr": 130
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 14.079,
+    "conf_mean_abs_gap": 10.087,
+    "own_vs_nonconf_opp_corr": -0.125,
+    "teams_corr": 130
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 11.23,
+    "conf_mean_abs_gap": 8.804,
+    "own_vs_nonconf_opp_corr": -0.16,
+    "teams_corr": 130
+   }
+  },
+  "2026": {
+   "nonconf_games": 188,
+   "conf_games": 586,
+   "pen0.01": {
+    "nonconf_mean_abs_gap": 17.168,
+    "conf_mean_abs_gap": 10.236,
+    "own_vs_nonconf_opp_corr": -0.093,
+    "teams_corr": 138
+   },
+   "pen1.0": {
+    "nonconf_mean_abs_gap": 13.75,
+    "conf_mean_abs_gap": 9.49,
+    "own_vs_nonconf_opp_corr": -0.158,
+    "teams_corr": 138
+   },
+   "pen3.0": {
+    "nonconf_mean_abs_gap": 10.553,
+    "conf_mean_abs_gap": 8.247,
+    "own_vs_nonconf_opp_corr": -0.201,
+    "teams_corr": 138
+   }
+  }
+ },
+ "nonconf_gap_2026": {
+  "0.01": 17.168,
+  "1.0": 13.75,
+  "3.0": 10.553
+ },
+ "max_2016_2024": {
+  "0.01": 17.891,
+  "1.0": 15.017,
+  "3.0": 12.187
+ },
+ "ci95_2026_pen1": [
+  12.252,
+  15.256
+ ],
+ "preregistered_verdict": "contradicted"
+}
