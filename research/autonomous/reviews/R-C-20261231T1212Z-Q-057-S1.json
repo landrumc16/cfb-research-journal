@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (978 git-ignored files by blob hash); six stale copies (findings library, postseason and season report files, three journal prototype pages; none an input) refreshed. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran conf_spread.py (python3 -I, repo root): conf_spread.json byte-identical (sha256 e56d4dfe...b9dc, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261231T1212Z-Q-057-S1/preregistration.md) is in commit 8adc66e1 (12:09:49Z), before the result commit 12aa3df1 (12:10:38Z).",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "From conf_spread.json: corrected spreads at penalty 1.0 were 7.36 (2017), 7.40 (2024) and 7.85 (2026); at 3.0, 4.84 (2017), 4.87 (2024), 4.86 (2026). 2017 is essentially level with 2024 at both.",
+  "Contrary check (research/autonomous/work/review-C-20261231T1212Z-Q-057-S1/review_checks.py), sampling uncertainty at penalty 1.0 (game bootstrap with refitting, 1,000 reps): uncorrected spread 8.053 in 2026 (CI 6.370 to 8.851), 7.584 in 2024 (6.231 to 8.441) and 7.563 in 2017 (6.323 to 8.354); 2026 minus 2024 has CI -1.291 to +1.902 and 2026 minus 2017 -1.206 to +1.912. None of the three seasons is distinguishable from the others."
+ ],
+ "notes": "Qualified. The inconclusive verdict follows the preregistered rule. But the publication says conference strength was further apart 'in 2024 and 2026 than in any season from 2016 to 2023'; 2017 is level with 2024 on the corrected measure, and sampling uncertainty (about +/-1.5 points) is larger than the differences among 2017, 2024 and 2026. Publication revised.",
+ "corrections": [
+  "Summary and publication: 2017 (7.36 at penalty 1.0; 4.84 at 3.0) is level with 2024 (7.40; 4.87); 'further apart than in any season from 2016 to 2023' does not hold.",
+  "Add: game-bootstrap CIs for the spread are about +/-1.5 points per season; 2026 vs 2024 difference CI -1.29 to +1.90, 2026 vs 2017 -1.21 to +1.91 [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "FBS conferences were about as far apart in strength in 2026 as in the most spread-out recent seasons",
+  "summary": "After correcting for rating noise, the gap between stronger and weaker FBS conferences' average team strength in 2026 was at or near the top of the 2016-2024 range (2025 not examined), close to 2017 and 2024. The differences among those seasons are within sampling uncertainty, so a clear widening in 2026 is not shown.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261231T1212Z-Q-057-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-31T16:11:57.810495+00:00"
+}
