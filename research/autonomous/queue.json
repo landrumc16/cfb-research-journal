@@ -1411,7 +1411,9 @@
    "relevance": "Separates realignment composition from strength change, avoiding the order dependence found in the review of C-20261231T0412Z-Q-057.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-31T20:10:12Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   },
   {
    "id": "Q-061",

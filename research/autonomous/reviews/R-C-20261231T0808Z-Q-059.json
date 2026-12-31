@@ -1,0 +1,28 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran nonconf_gap.py (python3 -I, repo root): nonconf_gap.json byte-identical (sha256 37be62bb...df6e, matching the record); git status clean afterwards. Overlay checked against production main 1e5dd537 by git ls-tree hashes (three stale copies refreshed; no file moved private by production B6 is used).",
+  "Preregistration (03d0783f, 08:10:38Z) committed before the filing commit (6014b709, 08:11:30Z); rule matches.",
+  "No named school or person is asserted; league-level statistics labelled D.",
+  "Contrary check of evidence_against item 1 (work/review-C-20261231T0808Z-Q-059/review.py, review.json sha256 d511a7a2...c8d1): team-bootstrap intervals for the 2026 own-vs-non-conference-opponent correlation are -0.093 (CI -0.251 to 0.063; 2016-2024 -0.09 to 0.11) at penalty 0.01, -0.158 (CI -0.316 to 0.001; 2016-2024 -0.125 to 0.125) at 1.0 and -0.201 (CI -0.354 to -0.036; 2016-2024 -0.16 to 0.13) at 3.0. 2026 is the most negative season at each penalty, but only just below the earlier minimum, and the interval includes zero at two penalties.",
+  "Publication block: 'more so than in earlier seasons' presents a within-uncertainty difference as a change; revised."
+ ],
+ "notes": "Qualified. The preregistered verdict (non-conference games not more lopsided) reproduces. The descriptive secondary on scheduling is weaker than the summary implies: the 2026 correlation is the most negative at every penalty but within sampling uncertainty of earlier seasons, so 'stronger teams increasingly scheduled weaker opponents' should be read as a tentative tendency.",
+ "corrections": [
+  "Summary and claim 2: the 2026 correlation is the most negative of ten seasons at each penalty but only marginally (e.g. -0.093 against an earlier minimum of -0.09 at penalty 0.01), and its team-bootstrap interval includes zero at penalties 0.01 and 1.0 [D, review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026 non-conference FBS games were no more lopsided than usual",
+  "summary": "The average strength gap in 2026 FBS non-conference games was within the range of 2016-2024 (2025 not examined). There was a slight tendency, seen since 2022, for stronger teams to play weaker non-conference opponents, but in 2026 it was within normal variation and did not make the average game more one-sided.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261231T0808Z-Q-059",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2026-12-31T20:09:42.723361+00:00"
+}
