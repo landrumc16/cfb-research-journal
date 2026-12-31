@@ -1,0 +1,49 @@
+{
+ "n_train": 901,
+ "n_test": 1064,
+ "test_MAE": {
+  "A": 12.9099,
+  "H": 12.8984,
+  "T": 12.8207,
+  "HT": 12.8064
+ },
+ "gain_vs_A": {
+  "H": {
+   "gain": -0.0115,
+   "joint_ci95": [
+    -0.073,
+    0.0357
+   ]
+  },
+  "T": {
+   "gain": -0.0892,
+   "joint_ci95": [
+    -0.1605,
+    -0.0256
+   ]
+  },
+  "HT": {
+   "gain": -0.1035,
+   "joint_ci95": [
+    -0.1801,
+    -0.0333
+   ]
+  }
+ },
+ "talent_coef_per_10pp": {
+  "T": 0.754,
+  "HT": 0.753
+ },
+ "best_single": "T",
+ "Delta_HT_minus_best_single": -0.0143,
+ "joint_ci95_Delta": [
+  -0.0806,
+  0.0298
+ ],
+ "preregistered_verdict": "inconclusive",
+ "H0_by_test_season": {
+  "2022": 2.422,
+  "2023": 2.399,
+  "2024": 2.462
+ }
+}

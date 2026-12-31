@@ -1,0 +1,157 @@
+{
+ "cycle_id": "C-20261231T1608Z-Q-061",
+ "item_id": "Q-061",
+ "question": "Out of sample (train 2019-2021, test 2022-2024 regular season, weeks 8-14), does a combined adjustment (fixed home edge from earlier seasons plus the blue-chip gap) on weekly-updated ridge ratings reduce margin error more than either adjustment alone, 2025 excluded? Preregister with a joint bootstrap.",
+ "pillar": "accountability",
+ "relevance": "Tests whether the two replay corrections found separately add up.",
+ "existing_knowledge": [
+  "C-20261230T0412Z-Q-054 (upheld): the talent gap cuts weeks 8-14 MAE by about 0.09 on weekly-updated ratings.",
+  "C-20261230T1608Z-Q-055-S1 (upheld) and C-20261231T0008Z-Q-058 (upheld): a fixed home edge from earlier seasons helps the no-prior replay, mostly in weeks 5-8."
+ ],
+ "expected_value": "Says whether a replay should carry both corrections in the second half of the season.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024, research/v6/foundation.json.gz, research/v8/challenger-features.json.gz (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data; no postseason data"
+ },
+ "completion_criteria": "Preregistered four models fitted and Delta evaluated with the joint bootstrap.",
+ "period": {
+  "start": "2016",
+  "end": "2024",
+  "note": "weekly-updated ridge replay, FBS vs FBS regular-season games weeks 8-14; train 2019-2021, test 2022-2024 (2016-2021 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+ },
+ "preregistration": "research/autonomous/work/C-20261231T1608Z-Q-061/preregistration.md",
+ "hypothesis": "H: the combination beats either adjustment alone. Delta = MAE(fixed home edge + talent) - MAE(better single adjustment) on 2022-2024 weeks 8-14; supported if the joint-bootstrap CI is entirely below 0; contradicted if entirely above 0; inconclusive otherwise.",
+ "method": "combined.py reuses Q-054's rows (patched only to keep the weekly home edge, rating difference and site), builds a fixed-home-edge prediction with each season's mean full-season home edge from earlier retained seasons, fits four OLS models on 2019-2021 and evaluates on 2022-2024; joint (season, week) block bootstrap of training and test games with refitting, 2,000 reps, seed 20261231.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Late in the season the talent adjustment does nearly all the work, and adding a fixed home edge contributes little. On 1,064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error by 0.089 points (CI 0.026 to 0.161), a fixed home edge by 0.012 (CI -0.036 to 0.073), and both together by 0.104 (CI 0.033 to 0.180). The combination's extra 0.014 over talent alone (CI -0.081 to +0.030) is not distinguishable from zero, so the preregistered rule gives inconclusive. This matches the earlier finding that a fixed home edge helps mainly in weeks 5-8.",
+ "claims": [
+  {
+   "text": "On 1,064 FBS-vs-FBS weeks 8-14 games of 2022-2024 with weekly-updated ridge ratings (fit 2019-2021), test MAE was 12.910 for the base, 12.898 with a fixed home edge, 12.821 with the blue-chip gap and 12.806 with both; the combination's difference from the blue-chip-only model was -0.0143 (joint-bootstrap CI -0.0806 to 0.0298), so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "weekly-updated ridge replay, FBS vs FBS regular-season games weeks 8-14; train 2019-2021, test 2022-2024 (2016-2021 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1608Z-Q-061/combined.json",
+     "label": "D",
+     "stance": "for",
+     "note": "test_MAE, Delta_HT_minus_best_single, joint_ci95_Delta, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Gains against the base were -0.0115 (fixed home edge; CI -0.0730 to 0.0357), -0.0892 (talent; CI -0.1605 to -0.0256) and -0.1035 (both; CI -0.1801 to -0.0333); the talent coefficient was 0.75 points per 10 percentage points in both talent models.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "weekly-updated ridge replay, FBS vs FBS regular-season games weeks 8-14; train 2019-2021, test 2022-2024 (2016-2021 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1608Z-Q-061/combined.json",
+     "label": "D",
+     "stance": "for",
+     "note": "gain_vs_A, talent_coef_per_10pp"
+    }
+   ]
+  },
+  {
+   "text": "The fixed home edges used (mean full-season edge of earlier seasons at penalty 1.0) were 2.42, 2.40 and 2.46 points for 2022, 2023 and 2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "weekly-updated ridge replay, FBS vs FBS regular-season games weeks 8-14; train 2019-2021, test 2022-2024 (2016-2021 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1608Z-Q-061/combined.json",
+     "label": "D",
+     "stance": "for",
+     "note": "H0_by_test_season"
+    }
+   ]
+  },
+  {
+   "text": "Whether the two adjustments would combine better earlier in the season (weeks 5-8) is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2024",
+    "note": "weekly-updated ridge replay, FBS vs FBS regular-season games weeks 8-14; train 2019-2021, test 2022-2024 (2016-2021 used only for the fixed home edge); 2025 (R-2025-W6-14) never loaded; postseason excluded; replay model, not the production model"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20261231T1608Z-Q-061/combined.json",
+     "label": "U",
+     "stance": "for",
+     "note": "weeks 8-14 only"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The combined model has the lowest test MAE, and its gain over the base excludes zero [D]."
+ ],
+ "evidence_against": [
+  "The combined model's edge over talent alone is small and its interval includes zero [D].",
+  "Weeks 8-14 are where a fixed home edge was already found to help least (C-20261231T0008Z-Q-058) [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20261231T1608Z-Q-061/combined.json",
+   "sha256": "858833a3344cb6fc64b12b79953827a1515153f63a1389949d4be2ac33b8c6ba",
+   "role": "output of combined.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261230T0412Z-Q-054/compare.py",
+   "sha256": "d8fa8c45db86d0949999d8573af653884222c923565da7f184a5f6a44bf4d3d6",
+   "role": "rows reused"
+  },
+  {
+   "path": "research/v6/foundation.json.gz",
+   "sha256": "242145484807e3aedc4a80aa805cf2b6db5822cffbb701d43372613637bbb106",
+   "role": "input (production overlay)"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20261231T1608Z-Q-061/combined.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Combined value of the two adjustments in weeks 5-8."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Late-season replay forecasts gained from recruiting talent; a fixed home edge added little, 2022-2024",
+  "summary": "Tested on weeks 8-14 of 2022-2024, adding teams' blue-chip recruiting gap to a weekly-updated replay model improved margin forecasts by about 0.09 points of average error, while also fixing the home-field edge at its earlier-season average added almost nothing more that late in the season. This concerns research replay models, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "personnel"
+  ],
+  "teams": [],
+  "season": 2024
+ },
+ "started_at": "2026-12-31T16:08:39+00:00",
+ "finished_at": "2026-12-31T16:45:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

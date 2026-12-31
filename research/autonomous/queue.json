@@ -1415,7 +1415,7 @@
   },
   {
    "id": "Q-061",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-31: several replay findings (home edge, talent, rest) were tested separately; no cycle has combined them.",
    "pillar": "accountability",
@@ -1424,8 +1424,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 2,
-   "claimed_at": "2026-12-31T16:35Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20261231T1608Z-Q-061"
   }
  ]
 }
