@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (975 git-ignored files by blob hash; none stale). data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran decompose.py (python3 -I, repo root): decompose.json byte-identical (sha256 39d0ed03...835e, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261230T2012Z-Q-056-S1/preregistration.md) is in commit 0c70f27a (20:09:54Z), before the result commit 9c02a1da (20:10:47Z); the decomposition deviation is stated in advance.",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Contrary check 1 (research/autonomous/work/review-C-20261230T2012Z-Q-056-S1/review_checks.py): the conference part already carried 0.972 to 0.984 of the schedule-strength variance level in 2023 at the three penalties (0.940 to 0.984 in 2024 and 2026). Because conference opponents dominate each team's schedule and the non-conference part has little variance, a conference share of 0.96 to 1.00 of the rise is close to what any change would produce; the decomposition shows the rise is not a non-conference phenomenon, but it adds little beyond that.",
+  "Contrary check 2: the number of FBS teams whose team_conf label changed was 4 (2021-22), 14 (2022-23), 15 (2023-24) and 14 (2024-26). The summary's description of 2024 as 'the first season after the largest conference moves' is not supported by these counts, and no official source was cited for it."
+ ],
+ "notes": "Qualified. The arithmetic reproduces and the preregistered rule was applied as written. But the high conference share of the rise largely restates that conference opponents already account for nearly all of the variance (0.97-0.98 in 2023), so it says little about realignment or scheduling as causes; and the 'largest conference moves' wording is an unsupported historical characterisation (retained labels show 14-15 moves in each of the three most recent transitions). Publication revised.",
+ "corrections": [
+  "Summary and claim 1: conference-opponent strength already carried 0.972-0.984 of the variance level in 2023, so its 0.957-0.997 share of the rise is close to its baseline share and does not by itself point to realignment [D, review_checks.json].",
+  "Summary: remove 'the first season after the largest conference moves'; retained team_conf labels show 15 changes for 2023-24 against 14 for both 2022-23 and 2024-26 [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "The rise in FBS schedule inequality since 2023 showed up in conference games, not non-conference ones",
+  "summary": "However it is measured, the growing gap between the toughest and easiest FBS schedules from 2023 to 2026 appeared in who teams played in conference, with non-conference scheduling adding almost nothing, and most of it appeared by 2024 (2025 not examined). Conference games make up most of every schedule, so this does not by itself show that realignment caused it.",
+  "categories": [
+   "matchup",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20261230T2012Z-Q-056-S1",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2026-12-31T00:10:24.591277+00:00"
+}
