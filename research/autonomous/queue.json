@@ -1428,6 +1428,30 @@
    "urgency": 2,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261231T1608Z-Q-061"
+  },
+  {
+   "id": "Q-062",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261231T2012Z-Q-060: FBS conferences grew apart from 2023 to 2026 mostly through team strength changes rather than membership moves.",
+   "pillar": "personnel",
+   "question": "Did the between-conference spread of four-class blue-chip share (team-weighted SD of conference means, FBS conferences, research/v6/foundation.json.gz) widen from 2019-2023 to 2024 and 2026, and does it track the between-conference spread of rating strength across seasons, 2025 excluded? Preregister; league level only.",
+   "relevance": "Tests whether concentrating recruiting talent by conference underlies the strength divergence.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-063",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-31: 2026 season-to-date ratings forecast poorly, but no cycle measured how much weekly ratings moved.",
+   "pillar": "teams",
+   "question": "Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 2026 than in 2016-2024: mean absolute change in team rating per week, weeks 5-14, regular season, 2025 excluded? Preregister; league level only.",
+   "relevance": "Unusually volatile weekly ratings would explain weaker 2026 season-to-date forecasts.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

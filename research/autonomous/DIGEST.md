@@ -1,6 +1,6 @@
 # Autonomous research digest
 
-Generated 2026-12-31 20:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2026-12-31 20:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
@@ -151,6 +151,8 @@ accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, mat
 
 ## Queue (top 8)
 
+- Q-062 [personnel, backlog]: Did the between-conference spread of four-class blue-chip share (team-weighted SD of conference means, FBS conferences, 
+- Q-063 [teams, backlog]: Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 2026 than in
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
