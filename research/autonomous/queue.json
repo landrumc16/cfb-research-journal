@@ -1387,7 +1387,7 @@
   },
   {
    "id": "Q-059",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20261231T0412Z-Q-057: most of the rise in 2026 schedule inequality is not from conference moves; non-conference scheduling is one remaining explanation.",
    "pillar": "competition",
@@ -1395,7 +1395,9 @@
    "relevance": "Tests non-conference scheduling as a source of more unequal 2026 schedules.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2026-12-31T08:30Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }
