@@ -149,7 +149,9 @@ accountability: 23, coaching: 10, competition: 18, economics: 1, history: 3, mat
 
 ## Queue (top 8)
 
+- Q-061 [accountability, backlog]: Out of sample (train 2019-2021, test 2022-2024 regular season, weeks 8-14), does a combined adjustment (fixed home edge 
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- Q-060 [competition, backlog]: Is the 2024-2026 rise in between-conference strength spread explained by membership composition: recompute 2026 conferen
 
 ## Escalations for the owner
 

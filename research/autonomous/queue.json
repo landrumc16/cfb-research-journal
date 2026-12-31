@@ -1400,6 +1400,30 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20261231T0808Z-Q-059"
+  },
+  {
+   "id": "Q-060",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261231T1212Z-Q-057-S1: noise-corrected between-conference strength spread at or near its 2016-2026 high in 2024 and 2026.",
+   "pillar": "competition",
+   "question": "Is the 2024-2026 rise in between-conference strength spread explained by membership composition: recompute 2026 conference means using 2026 ratings but 2023 conference membership (teams in FBS both years), and compare the noise-corrected spread with the actual 2026 value, at rating penalties 0.01, 1.0 and 3.0, FBS-vs-FBS regular season, 2025 excluded? Preregister; league level only; report both orders of the comparison.",
+   "relevance": "Separates realignment composition from strength change, avoiding the order dependence found in the review of C-20261231T0412Z-Q-057.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-061",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2026-12-31: several replay findings (home edge, talent, rest) were tested separately; no cycle has combined them.",
+   "pillar": "accountability",
+   "question": "Out of sample (train 2019-2021, test 2022-2024 regular season, weeks 8-14), does a combined adjustment (fixed home edge from earlier seasons plus the blue-chip gap) on weekly-updated ridge ratings reduce margin error more than either adjustment alone, 2025 excluded? Preregister with a joint bootstrap.",
+   "relevance": "Tests whether the separately found improvements add up, informing any future challenger model kept apart from the protected engine.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 2
   }
  ]
 }
