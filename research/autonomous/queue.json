@@ -1384,6 +1384,18 @@
    "status": "backlog",
    "origin": "C-20261231T0412Z-Q-057",
    "depth": 1
+  },
+  {
+   "id": "Q-059",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261231T0412Z-Q-057: most of the rise in 2026 schedule inequality is not from conference moves; non-conference scheduling is one remaining explanation.",
+   "pillar": "competition",
+   "question": "Were 2026 FBS non-conference games between teams of more unequal strength than in 2016-2024: mean absolute full-season ridge rating gap (penalty 1.0) in FBS-vs-FBS non-conference regular-season games, and the correlation between a team's own rating and its non-conference opponents' mean rating, 2025 excluded? Preregister; league level only.",
+   "relevance": "Tests non-conference scheduling as a source of more unequal 2026 schedules.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

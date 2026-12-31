@@ -147,6 +147,7 @@ accountability: 23, coaching: 10, competition: 16, economics: 1, history: 3, mat
 
 ## Queue (top 8)
 
+- Q-059 [competition, backlog]: Were 2026 FBS non-conference games between teams of more unequal strength than in 2016-2024: mean absolute full-season r
 - C-20261231T0412Z-Q-057-S1 [competition, backlog]: Did the spread of FBS conference-average strength (between-conference SD of mean ridge rating, FBS-vs-FBS regular season
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
