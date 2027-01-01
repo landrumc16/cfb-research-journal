@@ -1,0 +1,140 @@
+{
+ "cycle_id": "C-20270101T1608Z-Q-065",
+ "item_id": "Q-065",
+ "question": "Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS margin per game (schedule-unadjusted and ridge-adjusted) correlate with ratings fitted on weeks 10-14 only, compared with 2016-2024, 2025 excluded? Preregister; league level only.",
+ "pillar": "accountability",
+ "relevance": "Tests whether early games told less about later strength in 2026, one explanation for weaker season-to-date forecasts.",
+ "existing_knowledge": [
+  "C-20270101T0412Z-Q-063 (upheld): 2026 weekly rating changes were among the smallest of ten seasons.",
+  "C-20270101T1212Z-Q-063-S1 (qualified): full-season game noise relative to strength was inside the 2016-2024 range, its position depending on the rating penalty."
+ ],
+ "expected_value": "Shows whether early games said less about late-season strength in 2026, one candidate reason for weaker season-to-date forecasts.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data"
+ },
+ "completion_criteria": "Preregistered correlations computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular season, weeks 1-4 and 10-14, seasons 2016-2024 and 2026; 2025 never opened; league level only"
+ },
+ "preregistration": "research/autonomous/work/C-20270101T1608Z-Q-065/preregistration.md",
+ "hypothesis": "H: early results were less informative in 2026. Correlation across teams between weeks 1-4 ridge ratings and weeks 10-14 ridge ratings (penalty 1.0); supported if the 2026 CI upper bound is below the 2016-2024 minimum; contradicted if the 2026 point estimate is at or above it; inconclusive otherwise.",
+ "method": "early_info.py imports games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py, fits separate no-prior ridge ratings on weeks 1-4 and on weeks 10-14 games (penalty 1.0, home edge fitted), keeps teams with at least two FBS games in each window, correlates early ratings and early unadjusted margin per game with late ratings, bootstraps 2026 teams (2,000 reps, seed 20270101), and repeats at penalty 3.0.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Early 2026 results told less about late-season strength than in any season since 2016, but the gap is within sampling noise. Across 138 teams, weeks 1-4 ratings correlated 0.38 with ratings fitted on weeks 10-14 only (CI 0.24 to 0.51), against 0.42 to 0.58 in 2016-2024, so the preregistered rule gives inconclusive. Raw early margins (0.31) and penalty 3.0 (0.38) give the same lowest ranking.",
+ "claims": [
+  {
+   "text": "The correlation across teams between weeks 1-4 and weeks 10-14 ridge ratings (penalty 1.0) was 0.3765 in 2026 (138 teams; bootstrap CI 0.2384 to 0.5102), the lowest of ten seasons, against 0.4215 (2021) to 0.5768 (2020) in 2016-2024; because the interval includes the 2016-2024 minimum, the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-4 and 10-14, seasons 2016-2024 and 2026; 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.json",
+     "label": "D",
+     "stance": "for",
+     "note": "penalty_1.0, r_adjusted_2026, ci95_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "With unadjusted weeks 1-4 margin per game, the 2026 correlation was 0.3107 against 0.3618 to 0.6254 in 2016-2024; at penalty 3.0 the adjusted correlation was 0.3773 against 0.3942 to 0.5689; 2026 was lowest in both.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-4 and 10-14, seasons 2016-2024 and 2026; 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.json",
+     "label": "D",
+     "stance": "for",
+     "note": "penalty_1.0 r_unadjusted; penalty_3.0 r_adjusted"
+    }
+   ]
+  },
+  {
+   "text": "Whether the lower 2026 correlation reflects real in-season change in team strength or chance in a few early games is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-4 and 10-14, seasons 2016-2024 and 2026; 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not determined"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 is lowest on all three measures [D]."
+ ],
+ "evidence_against": [
+  "The 2026 interval includes 2021 (0.42) and 2023 (0.43) [D].",
+  "2020 keeps only 33 teams and is not comparable [D].",
+  "Late-window ratings are themselves noisy, which lowers every correlation; the bootstrap holds ratings fixed and so understates uncertainty [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.json",
+   "sha256": "de58998acf7edd9b3cbcf1146903bb57d0c7306c7d04c7f73ad2d0337d0e1b13",
+   "role": "output of early_info.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay); 2016-2024 files likewise"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the weaker early-late link in 2026 is concentrated among particular conference groups or team tiers (league-level follow-up)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Early 2026 results said less than usual about late-season strength, within normal variation",
+  "summary": "How teams rated on weeks 1-4 of 2026 matched how they rated on weeks 10-14 less closely than in any season from 2016 to 2024 (2025 not examined), but the difference is within sampling noise, so it is not yet established as a reason 2026 was harder to forecast.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-01T16:08:35+00:00",
+ "finished_at": "2027-01-01T16:55:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

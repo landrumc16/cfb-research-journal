@@ -1,0 +1,157 @@
+{
+ "penalty_1.0": {
+  "2016": {
+   "teams": 128,
+   "early_games": 194,
+   "late_games": 252,
+   "r_adjusted": 0.4237,
+   "r_unadjusted": 0.3963
+  },
+  "2017": {
+   "teams": 129,
+   "early_games": 197,
+   "late_games": 258,
+   "r_adjusted": 0.518,
+   "r_unadjusted": 0.4769
+  },
+  "2018": {
+   "teams": 129,
+   "early_games": 198,
+   "late_games": 260,
+   "r_adjusted": 0.5531,
+   "r_unadjusted": 0.5395
+  },
+  "2019": {
+   "teams": 129,
+   "early_games": 188,
+   "late_games": 268,
+   "r_adjusted": 0.576,
+   "r_unadjusted": 0.5241
+  },
+  "2020": {
+   "teams": 33,
+   "early_games": 61,
+   "late_games": 222,
+   "r_adjusted": 0.5768,
+   "r_unadjusted": 0.6254
+  },
+  "2021": {
+   "teams": 130,
+   "early_games": 205,
+   "late_games": 257,
+   "r_adjusted": 0.4215,
+   "r_unadjusted": 0.3618
+  },
+  "2022": {
+   "teams": 131,
+   "early_games": 210,
+   "late_games": 259,
+   "r_adjusted": 0.5064,
+   "r_unadjusted": 0.4909
+  },
+  "2023": {
+   "teams": 133,
+   "early_games": 216,
+   "late_games": 265,
+   "r_adjusted": 0.4278,
+   "r_unadjusted": 0.3949
+  },
+  "2024": {
+   "teams": 134,
+   "early_games": 194,
+   "late_games": 280,
+   "r_adjusted": 0.5396,
+   "r_unadjusted": 0.5026
+  },
+  "2026": {
+   "teams": 138,
+   "early_games": 215,
+   "late_games": 274,
+   "r_adjusted": 0.3765,
+   "r_unadjusted": 0.3107
+  }
+ },
+ "penalty_3.0": {
+  "2016": {
+   "teams": 128,
+   "early_games": 194,
+   "late_games": 252,
+   "r_adjusted": 0.3963,
+   "r_unadjusted": 0.3813
+  },
+  "2017": {
+   "teams": 129,
+   "early_games": 197,
+   "late_games": 258,
+   "r_adjusted": 0.4807,
+   "r_unadjusted": 0.4378
+  },
+  "2018": {
+   "teams": 129,
+   "early_games": 198,
+   "late_games": 260,
+   "r_adjusted": 0.545,
+   "r_unadjusted": 0.5331
+  },
+  "2019": {
+   "teams": 129,
+   "early_games": 188,
+   "late_games": 268,
+   "r_adjusted": 0.543,
+   "r_unadjusted": 0.4986
+  },
+  "2020": {
+   "teams": 33,
+   "early_games": 61,
+   "late_games": 222,
+   "r_adjusted": 0.5689,
+   "r_unadjusted": 0.5826
+  },
+  "2021": {
+   "teams": 130,
+   "early_games": 205,
+   "late_games": 257,
+   "r_adjusted": 0.3942,
+   "r_unadjusted": 0.3503
+  },
+  "2022": {
+   "teams": 131,
+   "early_games": 210,
+   "late_games": 259,
+   "r_adjusted": 0.4858,
+   "r_unadjusted": 0.4803
+  },
+  "2023": {
+   "teams": 133,
+   "early_games": 216,
+   "late_games": 265,
+   "r_adjusted": 0.4176,
+   "r_unadjusted": 0.3816
+  },
+  "2024": {
+   "teams": 134,
+   "early_games": 194,
+   "late_games": 280,
+   "r_adjusted": 0.5115,
+   "r_unadjusted": 0.4791
+  },
+  "2026": {
+   "teams": 138,
+   "early_games": 215,
+   "late_games": 274,
+   "r_adjusted": 0.3773,
+   "r_unadjusted": 0.3133
+  }
+ },
+ "r_adjusted_2026": 0.3765,
+ "ci95_2026": [
+  0.2384,
+  0.5102
+ ],
+ "range_2016_2024": [
+  0.4215,
+  0.5768
+ ],
+ "rank_2026_of_10_low_to_high": 1,
+ "preregistered_verdict": "inconclusive"
+}

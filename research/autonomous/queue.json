@@ -1487,7 +1487,7 @@
   },
   {
    "id": "Q-065",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20270101T0412Z-Q-063 and C-20270101T1212Z-Q-063-S1: 2026 ratings were stable and games not unusually noisy, yet season-to-date forecasts were weaker.",
    "pillar": "accountability",
@@ -1496,8 +1496,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-01T16:40Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20270101T1608Z-Q-065"
   },
   {
    "id": "Q-066",

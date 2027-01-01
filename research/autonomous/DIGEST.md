@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-01 16:14 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-01 16:15 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20270101T1608Z-Q-065 | accountability | Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS ma | inconclusive | researcher_finding |
 | C-20270101T1212Z-Q-063-S1 | accountability | Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0,  | contradicted | reviewed_with_qualifications |
 | C-20270101T0808Z-Q-064 | history | What share of 2026 FBS-vs-FBS regular-season games ended within one score (8 points or fewer), and within 3 po | inconclusive | researcher_finding |
 | C-20270101T0412Z-Q-063 | teams | Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 20 | contradicted | independently_reviewed |
@@ -114,6 +115,7 @@ Generated 2027-01-01 16:14 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20270101T1608Z-Q-065** (inconclusive, researcher_finding): Early 2026 results told less about late-season strength than in any season since 2016, but the gap is within sampling noise. Across 138 teams, weeks 1-4 ratings correlated 0.38 with ratings fitted on weeks 10-14 only (CI 0.24 to 0.51), against 0.42 to 0.58 in 2016-2024, so the preregistered rule gives inconclusive. Raw early margins (0.31) and penalty 3.0 (0.38) give the same lowest ranking.
 - **C-20270101T1212Z-Q-063-S1** (contradicted, reviewed_with_qualifications): 2026 FBS games were not noisier than usual relative to the gap between teams. Against full-season ratings fitted without each game, the spread of game results around expectation was 15.31 points in 2026, the second lowest of ten seasons (15.302 to 16.841 in 2016-2024), and relative to the spread of team strength it was 1.3336 (CI 1.2669 to 1.4025), inside the 2016-2024 range (1.1795 to 1.5085), so the preregistered rule gives contradicted. With ratings stable and games not unusually random, the weaker 2026 season-to-date forecasts remain unexplained.
 - **C-20270101T0808Z-Q-064** (inconclusive, researcher_finding): 2026 had the highest share of one-score FBS games of the seasons examined, but only barely, and not once lower scoring is allowed for. 40.6% of 774 games were decided by 8 points or fewer (CI 37.0% to 43.9%), against 34.8% to 40.3% in 2016-2024 (peak 2022). The interval overlaps 2022, so the preregistered rule gives inconclusive. With the threshold scaled to scoring, 2026 (36.6%) sits below 2022 (38.1%); games within 3 points (18.2%) were also below 2022 (19.1%).
 - **C-20270101T0412Z-Q-063** (contradicted, independently_reviewed): 2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.
@@ -125,11 +127,10 @@ Generated 2027-01-01 16:14 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261231T0412Z-Q-057** (contradicted, reviewed_with_qualifications): Realignment explains only a minority of the more unequal 2026 FBS schedules. For 129 teams in FBS both years (22 of which changed conference), giving each team its 2023 conference-mates but 2026 ratings recreated most of the 2023-to-2026 rise in schedule-strength variance: realignment's share of the rise was 0.136, 0.189 and 0.267 at rating penalties 0.01, 1 and 3, so the preregistered rule gives contradicted. Scaling by each season's spread of ratings (post hoc) gives 0.183 to 0.241. Most of the rise came from conferences pulling apart in strength or from non-conference scheduling, not from teams changing conference.
 - **C-20261231T0008Z-Q-058** (supported, independently_reviewed): The replay's week-by-week home-edge estimate goes wrong mostly early in the season. Replacing it with the average full-season edge of earlier seasons cut margin error by 0.115 points per game in weeks 5-8 (1,641 games) and by 0.020 in weeks 9-14 (2,487 games) over 2017-2024; the difference, -0.095 (CI -0.185 to -0.014), meets the preregistered rule, so the verdict is supported. The weekly estimate averaged 4.24 points at home sites in weeks 5-8 against 3.36 in weeks 9-14, while the fixed values ran 2.82 to 3.27. Confidence is low because 2024 contributes much of the difference (-0.39 in weeks 5-8) and the early gain was not larger in every season.
 - **C-20261230T2012Z-Q-056-S1** (supported, reviewed_with_qualifications): Whatever the size of the rise in FBS schedule inequality since 2023, it came almost entirely from conference games. The variance of schedule strength rose from 2023 to 2026 at every rating penalty (41.955, 16.473 and 5.142 squared points at penalties 0.01, 1 and 3), and the conference-opponent part accounted for 0.957, 0.973 and 0.997 of the rise, so the preregistered rule gives supported. Most of it had arrived by 2024, the first season after the largest conference moves (conference share 0.916 to 0.886); with the heaviest shrinkage, 2026 added little beyond 2024. Non-conference scheduling barely changed the spread.
-- **C-20261230T1608Z-Q-055-S1** (supported, independently_reviewed): The replay forecast margins better with a fixed home edge than with one re-estimated from each season's games so far. Fitted on 2016-2020, the best choice was to replace the in-season home edge entirely (lambda 0) with the 2016-2020 average full-season edge of 2.90 points; on 2,130 weeks 5-14 games of 2021-2024 that cut mean absolute margin error from 12.95 to 12.86 points (difference -0.086, joint CI -0.147 to -0.027), so the preregistered rule gives supported. The in-season edge it replaced averaged 3.99 points in the test seasons. Every degree of shrinkage helped, and in 2026 a fixed edge would have cut error by about 0.10 points.
 
 ## Research allocation
 
-accountability: 25, coaching: 10, competition: 19, economics: 1, history: 4, matchups: 14, personnel: 8, schemes: 8, teams: 16
+accountability: 26, coaching: 10, competition: 19, economics: 1, history: 4, matchups: 14, personnel: 8, schemes: 8, teams: 16
 
 ## Corrections and quarantine
 
@@ -137,7 +138,6 @@ accountability: 25, coaching: 10, competition: 19, economics: 1, history: 4, mat
 
 ## Unresolved questions
 
-- The causes of the wider 2026 schedule-strength spread.
 - Whether it persists in 2027.
 - Whether the production model's home edge is set in-season or fixed, and whether it overstates home advantage.
 - Realignment versus within-conference strength divergence as the source.
@@ -152,12 +152,12 @@ accountability: 25, coaching: 10, competition: 19, economics: 1, history: 4, mat
 - The source of weaker 2026 season-to-date predictability.
 - Whether the rise in one-score shares since 2021 is tied to clock-rule changes or parity; not tested.
 - The source of weaker 2026 season-to-date predictability (candidates: how early-season results in 2026 related to later ones, or schedule connectivity).
+- Whether the weaker early-late link in 2026 is concentrated among particular conference groups or team tiers (league-level follow-up).
 
 ## Queue (top 8)
 
-- Q-065 [accountability, backlog]: Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS margin per g
-- C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - Q-066 [competition, backlog]: Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 relate to t
+- C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner
 
