@@ -1,0 +1,16 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Overlay checked against production main before re-running (1,005 git-ignored files by blob hash; none stale). data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran volatility.py (python3 -I, repo root): volatility.json byte-identical (sha256 c4e73565...181c, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20270101T0412Z-Q-063/preregistration.md) is in commit f1fffdf3 (04:09:47Z), before the result commit b27c2ed2 (04:10:21Z).",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20270101T0412Z-Q-063/review_checks.py), penalty sensitivity (the finding's evidence_against notes other penalties were untested; the replay whose 2026 forecasts were weaker uses 3.0): the 2026 mean absolute weekly change was 2.293 at penalty 0.01 (2016-2024: 2.301 to 5.166; lowest), 1.649 at 1.0 (1.650 to 2.409; lowest) and 1.244 at 3.0 (1.230 to 1.652; third lowest). Relative to the season's rating SD it was 0.1565, 0.1437 and 0.1429, inside or at the bottom of the earlier ranges at every penalty. This reviewer's relative range at penalty 1.0 (0.1338 to 0.2265) differs slightly from the record's (0.1346 to 0.233), likely from a different SD basis; the conclusion is unchanged."
+ ],
+ "notes": "Upheld. The contradicted verdict reproduces and holds at all three rating penalties: 2026 weekly ratings were among the least volatile of the ten seasons. The publication says no more than the claims support; approved.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20270101T0412Z-Q-063",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2027-01-01T08:10:19.533027+00:00"
+}

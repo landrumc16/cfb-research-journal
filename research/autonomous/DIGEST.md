@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-01 04:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-01 08:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20270101T0412Z-Q-063 | teams | Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 20 | contradicted | researcher_finding |
+| C-20270101T0412Z-Q-063 | teams | Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 20 | contradicted | independently_reviewed |
 | C-20270101T0008Z-Q-062 | personnel | Did the between-conference spread of four-class blue-chip share (team-weighted SD of conference means, FBS con | inconclusive | researcher_finding |
 | C-20261231T2012Z-Q-060 | competition | Is the 2024-2026 rise in between-conference strength spread explained by membership composition: recompute 202 | inconclusive | reviewed_with_qualifications |
 | C-20261231T1608Z-Q-061 | accountability | Out of sample (train 2019-2021, test 2022-2024 regular season, weeks 8-14), does a combined adjustment (fixed  | inconclusive | independently_reviewed |
@@ -112,7 +112,7 @@ Generated 2027-01-01 04:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20270101T0412Z-Q-063** (contradicted, researcher_finding): 2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.
+- **C-20270101T0412Z-Q-063** (contradicted, independently_reviewed): 2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.
 - **C-20270101T0008Z-Q-062** (inconclusive, researcher_finding): FBS conferences were further apart in recruited talent in 2026 than in any season from 2019, but not clearly beyond the usual range, and the talent gap does not track the gap in on-field strength. The spread of conference-average four-class blue-chip share narrowed from 13.3 percentage points in 2019 to 10.4 in 2023, was 11.4 in 2024 and 14.4 in 2026 (CI 11.9 to 17.3). Because 2024 stayed below the 2019-2023 maximum and the 2026 interval overlaps it, the preregistered rule gives inconclusive. Across the seven seasons, talent spread and rating spread were unrelated (correlation -0.11).
 - **C-20261231T2012Z-Q-060** (inconclusive, reviewed_with_qualifications): Conference moves were not the main reason FBS conferences grew further apart from 2023 to 2026; changes in team strength were, except under one setting. Among 129 teams in FBS conferences both years (22 of which moved), membership composition accounted for 0.104, 0.134 and 0.17 of the rise in between-conference variance at rating penalties 0.01, 1 and 3 when 2026 ratings are held fixed, and 0.038, 0.179 and 0.561 when 2023 ratings are held fixed. Five of the six shares are below 0.2, but the sixth exceeds 0.5, so the preregistered rule gives inconclusive.
 - **C-20261231T1608Z-Q-061** (inconclusive, independently_reviewed): Late in the season the talent adjustment does nearly all the work, and adding a fixed home edge contributes little. On 1,064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error by 0.089 points (CI 0.026 to 0.161), a fixed home edge by 0.012 (CI -0.036 to 0.073), and both together by 0.104 (CI 0.033 to 0.180). The combination's extra 0.014 over talent alone (CI -0.081 to +0.030) is not distinguishable from zero, so the preregistered rule gives inconclusive. This matches the earlier finding that a fixed home edge helps mainly in weeks 5-8.
