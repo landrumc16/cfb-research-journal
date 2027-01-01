@@ -1509,7 +1509,9 @@
    "relevance": "Schedule connectivity determines how well early ratings can compare conferences; thin early links would explain weaker early forecasts.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2027-01-01T20:10:11Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   }
  ]
 }
