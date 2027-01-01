@@ -1445,7 +1445,7 @@
   },
   {
    "id": "Q-063",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2026-12-31: 2026 season-to-date ratings forecast poorly, but no cycle measured how much weekly ratings moved.",
    "pillar": "teams",
@@ -1454,8 +1454,20 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-01T04:09:47Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20270101T0412Z-Q-063"
+  },
+  {
+   "pillar": "accountability",
+   "question": "Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0, leave-one-game-out), FBS-vs-FBS regular season, relative to the SD of ratings, compared with 2016-2024, 2025 excluded? Preregister; league level only.",
+   "relevance": "Stable ratings with weaker forecasts point to noisier games; this tests that directly.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20270101T0412Z-Q-063-S1",
+   "status": "backlog",
+   "origin": "C-20270101T0412Z-Q-063",
+   "depth": 1
   }
  ]
 }

@@ -1,0 +1,190 @@
+{
+ "cycle_id": "C-20270101T0412Z-Q-063",
+ "item_id": "Q-063",
+ "question": "Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 2026 than in 2016-2024: mean absolute change in team rating per week, weeks 5-14, regular season, 2025 excluded? Preregister; league level only.",
+ "pillar": "teams",
+ "relevance": "Unusually volatile weekly ratings would explain weaker 2026 season-to-date forecasts.",
+ "existing_knowledge": [
+  "C-20261228T1212Z-Q-044-S1 (upheld): confident 2026 replay forecasts failed more often than in earlier seasons.",
+  "Desk B review of C-20261228T1608Z-Q-046: first-half ratings predicted second-half margins worst in 2026."
+ ],
+ "expected_value": "Rules in or out rating instability as the reason 2026 forecasts were weaker.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "2026 mean weekly rating change with week-block CI compared with 2016-2024 under the preregistered rule; relative and half-season values reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); weekly ratings for weeks 5-15; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: 2026 weekly ratings were more volatile. V = mean absolute week-to-week change in ridge ratings (penalty 1.0) for teams that played in the week, transitions from weeks 5 to 14; supported if the 2026 CI lower bound exceeds the 2016-2024 maximum; contradicted if the 2026 point estimate is at or below it; inconclusive otherwise.",
+ "method": "volatility.py imports games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py (not its output), fits ridge ratings on all FBS-vs-FBS games before each week 5-15 of each season, and averages absolute rating changes across transitions for teams that played that week; bootstrap over the ten weekly transitions (2,000 reps, seed 20270101). No team names are written.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.",
+ "claims": [
+  {
+   "text": "The mean absolute week-to-week change in FBS ridge ratings (penalty 1.0) for teams playing that week, weeks 5-14, was 1.649 points in 2026 (1118 team-weeks; week-block CI 1.331 to 1.999) against 1.65 (2022) to 2.409 (2020) in 2016-2024; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); weekly ratings for weeks 5-15; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0412Z-Q-063/volatility.json",
+     "label": "D",
+     "stance": "for",
+     "note": "V_2026, ci95_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Relative to the SD of end-of-season ratings, the 2026 value was 0.1437 against 0.1346 to 0.233; changes were 2.061 in weeks 5-9 and 1.221 in weeks 10-14.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); weekly ratings for weeks 5-15; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0412Z-Q-063/volatility.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.2026"
+    }
+   ]
+  },
+  {
+   "text": "Why 2026 season-to-date forecasts were weaker, given stable ratings, remains unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); weekly ratings for weeks 5-15; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0412Z-Q-063/volatility.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "Stable ratings can coexist with unpredictable results if game-level noise rose; residual spread was not tested here [I].",
+  "Ratings shrunk at penalty 1.0 change less by construction; other penalties were not tested [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270101T0412Z-Q-063/volatility.json",
+   "sha256": "c4e73565798c7d18fa793ebb9883e6d817522db0c341003f04e9b99c1b49d181",
+   "role": "output of volatility.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270101T0412Z-Q-063/volatility.py"
+ ],
+ "usage": {
+  "minutes": 1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The source of weaker 2026 season-to-date predictability."
+ ],
+ "secondary_questions": [
+  {
+   "pillar": "accountability",
+   "question": "Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0, leave-one-game-out), FBS-vs-FBS regular season, relative to the SD of ratings, compared with 2016-2024, 2025 excluded? Preregister; league level only.",
+   "relevance": "Stable ratings with weaker forecasts point to noisier games; this tests that directly.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "2026 FBS ratings did not swing more from week to week than in earlier seasons",
+  "summary": "In a replay model updated every week, 2026 team ratings moved by about 1.6 points a week on average, the least of the seasons from 2016 to 2024 and 2026 (2025 not examined), and an ordinary amount relative to the spread of teams. So unstable ratings do not explain why 2026 results were harder to forecast. This concerns a replay model, not the site's forecasts.",
+  "categories": [
+   "accountability",
+   "trajectory"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-01T04:09:47Z",
+ "finished_at": "2027-01-01T04:10:21Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

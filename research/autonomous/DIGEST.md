@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-01 04:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-01 04:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20270101T0412Z-Q-063 | teams | Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 20 | contradicted | researcher_finding |
 | C-20270101T0008Z-Q-062 | personnel | Did the between-conference spread of four-class blue-chip share (team-weighted SD of conference means, FBS con | inconclusive | researcher_finding |
 | C-20261231T2012Z-Q-060 | competition | Is the 2024-2026 rise in between-conference strength spread explained by membership composition: recompute 202 | inconclusive | reviewed_with_qualifications |
 | C-20261231T1608Z-Q-061 | accountability | Out of sample (train 2019-2021, test 2022-2024 regular season, weeks 8-14), does a combined adjustment (fixed  | inconclusive | independently_reviewed |
@@ -111,6 +112,7 @@ Generated 2027-01-01 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20270101T0412Z-Q-063** (contradicted, researcher_finding): 2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.
 - **C-20270101T0008Z-Q-062** (inconclusive, researcher_finding): FBS conferences were further apart in recruited talent in 2026 than in any season from 2019, but not clearly beyond the usual range, and the talent gap does not track the gap in on-field strength. The spread of conference-average four-class blue-chip share narrowed from 13.3 percentage points in 2019 to 10.4 in 2023, was 11.4 in 2024 and 14.4 in 2026 (CI 11.9 to 17.3). Because 2024 stayed below the 2019-2023 maximum and the 2026 interval overlaps it, the preregistered rule gives inconclusive. Across the seven seasons, talent spread and rating spread were unrelated (correlation -0.11).
 - **C-20261231T2012Z-Q-060** (inconclusive, reviewed_with_qualifications): Conference moves were not the main reason FBS conferences grew further apart from 2023 to 2026; changes in team strength were, except under one setting. Among 129 teams in FBS conferences both years (22 of which moved), membership composition accounted for 0.104, 0.134 and 0.17 of the rise in between-conference variance at rating penalties 0.01, 1 and 3 when 2026 ratings are held fixed, and 0.038, 0.179 and 0.561 when 2023 ratings are held fixed. Five of the six shares are below 0.2, but the sixth exceeds 0.5, so the preregistered rule gives inconclusive.
 - **C-20261231T1608Z-Q-061** (inconclusive, independently_reviewed): Late in the season the talent adjustment does nearly all the work, and adding a fixed home edge contributes little. On 1,064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error by 0.089 points (CI 0.026 to 0.161), a fixed home edge by 0.012 (CI -0.036 to 0.073), and both together by 0.104 (CI 0.033 to 0.180). The combination's extra 0.014 over talent alone (CI -0.081 to +0.030) is not distinguishable from zero, so the preregistered rule gives inconclusive. This matches the earlier finding that a fixed home edge helps mainly in weeks 5-8.
@@ -122,11 +124,10 @@ Generated 2027-01-01 04:09 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261230T1608Z-Q-055-S1** (supported, independently_reviewed): The replay forecast margins better with a fixed home edge than with one re-estimated from each season's games so far. Fitted on 2016-2020, the best choice was to replace the in-season home edge entirely (lambda 0) with the 2016-2020 average full-season edge of 2.90 points; on 2,130 weeks 5-14 games of 2021-2024 that cut mean absolute margin error from 12.95 to 12.86 points (difference -0.086, joint CI -0.147 to -0.027), so the preregistered rule gives supported. The in-season edge it replaced averaged 3.99 points in the test seasons. Every degree of shrinkage helped, and in 2026 a fixed edge would have cut error by about 0.10 points.
 - **C-20261230T1212Z-Q-056** (supported, reviewed_with_qualifications): FBS schedules were far more unequal in 2026 than in any season from 2016 to 2024. The spread of schedule strength across teams (SD of the average opponent rating) was 9.267 points in 2026 (CI 8.592 to 11.809) against 6.158 to 7.932 before, so the preregistered rule gives supported. Relative to the spread of team strength it was also the widest (0.632 against 0.457 to 0.559), and 94% of it lay between conferences, the highest share. It had already risen in 2024 (7.767, from 6.627 in 2023). This helps explain why raw, schedule-blind 2026 measures differ so much from adjusted ones.
 - **C-20261230T0808Z-Q-055** (contradicted, independently_reviewed): 2026 home favourites did not fall short of the replay's forecasts by more than in earlier seasons, though they came close. Home teams forecast to win by 10 or more finished 2.74 points below the forecast on average (193 games; CI -5.23 to -0.23), against -3.11 to +2.81 in 2016-2024 (2022 lowest), so the preregistered rule gives contradicted. They won 76.7% of these games, the lowest of the ten seasons (79.8% to 88.5%). The replay's in-season home edge ran 1.29 points above the full-season figure in 2026, a gap in the usual range (-0.45 to 1.58), and road favourites beat the forecast in 8 of 9 earlier seasons as well as 2026: an in-season home edge set slightly too high is a general feature of this replay, not something specific to 2026.
-- **C-20261230T0412Z-Q-054** (supported, independently_reviewed): Recruiting talent adds more to stale ratings, but it still helps up-to-date ones late in the season. On the same 1064 weeks 8-14 games of 2022-2024 (fitted on 2019-2021), the blue-chip gap cut mean absolute margin error by 0.2041 points with ratings frozen after week 7 (CI 0.1179 to 0.2978) and by 0.0892 with ratings updated every week (CI 0.0228 to 0.1636); the difference, -0.1149 (CI -0.1814 to -0.0537), meets the preregistered rule, so the verdict is supported. Weekly ratings were the better base (12.91 against 13.459 points).
 
 ## Research allocation
 
-accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, matchups: 14, personnel: 8, schemes: 8, teams: 15
+accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, matchups: 14, personnel: 8, schemes: 8, teams: 16
 
 ## Corrections and quarantine
 
@@ -134,7 +135,6 @@ accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, mat
 
 ## Unresolved questions
 
-- Why 2026 was hard to predict despite the most reliable early ratings of the ten seasons.
 - Why the weekly gain differs between this ridge (penalty 1.0) and the earlier replay (penalty 3.0).
 - Whether a smaller in-season home edge would improve the replay across seasons (it overstates the edge in most seasons).
 - The causes of the wider 2026 schedule-strength spread.
@@ -149,11 +149,12 @@ accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, mat
 - Combined value of the two adjustments in weeks 5-8.
 - Sources of within-conference strength change since 2023.
 - Whether conference talent spread predicts future rating spread (lagged), which seven seasons cannot test well.
+- The source of weaker 2026 season-to-date predictability.
 
 ## Queue (top 8)
 
-- Q-063 [teams, backlog]: Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 2026 than in
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- C-20270101T0412Z-Q-063-S1 [accountability, backlog]: Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0, leave-one-
 
 ## Escalations for the owner
 
