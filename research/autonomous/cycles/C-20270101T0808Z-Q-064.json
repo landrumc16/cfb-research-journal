@@ -1,0 +1,153 @@
+{
+ "cycle_id": "C-20270101T0808Z-Q-064",
+ "item_id": "Q-064",
+ "question": "What share of 2026 FBS-vs-FBS regular-season games ended within one score (8 points or fewer), and within 3 points, compared with each regular season 2016-2024, restricting every season to weeks 1-14, 2025 excluded? Preregister; note that one-score frequency depends on scoring levels.",
+ "pillar": "history",
+ "relevance": "A direct, fan-readable measure of how close 2026 games were.",
+ "existing_knowledge": [
+  "Several filed findings report narrower 2026 margins associated with lower scoring; one-score games had not been counted directly."
+ ],
+ "expected_value": "Gives a plain count-based measure of close games and separates it from the scoring level.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data"
+ },
+ "completion_criteria": "Preregistered shares computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS vs FBS regular season, weeks 1-14, seasons 2016-2024 and 2026; 2025 never opened; postseason excluded; league level only"
+ },
+ "preregistration": "research/autonomous/work/C-20270101T0808Z-Q-064/preregistration.md",
+ "hypothesis": "H: 2026 had more one-score games. Supported if the 2026 CI lower bound exceeds the 2016-2024 maximum share within 8 points; contradicted if the 2026 point estimate is at or below that maximum; inconclusive otherwise.",
+ "method": "close_games.py keeps one row per FBS-vs-FBS regular-season game in weeks 1-14 (home row, or alphabetically first team at neutral sites), computes the share with |margin| <= 8 and <= 3 per season, bootstraps 2026 games (2,000 reps, seed 20270101), and as a secondary scales the 8-point threshold by each season's points per team-game relative to the 2016-2024 mean (27.80).",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "2026 had the highest share of one-score FBS games of the seasons examined, but only barely, and not once lower scoring is allowed for. 40.6% of 774 games were decided by 8 points or fewer (CI 37.0% to 43.9%), against 34.8% to 40.3% in 2016-2024 (peak 2022). The interval overlaps 2022, so the preregistered rule gives inconclusive. With the threshold scaled to scoring, 2026 (36.6%) sits below 2022 (38.1%); games within 3 points (18.2%) were also below 2022 (19.1%).",
+ "claims": [
+  {
+   "text": "Share of FBS-vs-FBS regular-season games (weeks 1-14) decided by 8 or fewer points: 2016 0.364, 2017 0.357, 2018 0.348, 2019 0.356, 2020 0.354, 2021 0.376, 2022 0.403, 2023 0.374, 2024 0.384, 2026 0.406 (774 games, bootstrap CI 0.370 to 0.439); because the interval includes the 2016-2024 maximum of 0.403, the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-14, seasons 2016-2024 and 2026; 2025 never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0808Z-Q-064/close_games.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season share_le8, ci95_2026, max_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Share decided by 3 or fewer points was 0.182 in 2026, below 2022 (0.191) and within the 2016-2024 range 0.143 to 0.191.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-14, seasons 2016-2024 and 2026; 2025 never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0808Z-Q-064/close_games.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season share_le3"
+    }
+   ]
+  },
+  {
+   "text": "Points per team-game were 26.0 in 2026, the lowest of the seasons examined (2016-2024 mean 27.8); with the one-score threshold scaled by scoring (7.48 points in 2026), the 2026 share was 0.366, below 2022 (0.381) and close to 2016 (0.364).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-14, seasons 2016-2024 and 2026; 2025 never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0808Z-Q-064/close_games.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season points_per_team_game, scaled_threshold, share_le_scaled"
+    }
+   ]
+  },
+  {
+   "text": "Overtime games are not separately identified, so whether the 2026 one-score share reflects more overtime games is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS vs FBS regular season, weeks 1-14, seasons 2016-2024 and 2026; 2025 never opened; postseason excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T0808Z-Q-064/close_games.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not computed"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 has the highest share within 8 points of the ten seasons [D].",
+  "Shares rose from about 0.35-0.36 in 2016-2020 to 0.37-0.41 from 2021 [D]."
+ ],
+ "evidence_against": [
+  "The 2026 interval overlaps the 2022 share [D].",
+  "Scaled to scoring, 2026 is not the highest; lower scoring mechanically compresses margins [D].",
+  "The scaled threshold is continuous while margins are whole numbers, so the scaled share moves in steps [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270101T0808Z-Q-064/close_games.json",
+   "sha256": "8473ce09c041b3bb39cb7da1037717d8c29671352561577ce3a4cb6d6b29fea3",
+   "role": "output of close_games.py"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay); 2016-2024 files likewise"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270101T0808Z-Q-064/close_games.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the rise in one-score shares since 2021 is tied to clock-rule changes or parity; not tested."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "2026 had the most one-score FBS games since 2016, but only barely",
+  "summary": "About 41% of 2026 FBS-vs-FBS regular-season games were decided by 8 points or fewer, slightly above the previous high of 40% in 2022 (2025 not examined) and well within sampling noise. Scoring was lower in 2026; allowing for that, the close-game share was below 2022.",
+  "categories": [
+   "history",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-01T08:08:49+00:00",
+ "finished_at": "2027-01-01T08:55:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

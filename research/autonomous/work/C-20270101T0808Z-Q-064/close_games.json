@@ -1,0 +1,96 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 718,
+   "share_le8": 0.3635,
+   "share_le3": 0.149,
+   "points_per_team_game": 29.094,
+   "scaled_threshold": 8.373,
+   "share_le_scaled": 0.3635
+  },
+  "2017": {
+   "games": 735,
+   "share_le8": 0.3565,
+   "share_le3": 0.1524,
+   "points_per_team_game": 27.923,
+   "scaled_threshold": 8.036,
+   "share_le_scaled": 0.3565
+  },
+  "2018": {
+   "games": 732,
+   "share_le8": 0.3484,
+   "share_le3": 0.1434,
+   "points_per_team_game": 28.378,
+   "scaled_threshold": 8.167,
+   "share_le_scaled": 0.3484
+  },
+  "2019": {
+   "games": 723,
+   "share_le8": 0.3555,
+   "share_le3": 0.1618,
+   "points_per_team_game": 27.915,
+   "scaled_threshold": 8.034,
+   "share_le_scaled": 0.3555
+  },
+  "2020": {
+   "games": 452,
+   "share_le8": 0.354,
+   "share_le3": 0.1681,
+   "points_per_team_game": 28.671,
+   "scaled_threshold": 8.251,
+   "share_le_scaled": 0.354
+  },
+  "2021": {
+   "games": 731,
+   "share_le8": 0.3762,
+   "share_le3": 0.1587,
+   "points_per_team_game": 27.49,
+   "scaled_threshold": 7.911,
+   "share_le_scaled": 0.3434
+  },
+  "2022": {
+   "games": 733,
+   "share_le8": 0.4025,
+   "share_le3": 0.191,
+   "points_per_team_game": 27.181,
+   "scaled_threshold": 7.822,
+   "share_le_scaled": 0.3806
+  },
+  "2023": {
+   "games": 749,
+   "share_le8": 0.3738,
+   "share_le3": 0.1709,
+   "points_per_team_game": 26.719,
+   "scaled_threshold": 7.69,
+   "share_le_scaled": 0.3391
+  },
+  "2024": {
+   "games": 742,
+   "share_le8": 0.3841,
+   "share_le3": 0.1563,
+   "points_per_team_game": 26.81,
+   "scaled_threshold": 7.716,
+   "share_le_scaled": 0.345
+  },
+  "2026": {
+   "games": 774,
+   "share_le8": 0.4057,
+   "share_le3": 0.1822,
+   "points_per_team_game": 25.997,
+   "scaled_threshold": 7.482,
+   "share_le_scaled": 0.3656
+  }
+ },
+ "ppg_mean_2016_2024": 27.798,
+ "share_le8_2026": 0.4057,
+ "ci95_2026": [
+  0.3695,
+  0.4393
+ ],
+ "max_2016_2024": 0.4025,
+ "range_2016_2024": [
+  0.3484,
+  0.4025
+ ],
+ "preregistered_verdict": "inconclusive"
+}

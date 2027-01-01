@@ -1471,7 +1471,7 @@
   },
   {
    "id": "Q-064",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk B queue generation 2027-01-01: several findings show narrower 2026 margins driven by lower scoring; one-score games were not counted directly.",
    "pillar": "history",
@@ -1480,8 +1480,8 @@
    "value": 1,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-01T08:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20270101T0808Z-Q-064"
   }
  ]
 }
