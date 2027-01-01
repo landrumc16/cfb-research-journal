@@ -1,0 +1,22 @@
+{"outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main before re-running (1,003 git-ignored files by blob hash); six stale copies (postseason and season report files, four journal prototype pages; none an input) refreshed. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran composition.py (python3 -I, repo root): composition.json byte-identical (sha256 6ebb6f26...b8e8, matching the record); git status clean afterwards.",
+  "Preregistration (work/C-20261231T2012Z-Q-060/preregistration.md) is in commit cb6970e0 (20:10:12Z), before the result commit 9a2233db (20:10:54Z); both orders were preregistered, following the review of C-20261231T0412Z-Q-057.",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Contrary check (research/autonomous/work/review-C-20261231T2012Z-Q-060/review_checks.py), sampling uncertainty: a game bootstrap within 2023 and 2026 with refitting (1,000 reps) gives the 2023-to-2026 rise in between-conference variance a CI of -4.658 to +36.998 at penalty 1.0 (positive in 94.2% of reps) and -3.906 to +13.576 at 3.0 (86.1%). Composition shares in those reps range widely: order A -0.015 to 1.140 and order B -0.067 to 1.281 at penalty 1.0; -0.233 to 1.893 and 0.149 to 6.554 at 3.0."
+ ],
+ "notes": "Qualified. The arithmetic reproduces and the inconclusive verdict follows the preregistered rule. But the summary's lead, 'conference moves were not the main reason ... changes in team strength were', is not supported once sampling uncertainty is counted: the rise itself is not clearly beyond noise, and the composition share's intervals span most of the possible range in both orders. Publication revised.",
+ "corrections": [
+  "Summary lead: replace with 'the split between conference moves and strength changes is not determined'; the rise's CI includes zero at penalties 1.0 and 3.0 and the composition shares' CIs run from about 0 to above 1 [D, review_checks.json].",
+  "Add to evidence_against: game-bootstrap uncertainty of the rise and of both shares [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Whether conference moves or strength changes drove FBS conferences apart, 2023-2026, is not determined",
+  "summary": "The gap between stronger and weaker FBS conferences looked wider in 2026 than in 2023 (2025 not examined), but the change is within sampling uncertainty. Point estimates credit conference moves with less than a fifth of it under most settings, yet the uncertainty is wide enough that moves could explain little or all of it.",
+  "categories": ["matchup", "history"],
+  "teams": [],
+  "season": 2026
+ }
+}
