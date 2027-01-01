@@ -1468,6 +1468,18 @@
    "status": "backlog",
    "origin": "C-20270101T0412Z-Q-063",
    "depth": 1
+  },
+  {
+   "id": "Q-064",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk B queue generation 2027-01-01: several findings show narrower 2026 margins driven by lower scoring; one-score games were not counted directly.",
+   "pillar": "history",
+   "question": "What share of 2026 FBS-vs-FBS regular-season games ended within one score (8 points or fewer), and within 3 points, compared with each regular season 2016-2024, restricting every season to weeks 1-14, 2025 excluded? Preregister; note that one-score frequency depends on scoring levels.",
+   "relevance": "A direct, fan-readable measure of how close 2026 games were.",
+   "value": 1,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

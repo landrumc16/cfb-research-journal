@@ -153,6 +153,7 @@ accountability: 24, coaching: 10, competition: 19, economics: 1, history: 3, mat
 
 ## Queue (top 8)
 
+- Q-064 [history, backlog]: What share of 2026 FBS-vs-FBS regular-season games ended within one score (8 points or fewer), and within 3 points, comp
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20270101T0412Z-Q-063-S1 [accountability, backlog]: Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0, leave-one-
 
