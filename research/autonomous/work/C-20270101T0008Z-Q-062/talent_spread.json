@@ -1,0 +1,66 @@
+{
+ "by_season": {
+  "2019": {
+   "sd_conf_mean_blue4": 13.335,
+   "conferences": 10,
+   "teams": 122,
+   "teams_missing_blue4": 2
+  },
+  "2020": {
+   "sd_conf_mean_blue4": 13.24,
+   "conferences": 10,
+   "teams": 123,
+   "teams_missing_blue4": 0
+  },
+  "2021": {
+   "sd_conf_mean_blue4": 12.577,
+   "conferences": 10,
+   "teams": 122,
+   "teams_missing_blue4": 1
+  },
+  "2022": {
+   "sd_conf_mean_blue4": 11.447,
+   "conferences": 10,
+   "teams": 122,
+   "teams_missing_blue4": 2
+  },
+  "2023": {
+   "sd_conf_mean_blue4": 10.449,
+   "conferences": 9,
+   "teams": 118,
+   "teams_missing_blue4": 4
+  },
+  "2024": {
+   "sd_conf_mean_blue4": 11.389,
+   "conferences": 8,
+   "teams": 118,
+   "teams_missing_blue4": 4
+  },
+  "2026": {
+   "sd_conf_mean_blue4": 14.379,
+   "conferences": 9,
+   "teams": 124,
+   "teams_missing_blue4": 5
+  }
+ },
+ "max_2019_2023": 13.335,
+ "ci95_2026": [
+  11.932,
+  17.268
+ ],
+ "ci95_2024": [
+  9.305,
+  13.808
+ ],
+ "preregistered_verdict": "inconclusive",
+ "corr_talent_spread_vs_rating_spread_7_seasons": -0.114,
+ "rating_spread_pen1_corrected": {
+  "2019": 6.49,
+  "2020": 2.171,
+  "2021": 5.556,
+  "2022": 6.901,
+  "2023": 6.163,
+  "2024": 7.399,
+  "2026": 7.848
+ }
+}

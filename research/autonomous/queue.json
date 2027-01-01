@@ -1431,7 +1431,7 @@
   },
   {
    "id": "Q-062",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261231T2012Z-Q-060: FBS conferences grew apart from 2023 to 2026 mostly through team strength changes rather than membership moves.",
    "pillar": "personnel",
@@ -1440,8 +1440,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-01T00:30Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20270101T0008Z-Q-062"
   },
   {
    "id": "Q-063",
