@@ -1,0 +1,27 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran close_games.py: close_games.json reproduces byte-for-byte (sha256 8473ce09...fea3).",
+  "Preregistration commit 8a4aab30457 (08:10:33Z) precedes filing commit 17a432858c7 (08:12:19Z).",
+  "Subjects are league-level (all FBS-vs-FBS regular-season games); no team or person grounding needed. Input is the public production overlay research/v8/team-games; 2025 is never opened (assert in script and in review.py).",
+  "Dedup check (review.py): an unordered team-pair plus week dedup gives the same game counts as the site rule in every season (e.g. 774 in 2026, 733 in 2022), so no game is dropped or double-counted.",
+  "Contrary checks (review.py, seed 20270102): 2026 minus 2022 share within 8 points is +0.003 (bootstrap CI -0.048 to +0.052). Within 7 points 2026 ranks 2nd (0.366 vs 2022 0.381). Within 16 points 2026 is highest (0.594 vs 0.588). Median margin 13 ties 2022-2024.",
+  "Evidence labels: all statistical claims are D with script and hashed output; the overtime claim is correctly U."
+ ],
+ "notes": "The preregistered inconclusive verdict and every reported number reproduce. The contrary checks support the record's own caveat: whether 2026 ranks first depends on the threshold (first at 8 and 16 points, second at 7 and 3 points, below 2022 when scaled to scoring), and 2026 is indistinguishable from 2022. The publication headline says 'most since 2016', which implies 2025 was compared; it was not. Revised to name the seasons examined and the tie with 2022.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026's share of one-score FBS games was level with 2022, the high among seasons since 2016 (2025 excluded)",
+  "summary": "About 41% of 2026 FBS-vs-FBS regular-season games were decided by 8 points or fewer, level with 2022 (40%) and within sampling noise; 2025 was not examined. Whether 2026 ranks first depends on the cutoff: it is second at 7 or 3 points, and below 2022 once its lower scoring is allowed for.",
+  "categories": [
+   "history",
+   "matchup"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20270101T0808Z-Q-064",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2027-01-01T20:09:26.273900+00:00"
+}

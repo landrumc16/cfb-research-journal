@@ -1,0 +1,101 @@
+{
+ "by_season": {
+  "2016": {
+   "games_pair_dedup": 718,
+   "games_site_rule": 718,
+   "team_rows": 1436,
+   "share_le7": 0.3496,
+   "share_le8": 0.3635,
+   "share_le16": 0.5446,
+   "median_margin": 14.0
+  },
+  "2017": {
+   "games_pair_dedup": 735,
+   "games_site_rule": 735,
+   "team_rows": 1470,
+   "share_le7": 0.3252,
+   "share_le8": 0.3565,
+   "share_le16": 0.5361,
+   "median_margin": 14.0
+  },
+  "2018": {
+   "games_pair_dedup": 732,
+   "games_site_rule": 732,
+   "team_rows": 1464,
+   "share_le7": 0.3156,
+   "share_le8": 0.3484,
+   "share_le16": 0.5342,
+   "median_margin": 15.0
+  },
+  "2019": {
+   "games_pair_dedup": 723,
+   "games_site_rule": 723,
+   "team_rows": 1446,
+   "share_le7": 0.3389,
+   "share_le8": 0.3555,
+   "share_le16": 0.538,
+   "median_margin": 14.0
+  },
+  "2020": {
+   "games_pair_dedup": 452,
+   "games_site_rule": 452,
+   "team_rows": 904,
+   "share_le7": 0.3341,
+   "share_le8": 0.354,
+   "share_le16": 0.5509,
+   "median_margin": 14.0
+  },
+  "2021": {
+   "games_pair_dedup": 731,
+   "games_site_rule": 731,
+   "team_rows": 1462,
+   "share_le7": 0.3434,
+   "share_le8": 0.3762,
+   "share_le16": 0.5568,
+   "median_margin": 14.0
+  },
+  "2022": {
+   "games_pair_dedup": 733,
+   "games_site_rule": 733,
+   "team_rows": 1466,
+   "share_le7": 0.3806,
+   "share_le8": 0.4025,
+   "share_le16": 0.588,
+   "median_margin": 13.0
+  },
+  "2023": {
+   "games_pair_dedup": 749,
+   "games_site_rule": 749,
+   "team_rows": 1498,
+   "share_le7": 0.3391,
+   "share_le8": 0.3738,
+   "share_le16": 0.5794,
+   "median_margin": 13.0
+  },
+  "2024": {
+   "games_pair_dedup": 742,
+   "games_site_rule": 742,
+   "team_rows": 1484,
+   "share_le7": 0.345,
+   "share_le8": 0.3841,
+   "share_le16": 0.5755,
+   "median_margin": 13.0
+  },
+  "2026": {
+   "games_pair_dedup": 774,
+   "games_site_rule": 774,
+   "team_rows": 1548,
+   "share_le7": 0.3656,
+   "share_le8": 0.4057,
+   "share_le16": 0.5943,
+   "median_margin": 13.0
+  }
+ },
+ "diff_2026_minus_2022_le8": 0.0032,
+ "diff_ci95": [
+  -0.0477,
+  0.0515
+ ],
+ "rank_2026_le7": 2,
+ "rank_2026_median_margin_smallest": 4
+}
