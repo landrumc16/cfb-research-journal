@@ -1,0 +1,181 @@
+{
+ "cycle_id": "C-20270101T1212Z-Q-063-S1",
+ "item_id": "C-20270101T0412Z-Q-063-S1",
+ "question": "Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0, leave-one-game-out), FBS-vs-FBS regular season, relative to the SD of ratings, compared with 2016-2024, 2025 excluded? Preregister; league level only.",
+ "pillar": "accountability",
+ "relevance": "Stable ratings with weaker forecasts point to noisier games; this tests that directly.",
+ "existing_knowledge": [
+  "C-20270101T0412Z-Q-063 (desk B; upheld by desk A): 2026 weekly ratings moved least of ten seasons.",
+  "C-20261228T1212Z-Q-044-S1 (upheld): 2026 season-to-date replay forecasts were the least accurate after difficulty standardisation."
+ ],
+ "expected_value": "Rules in or out game-level randomness as the reason 2026 was hard to forecast.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "2026 noise ratio with bootstrap CI compared with 2016-2024 under the preregistered rule; raw residual and rating SDs reported.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: 2026 games were noisier relative to strength. N = SD of leave-one-game-out ridge residuals / SD of full-season ratings (penalty 1.0); supported if the 2026 CI lower bound exceeds the 2016-2024 maximum; contradicted if the 2026 point estimate is at or below it; inconclusive otherwise.",
+ "method": "noise.py imports games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py (not its output), fits full-season ridge ratings per season, refits without each game to obtain its out-of-fit residual, and divides the residual SD by the rating SD; game bootstrap of 2026 residuals (2,000 reps, seed 20270101). No team names are written.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "2026 FBS games were not noisier than usual relative to the gap between teams. Against full-season ratings fitted without each game, the spread of game results around expectation was 15.31 points in 2026, the second lowest of ten seasons (15.302 to 16.841 in 2016-2024), and relative to the spread of team strength it was 1.3336 (CI 1.2669 to 1.4025), inside the 2016-2024 range (1.1795 to 1.5085), so the preregistered rule gives contradicted. With ratings stable and games not unusually random, the weaker 2026 season-to-date forecasts remain unexplained.",
+ "claims": [
+  {
+   "text": "The ratio of the SD of leave-one-game-out margin residuals to the SD of full-season ridge ratings (penalty 1.0) was 1.3336 in 2026 (774 games; bootstrap CI 1.2669 to 1.4025) against 1.1795 (2019) to 1.5085 (2020) in 2016-2024; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T1212Z-Q-063-S1/noise.json",
+     "label": "D",
+     "stance": "for",
+     "note": "N_2026, ci95_2026, range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "The 2026 residual SD was 15.31 points and rating SD 11.48; residual SDs in 2016-2024 ranged 15.302 to 16.841.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T1212Z-Q-063-S1/noise.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season"
+    }
+   ]
+  },
+  {
+   "text": "Why 2026 season-to-date forecasts were weaker, when full-season fit noise and weekly rating movement were ordinary, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T1212Z-Q-063-S1/noise.json",
+     "label": "U",
+     "stance": "for",
+     "note": "n/a"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "Full-season residuals measure how well a whole season's ratings fit its games, not how well earlier games predict later ones; the two can differ [I].",
+  "Penalty 1.0 only; other shrinkage levels were not tested [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270101T1212Z-Q-063-S1/noise.json",
+   "sha256": "cc9afe450be6b25fb8f7ddb3259a87707cc24c977cbca80dd857d41a0f27add7",
+   "role": "output of noise.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270101T1212Z-Q-063-S1/noise.py"
+ ],
+ "usage": {
+  "minutes": 2,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "The source of weaker 2026 season-to-date predictability (candidates: how early-season results in 2026 related to later ones, or schedule connectivity)."
+ ],
+ "secondary_questions": [],
+ "depth": 1,
+ "publication": {
+  "headline": "2026 FBS games were not unusually random relative to the gaps between teams",
+  "summary": "Measured against full-season team ratings, 2026 FBS game results varied around expectations about as much as in 2016-2024 (2025 not examined), relative to how far apart teams were. With ratings also stable week to week, why 2026 results were harder to forecast from earlier games is still open.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-01T12:10:01Z",
+ "finished_at": "2027-01-01T12:11:35Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

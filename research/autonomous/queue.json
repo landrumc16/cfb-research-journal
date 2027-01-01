@@ -1465,11 +1465,11 @@
    "feasibility": 3,
    "urgency": 1,
    "id": "C-20270101T0412Z-Q-063-S1",
-   "status": "backlog",
+   "status": "closed",
    "origin": "C-20270101T0412Z-Q-063",
    "depth": 1,
-   "claimed_at": "2027-01-01T12:10:01Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20270101T1212Z-Q-063-S1"
   },
   {
    "id": "Q-064",
