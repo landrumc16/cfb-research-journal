@@ -155,6 +155,8 @@ accountability: 25, coaching: 10, competition: 19, economics: 1, history: 4, mat
 
 ## Queue (top 8)
 
+- Q-065 [accountability, backlog]: Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS margin per g
+- Q-066 [competition, backlog]: Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 relate to t
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 
 ## Escalations for the owner

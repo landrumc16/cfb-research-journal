@@ -1484,6 +1484,30 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20270101T0808Z-Q-064"
+  },
+  {
+   "id": "Q-065",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20270101T0412Z-Q-063 and C-20270101T1212Z-Q-063-S1: 2026 ratings were stable and games not unusually noisy, yet season-to-date forecasts were weaker.",
+   "pillar": "accountability",
+   "question": "Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS margin per game (schedule-unadjusted and ridge-adjusted) correlate with ratings fitted on weeks 10-14 only, compared with 2016-2024, 2025 excluded? Preregister; league level only.",
+   "relevance": "Tests whether early games told less about later strength in 2026, one explanation for weaker season-to-date forecasts.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-066",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "Desk A review of C-20261230T1212Z-Q-056: 2026 had the fewest cross-conference FBS games of any full season.",
+   "pillar": "competition",
+   "question": "Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 relate to the no-prior replay's weeks 5-8 Brier score (C-20261228T0412Z-Q-044 setup), and was 2026 low on early cross-conference links, 2025 excluded? Preregister; descriptive, ten seasons.",
+   "relevance": "Schedule connectivity determines how well early ratings can compare conferences; thin early links would explain weaker early forecasts.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }
