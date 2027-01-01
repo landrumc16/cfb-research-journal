@@ -1,0 +1,27 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran talent_spread.py (python3 -I, repo root): talent_spread.json byte-identical (sha256 c9605101...e854, matching the record); git status clean afterwards. Overlay matched production main e674810c by git ls-tree hashes. research/v6/foundation.json.gz and research/v8/team-games remain public after production's B6 change.",
+  "Preregistration (9ee57eba, 00:11:43Z) committed before the filing commit (6b0c921a, 00:12:38Z); rule matches.",
+  "No named school or person is asserted; league-level statistics labelled D.",
+  "Contrary check, conference-set sensitivity (work/review-C-20270101T0008Z-Q-062/review.py, review.json sha256 2a487080...a7ce): leaving out one conference at a time, the 2026 spread ranges 9.463 to 15.392 (full 14.379), against full values of 10.449 to 13.335 in 2019-2023. The 2026 high depends largely on a single conference; with it removed, 2026 is within the earlier range.",
+  "Contrary check, correlation: without the 2020 season (whose rating spread was unusually low), the talent-vs-rating spread correlation across six seasons is 0.339, against -0.114 with 2020. The 'unrelated' reading depends on including 2020; with six or seven points either value is weak evidence.",
+  "Publication block: 'did not move together with the gap in on-field strength' is not robust to excluding 2020; revised."
+ ],
+ "notes": "Qualified. The inconclusive verdict reproduces. Two statements need narrowing: the 2026 peak in the talent spread rests largely on one conference (leave-one-conference-out minimum 9.46), and the near-zero talent-rating correlation turns positive (0.34) without 2020, so the relation between the two spreads is simply undetermined.",
+ "corrections": [
+  "Summary: the 2026 talent-spread high depends on one conference; leaving out any one conference gives 9.463 to 15.392 [D, review.json].",
+  "Claim 2: the correlation is 0.339 without 2020 (-0.114 with it); with six or seven seasons, no relationship is established either way [D, review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "FBS conferences' recruiting talent gap looked widest in 2026, but within normal variation",
+  "summary": "The gap between FBS conferences in average blue-chip recruiting talent narrowed from 2019 to 2023, then was largest in 2026 among the seasons examined (2025 not examined), though within normal variation and driven largely by one conference. Whether this talent gap moves with the gap in on-field strength is not clear from so few seasons.",
+  "categories": [
+   "personnel",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ }
+}
