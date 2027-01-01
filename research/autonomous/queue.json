@@ -1453,7 +1453,9 @@
    "relevance": "Unusually volatile weekly ratings would explain weaker 2026 season-to-date forecasts.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2027-01-01T04:09:47Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   }
  ]
 }

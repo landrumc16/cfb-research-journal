@@ -1,0 +1,17 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran combined.py (python3 -I, repo root): combined.json byte-identical (sha256 858833a3...c6ba, matching the record); git status clean afterwards. Overlay checked against production main 89f4b4fe by git ls-tree hashes (one stale copy refreshed; no file moved private by production B6 is used).",
+  "Preregistration (7dc6299f, 16:12:18Z) committed before the filing commit (c1d1c239, 16:13:22Z); rule matches; the fixed edge for each test season uses only earlier seasons.",
+  "No named school or person is asserted; statistics labelled D.",
+  "Consistency: the talent-only gain on these rows (-0.0892) equals the weekly-ratings gain in C-20261230T0412Z-Q-054 (-0.0892), as expected from the same games and models.",
+  "Contrary check, fixed-edge source (work/review-C-20261231T1608Z-Q-061/review.py, review.json sha256 0b4b3ff1...ab53): with the fixed home edge taken from full-season edges at ridge penalties 0.01, 1.0 and 3.0, the fixed-edge-only gain is -0.0081, -0.0115 and -0.0149, and the combination's extra over talent alone is -0.0103, -0.0143 and -0.0177: small in every case, as the finding says.",
+  "Publication block: says no more than the claims; approved."
+ ],
+ "notes": "Upheld. The result reproduces, is consistent with C-20261230T0412Z-Q-054 on the same rows, and does not depend on how the fixed home edge is estimated: late in the season talent carries nearly all of the improvement and a fixed home edge adds about 0.01-0.02 points.",
+ "corrections": [],
+ "publication_check": "approved",
+ "cycle_id": "C-20261231T1608Z-Q-061",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2027-01-01T04:09:22.918667+00:00"
+}
