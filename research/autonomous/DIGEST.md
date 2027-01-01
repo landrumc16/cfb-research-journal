@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-01 12:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-01 16:14 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20270101T1212Z-Q-063-S1 | accountability | Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0,  | contradicted | researcher_finding |
+| C-20270101T1212Z-Q-063-S1 | accountability | Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0,  | contradicted | reviewed_with_qualifications |
 | C-20270101T0808Z-Q-064 | history | What share of 2026 FBS-vs-FBS regular-season games ended within one score (8 points or fewer), and within 3 po | inconclusive | researcher_finding |
 | C-20270101T0412Z-Q-063 | teams | Did weekly-updated FBS ridge ratings (penalty 1.0, games before each week) change more from week to week in 20 | contradicted | independently_reviewed |
 | C-20270101T0008Z-Q-062 | personnel | Did the between-conference spread of four-class blue-chip share (team-weighted SD of conference means, FBS con | inconclusive | reviewed_with_qualifications |
@@ -114,7 +114,7 @@ Generated 2027-01-01 12:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20270101T1212Z-Q-063-S1** (contradicted, researcher_finding): 2026 FBS games were not noisier than usual relative to the gap between teams. Against full-season ratings fitted without each game, the spread of game results around expectation was 15.31 points in 2026, the second lowest of ten seasons (15.302 to 16.841 in 2016-2024), and relative to the spread of team strength it was 1.3336 (CI 1.2669 to 1.4025), inside the 2016-2024 range (1.1795 to 1.5085), so the preregistered rule gives contradicted. With ratings stable and games not unusually random, the weaker 2026 season-to-date forecasts remain unexplained.
+- **C-20270101T1212Z-Q-063-S1** (contradicted, reviewed_with_qualifications): 2026 FBS games were not noisier than usual relative to the gap between teams. Against full-season ratings fitted without each game, the spread of game results around expectation was 15.31 points in 2026, the second lowest of ten seasons (15.302 to 16.841 in 2016-2024), and relative to the spread of team strength it was 1.3336 (CI 1.2669 to 1.4025), inside the 2016-2024 range (1.1795 to 1.5085), so the preregistered rule gives contradicted. With ratings stable and games not unusually random, the weaker 2026 season-to-date forecasts remain unexplained.
 - **C-20270101T0808Z-Q-064** (inconclusive, researcher_finding): 2026 had the highest share of one-score FBS games of the seasons examined, but only barely, and not once lower scoring is allowed for. 40.6% of 774 games were decided by 8 points or fewer (CI 37.0% to 43.9%), against 34.8% to 40.3% in 2016-2024 (peak 2022). The interval overlaps 2022, so the preregistered rule gives inconclusive. With the threshold scaled to scoring, 2026 (36.6%) sits below 2022 (38.1%); games within 3 points (18.2%) were also below 2022 (19.1%).
 - **C-20270101T0412Z-Q-063** (contradicted, independently_reviewed): 2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.
 - **C-20270101T0008Z-Q-062** (inconclusive, reviewed_with_qualifications): FBS conferences were further apart in recruited talent in 2026 than in any season from 2019, but not clearly beyond the usual range, and the talent gap does not track the gap in on-field strength. The spread of conference-average four-class blue-chip share narrowed from 13.3 percentage points in 2019 to 10.4 in 2023, was 11.4 in 2024 and 14.4 in 2026 (CI 11.9 to 17.3). Because 2024 stayed below the 2019-2023 maximum and the 2026 interval overlaps it, the preregistered rule gives inconclusive. Across the seven seasons, talent spread and rating spread were unrelated (correlation -0.11).
@@ -156,8 +156,8 @@ accountability: 25, coaching: 10, competition: 19, economics: 1, history: 4, mat
 ## Queue (top 8)
 
 - Q-065 [accountability, backlog]: Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS margin per g
-- Q-066 [competition, backlog]: Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 relate to t
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
+- Q-066 [competition, backlog]: Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 relate to t
 
 ## Escalations for the owner
 

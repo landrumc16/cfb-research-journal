@@ -1487,7 +1487,7 @@
   },
   {
    "id": "Q-065",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20270101T0412Z-Q-063 and C-20270101T1212Z-Q-063-S1: 2026 ratings were stable and games not unusually noisy, yet season-to-date forecasts were weaker.",
    "pillar": "accountability",
@@ -1495,7 +1495,9 @@
    "relevance": "Tests whether early games told less about later strength in 2026, one explanation for weaker season-to-date forecasts.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2027-01-01T16:40Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-066",

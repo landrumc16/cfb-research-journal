@@ -1,0 +1,26 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main d2025daa by git ls-tree blob hashes; only two tracked journal files (research/v10/SAMPLE-LEDGER.md, research/v10/identity/staff-and-venue-records.json) differ from production and neither is used here. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran noise.py (python3 -I, repo root): noise.json byte-identical (sha256 cc9afe45...d7f5, matching the record); git status clean afterwards.",
+  "Preregistration is in commit c9d0c7c9 (12:10:01Z), before the result commit c1e2d880 (12:11:35Z); rule matches the record.",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Contrary check, penalty sensitivity (work/review-C-20270101T1212Z-Q-063-S1/review_checks.py, review_checks.json sha256 4f3cfce3...715c): the noise ratio N in 2026 was 1.0453 at penalty 0.01 (2016-2024: 1.0163 to 1.2036; 2nd lowest of ten), 1.3336 at 1.0 (4th lowest) and 1.8023 at 3.0 (1.5021 to 1.9051; 8th lowest of ten, i.e. third highest). The contradicted rule holds at every penalty, and also with 2020 excluded from the reference (penalty 1.0 max 1.41; penalty 3.0 max 1.8204 in 2022).",
+  "At penalty 3.0, the shrinkage used by the replay whose 2026 season-to-date forecasts were weaker, 2026 is among the noisier seasons relative to strength, although still inside the range."
+ ],
+ "notes": "Qualified. The contradicted verdict reproduces and holds at penalties 0.01, 1.0 and 3.0, with or without 2020. But where 2026 sits inside the range depends on shrinkage: near the bottom at light shrinkage, near the top (3rd highest of ten) at penalty 3.0, the setting of the forecast replay. So 'not unusually random' holds only in the sense of the preregistered rule; at the replay's shrinkage, noise relative to the rating spread is a partial candidate explanation for the weaker forecasts and should not be ruled out.",
+ "corrections": [
+  "Summary and claim 3: the 2026 noise ratio's position depends on the rating penalty: 2nd lowest of ten at 0.01, 4th lowest at 1.0, 3rd highest at 3.0 (1.8023 vs 1.5021 to 1.9051) [D, review_checks.json]; at the replay's penalty 3.0, relative game noise is not excluded as a contributor to weaker season-to-date forecasts."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "2026 FBS games were within the usual range of randomness relative to the gaps between teams",
+  "summary": "Measured against full-season team ratings, 2026 FBS game results varied around expectations within the 2016-2024 range (2025 not examined), relative to how far apart teams were. Where 2026 sits in that range depends on how the ratings are built, so game randomness is not ruled out as one reason 2026 was harder to forecast.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ }
+}
