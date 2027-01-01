@@ -1501,7 +1501,7 @@
   },
   {
    "id": "Q-066",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "Desk A review of C-20261230T1212Z-Q-056: 2026 had the fewest cross-conference FBS games of any full season.",
    "pillar": "competition",
@@ -1510,8 +1510,32 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-01T20:10:11Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20270101T2007Z-Q-066"
+  },
+  {
+   "question": "Were 2026 weeks 5-8 same-conference FBS games forecast worse because early ratings mis-ordered teams within conferences: within-conference Spearman correlation of weeks 1-4 no-prior ratings with ratings from weeks 5-14, 2016-2024 and 2026, 2025 excluded? Preregister; league level only.",
+   "pillar": "competition",
+   "relevance": "Locates the weak 2026 forecasts within conferences rather than between them.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "id": "C-20270101T2007Z-Q-066-S1",
+   "status": "backlog",
+   "origin": "C-20270101T2007Z-Q-066",
+   "depth": 1
+  },
+  {
+   "id": "Q-067",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20270101T2007Z-Q-066: 2026 weeks 5-8 no-prior forecasts were the worst of ten seasons, mainly in same-conference games.",
+   "pillar": "competition",
+   "question": "Was the weak 2026 weeks 5-8 forecasting of same-conference FBS games spread across conferences or concentrated in a few: per-conference no-prior replay Brier for those games, 2026 against each conference's 2016-2024 range (conferences with at least 3 seasons of membership history), 2025 excluded? Preregister; conference level only.",
+   "relevance": "Tells whether weak 2026 predictability is league-wide or tied to specific conferences, which changes how matchups in those conferences should be read.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
   }
  ]
 }

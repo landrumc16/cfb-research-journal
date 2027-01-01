@@ -1,0 +1,132 @@
+{
+ "by_season": {
+  "2016": {
+   "early_games": 194,
+   "early_cross": 150,
+   "early_cross_share": 0.7732,
+   "early_conf_pairs": 53,
+   "conferences": 14,
+   "games_w5_8": 220,
+   "brier_w5_8": 0.1989,
+   "brier_w5_8_cross": 0.1938,
+   "brier_w5_8_same": 0.1995,
+   "cross_w5_8": 23
+  },
+  "2017": {
+   "early_games": 197,
+   "early_cross": 149,
+   "early_cross_share": 0.7563,
+   "early_conf_pairs": 57,
+   "conferences": 14,
+   "games_w5_8": 225,
+   "brier_w5_8": 0.1907,
+   "brier_w5_8_cross": 0.1539,
+   "brier_w5_8_same": 0.1953,
+   "cross_w5_8": 25
+  },
+  "2018": {
+   "early_games": 198,
+   "early_cross": 147,
+   "early_cross_share": 0.7424,
+   "early_conf_pairs": 59,
+   "conferences": 16,
+   "games_w5_8": 219,
+   "brier_w5_8": 0.1934,
+   "brier_w5_8_cross": 0.152,
+   "brier_w5_8_same": 0.1999,
+   "cross_w5_8": 30
+  },
+  "2019": {
+   "early_games": 188,
+   "early_cross": 148,
+   "early_cross_share": 0.7872,
+   "early_conf_pairs": 58,
+   "conferences": 16,
+   "games_w5_8": 212,
+   "brier_w5_8": 0.19,
+   "brier_w5_8_cross": 0.1664,
+   "brier_w5_8_same": 0.1937,
+   "cross_w5_8": 28
+  },
+  "2020": {
+   "early_games": 61,
+   "early_cross": 29,
+   "early_cross_share": 0.4754,
+   "early_conf_pairs": 15,
+   "conferences": 14,
+   "games_w5_8": 126,
+   "brier_w5_8": 0.2184,
+   "brier_w5_8_cross": 0.1071,
+   "brier_w5_8_same": 0.2301,
+   "cross_w5_8": 12
+  },
+  "2021": {
+   "early_games": 205,
+   "early_cross": 155,
+   "early_cross_share": 0.7561,
+   "early_conf_pairs": 56,
+   "conferences": 17,
+   "games_w5_8": 216,
+   "brier_w5_8": 0.2196,
+   "brier_w5_8_cross": 0.1751,
+   "brier_w5_8_same": 0.2262,
+   "cross_w5_8": 28
+  },
+  "2022": {
+   "early_games": 210,
+   "early_cross": 160,
+   "early_cross_share": 0.7619,
+   "early_conf_pairs": 63,
+   "conferences": 17,
+   "games_w5_8": 217,
+   "brier_w5_8": 0.2142,
+   "brier_w5_8_cross": 0.266,
+   "brier_w5_8_same": 0.209,
+   "cross_w5_8": 20
+  },
+  "2023": {
+   "early_games": 216,
+   "early_cross": 162,
+   "early_cross_share": 0.75,
+   "early_conf_pairs": 53,
+   "conferences": 14,
+   "games_w5_8": 214,
+   "brier_w5_8": 0.2017,
+   "brier_w5_8_cross": 0.2718,
+   "brier_w5_8_same": 0.1953,
+   "cross_w5_8": 18
+  },
+  "2024": {
+   "early_games": 194,
+   "early_cross": 150,
+   "early_cross_share": 0.7732,
+   "early_conf_pairs": 44,
+   "conferences": 13,
+   "games_w5_8": 212,
+   "brier_w5_8": 0.1929,
+   "brier_w5_8_cross": 0.174,
+   "brier_w5_8_same": 0.196,
+   "cross_w5_8": 30
+  },
+  "2026": {
+   "early_games": 215,
+   "early_cross": 158,
+   "early_cross_share": 0.7349,
+   "early_conf_pairs": 48,
+   "conferences": 12,
+   "games_w5_8": 229,
+   "brier_w5_8": 0.226,
+   "brier_w5_8_cross": 0.1722,
+   "brier_w5_8_same": 0.2292,
+   "cross_w5_8": 13
+  }
+ },
+ "rank_2026_lowest_early_cross_of_9_full": 7,
+ "rank_2026_lowest_early_share_of_9_full": 1,
+ "rank_2026_worst_brier_w5_8_of_10": 1,
+ "spearman_full9": 0.7364,
+ "perm_p_one_sided_le": 0.9846,
+ "spearman_with_2020": 0.4195,
+ "spearman_full_without_2026": 0.7425,
+ "preregistered_verdict": "contradicted"
+}

@@ -1,0 +1,228 @@
+{
+ "cycle_id": "C-20270101T2007Z-Q-066",
+ "item_id": "Q-066",
+ "question": "Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 relate to the no-prior replay's weeks 5-8 Brier score (C-20261228T0412Z-Q-044 setup), and was 2026 low on early cross-conference links, 2025 excluded? Preregister; descriptive, ten seasons.",
+ "pillar": "competition",
+ "relevance": "Schedule connectivity determines how well early ratings can compare conferences; thin early links would explain weaker early forecasts.",
+ "existing_knowledge": [
+  "Desk A review of C-20261230T1212Z-Q-056: 188 cross-conference FBS games in the full 2026 regular season against 197-212 in other full seasons (59 in 2020); weeks 1-4 not counted.",
+  "C-20261228T0412Z-Q-044 (reviewed): 2026 had the worst no-prior replay Brier for weeks 5-14 (0.2123) of ten seasons.",
+  "C-20270101T1608Z-Q-065 (desk A, unreviewed): weeks 1-4 ratings the least informative about weeks 10-14 in 2026, within sampling noise."
+ ],
+ "expected_value": "Rules in or out thin early cross-conference scheduling as a reason early 2026 forecasts were weak.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Early cross-conference counts and weeks 5-8 no-prior Brier for ten seasons, 2026 rank and Spearman correlation judged by the preregistered rule.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: seasons with fewer weeks 1-4 cross-conference FBS games had weaker weeks 5-8 no-prior forecasts, and 2026 had few. Full seasons exclude 2020. Supported if 2026 has the lowest count of nine full seasons and Spearman rho(count, Brier) <= -0.5; contradicted if 2026 is not among the three lowest or rho >= 0; inconclusive otherwise.",
+ "method": "links.py imports games(), ridge() and Phi from C-20261223T1608Z-Q-025-S1/replay.py (code, not output) and re-implements the C-20261228T0412Z-Q-044 no-prior replay (penalty 3.0, home edge 2.5 fixed when no past games, Phi(m/16), ties dropped) for weeks 5-8. Conferences come from team_conf in research/v8/team-games; each FBS independent counts as its own conference. Spearman rho uses average ranks for ties (numpy; scipy is not installed); permutation p from 10,000 shuffles, seed 20270101.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Thin early cross-conference scheduling does not explain weak early 2026 forecasts. 2026 had 158 FBS cross-conference games in weeks 1-4, more than six of the eight other full seasons (147 to 162), though the lowest share of early games (0.7349). Across nine full seasons, more early links went with worse weeks 5-8 forecasts (rho 0.7364), the opposite of the hypothesis. 2026 weeks 5-8 Brier (0.226) was the worst, mostly in same-conference games.",
+ "claims": [
+  {
+   "text": "FBS cross-conference games in weeks 1-4: 2026 158 of 215; other full seasons 147 to 162; 2020 29. 2026 ranks 7 of 9 full seasons from lowest, so the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T2007Z-Q-066/links.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.early_cross, rank_2026_lowest_early_cross_of_9_full, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Spearman rho between weeks 1-4 cross-conference count and weeks 5-8 no-prior Brier across nine full seasons was 0.7364 (one-sided permutation p for a value this low 0.9846); 0.7425 without 2026 and 0.4195 with 2020.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T2007Z-Q-066/links.json",
+     "label": "D",
+     "stance": "for",
+     "note": "spearman_full9, perm_p_one_sided_le, spearman_full_without_2026, spearman_with_2020"
+    }
+   ]
+  },
+  {
+   "text": "As a share of weeks 1-4 FBS games, 2026 cross-conference games (0.7349) were the lowest of nine full seasons (0.7424 to 0.7872), and 2026 had 48 distinct linked conference pairs (2024 44, others 53 to 63), with fewer conferences to pair.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T2007Z-Q-066/links.json",
+     "label": "D",
+     "stance": "for",
+     "note": "early_cross_share, early_conf_pairs, conferences"
+    }
+   ]
+  },
+  {
+   "text": "Weeks 5-8 no-prior Brier was 0.226 in 2026, the worst of ten seasons; same-conference games 0.2292 (216 games), cross-conference 0.1722 (13 games).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T2007Z-Q-066/links.json",
+     "label": "D",
+     "stance": "for",
+     "note": "brier_w5_8, brier_w5_8_same, brier_w5_8_cross"
+    }
+   ]
+  },
+  {
+   "text": "The positive correlation may reflect a shared trend across seasons (more early games and weaker forecasts in 2021-2026) rather than any effect of scheduling.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270101T2007Z-Q-066/links.json",
+     "label": "I",
+     "stance": "for",
+     "note": "inference from by_season ordering"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 had the lowest share of early games crossing conferences (0.7349) [D]."
+ ],
+ "evidence_against": [
+  "2026 had more early cross-conference games than six of eight other full seasons [D].",
+  "Across full seasons the correlation with weeks 5-8 Brier is positive (0.7364) [D].",
+  "2026's weak weeks 5-8 forecasts were in same-conference games (0.2292) [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270101T2007Z-Q-066/links.json",
+   "sha256": "8682e0703f85be21ec51e8e2b11b4423f6c781610d7bf22db02db6d04fa371d3",
+   "role": "output of links.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games(), ridge(), Phi imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270101T2007Z-Q-066/links.py"
+ ],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why same-conference games in weeks 5-8 of 2026 were forecast worse than in other seasons."
+ ],
+ "secondary_questions": [
+  {
+   "question": "Were 2026 weeks 5-8 same-conference FBS games forecast worse because early ratings mis-ordered teams within conferences: within-conference Spearman correlation of weeks 1-4 no-prior ratings with ratings from weeks 5-14, 2016-2024 and 2026, 2025 excluded? Preregister; league level only.",
+   "pillar": "competition",
+   "relevance": "Locates the weak 2026 forecasts within conferences rather than between them.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  }
+ ],
+ "depth": 0,
+ "publication": {
+  "headline": "Fewer early cross-conference games did not explain weak early 2026 forecasts",
+  "summary": "2026 had more FBS cross-conference games in the first four weeks than most seasons since 2016 (2025 not examined), though a lower share of all early games. Over nine seasons, more early cross-conference games went with worse forecasts in weeks 5-8, not better. 2026 forecasts in those weeks were the weakest, mainly in conference games.",
+  "categories": [
+   "accountability",
+   "trajectory"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-01T20:08:00Z",
+ "finished_at": "2027-01-01T20:11:20Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}
