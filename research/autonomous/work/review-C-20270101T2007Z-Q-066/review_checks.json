@@ -1,0 +1,21 @@
+{
+ "rho_share_brier": -0.6193,
+ "rho_count_brier": 0.7364,
+ "rho_count_brier_detrended": 0.4333,
+ "pearson_count_brier_detrended": 0.5177,
+ "rho_year_count": 0.6109,
+ "rho_year_brier": 0.4833,
+ "mean_abs_margin_w5_8": {
+  "2016": 15.209,
+  "2017": 17.124,
+  "2018": 16.265,
+  "2019": 17.25,
+  "2021": 15.528,
+  "2022": 13.641,
+  "2023": 15.121,
+  "2024": 14.698,
+  "2026": 14.345
+ },
+ "rho_count_mean_abs_margin_w5_8": -0.7699,
+ "rho_brier_mean_abs_margin_w5_8": -0.6833
+}

@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-01 20:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-02 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20270101T2007Z-Q-066 | competition | Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 r | contradicted | researcher_finding |
+| C-20270101T2007Z-Q-066 | competition | Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 r | contradicted | reviewed_with_qualifications |
 | C-20270101T1608Z-Q-065 | accountability | Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS ma | inconclusive | researcher_finding |
 | C-20270101T1212Z-Q-063-S1 | accountability | Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0,  | contradicted | reviewed_with_qualifications |
 | C-20270101T0808Z-Q-064 | history | What share of 2026 FBS-vs-FBS regular-season games ended within one score (8 points or fewer), and within 3 po | inconclusive | independently_reviewed |
@@ -116,7 +116,7 @@ Generated 2027-01-01 20:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20270101T2007Z-Q-066** (contradicted, researcher_finding): Thin early cross-conference scheduling does not explain weak early 2026 forecasts. 2026 had 158 FBS cross-conference games in weeks 1-4, more than six of the eight other full seasons (147 to 162), though the lowest share of early games (0.7349). Across nine full seasons, more early links went with worse weeks 5-8 forecasts (rho 0.7364), the opposite of the hypothesis. 2026 weeks 5-8 Brier (0.226) was the worst, mostly in same-conference games.
+- **C-20270101T2007Z-Q-066** (contradicted, reviewed_with_qualifications): Thin early cross-conference scheduling does not explain weak early 2026 forecasts. 2026 had 158 FBS cross-conference games in weeks 1-4, more than six of the eight other full seasons (147 to 162), though the lowest share of early games (0.7349). Across nine full seasons, more early links went with worse weeks 5-8 forecasts (rho 0.7364), the opposite of the hypothesis. 2026 weeks 5-8 Brier (0.226) was the worst, mostly in same-conference games.
 - **C-20270101T1608Z-Q-065** (inconclusive, researcher_finding): Early 2026 results told less about late-season strength than in any season since 2016, but the gap is within sampling noise. Across 138 teams, weeks 1-4 ratings correlated 0.38 with ratings fitted on weeks 10-14 only (CI 0.24 to 0.51), against 0.42 to 0.58 in 2016-2024, so the preregistered rule gives inconclusive. Raw early margins (0.31) and penalty 3.0 (0.38) give the same lowest ranking.
 - **C-20270101T1212Z-Q-063-S1** (contradicted, reviewed_with_qualifications): 2026 FBS games were not noisier than usual relative to the gap between teams. Against full-season ratings fitted without each game, the spread of game results around expectation was 15.31 points in 2026, the second lowest of ten seasons (15.302 to 16.841 in 2016-2024), and relative to the spread of team strength it was 1.3336 (CI 1.2669 to 1.4025), inside the 2016-2024 range (1.1795 to 1.5085), so the preregistered rule gives contradicted. With ratings stable and games not unusually random, the weaker 2026 season-to-date forecasts remain unexplained.
 - **C-20270101T0808Z-Q-064** (inconclusive, independently_reviewed): 2026 had the highest share of one-score FBS games of the seasons examined, but only barely, and not once lower scoring is allowed for. 40.6% of 774 games were decided by 8 points or fewer (CI 37.0% to 43.9%), against 34.8% to 40.3% in 2016-2024 (peak 2022). The interval overlaps 2022, so the preregistered rule gives inconclusive. With the threshold scaled to scoring, 2026 (36.6%) sits below 2022 (38.1%); games within 3 points (18.2%) were also below 2022 (19.1%).

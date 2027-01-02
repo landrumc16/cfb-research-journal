@@ -1527,7 +1527,7 @@
   },
   {
    "id": "Q-067",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20270101T2007Z-Q-066: 2026 weeks 5-8 no-prior forecasts were the worst of ten seasons, mainly in same-conference games.",
    "pillar": "competition",
@@ -1535,7 +1535,9 @@
    "relevance": "Tells whether weak 2026 predictability is league-wide or tied to specific conferences, which changes how matchups in those conferences should be read.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2027-01-02T00:35Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   }
  ]
 }

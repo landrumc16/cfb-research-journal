@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main 134c7932 by git ls-tree blob hashes; one stale git-ignored file (data/postseason-announced-2026.json) deleted and re-laid before any check; two tracked journal files in research/v10 differ from production and are not used. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran links.py (python3 -I, repo root): links.json byte-identical (sha256 8682e070...71d3, matching the record); git status clean afterwards.",
+  "Preregistration is in commit fb598852 (20:10:11Z), before the result commit 739c7f42 (20:11:41Z); rule applied as written (2026 ranks 7 of 9 on the count).",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Contrary check 1, link measure (work/review-C-20270101T2007Z-Q-066/review_checks.py, review_checks.json sha256 5c093704...f51a): using the preregistered secondary, the cross-conference share of weeks 1-4 games, 2026 is lowest of nine full seasons and Spearman rho with weeks 5-8 Brier is -0.6193, meeting both parts of the 'supported' rule had share been the primary. The count and the share point in opposite directions.",
+  "Contrary check 2, trend: both series rise with season (rho 0.61 count, 0.48 Brier); after removing a linear trend, rho(count, Brier) is 0.4333 (Pearson 0.5177), weaker than 0.7364.",
+  "Contrary check 3, closeness: the count correlates -0.7699 with weeks 5-8 mean absolute margin, and Brier -0.6833 with it. Seasons with more early cross-conference games also had closer weeks 5-8 games, which raise Brier mechanically; the positive rho is not evidence that links hurt forecasts.",
+  "Same- vs cross-conference split: 216 of 229 weeks 5-8 games in 2026 were same-conference (13 cross), so the overall Brier is necessarily dominated by conference games; 'mainly in conference games' says nothing about cause."
+ ],
+ "notes": "Qualified. The contradicted verdict reproduces under the preregistered count. But the early cross-conference share, a preregistered secondary, gives the opposite picture: 2026 lowest and rho -0.62. The positive count correlation is largely trend and closeness of later games. The evidence therefore does not show that early links are irrelevant; it is split between measures, with nine seasons.",
+ "corrections": [
+  "Summary and claim 2: with the cross-conference share of weeks 1-4 games, 2026 is lowest and rho with weeks 5-8 Brier is -0.6193 across nine full seasons [D, review_checks.json]; 'thin early cross-conference scheduling does not explain weak early 2026 forecasts' holds only for the count.",
+  "Claim 2: the count-Brier correlation falls to 0.4333 after detrending and the count tracks closer weeks 5-8 games (rho -0.7699 with mean absolute margin) [D, review_checks.json].",
+  "Claim 4: 216 of 229 weeks 5-8 2026 games were same-conference, so the same-conference Brier dominating is expected [D, links.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Early cross-conference games give a split answer on weak early 2026 forecasts",
+  "summary": "2026 had more FBS cross-conference games in the first four weeks than most seasons since 2016 (2025 not examined) but the lowest share of early games. By count, more links went with worse weeks 5-8 forecasts; by share, fewer links did. With nine seasons and closer games in recent years, neither reading is established.",
+  "categories": [
+   "accountability",
+   "trajectory"
+  ],
+  "teams": [],
+  "season": 2026
+ }
+}
