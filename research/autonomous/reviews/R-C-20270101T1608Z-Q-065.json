@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran early_info.py: early_info.json reproduces byte-for-byte (sha256 de58998a...1b13).",
+  "Preregistration commit 687927ae4a2 (16:14:32Z) precedes filing commit 336dcb6ab78 (16:15:21Z).",
+  "Subjects are league-level (FBS-vs-FBS regular seasons); no team or person grounding needed. Inputs are the public production overlay research/v8/team-games and the imported replay.py code; 2025 never loaded (assert in review.py).",
+  "Evidence labels: statistical claims D with script and hashed output; the cause claim correctly U.",
+  "Contrary checks (work/review-C-20270101T1608Z-Q-065/review.py, penalty 1.0): with weeks 10-14 as target, 2026 stays lowest for early windows 1-3 (0.296), 1-4 (0.377) and 1-5 (0.375), and by Spearman (0.367).",
+  "With a wider late window the ranking weakens: weeks 1-4 against weeks 9-14 gives 0.428, second lowest (2023 0.410); against weeks 5-14, the rest of the season, 2026 gives 0.582, 4th lowest of ten (range 0.500 to 0.724).",
+  "Late-window reliability (ridge ratings from odd versus even weeks within 10-14) was 0.455 in 2026, 8th lowest of ten (0.358 to 0.550), so the low 2026 correlation is not explained by unusually noisy late ratings."
+ ],
+ "notes": "The inconclusive verdict and all reported numbers reproduce, and 2026 is lowest across several early windows when the target is weeks 10-14. But the finding is specific to the last five weeks: against ratings from all of weeks 5-14, early 2026 results were about as informative as usual (4th lowest of ten). The record's framing that early results told less about later strength should be limited to late-season (weeks 10-14) strength; the publication is revised accordingly.",
+ "corrections": [
+  "Add to evidence_against: against ratings fitted on weeks 5-14, the weeks 1-4 correlation in 2026 was 0.582, 4th lowest of ten seasons (0.500 to 0.724), and against weeks 9-14 it was second lowest (0.428 vs 2023 0.410) [D, work/review-C-20270101T1608Z-Q-065/review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Early 2026 results matched late-season form a bit less than usual, within normal variation",
+  "summary": "Team ratings from weeks 1-4 of 2026 matched ratings from weeks 10-14 less closely than in any season from 2016 to 2024 (2025 not examined), but within sampling noise. Against the whole rest of the season (weeks 5-14) the match was ordinary, so this is not established as a reason 2026 was harder to forecast.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20270101T1608Z-Q-065",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2027-01-02T04:09:27.769493+00:00"
+}

@@ -1,0 +1,343 @@
+{
+ "by_season": {
+  "2016": {
+   "w1_4_vs_w10_14": {
+    "r": 0.4237,
+    "spearman": 0.4095,
+    "teams": 128,
+    "late_games_per_team": 3.938
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.3098,
+    "spearman": 0.3031,
+    "teams": 118,
+    "late_games_per_team": 3.932
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.4531,
+    "spearman": 0.4525,
+    "teams": 128,
+    "late_games_per_team": 3.938
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.4386,
+    "spearman": 0.4325,
+    "teams": 128,
+    "late_games_per_team": 4.75
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.5134,
+    "spearman": 0.4949,
+    "teams": 128,
+    "late_games_per_team": 8.188
+   },
+   "late_odd_even_r": 0.5497
+  },
+  "2017": {
+   "w1_4_vs_w10_14": {
+    "r": 0.518,
+    "spearman": 0.444,
+    "teams": 129,
+    "late_games_per_team": 3.961
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.4902,
+    "spearman": 0.4344,
+    "teams": 115,
+    "late_games_per_team": 3.93
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.5512,
+    "spearman": 0.4887,
+    "teams": 130,
+    "late_games_per_team": 3.969
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.528,
+    "spearman": 0.4448,
+    "teams": 129,
+    "late_games_per_team": 4.806
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.5913,
+    "spearman": 0.5072,
+    "teams": 129,
+    "late_games_per_team": 8.264
+   },
+   "late_odd_even_r": 0.5215
+  },
+  "2018": {
+   "w1_4_vs_w10_14": {
+    "r": 0.5531,
+    "spearman": 0.5083,
+    "teams": 129,
+    "late_games_per_team": 4.023
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.5851,
+    "spearman": 0.5328,
+    "teams": 116,
+    "late_games_per_team": 3.966
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.5702,
+    "spearman": 0.523,
+    "teams": 129,
+    "late_games_per_team": 4.023
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.5802,
+    "spearman": 0.5355,
+    "teams": 130,
+    "late_games_per_team": 4.846
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.6255,
+    "spearman": 0.5826,
+    "teams": 130,
+    "late_games_per_team": 8.215
+   },
+   "late_odd_even_r": 0.393
+  },
+  "2019": {
+   "w1_4_vs_w10_14": {
+    "r": 0.576,
+    "spearman": 0.4813,
+    "teams": 129,
+    "late_games_per_team": 4.124
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.4905,
+    "spearman": 0.4393,
+    "teams": 113,
+    "late_games_per_team": 4.071
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.5988,
+    "spearman": 0.5252,
+    "teams": 130,
+    "late_games_per_team": 4.123
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.5854,
+    "spearman": 0.4931,
+    "teams": 129,
+    "late_games_per_team": 4.969
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.6892,
+    "spearman": 0.5972,
+    "teams": 129,
+    "late_games_per_team": 8.225
+   },
+   "late_odd_even_r": 0.445
+  },
+  "2020": {
+   "w1_4_vs_w10_14": {
+    "r": 0.5768,
+    "spearman": 0.5695,
+    "teams": 33,
+    "late_games_per_team": 3.333
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.4498,
+    "spearman": 0.5281,
+    "teams": 19,
+    "late_games_per_team": 3.316
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.5255,
+    "spearman": 0.5109,
+    "teams": 65,
+    "late_games_per_team": 3.385
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.6733,
+    "spearman": 0.6419,
+    "teams": 34,
+    "late_games_per_team": 4.059
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.7239,
+    "spearman": 0.6692,
+    "teams": 36,
+    "late_games_per_team": 6.778
+   },
+   "late_odd_even_r": 0.3853
+  },
+  "2021": {
+   "w1_4_vs_w10_14": {
+    "r": 0.4215,
+    "spearman": 0.4044,
+    "teams": 130,
+    "late_games_per_team": 3.954
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.3545,
+    "spearman": 0.3412,
+    "teams": 127,
+    "late_games_per_team": 3.945
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.4763,
+    "spearman": 0.46,
+    "teams": 130,
+    "late_games_per_team": 3.954
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.4669,
+    "spearman": 0.4342,
+    "teams": 130,
+    "late_games_per_team": 4.769
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.5725,
+    "spearman": 0.5279,
+    "teams": 130,
+    "late_games_per_team": 8.092
+   },
+   "late_odd_even_r": 0.4419
+  },
+  "2022": {
+   "w1_4_vs_w10_14": {
+    "r": 0.5064,
+    "spearman": 0.4758,
+    "teams": 131,
+    "late_games_per_team": 3.954
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.3895,
+    "spearman": 0.3642,
+    "teams": 125,
+    "late_games_per_team": 3.952
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.4887,
+    "spearman": 0.4608,
+    "teams": 131,
+    "late_games_per_team": 3.954
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.5218,
+    "spearman": 0.4924,
+    "teams": 131,
+    "late_games_per_team": 4.672
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.5946,
+    "spearman": 0.5554,
+    "teams": 131,
+    "late_games_per_team": 7.985
+   },
+   "late_odd_even_r": 0.3578
+  },
+  "2023": {
+   "w1_4_vs_w10_14": {
+    "r": 0.4278,
+    "spearman": 0.4313,
+    "teams": 133,
+    "late_games_per_team": 3.985
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.3952,
+    "spearman": 0.4049,
+    "teams": 132,
+    "late_games_per_team": 3.985
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.4839,
+    "spearman": 0.4744,
+    "teams": 133,
+    "late_games_per_team": 3.985
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.4096,
+    "spearman": 0.4184,
+    "teams": 133,
+    "late_games_per_team": 4.797
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.5,
+    "spearman": 0.4889,
+    "teams": 133,
+    "late_games_per_team": 8.015
+   },
+   "late_odd_even_r": 0.3727
+  },
+  "2024": {
+   "w1_4_vs_w10_14": {
+    "r": 0.5396,
+    "spearman": 0.5066,
+    "teams": 134,
+    "late_games_per_team": 4.179
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.5007,
+    "spearman": 0.4695,
+    "teams": 119,
+    "late_games_per_team": 4.151
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.5581,
+    "spearman": 0.5217,
+    "teams": 134,
+    "late_games_per_team": 4.179
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.5642,
+    "spearman": 0.5306,
+    "teams": 134,
+    "late_games_per_team": 5.015
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.6392,
+    "spearman": 0.6045,
+    "teams": 134,
+    "late_games_per_team": 8.179
+   },
+   "late_odd_even_r": 0.4004
+  },
+  "2026": {
+   "w1_4_vs_w10_14": {
+    "r": 0.3765,
+    "spearman": 0.3672,
+    "teams": 138,
+    "late_games_per_team": 3.971
+   },
+   "w1_3_vs_w10_14": {
+    "r": 0.2962,
+    "spearman": 0.2955,
+    "teams": 133,
+    "late_games_per_team": 3.985
+   },
+   "w1_5_vs_w10_14": {
+    "r": 0.3751,
+    "spearman": 0.3705,
+    "teams": 138,
+    "late_games_per_team": 3.971
+   },
+   "w1_4_vs_w9_14": {
+    "r": 0.4279,
+    "spearman": 0.4157,
+    "teams": 138,
+    "late_games_per_team": 4.783
+   },
+   "w1_4_vs_w5_14": {
+    "r": 0.5816,
+    "spearman": 0.5756,
+    "teams": 138,
+    "late_games_per_team": 8.101
+   },
+   "late_odd_even_r": 0.4548
+  }
+ },
+ "rank_2026_lowest": {
+  "w1_4_vs_w10_14": 1,
+  "w1_3_vs_w10_14": 1,
+  "w1_5_vs_w10_14": 1,
+  "w1_4_vs_w9_14": 2,
+  "w1_4_vs_w5_14": 4,
+  "spearman_w1_4_vs_w10_14": 1,
+  "late_odd_even_r": 8
+ }
+}
