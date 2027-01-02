@@ -1,0 +1,75 @@
+{
+ "placebo_reference_seasons": {
+  "2016": {
+   "eligible": 10,
+   "above_median": 5,
+   "max_share": 0.3153,
+   "verdict": "supported"
+  },
+  "2017": {
+   "eligible": 10,
+   "above_median": 5,
+   "max_share": 0.2436,
+   "verdict": "supported"
+  },
+  "2018": {
+   "eligible": 10,
+   "above_median": 5,
+   "max_share": 0.2842,
+   "verdict": "supported"
+  },
+  "2019": {
+   "eligible": 10,
+   "above_median": 5,
+   "max_share": 0.4107,
+   "verdict": "inconclusive"
+  },
+  "2021": {
+   "eligible": 10,
+   "above_median": 7,
+   "max_share": 0.2146,
+   "verdict": "supported"
+  },
+  "2022": {
+   "eligible": 10,
+   "above_median": 5,
+   "max_share": 0.3774,
+   "verdict": "supported"
+  },
+  "2023": {
+   "eligible": 10,
+   "above_median": 5,
+   "max_share": 0.4212,
+   "verdict": "inconclusive"
+  },
+  "2024": {
+   "eligible": 9,
+   "above_median": 3,
+   "max_share": 0.4846,
+   "verdict": "contradicted"
+  }
+ },
+ "placebo_supported_count": 5,
+ "binomial_p_6plus_of_10_at_half": 0.377,
+ "same_conf_brier_by_season": {
+  "2016": 0.1995,
+  "2017": 0.1953,
+  "2018": 0.1999,
+  "2019": 0.1937,
+  "2020": 0.2301,
+  "2021": 0.2262,
+  "2022": 0.209,
+  "2023": 0.1953,
+  "2024": 0.196,
+  "2026": 0.2292
+ },
+ "same_conf_2026_without_SEC": 0.2211,
+ "rank_2026_worst_all": 2,
+ "rank_2026_without_SEC_worst": 3,
+ "judge_2026_without_Pac12": {
+  "eligible": 9,
+  "above_median": 6,
+  "max_share": 0.3644,
+  "verdict": "supported"
+ }
+}

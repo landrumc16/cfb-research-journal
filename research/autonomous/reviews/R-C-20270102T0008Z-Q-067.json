@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Re-ran conf_brier.py: conf_brier.json reproduces byte-for-byte (sha256 3b7e348b...494a).",
+  "Preregistration commit a2e2acf7862 (00:10:38Z) precedes filing commit 5c624c73beb (00:11:30Z).",
+  "Subjects are conference-level labels from the public overlay research/v8/team-games; no team or person claims. 2025 never loaded (assert in conf() and in the reused code).",
+  "Evidence labels: statistical claims D with script and hashed output; the comparability/chance claim correctly U.",
+  "Placebo (work/review-C-20270102T0008Z-Q-067/review.py): the same rule applied to each ordinary season 2016-2019 and 2021-2024, against its other reference seasons, gives supported in 5 of 8 (inconclusive 2, contradicted 1); 5 of 10 conferences above their own median is typical. Under chance alone, 6 or more of 10 above the median has probability 0.377.",
+  "Without the SEC, the 2026 same-conference weeks 5-8 Brier (0.2211) ranks 3rd worst of ten seasons, behind 2020 (0.2301) and 2021 (0.2262); with it, 2026 (0.2292) is 2nd behind 2020 and worst among full seasons.",
+  "Excluding the 2026 Pac-12 (membership changed wholesale) leaves the verdict supported: 6 of 9 above median, top share 0.364."
+ ],
+ "notes": "The numbers and the preregistered verdict reproduce. But the rule cannot tell 2026 apart from ordinary seasons: five of eight ordinary seasons also meet it, because conference-level samples of 13 to 28 games scatter around their medians. 'Spread across conferences' is therefore the usual state, not a feature of 2026. Meanwhile 2026's standing as the worst full season for same-conference weeks 5-8 forecasts depends on the SEC; without it, 2021 was worse. The finding is better read as: no single conference explains the 2026 shortfall, but the SEC made the largest single contribution and the shortfall is not distinctive once it is removed.",
+ "corrections": [
+  "Add to evidence_against: the same rule gives supported in 5 of 8 ordinary seasons (placebo), and without the SEC the 2026 same-conference weeks 5-8 Brier (0.2211) is below 2021 (0.2262) [D, work/review-C-20270102T0008Z-Q-067/review.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "No single conference explains weak early-conference-play forecasts in 2026",
+  "summary": "In weeks 5-8 of 2026, forecasts of FBS conference games were worse than usual in six of ten conferences (2025 not examined), close to the five of ten seen in a typical season. The SEC contributed most; without it, 2026 was not the weakest season. With 13 to 28 games per conference, each comparison is noisy.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20270102T0008Z-Q-067",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2027-01-02T12:09:31.873467+00:00"
+}
