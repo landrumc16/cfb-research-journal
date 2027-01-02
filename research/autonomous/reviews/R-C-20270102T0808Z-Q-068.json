@@ -1,0 +1,27 @@
+{
+ "outcome": "upheld",
+ "checks": [
+  "Re-ran new_pairs.py: new_pairs.json reproduces byte-for-byte (sha256 0d0a547f...e604).",
+  "Preregistration commit ba03ae53c80 (08:10:12Z) precedes filing commit 8ec37c8e472 (08:10:58Z).",
+  "Subjects are conference labels and league-level game sets from the public overlay research/v8/team-games; no team or person claims. 2025 never loaded (asserts in conf() and lookback()).",
+  "Evidence labels: statistical claims D with script and hashed output; the lopsidedness claim correctly U.",
+  "Contrary check on the record's own open question (work/review-C-20270102T0808Z-Q-068/review.py): weighting familiar-pairing Brier to the new pairings' mix of predicted margins (0-7, 7-14, 14+ points), the 2026 gap is -0.071, almost the same as the unadjusted -0.073; new pairings were forecast better within every bin (0.218 vs 0.254, 0.110 vs 0.217, 0.103 vs 0.179). Actual margins were larger in new pairings (16.8 vs 14.1 points), so lopsided results may still play a part.",
+  "Familiar-pairing Brier in 2026 (0.226) was the worst of the six seasons checked (2021-2024: 0.189 to 0.202; 2020: 0.195), supporting the statement that the 2026 weakness sat in familiar matchups."
+ ],
+ "notes": "All numbers and the contradicted verdict reproduce, and the main conclusion survives a difficulty adjustment by predicted margin. The publication says the weak forecasts came from 'long-standing' pairings; the familiar group is defined only as sharing a conference in 2022-2024, so 'familiar' is the supported word. Publication revised accordingly.",
+ "corrections": [],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "New conference matchups were not why 2026 conference games were hard to forecast",
+  "summary": "About 15% of 2026 FBS conference games in weeks 5-14 paired teams that had not shared a conference in 2022-2024, within the range of recent seasons (2025 not examined). Those games were forecast better than familiar matchups, even allowing for how lopsided they were expected to be, so the weak 2026 forecasts came mainly from familiar pairings.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20270102T0808Z-Q-068",
+ "reviewer_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "reviewed_at": "2027-01-02T20:09:27.899433+00:00"
+}

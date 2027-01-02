@@ -1,0 +1,170 @@
+{
+ "by_season": {
+  "2020": {
+   "familiar_games": 357,
+   "brier_familiar": 0.1948,
+   "brier_all_same_conf": 0.1927,
+   "new_games": 8,
+   "mean_abs_pred_new": 12.85,
+   "mean_abs_pred_fam": 6.99,
+   "mean_abs_margin_new": 17.5,
+   "mean_abs_margin_fam": 16.38,
+   "by_pred_bin": {
+    "0-7": {
+     "n_new": 3,
+     "n_fam": 213,
+     "brier_new": 0.214,
+     "brier_fam": 0.2282
+    },
+    "7-14": {
+     "n_new": 2,
+     "n_fam": 102,
+     "brier_new": 0.0541,
+     "brier_fam": 0.1831
+    },
+    "14-up": {
+     "n_new": 3,
+     "n_fam": 42,
+     "brier_new": 0.0091,
+     "brier_fam": 0.0541
+    }
+   },
+   "gap_bin_adjusted": -0.0545
+  },
+  "2021": {
+   "familiar_games": 471,
+   "brier_familiar": 0.2016,
+   "brier_all_same_conf": 0.2016
+  },
+  "2022": {
+   "familiar_games": 448,
+   "brier_familiar": 0.1986,
+   "brier_all_same_conf": 0.2007,
+   "new_games": 25,
+   "mean_abs_pred_new": 7.51,
+   "mean_abs_pred_fam": 8.62,
+   "mean_abs_margin_new": 13.84,
+   "mean_abs_margin_fam": 14.65,
+   "by_pred_bin": {
+    "0-7": {
+     "n_new": 12,
+     "n_fam": 213,
+     "brier_new": 0.2311,
+     "brier_fam": 0.2457
+    },
+    "7-14": {
+     "n_new": 10,
+     "n_fam": 145,
+     "brier_new": 0.2462,
+     "brier_fam": 0.1875
+    },
+    "14-up": {
+     "n_new": 3,
+     "n_fam": 90,
+     "brier_new": 0.2416,
+     "brier_fam": 0.1049
+    }
+   },
+   "gap_bin_adjusted": 0.0328
+  },
+  "2023": {
+   "familiar_games": 391,
+   "brier_familiar": 0.189,
+   "brier_all_same_conf": 0.188,
+   "new_games": 101,
+   "mean_abs_pred_new": 7.45,
+   "mean_abs_pred_fam": 8.6,
+   "mean_abs_margin_new": 15.23,
+   "mean_abs_margin_fam": 15.3,
+   "by_pred_bin": {
+    "0-7": {
+     "n_new": 60,
+     "n_fam": 181,
+     "brier_new": 0.2253,
+     "brier_fam": 0.2352
+    },
+    "7-14": {
+     "n_new": 25,
+     "n_fam": 134,
+     "brier_new": 0.1364,
+     "brier_fam": 0.174
+    },
+    "14-up": {
+     "n_new": 16,
+     "n_fam": 76,
+     "brier_new": 0.1065,
+     "brier_fam": 0.1051
+    }
+   },
+   "gap_bin_adjusted": -0.015
+  },
+  "2024": {
+   "familiar_games": 331,
+   "brier_familiar": 0.2005,
+   "brier_all_same_conf": 0.198,
+   "new_games": 155,
+   "mean_abs_pred_new": 8.73,
+   "mean_abs_pred_fam": 8.89,
+   "mean_abs_margin_new": 15.03,
+   "mean_abs_margin_fam": 14.95,
+   "by_pred_bin": {
+    "0-7": {
+     "n_new": 73,
+     "n_fam": 157,
+     "brier_new": 0.2263,
+     "brier_fam": 0.24
+    },
+    "7-14": {
+     "n_new": 54,
+     "n_fam": 107,
+     "brier_new": 0.2011,
+     "brier_fam": 0.2227
+    },
+    "14-up": {
+     "n_new": 28,
+     "n_fam": 67,
+     "brier_new": 0.0891,
+     "brier_fam": 0.0725
+    }
+   },
+   "gap_bin_adjusted": -0.0109
+  },
+  "2026": {
+   "familiar_games": 450,
+   "brier_familiar": 0.2262,
+   "brier_all_same_conf": 0.2153,
+   "new_games": 79,
+   "mean_abs_pred_new": 9.69,
+   "mean_abs_pred_fam": 8.76,
+   "mean_abs_margin_new": 16.76,
+   "mean_abs_margin_fam": 14.1,
+   "by_pred_bin": {
+    "0-7": {
+     "n_new": 33,
+     "n_fam": 207,
+     "brier_new": 0.2175,
+     "brier_fam": 0.2541
+    },
+    "7-14": {
+     "n_new": 28,
+     "n_fam": 149,
+     "brier_new": 0.1096,
+     "brier_fam": 0.2172
+    },
+    "14-up": {
+     "n_new": 18,
+     "n_fam": 94,
+     "brier_new": 0.1028,
+     "brier_fam": 0.1792
+    }
+   },
+   "gap_bin_adjusted": -0.0708
+  }
+ },
+ "familiar_brier_2026": 0.2262,
+ "familiar_brier_2021_2024": [
+  0.189,
+  0.2016
+ ],
+ "rank_2026_familiar_worst_of_6": 1
+}
