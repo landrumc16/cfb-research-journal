@@ -1,0 +1,204 @@
+{
+ "cycle_id": "C-20270102T0407Z-Q-069",
+ "item_id": "Q-069",
+ "question": "Would capping game margins (at 21 and at 28 points) in the early-season ridge fit improve the no-prior replay Brier for weeks 5-8 more in 2026 than in 2016-2024, 2025 excluded? Preregister; league level only.",
+ "pillar": "accountability",
+ "relevance": "Tests whether early-season blowouts distorted 2026 ratings more than usual, a concrete method change for early-season matchup evaluation.",
+ "existing_knowledge": [
+  "C-20261228T0412Z-Q-044 (reviewed): 2026 had the worst no-prior replay Brier for weeks 5-14.",
+  "C-20270101T2007Z-Q-066 (reviewed, qualified): weeks 5-8 no-prior Brier 0.226 in 2026, worst of ten seasons, mostly in same-conference games.",
+  "C-20270101T1608Z-Q-065 (reviewed, qualified): weeks 1-4 ratings least informative about weeks 10-14 in 2026, ordinary against weeks 5-14.",
+  "No earlier cycle tested margin caps."
+ ],
+ "expected_value": "Shows whether a simple blowout cap would have repaired early 2026 forecasts, and whether blowouts explain their weakness.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Weeks 5-8 Brier uncapped and at caps 28 and 21 for ten seasons, with a paired bootstrap CI for the 2026 gain, judged by the preregistered rule.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); forecasts for weeks 5-8 from games before each week; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: capping margins helps 2026 weeks 5-8 forecasts more than other seasons. D_21 = Brier(uncapped) - Brier(cap 21). Supported if 2026 D_21 exceeds the 2016-2024 maximum and its paired bootstrap CI lower bound is above 0; contradicted if 2026 D_21 is at or below the 2016-2024 median; inconclusive otherwise.",
+ "method": "caps.py imports games(), ridge() and Phi from C-20261223T1608Z-Q-025-S1/replay.py (code, not output) and repeats the C-20261228T0412Z-Q-044 no-prior replay for weeks 5-8 (penalty 3.0, home edge fitted, 2.5 fixed with no past games, Phi(m/16), ties dropped), clipping the margins used in the fit to +/-28 and +/-21. Outcomes are actual results. Paired game bootstrap of 2026 gains, 2,000 reps, seed 20270102. The uncapped Brier values match C-20270101T2007Z-Q-066.",
+ "verdict": "inconclusive",
+ "confidence": "moderate",
+ "summary": "Capping blowout margins barely changed early 2026 forecasts. With margins capped at 21 points, the weeks 5-8 Brier improved by 0.0015 in 2026 (CI -0.0074 to 0.0104); in every season 2016-2024 the cap made forecasts worse (-0.0145 to -0.0026). 2026 ranks first, but the gain is within noise, so the preregistered rule gives inconclusive, and capped 2026 forecasts (0.2245) stayed the weakest.",
+ "claims": [
+  {
+   "text": "Brier gain from capping fitted margins at 21 points (weeks 5-8, no-prior replay): 2026 0.0015 (229 games; paired bootstrap CI -0.0074 to 0.0104); 2016-2024 -0.0145 to -0.0026 (median -0.0042); 2026 ranks first of ten but the interval includes 0, so the preregistered verdict is inconclusive.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); forecasts for weeks 5-8 from games before each week; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0407Z-Q-069/caps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "D_21_2026, D_21_ci95_2026, D_21_range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "At a 28-point cap the 2026 gain was 0.0014 (CI -0.0047 to 0.0074), also first of ten; every 2016-2024 season had a gain at or below 0 (-0.0078 to -0.0001).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); forecasts for weeks 5-8 from games before each week; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0407Z-Q-069/caps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_season.D_28, D_28_ci95_2026"
+    }
+   ]
+  },
+  {
+   "text": "Capped at 21, the 2026 weeks 5-8 Brier was 0.2245, still the worst of ten seasons (0.196 to 0.2248 in 2016-2024); the forecast favourite won 0.6376 of 2026 games capped against 0.6157 uncapped, a change of 0.0219 against -0.0187 to 0.0323 in 2016-2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); forecasts for weeks 5-8 from games before each week; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0407Z-Q-069/caps.json",
+     "label": "D",
+     "stance": "for",
+     "note": "brier_cap21, fav_uncapped, fav_cap21"
+    }
+   ]
+  },
+  {
+   "text": "Whether early-season blowouts distorted 2026 ratings in a way a different treatment (for example, weighting by opponent strength) would repair is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); forecasts for weeks 5-8 from games before each week; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0407Z-Q-069/caps.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not tested"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "2026 was the only season of ten in which either cap improved the weeks 5-8 Brier [D]."
+ ],
+ "evidence_against": [
+  "The 2026 gain (0.0015) is small and its interval includes 0 [D].",
+  "Capped 2026 forecasts remained the weakest of ten seasons [D].",
+  "The favourite-win gain from the 21-point cap in 2026 (0.0219) lies within the 2016-2024 range [D].",
+  "The Phi scale of 16 was set for uncapped ratings, so part of any Brier change is calibration, not ordering [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270102T0407Z-Q-069/caps.json",
+   "sha256": "37b199bb7b9b09d1c9e4e5116fb65dd3a0f4f773c54298986e6f7b0fc59617d6",
+   "role": "output of caps.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games(), ridge(), Phi imported"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270102T0407Z-Q-069/caps.py"
+ ],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "What made early 2026 same-conference games hard to forecast remains open; blowout distortion accounts for little of it."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Capping blowouts did little to fix weak early 2026 FBS forecasts",
+  "summary": "Limiting each game's margin to 21 points in early-season ratings slightly improved weeks 5-8 forecasts in 2026 and made them slightly worse in every season from 2016 to 2024 (2025 not examined). The 2026 gain was within sampling noise, and capped 2026 forecasts were still the weakest of the ten seasons.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-02T04:08:00Z",
+ "finished_at": "2027-01-02T04:11:00Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+}

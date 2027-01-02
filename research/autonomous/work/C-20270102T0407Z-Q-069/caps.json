@@ -1,0 +1,131 @@
+{
+ "by_season": {
+  "2016": {
+   "games": 220,
+   "brier_uncapped": 0.1989,
+   "brier_cap28": 0.2018,
+   "brier_cap21": 0.2061,
+   "D_28": -0.0029,
+   "D_21": -0.0072,
+   "fav_uncapped": 0.6727,
+   "fav_cap28": 0.6818,
+   "fav_cap21": 0.6955
+  },
+  "2017": {
+   "games": 225,
+   "brier_uncapped": 0.1907,
+   "brier_cap28": 0.1985,
+   "brier_cap21": 0.2052,
+   "D_28": -0.0078,
+   "D_21": -0.0145,
+   "fav_uncapped": 0.7244,
+   "fav_cap28": 0.72,
+   "fav_cap21": 0.7067
+  },
+  "2018": {
+   "games": 219,
+   "brier_uncapped": 0.1934,
+   "brier_cap28": 0.1935,
+   "brier_cap21": 0.196,
+   "D_28": -0.0001,
+   "D_21": -0.0026,
+   "fav_uncapped": 0.6986,
+   "fav_cap28": 0.7032,
+   "fav_cap21": 0.6986
+  },
+  "2019": {
+   "games": 212,
+   "brier_uncapped": 0.19,
+   "brier_cap28": 0.1937,
+   "brier_cap21": 0.1983,
+   "D_28": -0.0036,
+   "D_21": -0.0083,
+   "fav_uncapped": 0.7075,
+   "fav_cap28": 0.6981,
+   "fav_cap21": 0.7123
+  },
+  "2020": {
+   "games": 126,
+   "brier_uncapped": 0.2184,
+   "brier_cap28": 0.2204,
+   "brier_cap21": 0.2216,
+   "D_28": -0.002,
+   "D_21": -0.0032,
+   "fav_uncapped": 0.6429,
+   "fav_cap28": 0.6429,
+   "fav_cap21": 0.6429
+  },
+  "2021": {
+   "games": 216,
+   "brier_uncapped": 0.2196,
+   "brier_cap28": 0.2225,
+   "brier_cap21": 0.2248,
+   "D_28": -0.0029,
+   "D_21": -0.0053,
+   "fav_uncapped": 0.6296,
+   "fav_cap28": 0.6481,
+   "fav_cap21": 0.6204
+  },
+  "2022": {
+   "games": 217,
+   "brier_uncapped": 0.2142,
+   "brier_cap28": 0.2153,
+   "brier_cap21": 0.2169,
+   "D_28": -0.0011,
+   "D_21": -0.0027,
+   "fav_uncapped": 0.6359,
+   "fav_cap28": 0.6544,
+   "fav_cap21": 0.6682
+  },
+  "2023": {
+   "games": 214,
+   "brier_uncapped": 0.2017,
+   "brier_cap28": 0.2043,
+   "brier_cap21": 0.206,
+   "D_28": -0.0025,
+   "D_21": -0.0042,
+   "fav_uncapped": 0.7056,
+   "fav_cap28": 0.7056,
+   "fav_cap21": 0.6869
+  },
+  "2024": {
+   "games": 212,
+   "brier_uncapped": 0.1929,
+   "brier_cap28": 0.193,
+   "brier_cap21": 0.1966,
+   "D_28": -0.0001,
+   "D_21": -0.0038,
+   "fav_uncapped": 0.7075,
+   "fav_cap28": 0.7028,
+   "fav_cap21": 0.7123
+  },
+  "2026": {
+   "games": 229,
+   "brier_uncapped": 0.226,
+   "brier_cap28": 0.2246,
+   "brier_cap21": 0.2245,
+   "D_28": 0.0014,
+   "D_21": 0.0015,
+   "fav_uncapped": 0.6157,
+   "fav_cap28": 0.6201,
+   "fav_cap21": 0.6376
+  }
+ },
+ "D_21_2026": 0.0015,
+ "D_21_ci95_2026": [
+  -0.0074,
+  0.0104
+ ],
+ "D_28_ci95_2026": [
+  -0.0047,
+  0.0074
+ ],
+ "D_21_range_2016_2024": [
+  -0.0145,
+  -0.0026
+ ],
+ "D_21_median_2016_2024": -0.0042,
+ "rank_2026_D_21_of_10_high_to_low": 1,
+ "rank_2026_D_28_of_10_high_to_low": 1,
+ "preregistered_verdict": "inconclusive"
+}
