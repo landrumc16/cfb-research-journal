@@ -1594,6 +1594,32 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
    "closed_by": "C-20270102T1207Z-Q-071"
+  },
+  {
+   "id": "Q-072",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20270102T1608Z-Q-070 unresolved: whether lower 2026 resolution reflects a narrower true spread of team strength rather than worse ratings.",
+   "pillar": "accountability",
+   "question": "Were 2026 weeks 5-14 FBS games inherently harder to call, or were the early ratings worse: Brier of a hindsight forecast using end-of-season ridge ratings (penalty 3.0, leave-one-game-out) for the same games, and the gap between the no-prior replay Brier and that hindsight Brier, 2016-2024 and 2026, 2025 excluded? Preregister; league level only.",
+   "relevance": "Splits the 2026 forecasting shortfall into game difficulty versus rating error, which decides whether better early-season ratings could have helped.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-073",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "DIGEST unresolved: whether the weaker 2026 early-late link is concentrated among particular team tiers.",
+   "pillar": "teams",
+   "question": "Was the large 2026 early-to-late rating movement (weeks 1-4 vs weeks 10-14) concentrated in a tier of teams: mean absolute standardised change by third of the weeks 1-4 rating (top, middle, bottom), 2026 against 2016-2024, 2025 excluded? Preregister; league level only, no team names.",
+   "relevance": "Tells whether early reads of strong, middling or weak teams were least reliable in 2026, which changes how early ratings should be used in specific matchups.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "claimed_at": "2027-01-02T20:10:05Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   }
  ]
 }
