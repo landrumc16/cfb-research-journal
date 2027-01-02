@@ -1,0 +1,157 @@
+{
+ "cycle_id": "C-20270102T0008Z-Q-067",
+ "item_id": "Q-067",
+ "question": "Was the weak 2026 weeks 5-8 forecasting of same-conference FBS games spread across conferences or concentrated in a few: per-conference no-prior replay Brier for those games, 2026 against each conference's 2016-2024 range (conferences with at least 3 seasons of membership history), 2025 excluded? Preregister; conference level only.",
+ "pillar": "competition",
+ "relevance": "Tells whether weak 2026 predictability is league-wide or tied to specific conferences, which changes how matchups in those conferences should be read.",
+ "existing_knowledge": [
+  "C-20270101T2007Z-Q-066 (qualified on review): 2026 weeks 5-8 no-prior replay Brier was the worst of ten seasons (0.226), same-conference games 0.2292 (216 of 229 games)."
+ ],
+ "expected_value": "Shows whether weak early-conference-play forecasts were a league-wide 2026 pattern or the product of one or two conferences.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data"
+ },
+ "completion_criteria": "Preregistered per-conference Brier scores computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS same-conference regular-season games, weeks 5-8, seasons 2016-2019 and 2021-2024 as reference and 2026; 2020 reported only; 2025 never opened; conference level only"
+ },
+ "preregistration": "research/autonomous/work/C-20270102T0008Z-Q-067/preregistration.md",
+ "hypothesis": "H: the 2026 weakness was spread across conferences. Supported if at least half of eligible conferences have 2026 same-conference weeks 5-8 Brier above their own 2016-2024 median (2020 excluded) and no conference contributes more than 40% of the summed positive excess; contradicted if fewer than half are above median or one contributes more than 60%; inconclusive otherwise.",
+ "method": "conf_brier.py imports games(), ridge() and Phi from C-20261223T1608Z-Q-025-S1/replay.py and runs the no-prior replay of C-20270101T2007Z-Q-066 (penalty 3.0, home edge 2.5 fixed when no past games, Phi(m/16), ties dropped) for weeks 5-8; games are grouped by the shared team_conf label (independents excluded); each 2026 conference is compared with its own seasons having 10+ such games; excess = games x (2026 Brier - reference median).",
+ "verdict": "supported",
+ "confidence": "low",
+ "summary": "The weak 2026 forecasts in early conference play were spread across conferences rather than driven by one. Six of ten FBS conferences had a worse weeks 5-8 same-conference Brier than their own 2016-2024 median, three were worse than their own worst season, and the largest single share of the excess was 36% (SEC), under the preregistered 40% cap. Samples are 13 to 28 games per conference, so each comparison is noisy.",
+ "claims": [
+  {
+   "text": "Of ten eligible conferences, six had a 2026 weeks 5-8 same-conference no-prior replay Brier above their own 2016-2019/2021-2024 median and three (American Athletic 0.2279, SEC 0.2886, Sun Belt 0.2624) above their own maximum; the largest share of summed positive excess was 0.3644 (SEC), so the preregistered verdict is supported.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-8, seasons 2016-2019 and 2021-2024 as reference and 2026; 2020 reported only; 2025 never opened; conference level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0008Z-Q-067/conf_brier.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_conference, n_above_median, n_above_max, positive_excess_share, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Leaving out any one conference, the 2026 same-conference weeks 5-8 Brier ranges 0.2211 (without SEC) to 0.2346, against 0.2292 with all 216 games.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-8, seasons 2016-2019 and 2021-2024 as reference and 2026; 2020 reported only; 2025 never opened; conference level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0008Z-Q-067/conf_brier.json",
+     "label": "D",
+     "stance": "for",
+     "note": "leave_one_conference_out_2026, brier_2026_same_conf_all"
+    }
+   ]
+  },
+  {
+   "text": "Four conferences (ACC, Big 12, Mountain West, Pac-12) forecast better than their own median in 2026.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-8, seasons 2016-2019 and 2021-2024 as reference and 2026; 2020 reported only; 2025 never opened; conference level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0008Z-Q-067/conf_brier.json",
+     "label": "D",
+     "stance": "for",
+     "note": "by_conference above_median"
+    }
+   ]
+  },
+  {
+   "text": "Whether conference labels with changed membership (realignment) are comparable across seasons, and whether any per-conference difference exceeds chance, is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-8, seasons 2016-2019 and 2021-2024 as reference and 2026; 2020 reported only; 2025 never opened; conference level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0008Z-Q-067/conf_brier.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not tested"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "Six of ten conferences above their own median; no single conference above 40% of the excess [D].",
+  "Removing any one conference leaves the 2026 Brier between 0.221 and 0.235 [D]."
+ ],
+ "evidence_against": [
+  "The SEC share (0.364) is close to the 0.40 cap [D].",
+  "Per-conference samples of 13 to 28 games make each Brier noisy; no interval was preregistered [I].",
+  "Realignment changes membership behind the same labels (for example Pac-12 in 2026 has 13 same-conference games) [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270102T0008Z-Q-067/conf_brier.json",
+   "sha256": "3b7e348b6e9efe6f3de9451056dd97398e53c2e44def3d7185ca12a9c618494a",
+   "role": "output of conf_brier.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games(), ridge() and Phi imported"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay); 2016-2024 files likewise"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270102T0008Z-Q-067/conf_brier.py"
+ ],
+ "usage": {
+  "minutes": 20,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether the league-wide weakness reflects closer conference games (lower scoring) rather than rating error; a margin-scaled Brier comparison would test it."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Weak early-conference-play forecasts in 2026 were spread across most conferences",
+  "summary": "In weeks 5-8 of 2026, forecasts of FBS conference games were worse than usual in six of ten conferences compared with each conference's 2016-2024 seasons (2025 not examined), and no one conference accounted for most of the shortfall. Each conference played only 13 to 28 such games, so individual comparisons are noisy.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-02T00:08:46+00:00",
+ "finished_at": "2027-01-02T00:55:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc"
+}

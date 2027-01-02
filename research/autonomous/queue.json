@@ -1527,7 +1527,7 @@
   },
   {
    "id": "Q-067",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20270101T2007Z-Q-066: 2026 weeks 5-8 no-prior forecasts were the worst of ten seasons, mainly in same-conference games.",
    "pillar": "competition",
@@ -1536,8 +1536,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-02T00:35Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20270102T0008Z-Q-067"
   }
  ]
 }

@@ -1,0 +1,249 @@
+{
+ "by_conference": {
+  "ACC": {
+   "n_2026": 26,
+   "brier_2026": 0.2317,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.2776,
+    "2017": 0.2613,
+    "2018": 0.1983,
+    "2019": 0.2495,
+    "2021": 0.2296,
+    "2022": 0.2362,
+    "2023": 0.25,
+    "2024": 0.1822
+   },
+   "brier_2020": 0.2006,
+   "ref_median": 0.2429,
+   "ref_max": 0.2776,
+   "above_median": false,
+   "above_max": false,
+   "excess": -0.2906
+  },
+  "American Athletic": {
+   "n_2026": 21,
+   "brier_2026": 0.2279,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.2001,
+    "2017": 0.1684,
+    "2018": 0.128,
+    "2019": 0.1422,
+    "2021": 0.1393,
+    "2022": 0.2069,
+    "2023": 0.2142,
+    "2024": 0.1179
+   },
+   "brier_2020": 0.219,
+   "ref_median": 0.1553,
+   "ref_max": 0.2142,
+   "above_median": true,
+   "above_max": true,
+   "excess": 1.5241
+  },
+  "Big 12": {
+   "n_2026": 25,
+   "brier_2026": 0.1923,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.1454,
+    "2017": 0.1526,
+    "2018": 0.2441,
+    "2019": 0.1466,
+    "2021": 0.2492,
+    "2022": 0.1871,
+    "2023": 0.2566,
+    "2024": 0.2546
+   },
+   "brier_2020": 0.2681,
+   "ref_median": 0.2156,
+   "ref_max": 0.2566,
+   "above_median": false,
+   "above_max": false,
+   "excess": -0.5821
+  },
+  "Big Ten": {
+   "n_2026": 28,
+   "brier_2026": 0.2358,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.1875,
+    "2017": 0.1818,
+    "2018": 0.2052,
+    "2019": 0.155,
+    "2021": 0.2501,
+    "2022": 0.1946,
+    "2023": 0.1737,
+    "2024": 0.1678
+   },
+   "brier_2020": 0.2361,
+   "ref_median": 0.1847,
+   "ref_max": 0.2501,
+   "above_median": true,
+   "above_max": false,
+   "excess": 1.4302
+  },
+  "Conference USA": {
+   "n_2026": 14,
+   "brier_2026": 0.2164,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.2606,
+    "2017": 0.1788,
+    "2018": 0.2313,
+    "2019": 0.1797,
+    "2021": 0.1923,
+    "2022": 0.1966,
+    "2023": 0.2074,
+    "2024": 0.2231
+   },
+   "brier_2020": 0.2159,
+   "ref_median": 0.202,
+   "ref_max": 0.2606,
+   "above_median": true,
+   "above_max": false,
+   "excess": 0.2012
+  },
+  "Mid-American": {
+   "n_2026": 24,
+   "brier_2026": 0.2597,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.2101,
+    "2017": 0.2521,
+    "2018": 0.2237,
+    "2019": 0.2523,
+    "2021": 0.275,
+    "2022": 0.2444,
+    "2023": 0.1504,
+    "2024": 0.2075
+   },
+   "ref_median": 0.2341,
+   "ref_max": 0.275,
+   "above_median": true,
+   "above_max": false,
+   "excess": 0.6146
+  },
+  "Mountain West": {
+   "n_2026": 16,
+   "brier_2026": 0.1623,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.2163,
+    "2017": 0.1956,
+    "2018": 0.2303,
+    "2019": 0.1433,
+    "2021": 0.2599,
+    "2022": 0.2779,
+    "2023": 0.1714,
+    "2024": 0.1616
+   },
+   "brier_2020": 0.2621,
+   "ref_median": 0.206,
+   "ref_max": 0.2779,
+   "above_median": false,
+   "above_max": false,
+   "excess": -0.6985
+  },
+  "Pac-12": {
+   "n_2026": 13,
+   "brier_2026": 0.1458,
+   "ref_seasons": 7,
+   "ref_briers": {
+    "2016": 0.1512,
+    "2017": 0.2006,
+    "2018": 0.1955,
+    "2019": 0.2443,
+    "2021": 0.2543,
+    "2022": 0.1712,
+    "2023": 0.1765
+   },
+   "ref_median": 0.1955,
+   "ref_max": 0.2543,
+   "above_median": false,
+   "above_max": false,
+   "excess": -0.6466
+  },
+  "SEC": {
+   "n_2026": 26,
+   "brier_2026": 0.2886,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.1773,
+    "2017": 0.1279,
+    "2018": 0.1614,
+    "2019": 0.1869,
+    "2021": 0.1864,
+    "2022": 0.1434,
+    "2023": 0.1854,
+    "2024": 0.2427
+   },
+   "brier_2020": 0.2564,
+   "ref_median": 0.1814,
+   "ref_max": 0.2427,
+   "above_median": true,
+   "above_max": true,
+   "excess": 2.789
+  },
+  "Sun Belt": {
+   "n_2026": 23,
+   "brier_2026": 0.2624,
+   "ref_seasons": 8,
+   "ref_briers": {
+    "2016": 0.1569,
+    "2017": 0.2304,
+    "2018": 0.1628,
+    "2019": 0.2547,
+    "2021": 0.2246,
+    "2022": 0.2304,
+    "2023": 0.17,
+    "2024": 0.2051
+   },
+   "brier_2020": 0.208,
+   "ref_median": 0.2148,
+   "ref_max": 0.2547,
+   "above_median": true,
+   "above_max": true,
+   "excess": 1.0951
+  }
+ },
+ "eligible": [
+  "ACC",
+  "American Athletic",
+  "Big 12",
+  "Big Ten",
+  "Conference USA",
+  "Mid-American",
+  "Mountain West",
+  "Pac-12",
+  "SEC",
+  "Sun Belt"
+ ],
+ "n_above_median": 6,
+ "n_above_max": 3,
+ "positive_excess_share": {
+  "American Athletic": 0.1991,
+  "Big Ten": 0.1869,
+  "Conference USA": 0.0263,
+  "Mid-American": 0.0803,
+  "SEC": 0.3644,
+  "Sun Belt": 0.1431
+ },
+ "max_excess_share": 0.3644,
+ "brier_2026_same_conf_all": 0.2292,
+ "n_2026_same_conf": 216,
+ "leave_one_conference_out_2026": {
+  "ACC": 0.2289,
+  "American Athletic": 0.2294,
+  "Big 12": 0.2341,
+  "Big Ten": 0.2283,
+  "Conference USA": 0.2301,
+  "Mid-American": 0.2254,
+  "Mountain West": 0.2346,
+  "Pac-12": 0.2346,
+  "SEC": 0.2211,
+  "Sun Belt": 0.2253
+ },
+ "preregistered_verdict": "supported"
+}

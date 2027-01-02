@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-02 00:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-02 00:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20270102T0008Z-Q-067 | competition | Was the weak 2026 weeks 5-8 forecasting of same-conference FBS games spread across conferences or concentrated | supported | researcher_finding |
 | C-20270101T2007Z-Q-066 | competition | Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 r | contradicted | reviewed_with_qualifications |
 | C-20270101T1608Z-Q-065 | accountability | Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS ma | inconclusive | researcher_finding |
 | C-20270101T1212Z-Q-063-S1 | accountability | Was game-level noise larger in 2026: SD of margin residuals against end-of-season ridge ratings (penalty 1.0,  | contradicted | reviewed_with_qualifications |
@@ -116,6 +117,7 @@ Generated 2027-01-02 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20270102T0008Z-Q-067** (supported, researcher_finding): The weak 2026 forecasts in early conference play were spread across conferences rather than driven by one. Six of ten FBS conferences had a worse weeks 5-8 same-conference Brier than their own 2016-2024 median, three were worse than their own worst season, and the largest single share of the excess was 36% (SEC), under the preregistered 40% cap. Samples are 13 to 28 games per conference, so each comparison is noisy.
 - **C-20270101T2007Z-Q-066** (contradicted, reviewed_with_qualifications): Thin early cross-conference scheduling does not explain weak early 2026 forecasts. 2026 had 158 FBS cross-conference games in weeks 1-4, more than six of the eight other full seasons (147 to 162), though the lowest share of early games (0.7349). Across nine full seasons, more early links went with worse weeks 5-8 forecasts (rho 0.7364), the opposite of the hypothesis. 2026 weeks 5-8 Brier (0.226) was the worst, mostly in same-conference games.
 - **C-20270101T1608Z-Q-065** (inconclusive, researcher_finding): Early 2026 results told less about late-season strength than in any season since 2016, but the gap is within sampling noise. Across 138 teams, weeks 1-4 ratings correlated 0.38 with ratings fitted on weeks 10-14 only (CI 0.24 to 0.51), against 0.42 to 0.58 in 2016-2024, so the preregistered rule gives inconclusive. Raw early margins (0.31) and penalty 3.0 (0.38) give the same lowest ranking.
 - **C-20270101T1212Z-Q-063-S1** (contradicted, reviewed_with_qualifications): 2026 FBS games were not noisier than usual relative to the gap between teams. Against full-season ratings fitted without each game, the spread of game results around expectation was 15.31 points in 2026, the second lowest of ten seasons (15.302 to 16.841 in 2016-2024), and relative to the spread of team strength it was 1.3336 (CI 1.2669 to 1.4025), inside the 2016-2024 range (1.1795 to 1.5085), so the preregistered rule gives contradicted. With ratings stable and games not unusually random, the weaker 2026 season-to-date forecasts remain unexplained.
@@ -127,11 +129,10 @@ Generated 2027-01-02 00:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20261231T1212Z-Q-057-S1** (inconclusive, reviewed_with_qualifications): FBS conferences were further apart in average strength in 2026 than in almost any season since 2016, but not clearly beyond 2024. After correcting for rating noise, the spread of conference averages in 2026 was 11.475, 7.848 and 4.859 points at rating penalties 0.01, 1 and 3, against 2016-2024 maxima of 10.01, 7.399 and 4.868 (all 2024); 2026 is highest at the first two and level with 2024 at the third, so the preregistered rule gives inconclusive. Split-half reliability of conference means was high in 2026 (0.93 to 0.97), so noise does not explain the spread. The divergence grew from 2023 (6.163 at penalty 1) to 2024 (7.399) and 2026 (7.848).
 - **C-20261231T0808Z-Q-059** (contradicted, reviewed_with_qualifications): 2026 FBS non-conference games were not more lopsided than usual. The average rating gap between non-conference opponents was 13.75 points in 2026 (CI 12.25 to 15.26), within the 2016-2024 range (12.70 to 15.02), and inside the range at the other two rating penalties as well, so the preregistered rule gives contradicted. What did shift is who played whom: the correlation between a team's own strength and its non-conference opponents' strength was -0.158 in 2026, the most negative of the ten seasons (from -0.125 to +0.125 before), and it has been negative since 2022. Stronger teams increasingly scheduled weaker non-conference opponents, without making the average game more one-sided.
 - **C-20261231T0412Z-Q-057** (contradicted, reviewed_with_qualifications): Realignment explains only a minority of the more unequal 2026 FBS schedules. For 129 teams in FBS both years (22 of which changed conference), giving each team its 2023 conference-mates but 2026 ratings recreated most of the 2023-to-2026 rise in schedule-strength variance: realignment's share of the rise was 0.136, 0.189 and 0.267 at rating penalties 0.01, 1 and 3, so the preregistered rule gives contradicted. Scaling by each season's spread of ratings (post hoc) gives 0.183 to 0.241. Most of the rise came from conferences pulling apart in strength or from non-conference scheduling, not from teams changing conference.
-- **C-20261231T0008Z-Q-058** (supported, independently_reviewed): The replay's week-by-week home-edge estimate goes wrong mostly early in the season. Replacing it with the average full-season edge of earlier seasons cut margin error by 0.115 points per game in weeks 5-8 (1,641 games) and by 0.020 in weeks 9-14 (2,487 games) over 2017-2024; the difference, -0.095 (CI -0.185 to -0.014), meets the preregistered rule, so the verdict is supported. The weekly estimate averaged 4.24 points at home sites in weeks 5-8 against 3.36 in weeks 9-14, while the fixed values ran 2.82 to 3.27. Confidence is low because 2024 contributes much of the difference (-0.39 in weeks 5-8) and the early gain was not larger in every season.
 
 ## Research allocation
 
-accountability: 26, coaching: 10, competition: 20, economics: 1, history: 4, matchups: 14, personnel: 8, schemes: 8, teams: 16
+accountability: 26, coaching: 10, competition: 21, economics: 1, history: 4, matchups: 14, personnel: 8, schemes: 8, teams: 16
 
 ## Corrections and quarantine
 
@@ -139,7 +140,6 @@ accountability: 26, coaching: 10, competition: 20, economics: 1, history: 4, mat
 
 ## Unresolved questions
 
-- Whether the production model's home edge is set in-season or fixed, and whether it overstates home advantage.
 - Realignment versus within-conference strength divergence as the source.
 - 2025 (reserved) is not examined, so the 2024-to-2026 path is incomplete.
 - Why the early weekly home edge was especially inflated in 2024.
@@ -154,11 +154,11 @@ accountability: 26, coaching: 10, competition: 20, economics: 1, history: 4, mat
 - The source of weaker 2026 season-to-date predictability (candidates: how early-season results in 2026 related to later ones, or schedule connectivity).
 - Whether the weaker early-late link in 2026 is concentrated among particular conference groups or team tiers (league-level follow-up).
 - Why same-conference games in weeks 5-8 of 2026 were forecast worse than in other seasons.
+- Whether the league-wide weakness reflects closer conference games (lower scoring) rather than rating error; a margin-scaled Brier comparison would test it.
 
 ## Queue (top 8)
 
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
-- Q-067 [competition, backlog]: Was the weak 2026 weeks 5-8 forecasting of same-conference FBS games spread across conferences or concentrated in a few:
 - C-20270101T2007Z-Q-066-S1 [competition, backlog]: Were 2026 weeks 5-8 same-conference FBS games forecast worse because early ratings mis-ordered teams within conferences:
 
 ## Escalations for the owner
