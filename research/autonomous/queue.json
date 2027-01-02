@@ -1569,7 +1569,7 @@
   },
   {
    "id": "Q-070",
-   "status": "claimed",
+   "status": "closed",
    "depth": 0,
    "origin": "C-20261228T1212Z-Q-044-S1 (2026 confident forecasts failed most) and the desk A review of C-20270102T0407Z-Q-069 (cap gain was a calibration effect).",
    "pillar": "accountability",
@@ -1578,8 +1578,8 @@
    "value": 3,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-02T16:40Z",
-   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
+   "closed_by": "C-20270102T1608Z-Q-070"
   },
   {
    "id": "Q-071",

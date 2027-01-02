@@ -1,0 +1,118 @@
+{
+ "by_season": {
+  "2016": {
+   "brier": 0.19367,
+   "REL": 0.00524,
+   "RES": 0.05497,
+   "UNC": 0.24528,
+   "W": -0.00188,
+   "games": 524,
+   "sigma_fit": 16.75,
+   "brier_refit": 0.19362
+  },
+  "2017": {
+   "brier": 0.18033,
+   "REL": 0.00451,
+   "RES": 0.0656,
+   "UNC": 0.24361,
+   "W": -0.0022,
+   "games": 538,
+   "sigma_fit": 12.75,
+   "brier_refit": 0.17884
+  },
+  "2018": {
+   "brier": 0.17938,
+   "REL": 0.00213,
+   "RES": 0.06505,
+   "UNC": 0.24352,
+   "W": -0.00122,
+   "games": 534,
+   "sigma_fit": 14.5,
+   "brier_refit": 0.17905
+  },
+  "2019": {
+   "brier": 0.17969,
+   "REL": 0.00255,
+   "RES": 0.06379,
+   "UNC": 0.24212,
+   "W": -0.00118,
+   "games": 535,
+   "sigma_fit": 14.25,
+   "brier_refit": 0.17926
+  },
+  "2020": {
+   "brier": 0.19187,
+   "REL": 0.00632,
+   "RES": 0.05543,
+   "UNC": 0.24176,
+   "W": -0.00078,
+   "games": 391,
+   "sigma_fit": 11.75,
+   "brier_refit": 0.18964
+  },
+  "2021": {
+   "brier": 0.19532,
+   "REL": 0.005,
+   "RES": 0.05447,
+   "UNC": 0.24582,
+   "W": -0.00102,
+   "games": 526,
+   "sigma_fit": 15.5,
+   "brier_refit": 0.19531
+  },
+  "2022": {
+   "brier": 0.20473,
+   "REL": 0.0025,
+   "RES": 0.04279,
+   "UNC": 0.2466,
+   "W": -0.00158,
+   "games": 523,
+   "sigma_fit": 17.5,
+   "brier_refit": 0.20448
+  },
+  "2023": {
+   "brier": 0.19133,
+   "REL": 0.00269,
+   "RES": 0.05639,
+   "UNC": 0.24628,
+   "W": -0.00125,
+   "games": 533,
+   "sigma_fit": 14.0,
+   "brier_refit": 0.19083
+  },
+  "2024": {
+   "brier": 0.19219,
+   "REL": 0.00334,
+   "RES": 0.05286,
+   "UNC": 0.24355,
+   "W": -0.00184,
+   "games": 548,
+   "sigma_fit": 15.5,
+   "brier_refit": 0.19216
+  },
+  "2026": {
+   "brier": 0.21227,
+   "REL": 0.00658,
+   "RES": 0.04041,
+   "UNC": 0.24597,
+   "W": 0.00012,
+   "games": 559,
+   "sigma_fit": 20.0,
+   "brier_refit": 0.21094
+  }
+ },
+ "dB": 0.02269,
+ "dREL": 0.00308,
+ "dRES_worse": 0.01658,
+ "dUNC": 0.00137,
+ "dW": 0.00164,
+ "dREL_share_of_dB": 0.136,
+ "dRES_share_of_dB": 0.7307,
+ "dUNC_share_of_dB": 0.0605,
+ "REL_max_ref": 0.00524,
+ "rank_2026_worst_brier_of_10": 1,
+ "rank_2026_worst_brier_refit_of_10": 1,
+ "rank_2026_worst_REL_of_10": 1,
+ "rank_2026_lowest_RES_of_10": 1,
+ "preregistered_verdict": "contradicted"
+}

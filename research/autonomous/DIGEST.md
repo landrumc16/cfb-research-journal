@@ -1,11 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-02 16:10 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-02 16:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
+| C-20270102T1608Z-Q-070 | accountability | Was the weak 2026 weeks 5-14 no-prior replay forecasting mainly miscalibration (overconfidence) or poorer orde | contradicted | researcher_finding |
 | C-20270102T1207Z-Q-071 | teams | Was the 2026 gap between early (weeks 1-4) and late (weeks 10-14) ratings driven by a few teams with large cha | contradicted | reviewed_with_qualifications |
 | C-20270102T0808Z-Q-068 | competition | Were 2026 same-conference FBS games between teams with no shared conference history harder to forecast: share  | contradicted | researcher_finding |
 | C-20270102T0407Z-Q-069 | accountability | Would capping game margins (at 21 and at 28 points) in the early-season ridge fit improve the no-prior replay  | inconclusive | reviewed_with_qualifications |
@@ -120,6 +121,7 @@ Generated 2027-01-02 16:10 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
+- **C-20270102T1608Z-Q-070** (contradicted, researcher_finding): The weak 2026 forecasts came mostly from poorer ordering of teams, not overconfidence. 2026 Brier exceeded the 2016-2024 average (2020 excluded) by 0.0227. Lower resolution, meaning the forecasts separated winners from losers less well, accounts for 0.0166 (73%); worse calibration for 0.0031 (14%), under the preregistered 25% threshold. With the probability scale refitted in sample, 2026 improves only to 0.2109 and stays the worst of ten seasons.
 - **C-20270102T1207Z-Q-071** (contradicted, reviewed_with_qualifications): Early 2026 ratings missed broadly, not for a few outlier teams. The top 10% of teams by change held 0.423 of the total squared change between weeks 1-4 and weeks 10-14 ratings (CI 0.3405 to 0.5009), below the 2016-2024 median (0.4502; range 0.394 to 0.5153), so the preregistered rule gives contradicted. Instead, 55 of 138 teams moved by more than one standard deviation, the highest share of ten seasons.
 - **C-20270102T0808Z-Q-068** (contradicted, researcher_finding): New conference pairings did not make 2026 conference games harder to forecast; they were easier. Of 529 same-conference games in weeks 5-14, 79 (14.9%) were between teams with no shared conference in 2022-2024, fewer than in 2024 (31.9%) and near the 2021-2024 median. Their forecast error (Brier 0.153) was well below familiar pairings (0.226; gap CI -0.112 to -0.031). The 2026 weakness sat in familiar matchups.
 - **C-20270102T0407Z-Q-069** (inconclusive, reviewed_with_qualifications): Capping blowout margins barely changed early 2026 forecasts. With margins capped at 21 points, the weeks 5-8 Brier improved by 0.0015 in 2026 (CI -0.0074 to 0.0104); in every season 2016-2024 the cap made forecasts worse (-0.0145 to -0.0026). 2026 ranks first, but the gain is within noise, so the preregistered rule gives inconclusive, and capped 2026 forecasts (0.2245) stayed the weakest.
@@ -131,11 +133,10 @@ Generated 2027-01-02 16:10 UTC by research/autonomous/governance/cycle.py. Resea
 - **C-20270101T0412Z-Q-063** (contradicted, independently_reviewed): 2026 FBS ratings did not swing more from week to week than usual; they swung slightly less. Teams' weekly-updated ratings moved by an average of 1.649 points per week in weeks 5-14 of 2026 (CI 1.331 to 1.999), the lowest of the ten seasons (1.65 to 2.409 in 2016-2024), so the preregistered rule gives contradicted. Relative to the spread of team ratings the movement was ordinary (0.1437 against 0.1346 to 0.233). Rating instability does not explain why 2026 season-to-date forecasts did worse.
 - **C-20270101T0008Z-Q-062** (inconclusive, reviewed_with_qualifications): FBS conferences were further apart in recruited talent in 2026 than in any season from 2019, but not clearly beyond the usual range, and the talent gap does not track the gap in on-field strength. The spread of conference-average four-class blue-chip share narrowed from 13.3 percentage points in 2019 to 10.4 in 2023, was 11.4 in 2024 and 14.4 in 2026 (CI 11.9 to 17.3). Because 2024 stayed below the 2019-2023 maximum and the 2026 interval overlaps it, the preregistered rule gives inconclusive. Across the seven seasons, talent spread and rating spread were unrelated (correlation -0.11).
 - **C-20261231T2012Z-Q-060** (inconclusive, reviewed_with_qualifications): Conference moves were not the main reason FBS conferences grew further apart from 2023 to 2026; changes in team strength were, except under one setting. Among 129 teams in FBS conferences both years (22 of which moved), membership composition accounted for 0.104, 0.134 and 0.17 of the rise in between-conference variance at rating penalties 0.01, 1 and 3 when 2026 ratings are held fixed, and 0.038, 0.179 and 0.561 when 2023 ratings are held fixed. Five of the six shares are below 0.2, but the sixth exceeds 0.5, so the preregistered rule gives inconclusive.
-- **C-20261231T1608Z-Q-061** (inconclusive, independently_reviewed): Late in the season the talent adjustment does nearly all the work, and adding a fixed home edge contributes little. On 1,064 weeks 8-14 games of 2022-2024, the blue-chip gap cut mean absolute margin error by 0.089 points (CI 0.026 to 0.161), a fixed home edge by 0.012 (CI -0.036 to 0.073), and both together by 0.104 (CI 0.033 to 0.180). The combination's extra 0.014 over talent alone (CI -0.081 to +0.030) is not distinguishable from zero, so the preregistered rule gives inconclusive. This matches the earlier finding that a fixed home edge helps mainly in weeks 5-8.
 
 ## Research allocation
 
-accountability: 27, coaching: 10, competition: 22, economics: 1, history: 4, matchups: 14, personnel: 8, schemes: 8, teams: 17
+accountability: 28, coaching: 10, competition: 22, economics: 1, history: 4, matchups: 14, personnel: 8, schemes: 8, teams: 17
 
 ## Corrections and quarantine
 
@@ -143,7 +144,6 @@ accountability: 27, coaching: 10, competition: 22, economics: 1, history: 4, mat
 
 ## Unresolved questions
 
-- Real divergence in conference strength versus rating noise as the source of the remaining rise.
 - Uncertainty and causes of the negative own-rating vs non-conference-opponent correlation since 2022.
 - Composition versus within-conference change as the cause of divergence.
 - Combined value of the two adjustments in weeks 5-8.
@@ -158,10 +158,10 @@ accountability: 27, coaching: 10, competition: 22, economics: 1, history: 4, mat
 - What made early 2026 same-conference games hard to forecast remains open; blowout distortion accounts for little of it.
 - Why familiar 2026 conference pairings were forecast worse than in earlier seasons (0.226 against about 0.19 to 0.20).
 - Whether broad early-to-late movement in 2026 was real change or early-season noise.
+- Whether lower 2026 resolution is explained by a narrower true spread of team strength (closer games) rather than worse ratings.
 
 ## Queue (top 8)
 
-- Q-070 [accountability, backlog]: Was the weak 2026 weeks 5-14 no-prior replay forecasting mainly miscalibration (overconfidence) or poorer ordering of te
 - C-20261220T1609Z-Q-031-S1 [accountability, backlog]: Once the 2026 bowl and CFP results are in retained data: did the Dec. 14, 2026 published ranking order FBS teams by post
 - C-20270101T2007Z-Q-066-S1 [competition, backlog]: Were 2026 weeks 5-8 same-conference FBS games forecast worse because early ratings mis-ordered teams within conferences:
 
