@@ -1,0 +1,285 @@
+{
+ "by_season": {
+  "2016": {
+   "teams": 128,
+   "C": 0.3885,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.3686,
+    "middle": 0.2429,
+    "bottom": 0.3885
+   },
+   "n": {
+    "top": 42,
+    "middle": 44,
+    "bottom": 42
+   },
+   "mean_abs_d": {
+    "top": 0.8877,
+    "middle": 0.7321,
+    "bottom": 0.9187
+   },
+   "mean_d": {
+    "top": -0.7308,
+    "middle": 0.0748,
+    "bottom": 0.6525
+   }
+  },
+  "2017": {
+   "teams": 129,
+   "C": 0.4254,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.2657,
+    "middle": 0.3089,
+    "bottom": 0.4254
+   },
+   "n": {
+    "top": 43,
+    "middle": 43,
+    "bottom": 43
+   },
+   "mean_abs_d": {
+    "top": 0.7375,
+    "middle": 0.7429,
+    "bottom": 0.9098
+   },
+   "mean_d": {
+    "top": -0.5759,
+    "middle": -0.0977,
+    "bottom": 0.6735
+   }
+  },
+  "2018": {
+   "teams": 129,
+   "C": 0.3732,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.3519,
+    "middle": 0.2749,
+    "bottom": 0.3732
+   },
+   "n": {
+    "top": 43,
+    "middle": 43,
+    "bottom": 43
+   },
+   "mean_abs_d": {
+    "top": 0.763,
+    "middle": 0.6858,
+    "bottom": 0.8177
+   },
+   "mean_d": {
+    "top": -0.4587,
+    "middle": -0.2111,
+    "bottom": 0.6698
+   }
+  },
+  "2019": {
+   "teams": 129,
+   "C": 0.4072,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.3555,
+    "middle": 0.2373,
+    "bottom": 0.4072
+   },
+   "n": {
+    "top": 43,
+    "middle": 43,
+    "bottom": 43
+   },
+   "mean_abs_d": {
+    "top": 0.7721,
+    "middle": 0.5864,
+    "bottom": 0.8586
+   },
+   "mean_d": {
+    "top": -0.5342,
+    "middle": -0.0066,
+    "bottom": 0.5409
+   }
+  },
+  "2020": {
+   "teams": 33,
+   "C": 0.3715,
+   "largest_tier": "middle",
+   "share_d2": {
+    "top": 0.2655,
+    "middle": 0.3715,
+    "bottom": 0.363
+   },
+   "n": {
+    "top": 11,
+    "middle": 11,
+    "bottom": 11
+   },
+   "mean_abs_d": {
+    "top": 0.7256,
+    "middle": 0.7509,
+    "bottom": 0.7514
+   },
+   "mean_d": {
+    "top": -0.5305,
+    "middle": 0.2735,
+    "bottom": 0.257
+   }
+  },
+  "2021": {
+   "teams": 130,
+   "C": 0.3735,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.3306,
+    "middle": 0.2958,
+    "bottom": 0.3735
+   },
+   "n": {
+    "top": 43,
+    "middle": 44,
+    "bottom": 43
+   },
+   "mean_abs_d": {
+    "top": 0.8204,
+    "middle": 0.7849,
+    "bottom": 0.9649
+   },
+   "mean_d": {
+    "top": -0.5953,
+    "middle": -0.0717,
+    "bottom": 0.6687
+   }
+  },
+  "2022": {
+   "teams": 131,
+   "C": 0.3919,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.3288,
+    "middle": 0.2793,
+    "bottom": 0.3919
+   },
+   "n": {
+    "top": 43,
+    "middle": 45,
+    "bottom": 43
+   },
+   "mean_abs_d": {
+    "top": 0.8395,
+    "middle": 0.7271,
+    "bottom": 0.8545
+   },
+   "mean_d": {
+    "top": -0.4257,
+    "middle": -0.1046,
+    "bottom": 0.5352
+   }
+  },
+  "2023": {
+   "teams": 133,
+   "C": 0.4056,
+   "largest_tier": "top",
+   "share_d2": {
+    "top": 0.4056,
+    "middle": 0.2338,
+    "bottom": 0.3606
+   },
+   "n": {
+    "top": 44,
+    "middle": 45,
+    "bottom": 44
+   },
+   "mean_abs_d": {
+    "top": 0.9715,
+    "middle": 0.7492,
+    "bottom": 0.8559
+   },
+   "mean_d": {
+    "top": -0.7374,
+    "middle": 0.2916,
+    "bottom": 0.4392
+   }
+  },
+  "2024": {
+   "teams": 134,
+   "C": 0.4445,
+   "largest_tier": "bottom",
+   "share_d2": {
+    "top": 0.3483,
+    "middle": 0.2072,
+    "bottom": 0.4445
+   },
+   "n": {
+    "top": 44,
+    "middle": 46,
+    "bottom": 44
+   },
+   "mean_abs_d": {
+    "top": 0.7228,
+    "middle": 0.5844,
+    "bottom": 0.8941
+   },
+   "mean_d": {
+    "top": -0.5451,
+    "middle": -0.0602,
+    "bottom": 0.608
+   }
+  },
+  "2026": {
+   "teams": 138,
+   "C": 0.3632,
+   "largest_tier": "top",
+   "share_d2": {
+    "top": 0.3632,
+    "middle": 0.3185,
+    "bottom": 0.3182
+   },
+   "n": {
+    "top": 46,
+    "middle": 46,
+    "bottom": 46
+   },
+   "mean_abs_d": {
+    "top": 0.9241,
+    "middle": 0.8596,
+    "bottom": 0.9513
+   },
+   "mean_d": {
+    "top": -0.7067,
+    "middle": -0.052,
+    "bottom": 0.7588
+   }
+  }
+ },
+ "C_2026": 0.3632,
+ "C_ci95_2026": [
+  0.3453,
+  0.4965
+ ],
+ "largest_tier_2026": "top",
+ "C_range_2016_2024": [
+  0.3715,
+  0.4445
+ ],
+ "C_median_2016_2024": 0.3919,
+ "rank_2026_mean_abs_d_high_to_low": {
+  "top": 2,
+  "middle": 1,
+  "bottom": 2
+ },
+ "mean_abs_d_range_2016_2024": {
+  "top": [
+   0.7228,
+   0.9715
+  ],
+  "middle": [
+   0.5844,
+   0.7849
+  ],
+  "bottom": [
+   0.7514,
+   0.9649
+  ]
+ },
+ "preregistered_verdict": "contradicted"
+}

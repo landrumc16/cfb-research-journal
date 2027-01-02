@@ -1,0 +1,208 @@
+{
+ "cycle_id": "C-20270102T2007Z-Q-073",
+ "item_id": "Q-073",
+ "question": "Was the large 2026 early-to-late rating movement (weeks 1-4 vs weeks 10-14) concentrated in a tier of teams: mean absolute standardised change by third of the weeks 1-4 rating (top, middle, bottom), 2026 against 2016-2024, 2025 excluded? Preregister; league level only, no team names.",
+ "pillar": "teams",
+ "relevance": "Tells whether early reads of strong, middling or weak teams were least reliable in 2026, which changes how early ratings should be used in specific matchups.",
+ "existing_knowledge": [
+  "C-20270102T1207Z-Q-071 (desk B; reviewed, qualified by desk A): 2026 early-to-late changes were broad, not driven by a few teams; desk A noted changes are near-normal every season and the count of movers follows from the correlation.",
+  "C-20270101T1608Z-Q-065 (reviewed, qualified): weeks 1-4 vs weeks 10-14 rating correlation 0.377 in 2026, lowest of ten seasons, within noise.",
+  "No tier split had been done."
+ ],
+ "expected_value": "Shows whether early 2026 ratings were least reliable for strong, middling or weak teams.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "Tier concentration C and mean absolute change by tier for ten seasons, judged by the preregistered rule.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: the 2026 movement was concentrated in one tier. d = z(late) - z(early); tiers are thirds by weeks 1-4 rating (extra teams to the middle); C = the largest tier's share of sum(d^2). Supported if 2026 C exceeds the 2016-2024 maximum; contradicted if at or below the 2016-2024 median; inconclusive otherwise.",
+ "method": "tiers.py reuses the fitting code of C-20270101T1608Z-Q-065/early_info.py up to its output step (games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py): separate no-prior ridge fits on weeks 1-4 and weeks 10-14 (penalty 1.0, home edge fitted), teams with at least 2 FBS games in each window, ratings standardised within season, tiers by weeks 1-4 rating. Team bootstrap for the 2026 C interval (2,000 reps, seed 20270102). No team names are written.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "The 2026 rating movement was not concentrated in one tier; it was the most evenly spread of ten seasons. The tier with the most change held 0.3632 of the squared change (even = 0.333), against 0.3715 to 0.4445 in 2016-2024, so the preregistered rule gives contradicted. What stood out was the middle third: its mean absolute change (0.8596) was the highest of ten seasons (0.5844 to 0.7849 before).",
+ "claims": [
+  {
+   "text": "The largest tier's share of summed squared standardised change (weeks 1-4 to weeks 10-14) was 0.3632 in 2026 (top third; 138 teams), the lowest of ten seasons, against 0.3715 to 0.4445 in 2016-2024 (median 0.3919); the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T2007Z-Q-073/tiers.json",
+     "label": "D",
+     "stance": "for",
+     "note": "C_2026, C_range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Mean absolute standardised change in 2026 by weeks 1-4 third: top 0.9241 (rank 2 of 10; 2016-2024 0.7228 to 0.9715), middle 0.8596 (rank 1; 0.5844 to 0.7849), bottom 0.9513 (rank 2; 0.7514 to 0.9649).",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T2007Z-Q-073/tiers.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_abs_d, rank_2026_mean_abs_d_high_to_low, mean_abs_d_range_2016_2024"
+    }
+   ]
+  },
+  {
+   "text": "In every season the top third moved down and the bottom third up on average (2026: -0.7067 and 0.7588), the usual pull toward the middle between separate fits; the bottom third held the largest share in 7 of 9 seasons from 2016 to 2024.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T2007Z-Q-073/tiers.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_d, largest_tier"
+    }
+   ]
+  },
+  {
+   "text": "Why middle-tier teams' early ratings were less reliable in 2026 than before is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T2007Z-Q-073/tiers.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not tested"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [
+  "The 2026 middle third's mean absolute change (0.8596) exceeded every 2016-2024 season [D]."
+ ],
+ "evidence_against": [
+  "The 2026 largest-tier share (0.3632) was the lowest of ten seasons [D].",
+  "The 2026 bootstrap interval for C (0.3453 to 0.4965) sits mostly above the point estimate because a maximum over tiers is biased upward under resampling; it is descriptive only [I].",
+  "Tiers are set by the early rating, so extreme tiers partly move by regression toward the middle in every season [I]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270102T2007Z-Q-073/tiers.json",
+   "sha256": "fe4c248827b304f0e738acb7548a2b1f1c5b7f5c9d1b9891e9682f334d4a8aff",
+   "role": "output of tiers.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.py",
+   "sha256": "d5301b915918d93c119d86c5950728b8d3613125e37aa8fa9448c70acb590e15",
+   "role": "fitting code reused (not its output)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported via early_info.py"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270102T2007Z-Q-073/tiers.py"
+ ],
+ "usage": {
+  "minutes": -1,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why early ratings of middle-tier teams were less reliable in 2026 than in 2016-2024."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Early 2026 ratings were off for strong, middling and weak teams alike",
+  "summary": "From the first four weeks of 2026 to the last five, team ratings shifted about evenly across the top, middle and bottom thirds of FBS, more evenly than in any season since 2016 (2025 not examined). Middle-tier teams moved more than in any earlier season; why is still open.",
+  "categories": [
+   "trajectory",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-02T20:12:00Z",
+ "finished_at": "2027-01-02T20:10:51Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

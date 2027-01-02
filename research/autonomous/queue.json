@@ -1609,7 +1609,7 @@
   },
   {
    "id": "Q-073",
-   "status": "backlog",
+   "status": "closed",
    "depth": 0,
    "origin": "DIGEST unresolved: whether the weaker 2026 early-late link is concentrated among particular team tiers.",
    "pillar": "teams",
@@ -1618,8 +1618,8 @@
    "value": 2,
    "feasibility": 3,
    "urgency": 1,
-   "claimed_at": "2027-01-02T20:10:05Z",
-   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+   "closed_by": "C-20270102T2007Z-Q-073"
   }
  ]
 }
