@@ -1,0 +1,206 @@
+{
+ "cycle_id": "C-20270102T1207Z-Q-071",
+ "item_id": "Q-071",
+ "question": "Was the 2026 gap between early (weeks 1-4) and late (weeks 10-14) ratings driven by a few teams with large changes or by many small ones: share of the summed squared standardised change held by the top 10% of teams, and the count of teams changing by more than 2 SD, 2016-2024 and 2026, 2025 excluded? Preregister; league level only, no team names.",
+ "pillar": "teams",
+ "relevance": "Tells whether early-season reads failed broadly or for a few outlier teams, which changes how much to trust early ratings for any given matchup.",
+ "existing_knowledge": [
+  "C-20270101T1608Z-Q-065 (reviewed, qualified by desk B): weeks 1-4 vs weeks 10-14 rating correlation 0.377 in 2026, lowest of ten seasons, within sampling noise; ordinary against weeks 5-14.",
+  "C-20270101T0412Z-Q-063 (reviewed): 2026 weekly season-to-date ratings moved least of ten seasons.",
+  "The shape of early-to-late rating changes had not been examined."
+ ],
+ "expected_value": "Shows whether early 2026 ratings misread a handful of teams or many, guiding how far to trust early-season ratings for any one matchup.",
+ "permitted_sources": [
+  "retained repository data only; no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "2025 not loaded (R-2025-W6-14); postseason not used (R-POST)"
+ },
+ "completion_criteria": "T10 concentration of standardised early-to-late changes for ten seasons, judged by the preregistered rule, with counts of large movers.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+ },
+ "hypothesis": "H: the 2026 early-to-late gap was driven by a few large movers. d = z(late rating) - z(early rating); T10 = share of sum(d^2) held by the top 10% of teams by |d|. Supported if 2026 T10 exceeds the 2016-2024 maximum; contradicted if at or below the 2016-2024 median; inconclusive otherwise.",
+ "method": "movers.py reuses the fitting code of C-20270101T1608Z-Q-065/early_info.py up to its output step (games() and ridge() from C-20261223T1608Z-Q-025-S1/replay.py): separate no-prior ridge fits on weeks 1-4 and weeks 10-14 (penalty 1.0, home edge fitted), teams with at least 2 FBS games in each window. Ratings are standardised within season; T10, excess kurtosis, mean d^2 and counts of |d| > 1 and > 2 are reported; team bootstrap for the 2026 T10 CI (2,000 reps, seed 20270102). No team names are written.",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "Early 2026 ratings missed broadly, not for a few outlier teams. The top 10% of teams by change held 0.423 of the total squared change between weeks 1-4 and weeks 10-14 ratings (CI 0.3405 to 0.5009), below the 2016-2024 median (0.4502; range 0.394 to 0.5153), so the preregistered rule gives contradicted. Instead, 55 of 138 teams moved by more than one standard deviation, the highest share of ten seasons.",
+ "claims": [
+  {
+   "text": "Share of summed squared standardised early-to-late rating change held by the top 10% of teams: 2026 0.423 (138 teams; CI 0.3405 to 0.5009), 8th highest of ten; 2016-2024 0.394 to 0.5153, median 0.4502; the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T1207Z-Q-071/movers.json",
+     "label": "D",
+     "stance": "for",
+     "note": "T10_2026, T10_ci95_2026, T10_range_2016_2024, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "Teams whose standardised rating changed by more than 1: 2026 55 of 138 (0.3986), the highest share of ten seasons (2016-2024 0.2481 to 0.3609); by more than 2: 2026 7, within the 4 to 9 of other full seasons.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T1207Z-Q-071/movers.json",
+     "label": "D",
+     "stance": "for",
+     "note": "n_abs_gt1, n_abs_gt2, teams"
+    }
+   ]
+  },
+  {
+   "text": "Mean squared standardised change was 1.2379 in 2026, the largest of ten seasons (0.8207 to 1.1482 in 2016-2024); excess kurtosis -0.0506 was 6th of ten, with no heavy tail.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T1207Z-Q-071/movers.json",
+     "label": "D",
+     "stance": "for",
+     "note": "mean_d2, excess_kurtosis, rank_2026_kurtosis_of_10_high_to_low"
+    }
+   ]
+  },
+  {
+   "text": "Whether the broad 2026 movement reflects real in-season change in many teams or early-season rating noise is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS-vs-FBS regular-season games 2016-2024 and 2026 (2026 data of 2026-12-06); ratings from weeks 1-4 and weeks 10-14; 2025 (R-2025-W6-14) never loaded; postseason (R-POST) excluded; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T1207Z-Q-071/movers.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not tested"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "The top-10% share in 2026 (0.423) was below the 2016-2024 median [D].",
+  "The count of teams moving by more than 2 SD in 2026 (7) was ordinary [D].",
+  "Kept teams in 2020 were only 33, so its values are unstable; excluding it leaves the reference range unchanged [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270102T1207Z-Q-071/movers.json",
+   "sha256": "28945913a49f9b23ed3f4710fbdf7658622e97a7ab4de1f70f4280980787ecfc",
+   "role": "output of movers.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20270101T1608Z-Q-065/early_info.py",
+   "sha256": "d5301b915918d93c119d86c5950728b8d3613125e37aa8fa9448c70acb590e15",
+   "role": "fitting code reused (not its output)"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games() and ridge() imported via early_info.py"
+  },
+  {
+   "path": "research/v8/team-games/2016.json.gz",
+   "sha256": "f2dd3c891d3ef378b8bcdd2de66323c01a7bdf60e59f792fef63cc8ce672fa84",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2017.json.gz",
+   "sha256": "fd01bb200bf8a345c99cd3f247b01d321320afed190fb3ccbf012d9085334cab",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2018.json.gz",
+   "sha256": "a995ce2630d1170c69835fb872be483308bc8cbc0dea9731994b8f4d5ae4e424",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2019.json.gz",
+   "sha256": "9b9a06ce8eb677abbe7e890caa44621e3942c32c129efd1e01ce8d625aebe093",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2020.json.gz",
+   "sha256": "663639b9d769260ed0543b55ac85627d147d049092c40e209ff5ea094675edf7",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2021.json.gz",
+   "sha256": "dfff79b19ef73d6838b75c459f97894b1184b0617b9f58af38c969958a7ed27e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2022.json.gz",
+   "sha256": "574d471c1c1b435f63da3c2f95dbcda3be7af3e597ff5cce35680d2b2558b593",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2023.json.gz",
+   "sha256": "cf3cb3f7b0970027e50b748b18b38b53db081f761f950a9b473123486294a15e",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2024.json.gz",
+   "sha256": "38ae77023a06522a1b8e137fbfc094724393743c65b126abd9ccc531d5751771",
+   "role": "input"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270102T1207Z-Q-071/movers.py"
+ ],
+ "usage": {
+  "minutes": 4,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Whether broad early-to-late movement in 2026 was real change or early-season noise."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "Early 2026 ratings missed broadly, not because of a few outlier teams",
+  "summary": "Between the first four weeks and the last five of 2026, team ratings changed in a wide spread of FBS teams rather than a handful: the biggest 10% of changes held a smaller share than usual, while more teams than in any season since 2016 (2025 not examined) moved a meaningful amount. Whether that was real change or early noise is open.",
+  "categories": [
+   "trajectory",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-02T12:08:00Z",
+ "finished_at": "2027-01-02T12:11:02Z",
+ "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
+ "status": "researcher_finding"
+}

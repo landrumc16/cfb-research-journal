@@ -1,0 +1,112 @@
+{
+ "by_season": {
+  "2016": {
+   "teams": 128,
+   "T10": 0.4502,
+   "excess_kurtosis": 0.062,
+   "mean_d2": 1.1436,
+   "n_abs_gt1": 38,
+   "n_abs_gt2": 8,
+   "r": 0.4237
+  },
+  "2017": {
+   "teams": 129,
+   "T10": 0.4475,
+   "excess_kurtosis": 0.0931,
+   "mean_d2": 0.9565,
+   "n_abs_gt1": 42,
+   "n_abs_gt2": 4,
+   "r": 0.518
+  },
+  "2018": {
+   "teams": 129,
+   "T10": 0.4173,
+   "excess_kurtosis": -0.2811,
+   "mean_d2": 0.8869,
+   "n_abs_gt1": 36,
+   "n_abs_gt2": 4,
+   "r": 0.5531
+  },
+  "2019": {
+   "teams": 129,
+   "T10": 0.4602,
+   "excess_kurtosis": 0.4152,
+   "mean_d2": 0.8414,
+   "n_abs_gt1": 32,
+   "n_abs_gt2": 5,
+   "r": 0.576
+  },
+  "2020": {
+   "teams": 33,
+   "T10": 0.48,
+   "excess_kurtosis": -0.5093,
+   "mean_d2": 0.8207,
+   "n_abs_gt1": 9,
+   "n_abs_gt2": 0,
+   "r": 0.5768
+  },
+  "2021": {
+   "teams": 130,
+   "T10": 0.4678,
+   "excess_kurtosis": 0.2506,
+   "mean_d2": 1.1482,
+   "n_abs_gt1": 39,
+   "n_abs_gt2": 9,
+   "r": 0.4215
+  },
+  "2022": {
+   "teams": 131,
+   "T10": 0.394,
+   "excess_kurtosis": -0.5111,
+   "mean_d2": 0.9797,
+   "n_abs_gt1": 42,
+   "n_abs_gt2": 4,
+   "r": 0.5064
+  },
+  "2023": {
+   "teams": 133,
+   "T10": 0.4433,
+   "excess_kurtosis": -0.054,
+   "mean_d2": 1.1358,
+   "n_abs_gt1": 48,
+   "n_abs_gt2": 6,
+   "r": 0.4278
+  },
+  "2024": {
+   "teams": 134,
+   "T10": 0.5153,
+   "excess_kurtosis": 0.4585,
+   "mean_d2": 0.9139,
+   "n_abs_gt1": 35,
+   "n_abs_gt2": 7,
+   "r": 0.5396
+  },
+  "2026": {
+   "teams": 138,
+   "T10": 0.423,
+   "excess_kurtosis": -0.0506,
+   "mean_d2": 1.2379,
+   "n_abs_gt1": 55,
+   "n_abs_gt2": 7,
+   "r": 0.3765
+  }
+ },
+ "T10_2026": 0.423,
+ "T10_ci95_2026": [
+  0.3405,
+  0.5009
+ ],
+ "T10_range_2016_2024": [
+  0.394,
+  0.5153
+ ],
+ "T10_median_2016_2024": 0.4502,
+ "T10_range_excl_2020": [
+  0.394,
+  0.5153
+ ],
+ "rank_2026_T10_of_10_high_to_low": 8,
+ "rank_2026_kurtosis_of_10_high_to_low": 6,
+ "rank_2026_n_abs_gt1_of_10_high_to_low": 1,
+ "preregistered_verdict": "contradicted"
+}
