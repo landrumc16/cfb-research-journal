@@ -1,0 +1,155 @@
+{
+ "cycle_id": "C-20270102T0808Z-Q-068",
+ "item_id": "Q-068",
+ "question": "Were 2026 same-conference FBS games between teams with no shared conference history harder to forecast: share of weeks 5-14 same-conference games in each season between teams not in the same conference in any of the previous three retained seasons, and no-prior replay Brier for those games versus familiar pairings, 2016-2024 and 2026 (2025 never loaded; 2026 looks back to 2022-2024)? Preregister; league level only.",
+ "pillar": "competition",
+ "relevance": "Tests whether realignment-driven unfamiliar conference matchups made 2026 harder to read, which matters for pregame evaluation of new conference pairings.",
+ "existing_knowledge": [
+  "C-20270102T0008Z-Q-067 (supported, low): weak 2026 weeks 5-8 same-conference forecasts were spread across six of ten conferences.",
+  "C-20270101T2007Z-Q-066 (qualified on review): 2026 weeks 5-8 no-prior replay Brier worst of ten seasons; early cross-conference link measures disagree."
+ ],
+ "expected_value": "Tests whether realignment-created pairings, with no recent shared history, explain weaker 2026 conference-game forecasts.",
+ "permitted_sources": [
+  "retained public repository data only: research/v8/team-games 2016-2024 and 2026 (overlay checked against production main); no web requests"
+ ],
+ "limits": {
+  "minutes": 75,
+  "web_requests": 25,
+  "cfbd_calls": 0,
+  "paid": 0,
+  "reserved": "no 2025 data"
+ },
+ "completion_criteria": "Preregistered shares and Brier gaps computed and the rule applied.",
+ "period": {
+  "start": "2016",
+  "end": "2026",
+  "note": "FBS same-conference regular-season games, weeks 5-14, seasons 2019-2024 and 2026 (lookbacks from 2016); 2025 never opened; league level only"
+ },
+ "preregistration": "research/autonomous/work/C-20270102T0808Z-Q-068/preregistration.md",
+ "hypothesis": "H: 2026 had more same-conference games between teams with no shared conference label in seasons s-2 to s-4, and they were harder to forecast. Supported if the 2026 new share exceeds the 2021-2024 maximum and the 2026 Brier gap (new minus familiar) CI lower bound is above 0; contradicted if the gap is at or below 0 or the new share is at or below the 2021-2024 median; inconclusive otherwise.",
+ "method": "new_pairs.py runs the C-20270101T2007Z-Q-066 no-prior replay (games(), ridge(), Phi from C-20261223T1608Z-Q-025-S1/replay.py; penalty 3.0; Phi(m/16); ties dropped) for weeks 5-14, keeps same-conference games (shared non-independent team_conf), labels a pairing new if the two teams shared no conference label in seasons s-2, s-3, s-4 (secondary: s-1 to s-3, and 2022-2024 for 2026), and bootstraps 2026 games within each group (2,000 reps, seed 20270102).",
+ "verdict": "contradicted",
+ "confidence": "moderate",
+ "summary": "New conference pairings did not make 2026 conference games harder to forecast; they were easier. Of 529 same-conference games in weeks 5-14, 79 (14.9%) were between teams with no shared conference in 2022-2024, fewer than in 2024 (31.9%) and near the 2021-2024 median. Their forecast error (Brier 0.153) was well below familiar pairings (0.226; gap CI -0.112 to -0.031). The 2026 weakness sat in familiar matchups.",
+ "claims": [
+  {
+   "text": "With a lookback of seasons s-2 to s-4, the share of weeks 5-14 same-conference games between teams with no shared conference label was 0.1493 in 2026 (79 of 529) against 0.0 to 0.3189 in 2021-2024 (median 0.1291); the 2026 Brier gap, new minus familiar, was -0.0731 (CI -0.1123 to -0.0311), so the preregistered verdict is contradicted.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-14, seasons 2019-2024 and 2026 (lookbacks from 2016); 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0808Z-Q-068/new_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary, new_share_2026, gap_2026, gap_ci95_2026, preregistered_verdict"
+    }
+   ]
+  },
+  {
+   "text": "No-prior replay Brier in 2026 weeks 5-14 same-conference games was 0.1531 for new pairings and 0.2262 for familiar ones; in 2022-2024 the gaps were 0.0398, -0.0045 and -0.0077.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-14, seasons 2019-2024 and 2026 (lookbacks from 2016); 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0808Z-Q-068/new_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "primary by season brier_new, brier_familiar, gap"
+    }
+   ]
+  },
+  {
+   "text": "With the queue's lookback (s-1 to s-3; 2022-2024 for 2026), new shares were 0.1585 (2023), 0.1872 (2024) and 0.1493 (2026), and the 2026 gap is unchanged.",
+   "kind": "statistical_inference",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-14, seasons 2019-2024 and 2026 (lookbacks from 2016); 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0808Z-Q-068/new_pairs.json",
+     "label": "D",
+     "stance": "for",
+     "note": "secondary"
+    }
+   ]
+  },
+  {
+   "text": "Whether new pairings were easier because they were more lopsided (new members far from established teams) rather than because familiarity hurts forecasts is unknown.",
+   "kind": "unresolved_hypothesis",
+   "period": {
+    "start": "2016",
+    "end": "2026",
+    "note": "FBS same-conference regular-season games, weeks 5-14, seasons 2019-2024 and 2026 (lookbacks from 2016); 2025 never opened; league level only"
+   },
+   "evidence": [
+    {
+     "ref": "research/autonomous/work/C-20270102T0808Z-Q-068/new_pairs.json",
+     "label": "U",
+     "stance": "for",
+     "note": "not tested"
+    }
+   ]
+  }
+ ],
+ "evidence_for": [],
+ "evidence_against": [
+  "2026 new pairings had much lower Brier than familiar ones, with an interval below 0 [D].",
+  "The 2026 new share is within the 2021-2024 range and below 2024 [D]."
+ ],
+ "data": [
+  {
+   "path": "research/autonomous/work/C-20270102T0808Z-Q-068/new_pairs.json",
+   "sha256": "0d0a547fbd7b10219f7bc33c65a261791e538e9c558d3e3d33ea6916cfc3e604",
+   "role": "output of new_pairs.py"
+  },
+  {
+   "path": "research/autonomous/work/C-20261223T1608Z-Q-025-S1/replay.py",
+   "sha256": "ccc767108d5b1c769318edd9edc978400d7f515941a7a420d0625a0499f83017",
+   "role": "games(), ridge() and Phi imported"
+  },
+  {
+   "path": "research/v8/team-games/2026.json.gz",
+   "sha256": "76f364d2b25439b07d97bfb8576bd90407ba98ccc2d8f2b78491eb15523963d8",
+   "role": "input (production overlay); 2016-2024 files likewise"
+  }
+ ],
+ "scripts": [
+  "research/autonomous/work/C-20270102T0808Z-Q-068/new_pairs.py"
+ ],
+ "usage": {
+  "minutes": 25,
+  "web_requests": 0,
+  "cfbd_calls": 0,
+  "paid": 0
+ },
+ "reserved_samples_touched": false,
+ "unresolved": [
+  "Why familiar 2026 conference pairings were forecast worse than in earlier seasons (0.226 against about 0.19 to 0.20)."
+ ],
+ "secondary_questions": [],
+ "depth": 0,
+ "publication": {
+  "headline": "New conference matchups were not why 2026 conference games were hard to forecast",
+  "summary": "About 15% of 2026 FBS conference games in weeks 5-14 paired teams that had not shared a conference in 2022-2024, a share within the range of recent seasons (2025 not examined). Those games were forecast better than familiar matchups, so the weak 2026 forecasts came from long-standing conference pairings.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "started_at": "2027-01-02T08:08:36+00:00",
+ "finished_at": "2027-01-02T09:00:00+00:00",
+ "researcher_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "status": "researcher_finding"
+}

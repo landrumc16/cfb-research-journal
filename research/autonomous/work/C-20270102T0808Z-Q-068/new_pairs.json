@@ -1,0 +1,193 @@
+{
+ "primary": {
+  "2020": {
+   "games": 365,
+   "new_games": 8,
+   "new_share": 0.0219,
+   "brier_new": 0.0972,
+   "brier_familiar": 0.1948,
+   "gap": -0.0977,
+   "lookback": [
+    2018,
+    2017,
+    2016
+   ]
+  },
+  "2021": {
+   "games": 471,
+   "new_games": 0,
+   "new_share": 0.0,
+   "brier_new": null,
+   "brier_familiar": 0.2016,
+   "gap": null,
+   "lookback": [
+    2019,
+    2018,
+    2017
+   ]
+  },
+  "2022": {
+   "games": 473,
+   "new_games": 25,
+   "new_share": 0.0529,
+   "brier_new": 0.2384,
+   "brier_familiar": 0.1986,
+   "gap": 0.0398,
+   "lookback": [
+    2020,
+    2019,
+    2018
+   ]
+  },
+  "2023": {
+   "games": 492,
+   "new_games": 101,
+   "new_share": 0.2053,
+   "brier_new": 0.1845,
+   "brier_familiar": 0.189,
+   "gap": -0.0045,
+   "lookback": [
+    2021,
+    2020,
+    2019
+   ]
+  },
+  "2024": {
+   "games": 486,
+   "new_games": 155,
+   "new_share": 0.3189,
+   "brier_new": 0.1928,
+   "brier_familiar": 0.2005,
+   "gap": -0.0077,
+   "lookback": [
+    2022,
+    2021,
+    2020
+   ]
+  },
+  "2026": {
+   "games": 529,
+   "new_games": 79,
+   "new_share": 0.1493,
+   "brier_new": 0.1531,
+   "brier_familiar": 0.2262,
+   "gap": -0.0731,
+   "lookback": [
+    2024,
+    2023,
+    2022
+   ]
+  }
+ },
+ "secondary": {
+  "2019": {
+   "games": 475,
+   "new_games": 0,
+   "new_share": 0.0,
+   "brier_new": null,
+   "brier_familiar": 0.1833,
+   "gap": null,
+   "lookback": [
+    2018,
+    2017,
+    2016
+   ]
+  },
+  "2020": {
+   "games": 365,
+   "new_games": 8,
+   "new_share": 0.0219,
+   "brier_new": 0.0972,
+   "brier_familiar": 0.1948,
+   "gap": -0.0977,
+   "lookback": [
+    2019,
+    2018,
+    2017
+   ]
+  },
+  "2021": {
+   "games": 471,
+   "new_games": 0,
+   "new_share": 0.0,
+   "brier_new": null,
+   "brier_familiar": 0.2016,
+   "gap": null,
+   "lookback": [
+    2020,
+    2019,
+    2018
+   ]
+  },
+  "2022": {
+   "games": 473,
+   "new_games": 25,
+   "new_share": 0.0529,
+   "brier_new": 0.2384,
+   "brier_familiar": 0.1986,
+   "gap": 0.0398,
+   "lookback": [
+    2021,
+    2020,
+    2019
+   ]
+  },
+  "2023": {
+   "games": 492,
+   "new_games": 78,
+   "new_share": 0.1585,
+   "brier_new": 0.1806,
+   "brier_familiar": 0.1894,
+   "gap": -0.0089,
+   "lookback": [
+    2022,
+    2021,
+    2020
+   ]
+  },
+  "2024": {
+   "games": 486,
+   "new_games": 91,
+   "new_share": 0.1872,
+   "brier_new": 0.19,
+   "brier_familiar": 0.1999,
+   "gap": -0.0099,
+   "lookback": [
+    2023,
+    2022,
+    2021
+   ]
+  },
+  "2026": {
+   "games": 529,
+   "new_games": 79,
+   "new_share": 0.1493,
+   "brier_new": 0.1531,
+   "brier_familiar": 0.2262,
+   "gap": -0.0731,
+   "lookback": [
+    2022,
+    2023,
+    2024
+   ]
+  }
+ },
+ "new_share_2026": 0.1493,
+ "new_share_ref_2021_2024": [
+  0.0,
+  0.3189
+ ],
+ "new_share_ref_median": 0.1291,
+ "gap_2026": -0.0731,
+ "gap_ci95_2026": [
+  -0.1123,
+  -0.0311
+ ],
+ "gap_ref_2021_2024": [
+  null,
+  0.0398,
+  -0.0045,
+  -0.0077
+ ],
+ "preregistered_verdict": "contradicted"
+}
