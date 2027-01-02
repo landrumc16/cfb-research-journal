@@ -1,0 +1,21 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main 5a12b329 by git ls-tree blob hashes; no stale git-ignored files; two tracked journal files in research/v10 differ from production and are not used. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran movers.py (python3 -I, repo root): movers.json byte-identical (sha256 28945913...ecfc, matching the record); git status clean afterwards.",
+  "Preregistration is in commit aedd7446 (12:10:17Z), before the result commit 1bba958c (12:11:11Z); rule applied as written.",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Contrary check 1, normal null (work/review-C-20270102T1207Z-Q-071/review_checks.py, review_checks.json sha256 1c29fd40...9a7e): against T10 for the same number of independent normal draws (2,000 sims), 2026 sits at the 35th percentile; every season 2016-2024 lies between the 5th and 97th percentiles. T10 is consistent with normally distributed changes in all ten seasons, so it does not separate seasons well.",
+  "Contrary check 2: if d is normal with variance 2(1 - r), the expected number of teams with |d| > 1 in 2026 is 51.1; 55 were observed. Other seasons are similarly close (for example 2023 48 vs 46.5). The record-high count follows from 2026's low early-late correlation (C-20270101T1608Z-Q-065), not from a separate breadth effect.",
+  "Contrary check 3, penalty 3.0: 2026 T10 0.4347 against 2016-2024 0.3681 to 0.4868 (median 0.4353); the contradicted condition still holds, by 0.0006."
+ ],
+ "notes": "Qualified. The contradicted verdict reproduces and holds at penalty 3.0, though only just. The result is best read as: 2026 changes were shaped like those of every other season (close to normal), not concentrated in a few teams. Claim 2's 'highest share moving by more than 1 SD' is a restatement of the lowest early-late correlation (expected 51 from r, observed 55), not independent evidence that many teams changed. The publication text stays within this reading and is approved.",
+ "corrections": [
+  "Claim 2: the count of teams with |d| > 1 (55) is close to the 51.1 expected from the 2026 correlation alone under normal changes; it adds no evidence beyond the low correlation [D, review_checks.json].",
+  "Claim 1: T10 in every season, 2026 included, is within the range of a normal null (2026 at the 35th percentile); at penalty 3.0, 2026 T10 (0.4347) is at the 2016-2024 median (0.4353) [D, review_checks.json]."
+ ],
+ "publication_check": "approved",
+ "cycle_id": "C-20270102T1207Z-Q-071",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2027-01-02T16:10:10.128641+00:00"
+}

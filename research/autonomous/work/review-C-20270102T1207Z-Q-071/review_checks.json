@@ -1,0 +1,102 @@
+{
+ "by_season": {
+  "2016": {
+   "teams": 128,
+   "T10": 0.4502,
+   "T10_null_median": 0.4359,
+   "T10_null_pct_rank": 0.6425,
+   "n_abs_gt1": 38,
+   "expected_gt1_from_r": 45.0,
+   "T10_pen3": 0.4819
+  },
+  "2017": {
+   "teams": 129,
+   "T10": 0.4475,
+   "T10_null_median": 0.4355,
+   "T10_null_pct_rank": 0.623,
+   "n_abs_gt1": 42,
+   "expected_gt1_from_r": 39.8,
+   "T10_pen3": 0.4353
+  },
+  "2018": {
+   "teams": 129,
+   "T10": 0.4173,
+   "T10_null_median": 0.4344,
+   "T10_null_pct_rank": 0.3195,
+   "n_abs_gt1": 36,
+   "expected_gt1_from_r": 37.4,
+   "T10_pen3": 0.4178
+  },
+  "2019": {
+   "teams": 129,
+   "T10": 0.4602,
+   "T10_null_median": 0.4341,
+   "T10_null_pct_rank": 0.741,
+   "n_abs_gt1": 32,
+   "expected_gt1_from_r": 35.8,
+   "T10_pen3": 0.4583
+  },
+  "2020": {
+   "teams": 33,
+   "T10": 0.48,
+   "T10_null_median": 0.47,
+   "T10_null_pct_rank": 0.5595,
+   "n_abs_gt1": 9,
+   "expected_gt1_from_r": 9.1,
+   "T10_pen3": 0.3681
+  },
+  "2021": {
+   "teams": 130,
+   "T10": 0.4678,
+   "T10_null_median": 0.4316,
+   "T10_null_pct_rank": 0.8245,
+   "n_abs_gt1": 39,
+   "expected_gt1_from_r": 45.8,
+   "T10_pen3": 0.422
+  },
+  "2022": {
+   "teams": 131,
+   "T10": 0.394,
+   "T10_null_median": 0.4513,
+   "T10_null_pct_rank": 0.0515,
+   "n_abs_gt1": 42,
+   "expected_gt1_from_r": 41.2,
+   "T10_pen3": 0.4257
+  },
+  "2023": {
+   "teams": 133,
+   "T10": 0.4433,
+   "T10_null_median": 0.4474,
+   "T10_null_pct_rank": 0.464,
+   "n_abs_gt1": 48,
+   "expected_gt1_from_r": 46.5,
+   "T10_pen3": 0.4654
+  },
+  "2024": {
+   "teams": 134,
+   "T10": 0.5153,
+   "T10_null_median": 0.4453,
+   "T10_null_pct_rank": 0.971,
+   "n_abs_gt1": 35,
+   "expected_gt1_from_r": 39.8,
+   "T10_pen3": 0.4868
+  },
+  "2026": {
+   "teams": 138,
+   "T10": 0.423,
+   "T10_null_median": 0.4367,
+   "T10_null_pct_rank": 0.347,
+   "n_abs_gt1": 55,
+   "expected_gt1_from_r": 51.1,
+   "T10_pen3": 0.4347
+  }
+ },
+ "summary": {
+  "T10_pen3_2026": 0.4347,
+  "T10_pen3_range_2016_2024": [
+   0.3681,
+   0.4868
+  ],
+  "T10_pen3_median_2016_2024": 0.4353
+ }
+}
