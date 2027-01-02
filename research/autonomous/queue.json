@@ -1538,6 +1538,32 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc",
    "closed_by": "C-20270102T0008Z-Q-067"
+  },
+  {
+   "id": "Q-068",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20270102T0008Z-Q-067 and C-20270101T2007Z-Q-066: weak 2026 weeks 5-8 forecasts were in same-conference games, spread across conferences.",
+   "pillar": "competition",
+   "question": "Were 2026 same-conference FBS games between teams with no shared conference history harder to forecast: share of weeks 5-14 same-conference games in each season between teams not in the same conference in any of the previous three retained seasons, and no-prior replay Brier for those games versus familiar pairings, 2016-2024 and 2026 (2025 never loaded; 2026 looks back to 2022-2024)? Preregister; league level only.",
+   "relevance": "Tests whether realignment-driven unfamiliar conference matchups made 2026 harder to read, which matters for pregame evaluation of new conference pairings.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-069",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261228T0412Z-Q-044 and C-20270101T1608Z-Q-065: early 2026 ratings were the least informative about late-season ratings.",
+   "pillar": "accountability",
+   "question": "Would capping game margins (at 21 and at 28 points) in the early-season ridge fit improve the no-prior replay Brier for weeks 5-8 more in 2026 than in 2016-2024, 2025 excluded? Preregister; league level only.",
+   "relevance": "Tests whether early-season blowouts distorted 2026 ratings more than usual, a concrete method change for early-season matchup evaluation.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "claimed_at": "2027-01-02T04:10:11Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   }
  ]
 }
