@@ -1566,6 +1566,32 @@
    "urgency": 1,
    "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
    "closed_by": "C-20270102T0407Z-Q-069"
+  },
+  {
+   "id": "Q-070",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20261228T1212Z-Q-044-S1 (2026 confident forecasts failed most) and the desk A review of C-20270102T0407Z-Q-069 (cap gain was a calibration effect).",
+   "pillar": "accountability",
+   "question": "Was the weak 2026 weeks 5-14 no-prior replay forecasting mainly miscalibration (overconfidence) or poorer ordering of teams: Murphy decomposition of Brier into reliability, resolution and uncertainty (ten probability bins), plus the Brier after refitting the probability scale per season, 2016-2024 and 2026, 2025 excluded? Preregister; league level only.",
+   "relevance": "Separates 'the forecasts were too confident' from 'the forecasts picked the wrong teams', which call for different fixes in pregame evaluation.",
+   "value": 3,
+   "feasibility": 3,
+   "urgency": 1
+  },
+  {
+   "id": "Q-071",
+   "status": "backlog",
+   "depth": 0,
+   "origin": "C-20270101T1608Z-Q-065 (reviewed): weeks 1-4 ratings matched weeks 10-14 ratings least in 2026.",
+   "pillar": "teams",
+   "question": "Was the 2026 gap between early (weeks 1-4) and late (weeks 10-14) ratings driven by a few teams with large changes or by many small ones: share of the summed squared standardised change held by the top 10% of teams, and the count of teams changing by more than 2 SD, 2016-2024 and 2026, 2025 excluded? Preregister; league level only, no team names.",
+   "relevance": "Tells whether early-season reads failed broadly or for a few outlier teams, which changes how much to trust early ratings for any given matchup.",
+   "value": 2,
+   "feasibility": 3,
+   "urgency": 1,
+   "claimed_at": "2027-01-02T12:10:17Z",
+   "claimed_by": "cse_01BjZCokm5GVFVdVYKV7Rr2E"
   }
  ]
 }
