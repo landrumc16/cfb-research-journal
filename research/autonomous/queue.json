@@ -1541,7 +1541,7 @@
   },
   {
    "id": "Q-068",
-   "status": "backlog",
+   "status": "claimed",
    "depth": 0,
    "origin": "C-20270102T0008Z-Q-067 and C-20270101T2007Z-Q-066: weak 2026 weeks 5-8 forecasts were in same-conference games, spread across conferences.",
    "pillar": "competition",
@@ -1549,7 +1549,9 @@
    "relevance": "Tests whether realignment-driven unfamiliar conference matchups made 2026 harder to read, which matters for pregame evaluation of new conference pairings.",
    "value": 2,
    "feasibility": 3,
-   "urgency": 1
+   "urgency": 1,
+   "claimed_at": "2027-01-02T08:40Z",
+   "claimed_by": "cse_01BjZCoovMhaASwZMqrk2vVc"
   },
   {
    "id": "Q-069",

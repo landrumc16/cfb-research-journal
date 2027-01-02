@@ -1,0 +1,30 @@
+{
+ "outcome": "qualified",
+ "checks": [
+  "Overlay checked against production main d1284d33 by git ls-tree blob hashes; one stale git-ignored file (data/postseason-announced-2026.json) deleted and re-laid before any check; two tracked journal files in research/v10 differ from production and are not used. data/knowledge/acquired/ absent (B6); not used.",
+  "Re-ran caps.py (python3 -I, repo root): caps.json byte-identical (sha256 37b199bb...17d6, matching the record); git status clean afterwards.",
+  "Preregistration is in commit b401e627 (04:10:11Z), before the result commit 969a93dc (04:11:08Z); rule applied as written.",
+  "No team names written; inferences labelled D, plus one unknown.",
+  "Factual check: capped at 21, the 2026 weeks 5-8 Brier (0.2245) is second worst of ten, not the worst: 2021 was 0.2248 (caps.json by_season). Claim 3's own range (0.196 to 0.2248) shows this. The summary and publication repeat 'still the weakest'.",
+  "Contrary check, calibration (work/review-C-20270102T0407Z-Q-069/review_checks.py, review_checks.json sha256 0224578e...217c), the caveat the preregistration itself raised: refitting the probability scale per cap on pooled 2016-2019 and 2021-2024 weeks 5-8 forecasts gives sigma 16.75 uncapped, 13.5 at cap 28 and 11.75 at cap 21. With those scales the 2026 D_21 is -0.0037, sixth of ten and below the 2016-2024 median (-0.0033; range -0.0111 to 0.0014); D_28 is -0.0027. The small 2026 gain at sigma 16 is a calibration effect, not better ordering."
+ ],
+ "notes": "Qualified. The inconclusive verdict reproduces under the preregistered fixed scale. But (a) capped 2026 forecasts were second worst, not worst (2021 0.2248 vs 0.2245), and (b) once the probability scale is refitted for capped ratings, capping does not help 2026 at all (D_21 -0.0037, below the earlier median, which would meet the 'contradicted' condition). The finding's message that capping does little is, if anything, stronger than stated; the 'ranks first' detail depends on the uncalibrated scale.",
+ "corrections": [
+  "Summary, claim 3 and publication: capped at 21, 2026 Brier 0.2245 was second worst of ten; 2021 was 0.2248 [D, caps.json].",
+  "Claims 1-2: with the probability scale refitted per cap (11.75 at cap 21, 13.5 at cap 28), the 2026 gains are -0.0037 and -0.0027, sixth of ten and below the 2016-2024 median; the first-place rank depends on the fixed scale of 16 [D, review_checks.json]."
+ ],
+ "publication_check": "revised",
+ "publication": {
+  "headline": "Capping blowouts did not fix weak early 2026 FBS forecasts",
+  "summary": "Limiting each game's margin to 21 points in early-season ratings changed weeks 5-8 forecasts in 2026 by less than sampling noise (2025 not examined), and once forecast probabilities are recalibrated for capped ratings the change is a slight worsening, as in most seasons since 2016. Capped 2026 forecasts were still among the two weakest of ten seasons.",
+  "categories": [
+   "accountability",
+   "history"
+  ],
+  "teams": [],
+  "season": 2026
+ },
+ "cycle_id": "C-20270102T0407Z-Q-069",
+ "reviewer_session": "cse_01BjZCoovMhaASwZMqrk2vVc",
+ "reviewed_at": "2027-01-02T08:09:51.494128+00:00"
+}

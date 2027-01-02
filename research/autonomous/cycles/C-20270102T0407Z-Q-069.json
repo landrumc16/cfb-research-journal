@@ -201,5 +201,12 @@
  "started_at": "2027-01-02T04:08:00Z",
  "finished_at": "2027-01-02T04:11:00Z",
  "researcher_session": "cse_01BjZCokm5GVFVdVYKV7Rr2E",
- "status": "researcher_finding"
+ "status": "reviewed_with_qualifications",
+ "review_history": [
+  {
+   "review": "R-C-20270102T0407Z-Q-069",
+   "outcome": "qualified",
+   "reviewed_at": "2027-01-02T08:09:51.494128+00:00"
+  }
+ ]
 }

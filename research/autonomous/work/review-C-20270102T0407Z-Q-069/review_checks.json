@@ -1,0 +1,87 @@
+{
+ "fitted_sigma_by_cap": {
+  "None": 16.75,
+  "28": 13.5,
+  "21": 11.75
+ },
+ "by_season": {
+  "2016": {
+   "brier_cap21_sigma16": 0.2061,
+   "D_21_fitted_sigma": -0.0045,
+   "D_28_fitted_sigma": -0.002,
+   "brier_uncapped_fitted": 0.1989,
+   "brier_cap21_fitted": 0.2034
+  },
+  "2017": {
+   "brier_cap21_sigma16": 0.2052,
+   "D_21_fitted_sigma": -0.0111,
+   "D_28_fitted_sigma": -0.0058,
+   "brier_uncapped_fitted": 0.1911,
+   "brier_cap21_fitted": 0.2023
+  },
+  "2018": {
+   "brier_cap21_sigma16": 0.196,
+   "D_21_fitted_sigma": 0.0005,
+   "D_28_fitted_sigma": 0.0005,
+   "brier_uncapped_fitted": 0.1933,
+   "brier_cap21_fitted": 0.1927
+  },
+  "2019": {
+   "brier_cap21_sigma16": 0.1983,
+   "D_21_fitted_sigma": -0.0042,
+   "D_28_fitted_sigma": -0.002,
+   "brier_uncapped_fitted": 0.1901,
+   "brier_cap21_fitted": 0.1943
+  },
+  "2020": {
+   "brier_cap21_sigma16": 0.2216,
+   "D_21_fitted_sigma": -0.0023,
+   "D_28_fitted_sigma": -0.002,
+   "brier_uncapped_fitted": 0.2183,
+   "brier_cap21_fitted": 0.2206
+  },
+  "2021": {
+   "brier_cap21_sigma16": 0.2248,
+   "D_21_fitted_sigma": -0.0071,
+   "D_28_fitted_sigma": -0.0046,
+   "brier_uncapped_fitted": 0.2191,
+   "brier_cap21_fitted": 0.2263
+  },
+  "2022": {
+   "brier_cap21_sigma16": 0.2169,
+   "D_21_fitted_sigma": -0.0033,
+   "D_28_fitted_sigma": -0.0025,
+   "brier_uncapped_fitted": 0.2137,
+   "brier_cap21_fitted": 0.217
+  },
+  "2023": {
+   "brier_cap21_sigma16": 0.206,
+   "D_21_fitted_sigma": -0.0013,
+   "D_28_fitted_sigma": -0.0014,
+   "brier_uncapped_fitted": 0.2019,
+   "brier_cap21_fitted": 0.2032
+  },
+  "2024": {
+   "brier_cap21_sigma16": 0.1966,
+   "D_21_fitted_sigma": 0.0014,
+   "D_28_fitted_sigma": 0.0021,
+   "brier_uncapped_fitted": 0.193,
+   "brier_cap21_fitted": 0.1916
+  },
+  "2026": {
+   "brier_cap21_sigma16": 0.2245,
+   "D_21_fitted_sigma": -0.0037,
+   "D_28_fitted_sigma": -0.0027,
+   "brier_uncapped_fitted": 0.225,
+   "brier_cap21_fitted": 0.2286
+  }
+ },
+ "rank_2026_worst_cap21_sigma16_of_10": 2,
+ "D_21_fitted_2026": -0.0037,
+ "D_21_fitted_range_2016_2024": [
+  -0.0111,
+  0.0014
+ ],
+ "D_21_fitted_median_2016_2024": -0.0033,
+ "rank_2026_D_21_fitted_of_10_high_to_low": 6
+}

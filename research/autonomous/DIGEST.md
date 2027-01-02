@@ -1,12 +1,12 @@
 # Autonomous research digest
 
-Generated 2027-01-02 04:11 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
+Generated 2027-01-02 08:09 UTC by research/autonomous/governance/cycle.py. Researcher findings are not independent knowledge until another session reviews them.
 
 ## Findings
 
 | Cycle | Pillar | Question | Verdict | Status |
 |---|---|---|---|---|
-| C-20270102T0407Z-Q-069 | accountability | Would capping game margins (at 21 and at 28 points) in the early-season ridge fit improve the no-prior replay  | inconclusive | researcher_finding |
+| C-20270102T0407Z-Q-069 | accountability | Would capping game margins (at 21 and at 28 points) in the early-season ridge fit improve the no-prior replay  | inconclusive | reviewed_with_qualifications |
 | C-20270102T0008Z-Q-067 | competition | Was the weak 2026 weeks 5-8 forecasting of same-conference FBS games spread across conferences or concentrated | supported | researcher_finding |
 | C-20270101T2007Z-Q-066 | competition | Across seasons 2016-2024 and 2026, does the number of cross-conference FBS-vs-FBS games played before week 5 r | contradicted | reviewed_with_qualifications |
 | C-20270101T1608Z-Q-065 | accountability | Were early-season FBS results less informative in 2026: across teams, how strongly did weeks 1-4 FBS-vs-FBS ma | inconclusive | reviewed_with_qualifications |
@@ -118,7 +118,7 @@ Generated 2027-01-02 04:11 UTC by research/autonomous/governance/cycle.py. Resea
 
 ## Summaries
 
-- **C-20270102T0407Z-Q-069** (inconclusive, researcher_finding): Capping blowout margins barely changed early 2026 forecasts. With margins capped at 21 points, the weeks 5-8 Brier improved by 0.0015 in 2026 (CI -0.0074 to 0.0104); in every season 2016-2024 the cap made forecasts worse (-0.0145 to -0.0026). 2026 ranks first, but the gain is within noise, so the preregistered rule gives inconclusive, and capped 2026 forecasts (0.2245) stayed the weakest.
+- **C-20270102T0407Z-Q-069** (inconclusive, reviewed_with_qualifications): Capping blowout margins barely changed early 2026 forecasts. With margins capped at 21 points, the weeks 5-8 Brier improved by 0.0015 in 2026 (CI -0.0074 to 0.0104); in every season 2016-2024 the cap made forecasts worse (-0.0145 to -0.0026). 2026 ranks first, but the gain is within noise, so the preregistered rule gives inconclusive, and capped 2026 forecasts (0.2245) stayed the weakest.
 - **C-20270102T0008Z-Q-067** (supported, researcher_finding): The weak 2026 forecasts in early conference play were spread across conferences rather than driven by one. Six of ten FBS conferences had a worse weeks 5-8 same-conference Brier than their own 2016-2024 median, three were worse than their own worst season, and the largest single share of the excess was 36% (SEC), under the preregistered 40% cap. Samples are 13 to 28 games per conference, so each comparison is noisy.
 - **C-20270101T2007Z-Q-066** (contradicted, reviewed_with_qualifications): Thin early cross-conference scheduling does not explain weak early 2026 forecasts. 2026 had 158 FBS cross-conference games in weeks 1-4, more than six of the eight other full seasons (147 to 162), though the lowest share of early games (0.7349). Across nine full seasons, more early links went with worse weeks 5-8 forecasts (rho 0.7364), the opposite of the hypothesis. 2026 weeks 5-8 Brier (0.226) was the worst, mostly in same-conference games.
 - **C-20270101T1608Z-Q-065** (inconclusive, reviewed_with_qualifications): Early 2026 results told less about late-season strength than in any season since 2016, but the gap is within sampling noise. Across 138 teams, weeks 1-4 ratings correlated 0.38 with ratings fitted on weeks 10-14 only (CI 0.24 to 0.51), against 0.42 to 0.58 in 2016-2024, so the preregistered rule gives inconclusive. Raw early margins (0.31) and penalty 3.0 (0.38) give the same lowest ranking.
